@@ -78,7 +78,7 @@
       mix-blend-mode: screen;
     }
 
-    /* Direct Canvas Transition Overlay */
+    /* Section Door + Wave Canvas Overlay */
     #entryAnimationCanvas {
       position: fixed;
       inset: 0;
@@ -103,7 +103,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- CANVAS FOR DISTINCT VIEW ENTRY ANIMATIONS -->
+  <!-- CANVAS FOR SECTION DOORS & WAVE ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
 
   <!-- TOP NAVIGATION BAR -->
@@ -509,7 +509,62 @@
     let radarMapInstance = null;
     let canvasRafId = null;
 
-    // Distinct Canvas Entry Animations per View/Action
+    // Distinct Door-Opening + Wave Animations per Section/View
+    const SECTION_DOOR_THEMES = {
+      hospitals: { label: 'HOSPITALS & NURSING HOMES', color: '#38BDF8', dark: '#0B253A', style: 'double-wing' },
+      doctors:   { label: 'SPECIALIZED DOCTORS',       color: '#34D399', dark: '#092E24', style: 'double-wing' },
+      ambulances:{ label: '24×7 AMBULANCE FLEET',        color: '#FB7185', dark: '#360D19', style: 'bay-shutter' },
+      blood:     { label: 'BLOOD BANKS & DONORS',        color: '#F87171', dark: '#350D12', style: 'double-wing' },
+      medicines: { label: 'MEDICINES & PHARMACY',        color: '#FBBF24', dark: '#332407', style: 'cabinet-split' },
+      map:       { label: 'INDIA HEALTH RADAR MAP',      color: '#818CF8', dark: '#171A3D', style: 'radar-iris' },
+      bathroom:  { label: 'PROFILE DETAIL VIEW',         color: '#38BDF8', dark: '#0B253A', style: 'double-wing' },
+      home:      { label: 'ACC MED FORGE PORTAL',        color: '#38BDF8', dark: '#0F172A', style: 'wave-crest' },
+      modal:     { label: 'QUICK PORTAL SIGN-IN',         color: '#34D399', dark: '#092E24', style: 'radar-iris' }
+    };
+
+    function drawWaveBand(ctx, width, height, baseY, amp, freq, phase, color, alpha) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(0, height);
+      for (let x = 0; x <= width + 24; x += 24) {
+        const y = baseY + Math.sin(x * freq + phase) * amp + Math.cos(x * freq * 0.5 - phase * 0.7) * (amp * 0.45);
+        ctx.lineTo(x, y);
+      }
+      ctx.lineTo(width, height);
+      ctx.closePath();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawDoorPanel(ctx, x, y, w, h, theme, sideLabel) {
+      ctx.save();
+      const grad = ctx.createLinearGradient(x, y, x + w, y + h);
+      grad.addColorStop(0, theme.dark);
+      grad.addColorStop(1, '#0F172A');
+      ctx.fillStyle = grad;
+      ctx.fillRect(x, y, w, h);
+
+      // Door Frame & Trim
+      ctx.strokeStyle = theme.color;
+      ctx.lineWidth = 3;
+      ctx.strokeRect(x + 6, y + 6, Math.max(w - 12, 0), Math.max(h - 12, 0));
+
+      // Inner Recessed Door Panel
+      if (w > 60 && h > 90) {
+        ctx.strokeStyle = theme.color + '55';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(x + 22, y + 28, w - 44, h - 56);
+
+        // Door Handle
+        ctx.fillStyle = theme.color;
+        const handleX = sideLabel === 'L' ? x + w - 18 : x + 14;
+        ctx.fillRect(handleX, y + h / 2 - 18, 4, 36);
+      }
+      ctx.restore();
+    }
+
     function playEntryCanvasAnimation(mode = 'home') {
       const canvas = document.getElementById('entryAnimationCanvas');
       if (!canvas) return;
@@ -523,67 +578,95 @@
         canvasRafId = null;
       }
 
+      const theme = SECTION_DOOR_THEMES[mode] || SECTION_DOOR_THEMES.hospitals;
       const startTime = performance.now();
-      const duration = 560;
+      const duration = 760;
 
       function frame(now) {
         const rawT = (now - startTime) / duration;
         const t = Math.min(Math.max(rawT, 0), 1);
-        const ease = 1 - Math.pow(1 - t, 3);
-        const alpha = (1 - t) * 0.42;
+        // Smooth ease-in-out so door starts closed briefly then swings wide open
+        const openProgress = t < 0.22
+          ? (t / 0.22) * 0.08
+          : 0.08 + 0.92 * (1 - Math.pow(1 - (t - 0.22) / 0.78, 3));
 
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const w = canvas.width;
+        const h = canvas.height;
+        ctx.clearRect(0, 0, w, h);
 
-        if (mode === 'home') {
-          // 1. Rising Wave / Bars from bottom
-          const waveY = canvas.height - ease * canvas.height * 0.65;
-          const grad = ctx.createLinearGradient(0, waveY, 0, canvas.height);
-          grad.addColorStop(0, `rgba(56, 189, 248, ${alpha})`);
-          grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.moveTo(0, canvas.height);
-          for (let x = 0; x <= canvas.width; x += 24) {
-            const y = waveY + Math.sin(x * 0.015 + t * 6) * 26 * (1 - t * 0.5);
-            ctx.lineTo(x, y);
+        // 1. Continuous Wave Motion across the screen
+        const waveAlpha = (1 - t) * 0.45;
+        drawWaveBand(ctx, w, h, h * (0.78 - openProgress * 0.45), 26 * (1 - t * 0.4), 0.014, t * 9, theme.color, waveAlpha);
+        drawWaveBand(ctx, w, h, h * (0.86 - openProgress * 0.35), 18 * (1 - t * 0.3), 0.022, -t * 7 + 1.5, '#38BDF8', waveAlpha * 0.75);
+
+        // 2. Section-Specific Door Opening Animation
+        const doorAlpha = t > 0.75 ? Math.max(0, 1 - (t - 0.75) / 0.25) : 1;
+        ctx.save();
+        ctx.globalAlpha = doorAlpha;
+
+        if (theme.style === 'double-wing') {
+          const halfW = w / 2;
+          const slide = halfW * openProgress * 1.06;
+          drawDoorPanel(ctx, -slide, 0, halfW, h, theme, 'L');
+          drawDoorPanel(ctx, halfW + slide, 0, halfW, h, theme, 'R');
+        } else if (theme.style === 'bay-shutter') {
+          // Ambulance Bay Rolling Shutter sliding up & outward
+          const shutterH = h * (1 - openProgress);
+          if (shutterH > 4) {
+            ctx.fillStyle = theme.dark;
+            ctx.fillRect(0, 0, w, shutterH);
+            ctx.strokeStyle = theme.color;
+            ctx.lineWidth = 2;
+            for (let sy = 28; sy < shutterH; sy += 28) {
+              ctx.beginPath();
+              ctx.moveTo(0, sy);
+              ctx.lineTo(w, sy);
+              ctx.stroke();
+            }
           }
-          ctx.lineTo(canvas.width, canvas.height);
-          ctx.closePath();
+        } else if (theme.style === 'cabinet-split') {
+          // Pharmacy Cabinet Doors swinging apart
+          const halfW = w / 2;
+          const slide = halfW * openProgress * 1.05;
+          drawDoorPanel(ctx, -slide, 0, halfW, h, theme, 'L');
+          drawDoorPanel(ctx, halfW + slide, 0, halfW, h, theme, 'R');
+        } else if (theme.style === 'radar-iris') {
+          // Circular Radar Blast Door opening outward
+          const cx = w / 2;
+          const cy = h / 2;
+          const maxR = Math.hypot(cx, cy) + 40;
+          const holeR = maxR * openProgress;
+          ctx.fillStyle = theme.dark;
+          ctx.beginPath();
+          ctx.rect(0, 0, w, h);
+          ctx.arc(cx, cy, Math.max(holeR, 0), 0, Math.PI * 2, true);
           ctx.fill();
-        } else if (mode === 'rooms') {
-          // 2. Right-to-Left Sweep Beam
-          const sweepX = canvas.width * (1 - ease) - 180;
-          const grad = ctx.createLinearGradient(sweepX, 0, sweepX + 260, 0);
-          grad.addColorStop(0, 'rgba(16, 185, 129, 0)');
-          grad.addColorStop(0.5, `rgba(56, 189, 248, ${alpha})`);
-          grad.addColorStop(1, 'rgba(16, 185, 129, 0)');
-          ctx.fillStyle = grad;
-          ctx.fillRect(Math.max(sweepX, 0), 0, 260, canvas.height);
-        } else if (mode === 'bathroom') {
-          // 3. Center Expanding Ring
-          const cx = canvas.width / 2;
-          const cy = canvas.height / 2;
-          const maxR = Math.hypot(cx, cy) * 0.75;
-          ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - t) * 0.65})`;
-          ctx.lineWidth = 10 * (1 - t) + 2;
+
+          ctx.strokeStyle = theme.color;
+          ctx.lineWidth = 4;
           ctx.beginPath();
-          ctx.arc(cx, cy, 30 + ease * maxR, 0, Math.PI * 2);
+          ctx.arc(cx, cy, Math.max(holeR, 4), 0, Math.PI * 2);
           ctx.stroke();
-        } else if (mode === 'modal') {
-          // 4. Double Pulse Ring
-          const cx = canvas.width / 2;
-          const cy = canvas.height / 2;
-          ctx.strokeStyle = `rgba(52, 211, 153, ${(1 - t) * 0.6})`;
-          ctx.lineWidth = 6 * (1 - t) + 1.5;
-          ctx.beginPath();
-          ctx.arc(cx, cy, 20 + ease * 240, 0, Math.PI * 2);
-          ctx.stroke();
+        } else {
+          // Home Wave Crest Entrance
+          const crestY = h * (1 - openProgress * 0.85);
+          drawWaveBand(ctx, w, h, crestY, 34, 0.012, t * 8, theme.color, (1 - t) * 0.55);
         }
+
+        // Section Title Badge on the Door While Opening
+        if (openProgress < 0.72) {
+          ctx.font = '700 13px "Plus Jakarta Sans", Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillStyle = theme.color;
+          ctx.fillText(theme.label + '  •  OPENING', w / 2, h / 2 - 14);
+        }
+
+        ctx.restore();
 
         if (rawT < 1) {
           canvasRafId = requestAnimationFrame(frame);
         } else {
-          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.clearRect(0, 0, w, h);
           canvas.style.display = 'none';
           canvasRafId = null;
         }
@@ -655,7 +738,7 @@
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'rooms') {
         document.getElementById('view-rooms').classList.remove('hidden');
-        playEntryCanvasAnimation('rooms');
+        playEntryCanvasAnimation(currentRoom);
         crumbRoomWrap.classList.remove('hidden');
         crumbRoomWrap.classList.add('flex');
         document.getElementById('crumbRoomBtn').textContent = capitalize(currentRoom);
