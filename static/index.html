@@ -113,9 +113,9 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Brand Video Logo + Title -->
+      <!-- Left: Brand Video Logo + Chrome Logo + Title -->
       <div class="flex items-center gap-3.5">
-        <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-accent/60 bg-surface logo-pulse shrink-0">
+        <div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border-2 border-accent/60 bg-surface logo-pulse shrink-0">
           <video
             id="brandLogoVideo"
             src="/static/logo-video.mp4"
@@ -135,11 +135,13 @@
           </button>
         </div>
 
-        <div>
-          <div class="flex items-center gap-2">
-            <span onclick="navigateTo('home')" class="cursor-pointer font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-white">
-              ACC <span class="text-accent">Med Forge</span>
-            </span>
+        <div onclick="navigateTo('home')" class="cursor-pointer flex flex-col">
+          <div class="flex items-center gap-2.5">
+            <img
+              src="/static/logo.png"
+              alt="ACC Med Forge Logo"
+              class="h-9 sm:h-11 w-auto max-w-[190px] sm:max-w-[230px] object-contain rounded-lg"
+            />
             <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
             </span>
