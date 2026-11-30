@@ -46,6 +46,10 @@
   <style>
     body {
       background-color: #0F172A;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(14, 165, 233, 0.06), transparent 40%),
+        radial-gradient(circle at 50% 95%, rgba(30, 41, 59, 0.55), transparent 55%);
       color: #F8FAFC;
       font-family: 'Inter', sans-serif;
       overflow-x: hidden;
@@ -54,21 +58,47 @@
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
 
+    /* Gradio-inspired Sleek Glass Surface */
+    .gradio-card {
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.78), rgba(15, 23, 42, 0.88));
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: 0 10px 28px -12px rgba(2, 6, 23, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.04);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .gradio-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 18px 36px -14px rgba(56, 189, 248, 0.16), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* Gradio-inspired Soft Input & Pill Control */
+    .gradio-input {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gradio-input:focus {
+      border-color: #38BDF8;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    }
+
     /* Stethoscope Pulse Ring around Logo Video */
     @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55); }
-      70% { box-shadow: 0 0 0 12px rgba(56, 189, 248, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.45); }
+      70% { box-shadow: 0 0 0 10px rgba(56, 189, 248, 0); }
       100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
     }
     .logo-pulse {
-      animation: pulseRing 2.2s infinite;
+      animation: pulseRing 2.4s infinite;
     }
 
-    /* Room Entry Animation */
+    /* Smooth Room Entry Animation */
     @keyframes roomEnter {
       0% {
         opacity: 0;
-        transform: translateY(22px) scale(0.97);
+        transform: translateY(16px) scale(0.985);
       }
       100% {
         opacity: 1;
@@ -76,30 +106,30 @@
       }
     }
     .room-animate {
-      animation: roomEnter 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: roomEnter 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
-    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 999px; }
     ::-webkit-scrollbar-thumb:hover { background: #38BDF8; }
 
-    /* Dark Mode Leaflet Tiles Filter */
-    .dark-map-tiles {
-      filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%);
+    /* Clean Dark Radar Map Filter without harsh text inversion */
+    .radar-tiles {
+      filter: brightness(0.76) contrast(1.08) saturate(0.85) hue-rotate(190deg) invert(0.92);
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
   <!-- TOP NAVIGATION BAR -->
-  <header class="sticky top-0 z-40 bg-base/90 backdrop-blur-md border-b border-slate-800">
+  <header class="sticky top-0 z-40 bg-base/80 backdrop-blur-xl border-b border-slate-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
       <!-- Left: Brand Video Logo + Title -->
       <div class="flex items-center gap-3.5">
-        <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-accent/60 bg-surface logo-pulse shrink-0">
+        <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-accent/50 bg-surface logo-pulse shrink-0">
           <video
             id="brandLogoVideo"
             src="/static/logo-video.mp4"
@@ -122,9 +152,9 @@
         <div>
           <div class="flex items-center gap-2">
             <span onclick="navigateTo('home')" class="cursor-pointer font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-white">
-              ACC <span class="text-accent">Med Forge</span>
+              ACC <span class="bg-gradient-to-r from-sky-300 via-accent to-cyan-200 bg-clip-text text-transparent">Med Forge</span>
             </span>
-            <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+            <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
             </span>
           </div>
@@ -132,31 +162,31 @@
         </div>
       </div>
 
-      <!-- Center: Home -> Rooms -> Bathroom Spatial Breadcrumb -->
-      <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface/90 border border-slate-700/80 px-3 py-1.5 rounded-xl text-xs sm:text-sm">
-        <button onclick="navigateTo('home')" class="flex items-center gap-1 text-slate-300 hover:text-accent font-medium transition">
-          <i data-lucide="home" class="w-3.5 h-3.5 text-accent"></i> Home
+      <!-- Center: Home (House) -> Rooms -> Bathroom Spatial Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface/65 backdrop-blur-md border border-slate-700/60 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
+        <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
+          <i data-lucide="home" class="w-3.5 h-3.5 text-accent"></i> House
         </button>
         <span id="crumbRoomWrap" class="hidden items-center gap-1.5">
           <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-500"></i>
-          <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-300 hover:text-accent font-medium transition">Rooms</button>
+          <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-200 hover:text-accent font-medium transition">Room</button>
         </span>
         <span id="crumbBathWrap" class="hidden items-center gap-1.5">
           <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-500"></i>
-          <span id="crumbBathLabel" class="text-accent font-semibold">Detail</span>
+          <span id="crumbBathLabel" class="text-accent font-semibold">Bathroom</span>
         </span>
       </nav>
 
       <!-- Right: Quick Emergency & Login -->
       <div class="flex items-center gap-2.5">
-        <a href="tel:112" class="hidden md:inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-400 border border-rose-500/40 px-3 py-2 rounded-xl text-xs font-semibold transition">
+        <a href="tel:112" class="hidden md:inline-flex items-center gap-1.5 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 px-3.5 py-2 rounded-full text-xs font-semibold transition">
           <i data-lucide="phone-call" class="w-3.5 h-3.5"></i> SOS 112 / 108
         </a>
 
         <button
           id="loginTriggerBtn"
           onclick="openLoginModal()"
-          class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-base font-heading font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-lg shadow-sky-500/20 transition"
+          class="inline-flex items-center gap-2 bg-gradient-to-r from-sky-400 to-accent hover:from-accent hover:to-sky-300 text-base font-heading font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-lg shadow-sky-500/20 transition"
         >
           <i data-lucide="user-check" class="w-4 h-4"></i>
           <span id="loginBtnText">Quick Login</span>
@@ -167,47 +197,47 @@
 
   <!-- TOP ADSENSE BANNER SLOT -->
   <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
-    <div class="w-full bg-surface/60 border border-dashed border-slate-700 rounded-xl py-2.5 px-4 flex items-center justify-between text-xs text-slate-400">
-      <span class="uppercase tracking-widest text-[10px] font-semibold text-slate-500">Advertisement • Google AdSense Slot</span>
-      <span class="text-slate-400">accmedforge.in Verified Healthcare Network</span>
+    <div class="w-full gradio-card rounded-2xl py-2.5 px-4 flex items-center justify-between text-xs text-slate-400">
+      <span class="uppercase tracking-widest text-[10px] font-semibold text-accent/80">AdSense Slot • Sponsored</span>
+      <span class="text-slate-300">accmedforge.in Verified Healthcare Network</span>
     </div>
   </div>
 
   <!-- MAIN CONTENT CONTAINER -->
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
 
-    <!-- VIEW 1: HOME (LOBBY + 6 ROOMS ENTRY) -->
+    <!-- VIEW 1: HOUSE (LOBBY + 6 ROOMS ENTRY) -->
     <section id="view-home" class="room-animate space-y-8">
-      <!-- Hero Banner -->
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-surface via-slate-900 to-base border border-slate-800 p-6 sm:p-10">
+      <!-- Sleek Gradio-Style Hero Panel -->
+      <div class="relative overflow-hidden rounded-3xl gradio-card p-6 sm:p-10">
         <div class="max-w-3xl space-y-4">
-          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent text-xs font-semibold">
-            <i data-lucide="shield-plus" class="w-3.5 h-3.5"></i> Pan-India Medical & Emergency Directory
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Pan-India Medical & Emergency Directory
           </span>
           <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-            Instant Access to <span class="text-accent">Hospitals, Doctors</span> & Live Emergency Care.
+            Instant Access to <span class="bg-gradient-to-r from-sky-300 via-accent to-cyan-200 bg-clip-text text-transparent">Hospitals, Doctors</span> & Live Care.
           </h1>
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Explore verified large & medium hospitals, nursing homes, specialized allopathic & homeopathic doctors, live ambulance radar, blood banks, and medicine guides across India.
+          <p class="text-slate-300/90 text-sm sm:text-base leading-relaxed">
+            Step inside each room of the house to explore hospitals, nursing homes, specialized doctors, 24×7 ambulances, blood banks, medicine guides, and the live India radar map.
           </p>
 
           <!-- Global Quick Search -->
           <div class="pt-2 flex flex-col sm:flex-row gap-3">
             <div class="relative flex-1">
-              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
               <input
                 id="globalSearchInput"
                 type="text"
                 onkeyup="handleGlobalSearch(event)"
                 placeholder="Search hospital, doctor, city, blood group, or medicine..."
-                class="w-full bg-base/90 border border-slate-700 focus:border-accent rounded-xl pl-10 pr-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition"
+                class="w-full gradio-input rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-slate-400 outline-none"
               />
             </div>
             <button
               onclick="openRoom('hospitals')"
-              class="bg-accent hover:bg-accentHover text-base font-heading font-bold px-6 py-3 rounded-xl text-sm transition shrink-0"
+              class="bg-gradient-to-r from-sky-400 to-accent hover:from-accent hover:to-sky-300 text-base font-heading font-bold px-6 py-3 rounded-2xl text-sm shadow-lg shadow-sky-500/20 transition shrink-0"
             >
-              Enter Medical Rooms
+              Enter Rooms
             </button>
           </div>
         </div>
@@ -217,85 +247,97 @@
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
-            <i data-lucide="layout-grid" class="w-5 h-5 text-accent"></i> Select a Medical Room
+            <i data-lucide="door-open" class="w-5 h-5 text-accent"></i> Rooms Inside the House
           </h2>
-          <span class="text-xs text-slate-400">6 Specialized Wings</span>
+          <span class="text-xs px-3 py-1 rounded-full bg-surface/80 border border-slate-700/70 text-slate-300">6 Rooms</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Room 1: Hospitals & Nursing Homes -->
-          <div onclick="openRoom('hospitals')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-accent/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-sky-500/15 text-accent flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="building-2" class="w-6 h-6"></i>
+          <div onclick="openRoom('hospitals')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/25 text-accent flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="building-2" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-accent transition">1. Hospitals & Nursing Homes</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Large multispeciality hospitals & medium nursing homes with bed count, OPD timings & direct contacts.</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-accent transition">1. Hospitals & Nursing Homes</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Large multispeciality hospitals & medium nursing homes with bed count, OPD hours & direct contacts.</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-accent">
-              <span>Enter Wing</span>
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-accent">
+              <span>Step Into Room</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
           <!-- Room 2: Doctors Directory -->
-          <div onclick="openRoom('doctors')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-accent/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="stethoscope" class="w-6 h-6"></i>
+          <div onclick="openRoom('doctors')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/25 text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="stethoscope" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-emerald-400 transition">2. Specialized Doctors</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Cardiologists, Gynecologists, Orthopedics, Oncologists, ENT & Homeopathic consultants.</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-emerald-400 transition">2. Specialized Doctors</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Cardiologists, Gynecologists, Orthopedics, Oncologists, ENT & Homeopathic consultants.</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-emerald-400">
-              <span>Enter Wing</span>
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-emerald-400">
+              <span>Step Into Room</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
           <!-- Room 3: 24x7 Ambulance Radar -->
-          <div onclick="openRoom('ambulances')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-rose-500/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="ambulance" class="w-6 h-6"></i>
+          <div onclick="openRoom('ambulances')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-rose-500/15 border border-rose-400/25 text-rose-400 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="ambulance" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-rose-400 transition">3. 24×7 Ambulance Fleet</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Hospital-linked ALS/ICU ambulances & rapid trauma response numbers across major states.</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-rose-400 transition">3. 24×7 Ambulance Fleet</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Hospital-linked ALS/ICU ambulances & rapid trauma response numbers across major states.</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-rose-400">
-              <span>Enter Wing</span>
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-rose-400">
+              <span>Step Into Room</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
           <!-- Room 4: Blood Banks -->
-          <div onclick="openRoom('blood')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-red-500/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="droplets" class="w-6 h-6"></i>
+          <div onclick="openRoom('blood')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-red-500/15 border border-red-400/25 text-red-400 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="droplets" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition">4. Blood Banks & Donors</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Hospital blood centres & regional blood banks searchable by blood group (A+, O-, AB+ etc.).</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition">4. Blood Banks & Donors</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Hospital blood centres & regional blood banks searchable by blood group (A+, O-, AB+ etc.).</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-red-400">
-              <span>Enter Wing</span>
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-red-400">
+              <span>Step Into Room</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
           <!-- Room 5: Medicines Guide -->
-          <div onclick="openRoom('medicines')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-amber-400/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="pill" class="w-6 h-6"></i>
+          <div onclick="openRoom('medicines')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/25 text-amber-400 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="pill" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition">5. Standard & Advanced Medicines</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Common fever, cold, gastric, migraine & orthopedic medicine reference with dosage safety notes.</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition">5. Standard & Advanced Medicines</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Common fever, cold, gastric, migraine & orthopedic medicine reference with dosage safety notes.</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-amber-400">
-              <span>Enter Wing</span>
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-amber-400">
+              <span>Step Into Room</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
           <!-- Room 6: FlightRadar-Style Interactive India Map -->
-          <div onclick="openRoom('map')" class="group cursor-pointer bg-surface hover:bg-slate-800/90 border border-slate-800 hover:border-indigo-400/60 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-            <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-              <i data-lucide="radar" class="w-6 h-6"></i>
+          <div onclick="openRoom('map')" class="group cursor-pointer gradio-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-400/25 text-indigo-400 flex items-center justify-center mb-4 group-hover:scale-105 transition">
+                <i data-lucide="radar" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. Live India Health Radar Map</h3>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Interactive radar view of hospitals, ambulances & blood banks pinned across India.</p>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. Live India Health Radar Map</h3>
-            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Interactive radar view of hospitals, ambulances & blood banks pinned across India.</p>
-            <div class="mt-4 flex items-center justify-between text-xs font-semibold text-indigo-400">
+            <div class="mt-5 pt-3 border-t border-slate-700/50 flex items-center justify-between text-xs font-semibold text-indigo-400">
               <span>Launch Radar</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
@@ -306,8 +348,8 @@
 
     <!-- VIEW 2: ROOMS WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
     <section id="view-rooms" class="hidden room-animate space-y-6">
-      <!-- Room Tabs Switcher -->
-      <div class="flex flex-wrap items-center gap-2 bg-surface p-2 rounded-2xl border border-slate-800">
+      <!-- Sleek Gradio-Style Room Tabs Switcher -->
+      <div class="flex flex-wrap items-center gap-2 gradio-card p-2 rounded-2xl">
         <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
         <button onclick="openRoom('doctors')" data-tab="doctors" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Doctors</button>
         <button onclick="openRoom('ambulances')" data-tab="ambulances" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Ambulances</button>
@@ -317,18 +359,18 @@
       </div>
 
       <!-- Filter Bar -->
-      <div id="roomFilterBar" class="flex flex-col sm:flex-row gap-3 bg-surface/60 border border-slate-800 p-4 rounded-2xl">
+      <div id="roomFilterBar" class="flex flex-col sm:flex-row gap-3 gradio-card p-4 rounded-2xl">
         <input
           id="roomSearchInput"
           type="text"
           oninput="renderActiveRoom()"
           placeholder="Filter results by name, city, specialization, or blood group..."
-          class="flex-1 bg-base border border-slate-700 focus:border-accent rounded-xl px-4 py-2.5 text-sm text-white outline-none"
+          class="flex-1 gradio-input rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 outline-none"
         />
         <select
           id="stateFilterSelect"
           onchange="renderActiveRoom()"
-          class="bg-base border border-slate-700 focus:border-accent rounded-xl px-4 py-2.5 text-sm text-white outline-none"
+          class="gradio-input rounded-xl px-4 py-2.5 text-sm text-white outline-none"
         >
           <option value="ALL">All States (India)</option>
           <option value="West Bengal">West Bengal</option>
@@ -346,49 +388,49 @@
 
       <!-- Interactive India Radar Map Container (Shown when 'map' tab is active) -->
       <div id="indiaMapWrapper" class="hidden space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-800 p-4 rounded-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-3 gradio-card p-4 rounded-2xl">
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-accent animate-ping"></span>
             <h3 class="font-bold text-white text-sm sm:text-base">India Medical & Emergency Radar</h3>
           </div>
           <div class="flex flex-wrap gap-2 text-xs">
-            <span class="px-2.5 py-1 rounded-lg bg-sky-500/20 text-sky-300 border border-sky-500/30">🏥 Hospitals</span>
-            <span class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300 border border-rose-500/30">🚑 Ambulances</span>
-            <span class="px-2.5 py-1 rounded-lg bg-red-500/20 text-red-300 border border-red-500/30">🩸 Blood Banks</span>
+            <span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/25">🏥 Hospitals</span>
+            <span class="px-3 py-1 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/25">🚑 Ambulances</span>
+            <span class="px-3 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/25">🩸 Blood Banks</span>
           </div>
         </div>
-        <div id="indiaRadarMap" class="w-full h-[500px] rounded-2xl border border-slate-700 z-10"></div>
+        <div id="indiaRadarMap" class="w-full h-[500px] rounded-3xl border border-slate-700/80 overflow-hidden z-10"></div>
       </div>
     </section>
 
-    <!-- VIEW 3: BATHROOM (GRANULAR SINGLE ENTITY DEEP-DIVE VIEW) -->
+    <!-- VIEW 3: BATHROOM (GRANULAR SINGLE ENTITY DEEP-DIVE VIEW INSIDE A ROOM) -->
     <section id="view-bathroom" class="hidden room-animate">
-      <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+      <div class="max-w-3xl mx-auto gradio-card rounded-3xl p-6 sm:p-8 space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-accent hover:underline">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Room List
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Room
         </button>
-        <div id="bathroomDetailContent" class="space-y-4"></div>
+        <div id="bathroomDetailContent" class="space-y-5"></div>
       </div>
     </section>
 
   </main>
 
   <!-- BOTTOM ADSENSE & MEDICAL DISCLAIMER FOOTER -->
-  <footer class="bg-surface/70 border-t border-slate-800 mt-12">
+  <footer class="bg-surface/50 backdrop-blur-md border-t border-slate-800/80 mt-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-4">
-      <div class="w-full bg-base/70 border border-dashed border-slate-700 rounded-xl py-3 px-4 text-center text-xs text-slate-500">
+      <div class="w-full gradio-card rounded-2xl py-3 px-4 text-center text-xs text-slate-400">
         Google AdSense Responsive Footer Unit • accmedforge.in
       </div>
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
         <p>© 2026 <strong class="text-white">ACC Med Forge</strong> (accmedforge.in). Informational & Emergency Directory.</p>
-        <p class="text-amber-400/90">Disclaimer: Medicine listings are for general reference only. Always consult a registered doctor before medication.</p>
+        <p class="text-amber-300/90">Disclaimer: Medicine listings are for general reference only. Always consult a registered doctor before medication.</p>
       </div>
     </div>
   </footer>
 
   <!-- QUICK LOGIN MODAL -->
-  <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl room-animate">
+  <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="gradio-card rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 room-animate">
       <div class="flex items-center justify-between">
         <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
         <button onclick="closeLoginModal()" class="text-slate-400 hover:text-white">
@@ -398,18 +440,18 @@
       <p class="text-xs text-slate-400">Sign in to bookmark hospitals, save emergency contacts, and access personalized health alerts on accmedforge.in.</p>
 
       <div class="space-y-3">
-        <button onclick="completeQuickLogin('Google User')" class="w-full flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-900 font-semibold py-3 rounded-xl text-sm transition">
+        <button onclick="completeQuickLogin('Google User')" class="w-full flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-900 font-semibold py-3 rounded-2xl text-sm transition">
           <i data-lucide="chrome" class="w-4 h-4 text-sky-600"></i> Continue with Google
         </button>
-        <button onclick="completeQuickLogin('Facebook User')" class="w-full flex items-center justify-center gap-3 bg-[#1877F2] hover:bg-blue-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+        <button onclick="completeQuickLogin('Facebook User')" class="w-full flex items-center justify-center gap-3 bg-[#1877F2] hover:bg-blue-600 text-white font-semibold py-3 rounded-2xl text-sm transition">
           <i data-lucide="facebook" class="w-4 h-4"></i> Continue with Facebook
         </button>
       </div>
 
-      <div class="border-t border-slate-700 pt-4">
+      <div class="border-t border-slate-700/70 pt-4">
         <label class="block text-xs text-slate-400 mb-1.5">Or Enter Your Name for Instant Guest Pass</label>
         <div class="flex gap-2">
-          <input id="guestNameInput" type="text" placeholder="e.g., Arnab" class="flex-1 bg-base border border-slate-700 rounded-xl px-3 py-2 text-sm text-white outline-none focus:border-accent" />
+          <input id="guestNameInput" type="text" placeholder="e.g., Arnab" class="flex-1 gradio-input rounded-xl px-3 py-2 text-sm text-white outline-none" />
           <button onclick="completeQuickLogin(document.getElementById('guestNameInput').value || 'Member')" class="bg-accent hover:bg-accentHover text-base font-bold px-4 py-2 rounded-xl text-sm">Enter</button>
         </div>
       </div>
@@ -425,7 +467,6 @@
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
 
-    // Initialize Icons & Stored User
     document.addEventListener('DOMContentLoaded', () => {
       lucide.createIcons();
       const savedUser = localStorage.getItem('accmed_user');
@@ -451,7 +492,7 @@
       lucide.createIcons();
     }
 
-    // Spatial Breadcrumb Navigation (Home -> Rooms -> Bathroom)
+    // Spatial Breadcrumb Navigation (House -> Room -> Bathroom)
     function navigateTo(view, label = '') {
       currentView = view;
       document.getElementById('view-home').classList.add('hidden');
@@ -480,7 +521,7 @@
         crumbRoomWrap.classList.add('flex');
         crumbBathWrap.classList.remove('hidden');
         crumbBathWrap.classList.add('flex');
-        document.getElementById('crumbBathLabel').textContent = label || 'Details';
+        document.getElementById('crumbBathLabel').textContent = label || 'Bathroom';
       }
       lucide.createIcons();
     }
@@ -489,12 +530,11 @@
       currentRoom = roomName;
       navigateTo('rooms');
 
-      // Highlight active tab
       document.querySelectorAll('.room-tab').forEach(btn => {
         if (btn.dataset.tab === roomName) {
-          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent text-base transition';
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-sky-400 to-accent text-base shadow transition';
         } else {
-          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-300 hover:bg-slate-800 transition';
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-300 hover:bg-slate-800/80 transition';
         }
       });
 
@@ -506,7 +546,7 @@
         grid.classList.add('hidden');
         filterBar.classList.add('hidden');
         mapWrap.classList.remove('hidden');
-        setTimeout(initIndiaRadarMap, 100);
+        setTimeout(initIndiaRadarMap, 120);
       } else {
         mapWrap.classList.add('hidden');
         grid.classList.remove('hidden');
@@ -537,19 +577,19 @@
         );
         items.forEach(h => {
           grid.innerHTML += `
-            <div class="bg-surface border border-slate-800 hover:border-accent/50 rounded-2xl p-5 flex flex-col justify-between space-y-4 transition">
+            <div class="gradio-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type} • ${h.size}</span>
-                  <span class="text-xs text-slate-400 font-semibold">${h.beds} Beds</span>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-400/25">${h.type} • ${h.size}</span>
+                  <span class="text-xs text-slate-300 font-semibold">${h.beds} Beds</span>
                 </div>
                 <h3 class="text-lg font-bold text-white">${h.name}</h3>
                 <p class="text-xs text-slate-400 mt-1">${h.city}, ${h.state}</p>
-                <p class="text-xs text-emerald-400 mt-2">🕒 ${h.hours}</p>
+                <p class="text-xs text-emerald-300 mt-2.5">🕒 ${h.hours}</p>
               </div>
-              <div class="pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
-                <a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-slate-800 hover:bg-slate-700 px-3 py-2 rounded-xl">📞 ${h.phone}</a>
-                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">Inspect Wing →</button>
+              <div class="pt-3 border-t border-slate-700/60 flex items-center justify-between gap-2">
+                <a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-slate-800/90 hover:bg-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${h.phone}</a>
+                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">Open Bathroom →</button>
               </div>
             </div>`;
         });
@@ -559,19 +599,19 @@
         );
         items.forEach(d => {
           grid.innerHTML += `
-            <div class="bg-surface border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-5 flex flex-col justify-between space-y-4 transition">
+            <div class="gradio-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
-                <div class="flex items-center justify-between mb-2">
-                  <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">${d.system}</span>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/25">${d.system}</span>
                   <span class="text-xs font-semibold text-accent">${d.specialization}</span>
                 </div>
                 <h3 class="text-lg font-bold text-white">${d.name}</h3>
                 <p class="text-xs text-slate-400 mt-1">📍 ${d.chamber}</p>
-                <p class="text-xs text-slate-300 mt-2">🕒 ${d.hours}</p>
+                <p class="text-xs text-slate-300 mt-2.5">🕒 ${d.hours}</p>
               </div>
-              <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
-                <a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-slate-800 hover:bg-slate-700 px-3 py-2 rounded-xl">📞 Book / Call</a>
-                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">Profile →</button>
+              <div class="pt-3 border-t border-slate-700/60 flex items-center justify-between">
+                <a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-slate-800/90 hover:bg-slate-700 px-3.5 py-2 rounded-xl transition">📞 Book / Call</a>
+                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">Open Bathroom →</button>
               </div>
             </div>`;
         });
@@ -582,14 +622,14 @@
         );
         items.forEach(a => {
           grid.innerHTML += `
-            <div class="bg-surface border border-slate-800 hover:border-rose-500/50 rounded-2xl p-5 flex flex-col justify-between space-y-4 transition">
+            <div class="gradio-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
-                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-400 border border-rose-500/30">24×7 Rapid Dispatch</span>
-                <h3 class="text-lg font-bold text-white mt-2">${a.serviceName}</h3>
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/25">24×7 Rapid Dispatch</span>
+                <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName}</h3>
                 <p class="text-xs text-slate-400 mt-1">🏥 ${a.hospital} (${a.city}, ${a.state})</p>
               </div>
-              <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
-                <a href="tel:${a.phone}" class="text-xs font-bold text-white bg-rose-600 hover:bg-rose-500 px-3.5 py-2 rounded-xl">🚑 Call ${a.phone}</a>
+              <div class="pt-3 border-t border-slate-700/60 flex items-center justify-between">
+                <a href="tel:${a.phone}" class="text-xs font-bold text-white bg-rose-600/90 hover:bg-rose-500 px-3.5 py-2 rounded-xl transition">🚑 Call ${a.phone}</a>
                 <a href="${a.website}" target="_blank" class="text-xs text-accent hover:underline">Portal ↗</a>
               </div>
             </div>`;
@@ -600,17 +640,17 @@
           (b.name.toLowerCase().includes(query) || b.city.toLowerCase().includes(query) || b.groups.join(' ').toLowerCase().includes(query))
         );
         items.forEach(b => {
-          const badges = b.groups.map(g => `<span class="px-2 py-0.5 text-[11px] font-bold rounded bg-red-500/20 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
+          const badges = b.groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-400/25">${g}</span>`).join(' ');
           grid.innerHTML += `
-            <div class="bg-surface border border-slate-800 hover:border-red-500/50 rounded-2xl p-5 flex flex-col justify-between space-y-4 transition">
+            <div class="gradio-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <h3 class="text-lg font-bold text-white">${b.name}</h3>
                 <p class="text-xs text-slate-400 mt-1">${b.affiliation} • ${b.city}, ${b.state}</p>
                 <div class="flex flex-wrap gap-1.5 mt-3">${badges}</div>
               </div>
-              <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
-                <a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-slate-800 hover:bg-slate-700 px-3 py-2 rounded-xl">🩸 ${b.phone}</a>
-                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">Check Stock →</button>
+              <div class="pt-3 border-t border-slate-700/60 flex items-center justify-between">
+                <a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-slate-800/90 hover:bg-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${b.phone}</a>
+                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">Open Bathroom →</button>
               </div>
             </div>`;
         });
@@ -620,34 +660,37 @@
         );
         items.forEach(m => {
           grid.innerHTML += `
-            <div class="bg-surface border border-slate-800 hover:border-amber-400/50 rounded-2xl p-5 flex flex-col justify-between space-y-3 transition">
+            <div class="gradio-card rounded-3xl p-5 flex flex-col justify-between space-y-3">
               <div>
-                <div class="flex items-center justify-between mb-2">
-                  <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier} Care</span>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/25">${m.tier} Care</span>
                   <span class="text-xs text-slate-400">${m.category}</span>
                 </div>
                 <h3 class="text-base font-bold text-white">${m.name}</h3>
                 <p class="text-xs text-slate-300 mt-2">${m.usage}</p>
               </div>
-              <p class="text-[11px] text-amber-400/90 bg-base/70 p-2.5 rounded-xl border border-slate-800">⚠️ ${m.note}</p>
+              <p class="text-[11px] text-amber-300/90 bg-base/70 p-2.5 rounded-2xl border border-slate-700/60">⚠️ ${m.note}</p>
             </div>`;
         });
       }
 
       if (grid.innerHTML === '') {
-        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400">No matching records found. Try clearing filters or selecting "All States".</div>`;
+        grid.innerHTML = `<div class="col-span-full gradio-card rounded-3xl text-center py-12 text-slate-400">No matching records found. Try clearing filters or selecting "All States".</div>`;
       }
       lucide.createIcons();
     }
 
-    // Bathroom (Single Item Deep-Dive View)
+    // Bathroom (Inner Unit View inside a Room)
     function openBathroomDetail(type, item) {
       navigateTo('bathroom', item.name || item.serviceName);
       const box = document.getElementById('bathroomDetailContent');
       box.innerHTML = `
-        <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/30">${type} Record</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/25">${type} Bathroom Unit</span>
+          <span class="text-xs text-slate-400">Inner Space of ${capitalize(currentRoom)} Room</span>
+        </div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${item.name || item.serviceName}</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base/80 border border-slate-800 p-4 rounded-2xl text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base/70 border border-slate-700/70 p-5 rounded-2xl text-sm">
           ${item.city ? `<div><span class="text-slate-400 block text-xs">Location</span><strong>${item.city}, ${item.state}</strong></div>` : ''}
           ${item.beds ? `<div><span class="text-slate-400 block text-xs">Capacity</span><strong>${item.beds} Beds (${item.size})</strong></div>` : ''}
           ${item.specialization ? `<div><span class="text-slate-400 block text-xs">Specialization</span><strong>${item.specialization} (${item.system})</strong></div>` : ''}
@@ -655,9 +698,9 @@
           ${item.hours ? `<div><span class="text-slate-400 block text-xs">Timings</span><strong>${item.hours}</strong></div>` : ''}
           ${item.phone ? `<div><span class="text-slate-400 block text-xs">Direct Helpline</span><strong class="text-accent">${item.phone}</strong></div>` : ''}
         </div>
-        <div class="flex flex-wrap gap-3 pt-2">
-          ${item.phone ? `<a href="tel:${item.phone}" class="bg-accent hover:bg-accentHover text-base font-bold px-5 py-2.5 rounded-xl text-sm">📞 Call Now</a>` : ''}
-          ${item.website ? `<a href="${item.website}" target="_blank" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-5 py-2.5 rounded-xl text-sm">🌐 Official Website ↗</a>` : ''}
+        <div class="flex flex-wrap gap-3 pt-1">
+          ${item.phone ? `<a href="tel:${item.phone}" class="bg-gradient-to-r from-sky-400 to-accent hover:from-accent hover:to-sky-300 text-base font-bold px-5 py-2.5 rounded-2xl text-sm shadow-lg shadow-sky-500/20">📞 Call Now</a>` : ''}
+          ${item.website ? `<a href="${item.website}" target="_blank" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-5 py-2.5 rounded-2xl text-sm border border-slate-700">🌐 Official Website ↗</a>` : ''}
         </div>
       `;
       lucide.createIcons();
@@ -669,24 +712,24 @@
         radarMapInstance = L.map('indiaRadarMap').setView([22.5937, 82.9629], 5);
         L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
           attribution: '&copy; OpenStreetMap | ACC Med Forge Radar',
-          className: 'dark-map-tiles'
+          className: 'radar-tiles'
         }).addTo(radarMapInstance);
 
         const data = window.ACCMED_DATA || {};
         (data.hospitals || []).forEach(h => {
-          L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.85 })
+          L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
             .addTo(radarMapInstance)
             .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
         });
 
         (data.ambulances || []).forEach(a => {
-          L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.9 })
+          L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
             .addTo(radarMapInstance)
             .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
         });
 
         (data.bloodBanks || []).forEach(b => {
-          L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.85 })
+          L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
             .addTo(radarMapInstance)
             .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${b.groups.join(', ')}<br/>📞 ${b.phone}`);
         });
