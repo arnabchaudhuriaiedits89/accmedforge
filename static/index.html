@@ -43,9 +43,6 @@
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Google AdSense Script Placeholder (Replace ca-pub-XXXXXXXXXXXXXXXX with your Publisher ID) -->
-  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
-
   <style>
     body {
       background-color: #0F172A;
@@ -78,6 +75,11 @@
     }
     .badge-pulse {
       animation: pulseRing 2.4s infinite;
+    }
+
+    /* Blend dark/black areas into header */
+    .blend-screen {
+      mix-blend-mode: screen;
     }
 
     /* Smooth Room Entry Animation */
@@ -113,7 +115,7 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: True Alpha Transparent Favicon + Logo + Video Over FORGE -->
+      <!-- Left: Transparent Favicon + Logo with Video Positioned Over FORGE -->
       <div class="flex items-center gap-3.5">
         <div
           onclick="navigateTo('home')"
@@ -129,34 +131,33 @@
 
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-center">
+            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-center pr-2">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="h-9 sm:h-11 w-auto max-w-[195px] sm:max-w-[235px] object-contain rounded-lg"
+                class="h-10 sm:h-12 w-auto max-w-[210px] sm:max-w-[250px] object-contain blend-screen"
               />
 
-              <!-- Animation tucked beside/over FORGE -->
-              <div class="relative ml-1.5 inline-flex items-center">
-                <video
-                  id="brandLogoVideo"
-                  src="/static/logo-video.mp4"
-                  class="h-8 sm:h-10 w-12 sm:w-14 object-cover rounded-lg"
-                  autoplay
-                  loop
-                  muted
-                  playsinline
-                ></video>
-                <button
-                  id="audioToggleBtn"
-                  type="button"
-                  onclick="event.stopPropagation(); toggleLogoAudio();"
-                  title="Toggle Logo Audio (Restarts from 0:00)"
-                  class="ml-1 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition"
-                >
-                  <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
-                </button>
-              </div>
+              <!-- Video overlaid on the FORGE side -->
+              <video
+                id="brandLogoVideo"
+                src="/static/logo-video.mp4"
+                class="pointer-events-none absolute right-1 -top-1 h-9 sm:h-11 w-12 sm:w-14 object-contain blend-screen opacity-95"
+                autoplay
+                loop
+                muted
+                playsinline
+              ></video>
+
+              <button
+                id="audioToggleBtn"
+                type="button"
+                onclick="event.stopPropagation(); toggleLogoAudio();"
+                title="Toggle Logo Audio (Restarts from 0:00)"
+                class="ml-2 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
+              >
+                <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
+              </button>
             </div>
 
             <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
