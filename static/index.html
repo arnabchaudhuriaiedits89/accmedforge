@@ -77,7 +77,7 @@
       animation: pulseRing 2.4s infinite;
     }
 
-    .forge-anim-blend {
+    .blend-screen {
       mix-blend-mode: screen;
     }
 
@@ -114,7 +114,7 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Transparent Favicon + Logo Lowered + Animation Over F/O Area -->
+      <!-- Left: Transparent Favicon + Blended Logo + Animation Bounded Over FORGE -->
       <div class="flex items-center gap-3.5">
         <div
           onclick="navigateTo('home')"
@@ -130,19 +130,19 @@
 
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <!-- Brand Block with Logo Lowered & Animation Raised Near F / O -->
+            <!-- Brand Block with Blended Logo & Shifted Animation -->
             <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-3">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="h-9 sm:h-11 w-auto max-w-[205px] sm:max-w-[245px] object-contain rounded-lg mt-1"
+                class="h-9 sm:h-11 w-auto max-w-[205px] sm:max-w-[245px] object-contain rounded-lg mt-1 blend-screen"
               />
 
-              <!-- Video raised above and shifted left toward F and O -->
+              <!-- Video shifted left near F/O and sized so it doesn't pass E -->
               <video
                 id="brandLogoVideo"
                 src="/static/logo-video.mp4"
-                class="pointer-events-none absolute left-[52%] -top-2 h-8 sm:h-9 w-11 sm:w-12 object-contain forge-anim-blend opacity-95"
+                class="pointer-events-none absolute left-[45%] -top-2 h-8 sm:h-9 w-9 sm:w-10 object-contain blend-screen opacity-95"
                 autoplay
                 loop
                 muted
