@@ -80,8 +80,16 @@
       animation: pulseRing 2.4s infinite;
     }
 
-    /* Video overlay blend on FORGE / Logo area */
-    .forge-video-overlay {
+    /* Blend dark/light image backgrounds into header */
+    .blend-icon-multiply {
+      mix-blend-mode: multiply;
+      filter: contrast(1.12);
+    }
+    .blend-logo-screen {
+      mix-blend-mode: lighten;
+      filter: contrast(1.06);
+    }
+    .forge-video-over {
       mix-blend-mode: screen;
       border-radius: 10px;
     }
@@ -119,37 +127,35 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Favicon Box + Logo with Video Overlay over FORGE -->
+      <!-- Left: Transparent-Style Favicon Box + Blended Logo + Video Over FORGE -->
       <div class="flex items-center gap-3.5">
-        <!-- Box with Stethoscope + F Favicon -->
         <div
           onclick="navigateTo('home')"
           title="ACC Med Forge Home"
-          class="cursor-pointer relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border-2 border-accent/60 bg-white badge-pulse shrink-0 flex items-center justify-center p-1"
+          class="cursor-pointer relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border border-accent/50 bg-slate-200/90 badge-pulse shrink-0 flex items-center justify-center p-1"
         >
           <img
             src="/static/favicon.png"
             alt="ACC Med Forge Stethoscope F Icon"
-            class="w-full h-full object-contain"
+            class="w-full h-full object-contain blend-icon-multiply"
           />
         </div>
 
-        <!-- Logo + Video positioned over FORGE with Mute/Unmute -->
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
             <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-center">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="h-9 sm:h-11 w-auto max-w-[200px] sm:max-w-[240px] object-contain rounded-lg"
+                class="h-9 sm:h-11 w-auto max-w-[195px] sm:max-w-[235px] object-contain rounded-lg blend-logo-screen"
               />
 
-              <!-- Video sitting over the FORGE side without an extra box -->
-              <div class="relative ml-1.5 sm:ml-2 inline-flex items-center">
+              <!-- Animation tucked right over/beside FORGE -->
+              <div class="relative -ml-2 sm:-ml-3 inline-flex items-center">
                 <video
                   id="brandLogoVideo"
                   src="/static/logo-video.mp4"
-                  class="h-8 sm:h-10 w-14 sm:w-16 object-cover forge-video-overlay opacity-90"
+                  class="h-8 sm:h-10 w-12 sm:w-14 object-cover forge-video-over opacity-85"
                   autoplay
                   loop
                   muted
