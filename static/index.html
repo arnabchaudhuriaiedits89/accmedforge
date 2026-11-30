@@ -564,7 +564,7 @@
         objectType: 'favicon-mark'
       },
       home: {
-        label: 'ACC MED FORGE PORTAL',
+        label: '',
         color: '#38BDF8',
         dark: '#0F172A',
         style: 'double-wing',
@@ -631,12 +631,10 @@
       ctx.stroke();
 
       if (type === 'favicon-mark') {
-        // Use actual /static/favicon.png (Stethoscope + Red 'F')
         const favImg = document.getElementById('faviconPreloadImg');
         if (favImg && favImg.complete && favImg.naturalWidth > 0) {
           ctx.drawImage(favImg, -46, -46, 92, 92);
         } else {
-          // Crisp fallback if image is still decoding
           ctx.strokeStyle = '#38BDF8';
           ctx.lineWidth = 5;
           ctx.beginPath();
@@ -650,12 +648,10 @@
           ctx.fillText('F', 14, 2);
         }
       } else if (type === 'hospital-cross') {
-        // Bold Medical Cross (exclusively for Hospitals & Nursing Homes)
         ctx.fillStyle = theme.color;
         ctx.fillRect(-10, -30, 20, 60);
         ctx.fillRect(-30, -10, 60, 20);
       } else if (type === 'stethoscope-badge') {
-        // Stethoscope U-Tube + Earpiece Dots
         ctx.strokeStyle = theme.color;
         ctx.lineWidth = 6;
         ctx.lineCap = 'round';
@@ -670,41 +666,34 @@
         ctx.arc(0, 16, 9, 0, Math.PI * 2);
         ctx.stroke();
       } else if (type === 'ambulance-van') {
-        // Ambulance Vehicle Body + Cabin + Siren + Wheels
         const driveOffset = (t - 0.5) * 18;
         ctx.save();
         ctx.translate(driveOffset, 0);
 
-        // Flashing Siren Dome on Roof
         const sirenOn = Math.floor(t * 16) % 2 === 0;
         ctx.fillStyle = sirenOn ? '#EF4444' : '#38BDF8';
         ctx.beginPath();
         ctx.arc(-6, -24, 7, Math.PI, 0, false);
         ctx.fill();
 
-        // Main Ambulance Van Body
         ctx.fillStyle = '#F8FAFC';
         ctx.beginPath();
         ctx.roundRect(-42, -17, 62, 32, 7);
         ctx.fill();
 
-        // Front Cab Extension
         ctx.fillStyle = '#E2E8F0';
         ctx.beginPath();
         ctx.roundRect(16, -7, 24, 22, [0, 8, 6, 0]);
         ctx.fill();
 
-        // Cab Window
         ctx.fillStyle = '#0F172A';
         ctx.fillRect(21, -3, 13, 10);
 
-        // Red Stripe & Medical Cross on Van Side
         ctx.fillStyle = '#EF4444';
         ctx.fillRect(-42, 4, 82, 4);
         ctx.fillRect(-20, -11, 5, 13);
         ctx.fillRect(-24, -7, 13, 5);
 
-        // Front & Rear Wheels
         ctx.fillStyle = '#0F172A';
         ctx.beginPath();
         ctx.arc(-24, 17, 7, 0, Math.PI * 2);
@@ -720,7 +709,6 @@
 
         ctx.restore();
       } else if (type === 'blood-drop') {
-        // Blood Drop Teardrop Object
         ctx.fillStyle = theme.color;
         ctx.beginPath();
         ctx.moveTo(0, -32);
@@ -729,7 +717,6 @@
         ctx.closePath();
         ctx.fill();
       } else if (type === 'capsule-pill') {
-        // Tilted Medicine Capsule Object
         ctx.save();
         ctx.rotate(-Math.PI / 4);
         ctx.strokeStyle = theme.color;
@@ -744,7 +731,6 @@
         ctx.fill();
         ctx.restore();
       } else if (type === 'radar-pin') {
-        // Radar Rings + Pin Object
         ctx.strokeStyle = theme.color;
         ctx.lineWidth = 3;
         ctx.beginPath();
@@ -757,11 +743,13 @@
         ctx.fill();
       }
 
-      // Label below the object
-      ctx.font = '700 12px "Plus Jakarta Sans", Inter, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillStyle = '#F8FAFC';
-      ctx.fillText(theme.label, 0, 88);
+      // Label below the object (omitted when theme.label is empty, such as on Home/Refresh)
+      if (theme.label) {
+        ctx.font = '700 12px "Plus Jakarta Sans", Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#F8FAFC';
+        ctx.fillText(theme.label, 0, 88);
+      }
 
       ctx.restore();
     }
@@ -816,7 +804,6 @@
           ctx.arc(cx, cy, Math.max(holeR, 4), 0, Math.PI * 2);
           ctx.stroke();
         } else {
-          // Double-wing doors sliding apart cleanly
           const halfW = w / 2;
           const slide = halfW * openProgress * 1.06;
           drawDoorPanel(ctx, -slide, 0, halfW, h, theme, 'L');
