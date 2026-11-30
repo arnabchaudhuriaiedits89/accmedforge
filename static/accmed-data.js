@@ -645,7 +645,7 @@ window.ACCMED_DATA = {
       "category": "Hospital"
     },
     {
-      "name": "New New Delhi Narayana Multispeciality & Cardiac Care",
+      "name": "New Delhi Narayana Multispeciality & Cardiac Care",
       "type": "Cardiac & Multispeciality",
       "city": "New Delhi",
       "state": "Delhi",
@@ -13170,19 +13170,6 @@ window.ACCMED_DATA = {
     {
       "id": "hosp-312",
       "category": "Hospital",
-      "name": "Udaipur Fortis Memorial & Trauma Institute",
-      "type": "Super Speciality Hospital",
-      "city": "Udaipur",
-      "state": "Tripura",
-      "address": "Udaipur, Tripura",
-      "phone": "+91-9832853492",
-      "beds": 380,
-      "lat": 23.5711,
-      "lng": 91.4462
-    },
-    {
-      "id": "hosp-313",
-      "category": "Hospital",
       "name": "Imphal Narayana Multispeciality & Cardiac Care",
       "type": "Cardiac & Multispeciality",
       "city": "Imphal",
@@ -13194,7 +13181,7 @@ window.ACCMED_DATA = {
       "lng": 93.9274
     },
     {
-      "id": "hosp-314",
+      "id": "hosp-313",
       "category": "Hospital",
       "name": "Imphal Central Medanta Critical Care & Research Centre",
       "type": "Super Speciality Hospital",
@@ -13207,7 +13194,7 @@ window.ACCMED_DATA = {
       "lng": 93.9117
     },
     {
-      "id": "hosp-315",
+      "id": "hosp-314",
       "category": "Hospital",
       "name": "Churachandpur Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
@@ -13220,7 +13207,7 @@ window.ACCMED_DATA = {
       "lng": 93.6842
     },
     {
-      "id": "hosp-316",
+      "id": "hosp-315",
       "category": "Hospital",
       "name": "Aizawl Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
@@ -13233,7 +13220,7 @@ window.ACCMED_DATA = {
       "lng": 92.7381
     },
     {
-      "id": "hosp-317",
+      "id": "hosp-316",
       "category": "Hospital",
       "name": "Aizawl Central City Heart & Neuro Super Speciality",
       "type": "Super Speciality Hospital",
@@ -13246,7 +13233,7 @@ window.ACCMED_DATA = {
       "lng": 92.6859
     },
     {
-      "id": "hosp-318",
+      "id": "hosp-317",
       "category": "Hospital",
       "name": "Lunglei Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
@@ -13259,7 +13246,7 @@ window.ACCMED_DATA = {
       "lng": 92.7577
     },
     {
-      "id": "hosp-319",
+      "id": "hosp-318",
       "category": "Hospital",
       "name": "Kohima Central Manipal Multispeciality Healthcare",
       "type": "Multispeciality Hospital",
@@ -13272,7 +13259,7 @@ window.ACCMED_DATA = {
       "lng": 94.1143
     },
     {
-      "id": "hosp-320",
+      "id": "hosp-319",
       "category": "Hospital",
       "name": "Dimapur Medanta Critical Care & Research Centre",
       "type": "Super Speciality Hospital",
@@ -13285,7 +13272,7 @@ window.ACCMED_DATA = {
       "lng": 93.7648
     },
     {
-      "id": "hosp-321",
+      "id": "hosp-320",
       "category": "Hospital",
       "name": "Itanagar Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
@@ -13298,7 +13285,7 @@ window.ACCMED_DATA = {
       "lng": 93.6025
     },
     {
-      "id": "hosp-322",
+      "id": "hosp-321",
       "category": "Hospital",
       "name": "Pasighat City Heart & Neuro Super Speciality",
       "type": "Super Speciality Hospital",
@@ -13311,7 +13298,7 @@ window.ACCMED_DATA = {
       "lng": 95.3036
     },
     {
-      "id": "hosp-323",
+      "id": "hosp-322",
       "category": "Hospital",
       "name": "Tawang Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
@@ -13324,7 +13311,7 @@ window.ACCMED_DATA = {
       "lng": 91.8195
     },
     {
-      "id": "hosp-324",
+      "id": "hosp-323",
       "category": "Hospital",
       "name": "Tawang Central Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
@@ -13337,7 +13324,7 @@ window.ACCMED_DATA = {
       "lng": 91.8724
     },
     {
-      "id": "hosp-325",
+      "id": "hosp-324",
       "category": "Hospital",
       "name": "Gangtok Manipal Multispeciality Healthcare",
       "type": "Multispeciality Hospital",
@@ -13350,7 +13337,7 @@ window.ACCMED_DATA = {
       "lng": 88.6223
     },
     {
-      "id": "hosp-326",
+      "id": "hosp-325",
       "category": "Hospital",
       "name": "Gangtok Central Narayana Multispeciality & Cardiac Care",
       "type": "Cardiac & Multispeciality",
@@ -13363,7 +13350,7 @@ window.ACCMED_DATA = {
       "lng": 88.6187
     },
     {
-      "id": "hosp-327",
+      "id": "hosp-326",
       "category": "Hospital",
       "name": "Namchi Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
@@ -13376,7 +13363,7 @@ window.ACCMED_DATA = {
       "lng": 88.3776
     },
     {
-      "id": "hosp-328",
+      "id": "hosp-327",
       "category": "Hospital",
       "name": "Panaji LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
@@ -13389,7 +13376,7 @@ window.ACCMED_DATA = {
       "lng": 73.8279
     },
     {
-      "id": "hosp-329",
+      "id": "hosp-328",
       "category": "Hospital",
       "name": "Panaji Central Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
@@ -13402,7 +13389,7 @@ window.ACCMED_DATA = {
       "lng": 73.8558
     },
     {
-      "id": "hosp-330",
+      "id": "hosp-329",
       "category": "Hospital",
       "name": "Puducherry Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
@@ -13415,7 +13402,7 @@ window.ACCMED_DATA = {
       "lng": 79.8028
     },
     {
-      "id": "hosp-331",
+      "id": "hosp-330",
       "category": "Hospital",
       "name": "Port Blair Narayana Multispeciality & Cardiac Care",
       "type": "Cardiac & Multispeciality",
@@ -13428,7 +13415,7 @@ window.ACCMED_DATA = {
       "lng": 92.7183
     },
     {
-      "id": "hosp-332",
+      "id": "hosp-331",
       "category": "Hospital",
       "name": "Port Blair Central Medanta Critical Care & Research Centre",
       "type": "Super Speciality Hospital",
@@ -13441,7 +13428,7 @@ window.ACCMED_DATA = {
       "lng": 92.6862
     },
     {
-      "id": "hosp-333",
+      "id": "hosp-332",
       "category": "Hospital",
       "name": "Kavaratti Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
@@ -13454,7 +13441,7 @@ window.ACCMED_DATA = {
       "lng": 72.5967
     },
     {
-      "id": "hosp-334",
+      "id": "hosp-333",
       "category": "Hospital",
       "name": "Daman Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
@@ -13467,7 +13454,7 @@ window.ACCMED_DATA = {
       "lng": 72.8469
     },
     {
-      "id": "hosp-335",
+      "id": "hosp-334",
       "category": "Hospital",
       "name": "Daman Central City Heart & Neuro Super Speciality",
       "type": "Super Speciality Hospital",
@@ -13480,7 +13467,7 @@ window.ACCMED_DATA = {
       "lng": 72.8013
     },
     {
-      "id": "hosp-336",
+      "id": "hosp-335",
       "category": "Hospital",
       "name": "Silvassa Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
@@ -13493,7 +13480,7 @@ window.ACCMED_DATA = {
       "lng": 73.0223
     },
     {
-      "id": "amb-337",
+      "id": "amb-336",
       "category": "Ambulance",
       "name": "Fortis Hospital Anandapur Emergency Ambulance",
       "hospital": "Fortis Hospital Anandapur, Kolkata",
@@ -13505,7 +13492,7 @@ window.ACCMED_DATA = {
       "lng": 88.3976
     },
     {
-      "id": "amb-338",
+      "id": "amb-337",
       "category": "Ambulance",
       "name": "St. John Ambulance Association (HQ), Kolkata",
       "hospital": "St. John Ambulance Association, Kolkata",
@@ -13517,7 +13504,7 @@ window.ACCMED_DATA = {
       "lng": 88.3514
     },
     {
-      "id": "amb-339",
+      "id": "amb-338",
       "category": "Ambulance",
       "name": "Relief Medical Ambulance Services, Kolkata",
       "hospital": "Relief Medical Services, Kolkata",
@@ -13529,7 +13516,7 @@ window.ACCMED_DATA = {
       "lng": 88.3478
     },
     {
-      "id": "amb-340",
+      "id": "amb-339",
       "category": "Ambulance",
       "name": "LifeCare Medical Ambulance Services, Kolkata",
       "hospital": "LifeCare Medical Services, Kolkata",
@@ -13541,7 +13528,7 @@ window.ACCMED_DATA = {
       "lng": 88.3522
     },
     {
-      "id": "amb-341",
+      "id": "amb-340",
       "category": "Ambulance",
       "name": "Dhanwantry Ambulance Service, Kolkata",
       "hospital": "Dhanwantry Ambulance, Kolkata",
@@ -13553,7 +13540,7 @@ window.ACCMED_DATA = {
       "lng": 88.3489
     },
     {
-      "id": "amb-342",
+      "id": "amb-341",
       "category": "Ambulance",
       "name": "Peerless Hospital 24x7 Ambulance Desk, Kolkata",
       "hospital": "Peerless Hospital & B.K. Roy Research Foundation",
@@ -13565,7 +13552,7 @@ window.ACCMED_DATA = {
       "lng": 88.3937
     },
     {
-      "id": "amb-343",
+      "id": "amb-342",
       "category": "Ambulance",
       "name": "Medica Superspecialty Emergency Ambulance, Kolkata",
       "hospital": "Medica Superspecialty Hospital, Kolkata",
@@ -13577,7 +13564,7 @@ window.ACCMED_DATA = {
       "lng": 88.3958
     },
     {
-      "id": "amb-344",
+      "id": "amb-343",
       "category": "Ambulance",
       "name": "Manipal Hospitals Salt Lake Emergency Desk, Kolkata",
       "hospital": "Manipal Hospitals Salt Lake, Kolkata",
@@ -13589,7 +13576,7 @@ window.ACCMED_DATA = {
       "lng": 88.4076
     },
     {
-      "id": "amb-345",
+      "id": "amb-344",
       "category": "Ambulance",
       "name": "Howrah District Hospital Emergency & Ambulance Desk",
       "hospital": "Howrah District Hospital",
@@ -13601,7 +13588,7 @@ window.ACCMED_DATA = {
       "lng": 88.2636
     },
     {
-      "id": "amb-346",
+      "id": "amb-345",
       "category": "Ambulance",
       "name": "Barrackpore Sub-Divisional Hospital Emergency Desk",
       "hospital": "Barrackpore Hospital, North 24 Parganas",
@@ -13613,7 +13600,7 @@ window.ACCMED_DATA = {
       "lng": 88.3627
     },
     {
-      "id": "amb-347",
+      "id": "amb-346",
       "category": "Ambulance",
       "name": "Barasat District Hospital Emergency Desk",
       "hospital": "Barasat Government Medical College & Hospital",
@@ -13625,7 +13612,7 @@ window.ACCMED_DATA = {
       "lng": 88.4812
     },
     {
-      "id": "amb-348",
+      "id": "amb-347",
       "category": "Ambulance",
       "name": "Kalyani Gandhi Memorial Hospital Emergency Desk",
       "hospital": "College of Medicine & JNM Hospital, Kalyani",
@@ -13637,7 +13624,7 @@ window.ACCMED_DATA = {
       "lng": 88.4345
     },
     {
-      "id": "amb-349",
+      "id": "amb-348",
       "category": "Ambulance",
       "name": "Durgapur Sub-Divisional Hospital Emergency Desk",
       "hospital": "Durgapur Sub-Divisional Hospital",
@@ -13649,7 +13636,7 @@ window.ACCMED_DATA = {
       "lng": 87.3119
     },
     {
-      "id": "amb-350",
+      "id": "amb-349",
       "category": "Ambulance",
       "name": "Asansol District Hospital Emergency Desk",
       "hospital": "Asansol District Hospital",
@@ -13661,7 +13648,7 @@ window.ACCMED_DATA = {
       "lng": 86.9524
     },
     {
-      "id": "amb-351",
+      "id": "amb-350",
       "category": "Ambulance",
       "name": "North Bengal Medical College Emergency Desk, Siliguri",
       "hospital": "North Bengal Medical College & Hospital",
@@ -13673,7 +13660,7 @@ window.ACCMED_DATA = {
       "lng": 88.3953
     },
     {
-      "id": "amb-352",
+      "id": "amb-351",
       "category": "Ambulance",
       "name": "AIIMS New Delhi Main & Emergency Control",
       "hospital": "All India Institute of Medical Sciences, New Delhi",
@@ -13685,7 +13672,7 @@ window.ACCMED_DATA = {
       "lng": 77.21
     },
     {
-      "id": "amb-353",
+      "id": "amb-352",
       "category": "Ambulance",
       "name": "Fortis Escorts Heart Institute Emergency Desk",
       "hospital": "Fortis Escorts Heart Institute, Okhla",
@@ -13697,7 +13684,7 @@ window.ACCMED_DATA = {
       "lng": 77.2786
     },
     {
-      "id": "amb-354",
+      "id": "amb-353",
       "category": "Ambulance",
       "name": "Sir Ganga Ram Hospital Emergency & Ambulance",
       "hospital": "Sir Ganga Ram Hospital, Rajinder Nagar",
@@ -13709,7 +13696,7 @@ window.ACCMED_DATA = {
       "lng": 77.1904
     },
     {
-      "id": "amb-355",
+      "id": "amb-354",
       "category": "Ambulance",
       "name": "Max Super Speciality Hospital Saket Emergency",
       "hospital": "Max Super Speciality Hospital, Saket",
@@ -13721,7 +13708,7 @@ window.ACCMED_DATA = {
       "lng": 77.2116
     },
     {
-      "id": "amb-356",
+      "id": "amb-355",
       "category": "Ambulance",
       "name": "Medanta The Medicity Emergency & Ambulance, Gurugram",
       "hospital": "Medanta - The Medicity",
@@ -13733,7 +13720,7 @@ window.ACCMED_DATA = {
       "lng": 77.0419
     },
     {
-      "id": "amb-357",
+      "id": "amb-356",
       "category": "Ambulance",
       "name": "St. John Ambulance Maharashtra HQ, Mumbai",
       "hospital": "St. John Ambulance Association, Mumbai",
@@ -13745,7 +13732,7 @@ window.ACCMED_DATA = {
       "lng": 72.8322
     },
     {
-      "id": "amb-358",
+      "id": "amb-357",
       "category": "Ambulance",
       "name": "Lilavati Hospital Emergency & Ambulance, Mumbai",
       "hospital": "Lilavati Hospital & Research Centre, Bandra",
@@ -13757,7 +13744,7 @@ window.ACCMED_DATA = {
       "lng": 72.8286
     },
     {
-      "id": "amb-359",
+      "id": "amb-358",
       "category": "Ambulance",
       "name": "Kokilaben Dhirubhai Ambani Hospital Emergency, Mumbai",
       "hospital": "Kokilaben Hospital, Andheri West",
@@ -13769,7 +13756,7 @@ window.ACCMED_DATA = {
       "lng": 72.8266
     },
     {
-      "id": "amb-360",
+      "id": "amb-359",
       "category": "Ambulance",
       "name": "Ruby Hall Clinic Emergency & Ambulance, Pune",
       "hospital": "Ruby Hall Clinic, Pune",
@@ -13781,7 +13768,7 @@ window.ACCMED_DATA = {
       "lng": 73.8794
     },
     {
-      "id": "amb-361",
+      "id": "amb-360",
       "category": "Ambulance",
       "name": "Wockhardt Hospitals Emergency Desk, Nagpur",
       "hospital": "Wockhardt Super Speciality Hospital, Nagpur",
@@ -13793,7 +13780,7 @@ window.ACCMED_DATA = {
       "lng": 79.0691
     },
     {
-      "id": "amb-362",
+      "id": "amb-361",
       "category": "Ambulance",
       "name": "Manipal Hospital Old Airport Rd Emergency, Bengaluru",
       "hospital": "Manipal Hospitals, Bengaluru",
@@ -13805,7 +13792,7 @@ window.ACCMED_DATA = {
       "lng": 77.6484
     },
     {
-      "id": "amb-363",
+      "id": "amb-362",
       "category": "Ambulance",
       "name": "Narayana Health City Emergency & Ambulance, Bengaluru",
       "hospital": "Narayana Institute of Cardiac Sciences, Bommasandra",
@@ -13817,7 +13804,7 @@ window.ACCMED_DATA = {
       "lng": 77.6939
     },
     {
-      "id": "amb-364",
+      "id": "amb-363",
       "category": "Ambulance",
       "name": "K.R. Hospital & Mysore Medical Emergency Desk",
       "hospital": "Krishnarajendra Hospital, Mysuru",
@@ -13829,7 +13816,7 @@ window.ACCMED_DATA = {
       "lng": 76.6476
     },
     {
-      "id": "amb-365",
+      "id": "amb-364",
       "category": "Ambulance",
       "name": "KMC Hospital Attavar Emergency Desk, Mangaluru",
       "hospital": "Kasturba Medical College Hospital, Mangaluru",
@@ -13841,7 +13828,7 @@ window.ACCMED_DATA = {
       "lng": 74.843
     },
     {
-      "id": "amb-366",
+      "id": "amb-365",
       "category": "Ambulance",
       "name": "Apollo Hospitals Greams Rd Emergency Desk, Chennai",
       "hospital": "Apollo Hospitals, Greams Lane",
@@ -13853,7 +13840,7 @@ window.ACCMED_DATA = {
       "lng": 80.2518
     },
     {
-      "id": "amb-367",
+      "id": "amb-366",
       "category": "Ambulance",
       "name": "MIOT International Emergency & Ambulance, Chennai",
       "hospital": "MIOT International, Manapakkam",
@@ -13865,7 +13852,7 @@ window.ACCMED_DATA = {
       "lng": 80.1842
     },
     {
-      "id": "amb-368",
+      "id": "amb-367",
       "category": "Ambulance",
       "name": "PSG Hospitals Emergency & Ambulance, Coimbatore",
       "hospital": "PSG Institute of Medical Sciences & Research",
@@ -13877,7 +13864,7 @@ window.ACCMED_DATA = {
       "lng": 77.0085
     },
     {
-      "id": "amb-369",
+      "id": "amb-368",
       "category": "Ambulance",
       "name": "Meenakshi Mission Hospital Emergency, Madurai",
       "hospital": "Meenakshi Mission Hospital & Research Centre",
@@ -13889,7 +13876,7 @@ window.ACCMED_DATA = {
       "lng": 78.1538
     },
     {
-      "id": "amb-370",
+      "id": "amb-369",
       "category": "Ambulance",
       "name": "CMC Vellore Emergency & Casualty Desk",
       "hospital": "Christian Medical College, Vellore",
@@ -13901,7 +13888,7 @@ window.ACCMED_DATA = {
       "lng": 79.1353
     },
     {
-      "id": "amb-371",
+      "id": "amb-370",
       "category": "Ambulance",
       "name": "Amrita Hospital Emergency & Ambulance, Kochi",
       "hospital": "Amrita Institute of Medical Sciences, Kochi",
@@ -13913,7 +13900,7 @@ window.ACCMED_DATA = {
       "lng": 76.2918
     },
     {
-      "id": "amb-372",
+      "id": "amb-371",
       "category": "Ambulance",
       "name": "KIMS Health Emergency & Ambulance, Thiruvananthapuram",
       "hospital": "KIMS Health, Anayara",
@@ -13925,7 +13912,7 @@ window.ACCMED_DATA = {
       "lng": 76.9122
     },
     {
-      "id": "amb-373",
+      "id": "amb-372",
       "category": "Ambulance",
       "name": "Baby Memorial Hospital Emergency, Kozhikode",
       "hospital": "Baby Memorial Hospital, Kozhikode",
@@ -13937,7 +13924,7 @@ window.ACCMED_DATA = {
       "lng": 75.7867
     },
     {
-      "id": "amb-374",
+      "id": "amb-373",
       "category": "Ambulance",
       "name": "Yashoda Hospitals Emergency & Ambulance, Hyderabad",
       "hospital": "Yashoda Hospitals, Secunderabad",
@@ -13949,7 +13936,7 @@ window.ACCMED_DATA = {
       "lng": 78.4983
     },
     {
-      "id": "amb-375",
+      "id": "amb-374",
       "category": "Ambulance",
       "name": "Care Hospitals Banjara Hills Emergency, Hyderabad",
       "hospital": "CARE Hospitals, Hyderabad",
@@ -13961,7 +13948,7 @@ window.ACCMED_DATA = {
       "lng": 78.4482
     },
     {
-      "id": "amb-376",
+      "id": "amb-375",
       "category": "Ambulance",
       "name": "SevenHills Hospital Emergency Desk, Visakhapatnam",
       "hospital": "SevenHills Hospital, Visakhapatnam",
@@ -13973,7 +13960,7 @@ window.ACCMED_DATA = {
       "lng": 83.3156
     },
     {
-      "id": "amb-377",
+      "id": "amb-376",
       "category": "Ambulance",
       "name": "Ramesh Hospitals Emergency & Ambulance, Vijayawada",
       "hospital": "Ramesh Hospitals, Vijayawada",
@@ -13985,7 +13972,7 @@ window.ACCMED_DATA = {
       "lng": 80.6256
     },
     {
-      "id": "amb-378",
+      "id": "amb-377",
       "category": "Ambulance",
       "name": "Zydus Hospitals Emergency & Ambulance, Ahmedabad",
       "hospital": "Zydus Hospitals, SG Highway",
@@ -13997,7 +13984,7 @@ window.ACCMED_DATA = {
       "lng": 72.5023
     },
     {
-      "id": "amb-379",
+      "id": "amb-378",
       "category": "Ambulance",
       "name": "Kiran Multi Super Speciality Emergency, Surat",
       "hospital": "Kiran Multi Super Speciality Hospital, Surat",
@@ -14009,7 +13996,7 @@ window.ACCMED_DATA = {
       "lng": 72.8902
     },
     {
-      "id": "amb-380",
+      "id": "amb-379",
       "category": "Ambulance",
       "name": "Fortis Escorts Hospital Emergency, Jaipur",
       "hospital": "Fortis Escorts Hospital, Malviya Nagar",
@@ -14021,7 +14008,7 @@ window.ACCMED_DATA = {
       "lng": 75.8058
     },
     {
-      "id": "amb-381",
+      "id": "amb-380",
       "category": "Ambulance",
       "name": "Medanta Hospital Lucknow Emergency & Ambulance",
       "hospital": "Medanta Super Speciality Hospital, Lucknow",
@@ -14033,7 +14020,7 @@ window.ACCMED_DATA = {
       "lng": 81.0085
     },
     {
-      "id": "amb-382",
+      "id": "amb-381",
       "category": "Ambulance",
       "name": "KIMS Hospital Emergency & Ambulance, Bhubaneswar",
       "hospital": "Kalinga Institute of Medical Sciences, Bhubaneswar",
@@ -14045,7 +14032,7 @@ window.ACCMED_DATA = {
       "lng": 85.8195
     },
     {
-      "id": "amb-383",
+      "id": "amb-382",
       "category": "Ambulance",
       "name": "Paras HMRI Hospital Emergency Desk, Patna",
       "hospital": "Paras HMRI Hospital, Bailey Rd",
@@ -14057,7 +14044,7 @@ window.ACCMED_DATA = {
       "lng": 85.0934
     },
     {
-      "id": "amb-384",
+      "id": "amb-383",
       "category": "Ambulance",
       "name": "Rajendra Institute of Medical Sciences Emergency, Ranchi",
       "hospital": "RIMS, Ranchi",
@@ -14069,7 +14056,7 @@ window.ACCMED_DATA = {
       "lng": 85.3446
     },
     {
-      "id": "amb-385",
+      "id": "amb-384",
       "category": "Ambulance",
       "name": "Narayana Superspeciality Hospital Emergency, Guwahati",
       "hospital": "Narayana Superspeciality Hospital, Amingaon",
@@ -14081,7 +14068,7 @@ window.ACCMED_DATA = {
       "lng": 91.6894
     },
     {
-      "id": "amb-386",
+      "id": "amb-385",
       "category": "Ambulance",
       "name": "PGIMER Chandigarh Emergency & Trauma Desk",
       "hospital": "Postgraduate Institute of Medical Education & Research",
@@ -14093,7 +14080,7 @@ window.ACCMED_DATA = {
       "lng": 76.7751
     },
     {
-      "id": "bb-387",
+      "id": "bb-386",
       "category": "Blood Bank",
       "name": "Central Blood Bank (IBTM & IH), Manicktala",
       "type": "State Govt Blood Centre",
@@ -14116,7 +14103,7 @@ window.ACCMED_DATA = {
       "lng": 88.3695
     },
     {
-      "id": "bb-388",
+      "id": "bb-387",
       "category": "Blood Bank",
       "name": "Medical College & Hospital Blood Bank, Kolkata",
       "type": "Medical College Blood Bank",
@@ -14139,7 +14126,7 @@ window.ACCMED_DATA = {
       "lng": 88.3751
     },
     {
-      "id": "bb-389",
+      "id": "bb-388",
       "category": "Blood Bank",
       "name": "SSKM Hospital Blood Bank, Kolkata",
       "type": "State Govt Blood Centre",
@@ -14159,7 +14146,7 @@ window.ACCMED_DATA = {
       "lng": 88.3471
     },
     {
-      "id": "bb-390",
+      "id": "bb-389",
       "category": "Blood Bank",
       "name": "R.G. Kar Medical College and Hospital Blood Bank, Kolkata",
       "type": "Medical College Blood Bank",
@@ -14178,7 +14165,7 @@ window.ACCMED_DATA = {
       "lng": 88.3415
     },
     {
-      "id": "bb-391",
+      "id": "bb-390",
       "category": "Blood Bank",
       "name": "Bhoruka Blood Bank, Kolkata",
       "type": "Blood Centre",
@@ -14197,7 +14184,7 @@ window.ACCMED_DATA = {
       "lng": 88.3695
     },
     {
-      "id": "bb-392",
+      "id": "bb-391",
       "category": "Blood Bank",
       "name": "Howrah District Hospital Blood Bank",
       "type": "State Govt Blood Centre",
@@ -14217,7 +14204,7 @@ window.ACCMED_DATA = {
       "lng": 88.2692
     },
     {
-      "id": "bb-393",
+      "id": "bb-392",
       "category": "Blood Bank",
       "name": "Barasat District Hospital Blood Bank",
       "type": "State Govt Blood Centre",
@@ -14237,7 +14224,7 @@ window.ACCMED_DATA = {
       "lng": 88.4868
     },
     {
-      "id": "bb-394",
+      "id": "bb-393",
       "category": "Blood Bank",
       "name": "Barrackpore (Dr. B.N. Bose) S.D. Hospital Blood Bank",
       "type": "State Govt Blood Centre",
@@ -14256,7 +14243,7 @@ window.ACCMED_DATA = {
       "lng": 88.3683
     },
     {
-      "id": "bb-395",
+      "id": "bb-394",
       "category": "Blood Bank",
       "name": "Gandhi Memorial Hospital Blood Bank, Kalyani",
       "type": "State Govt Blood Centre",
@@ -14276,7 +14263,7 @@ window.ACCMED_DATA = {
       "lng": 88.4401
     },
     {
-      "id": "bb-396",
+      "id": "bb-395",
       "category": "Blood Bank",
       "name": "Siliguri Terrai Lions Blood Bank",
       "type": "Blood Centre",
@@ -14295,7 +14282,7 @@ window.ACCMED_DATA = {
       "lng": 88.4009
     },
     {
-      "id": "bb-397",
+      "id": "bb-396",
       "category": "Blood Bank",
       "name": "Rotary Blood Bank, Siliguri",
       "type": "Blood Centre",
@@ -14314,7 +14301,7 @@ window.ACCMED_DATA = {
       "lng": 88.4065
     },
     {
-      "id": "bb-398",
+      "id": "bb-397",
       "category": "Blood Bank",
       "name": "AIIMS Blood Bank, New Delhi",
       "type": "Hospital Blood Centre",
@@ -14337,7 +14324,7 @@ window.ACCMED_DATA = {
       "lng": 77.2146
     },
     {
-      "id": "bb-399",
+      "id": "bb-398",
       "category": "Blood Bank",
       "name": "Indian Red Cross Society Blood Centre, New Delhi",
       "type": "Red Cross Blood Centre",
@@ -14360,7 +14347,7 @@ window.ACCMED_DATA = {
       "lng": 77.2202
     },
     {
-      "id": "bb-400",
+      "id": "bb-399",
       "category": "Blood Bank",
       "name": "Lions Blood Bank, New Delhi",
       "type": "Blood Centre",
@@ -14379,7 +14366,7 @@ window.ACCMED_DATA = {
       "lng": 77.1922
     },
     {
-      "id": "bb-401",
+      "id": "bb-400",
       "category": "Blood Bank",
       "name": "Rotary Blood Bank, New Delhi",
       "type": "Blood Centre",
@@ -14398,7 +14385,7 @@ window.ACCMED_DATA = {
       "lng": 77.1866
     },
     {
-      "id": "bb-402",
+      "id": "bb-401",
       "category": "Blood Bank",
       "name": "White Cross Blood Bank, New Delhi",
       "type": "Blood Centre",
@@ -14417,7 +14404,7 @@ window.ACCMED_DATA = {
       "lng": 77.2146
     },
     {
-      "id": "bb-403",
+      "id": "bb-402",
       "category": "Blood Bank",
       "name": "Pitampura Blood Bank, Delhi",
       "type": "Blood Centre",
@@ -14436,7 +14423,7 @@ window.ACCMED_DATA = {
       "lng": 77.2202
     },
     {
-      "id": "bb-404",
+      "id": "bb-403",
       "category": "Blood Bank",
       "name": "Sir Ganga Ram Hospital Blood Bank, New Delhi",
       "type": "Hospital Blood Centre",
@@ -14455,7 +14442,7 @@ window.ACCMED_DATA = {
       "lng": 77.1922
     },
     {
-      "id": "bb-405",
+      "id": "bb-404",
       "category": "Blood Bank",
       "name": "Lal Bahadur Shastri Hospital Blood Bank, Delhi",
       "type": "Hospital Blood Centre",
@@ -14474,7 +14461,7 @@ window.ACCMED_DATA = {
       "lng": 77.1866
     },
     {
-      "id": "bb-406",
+      "id": "bb-405",
       "category": "Blood Bank",
       "name": "Dharamshila Cancer Foundation Blood Bank, Delhi",
       "type": "Hospital Blood Centre",
@@ -14493,7 +14480,7 @@ window.ACCMED_DATA = {
       "lng": 77.2146
     },
     {
-      "id": "bb-407",
+      "id": "bb-406",
       "category": "Blood Bank",
       "name": "Ashirwad Blood Bank (Dadar), Mumbai",
       "type": "Blood Centre",
@@ -14512,7 +14499,7 @@ window.ACCMED_DATA = {
       "lng": 72.8833
     },
     {
-      "id": "bb-408",
+      "id": "bb-407",
       "category": "Blood Bank",
       "name": "St. George Blood Bank (Byculla), Mumbai",
       "type": "Hospital Blood Centre",
@@ -14531,7 +14518,7 @@ window.ACCMED_DATA = {
       "lng": 72.8889
     },
     {
-      "id": "bb-409",
+      "id": "bb-408",
       "category": "Blood Bank",
       "name": "Sir J.J. Hospital Blood Bank, Mumbai",
       "type": "Hospital Blood Centre",
@@ -14551,7 +14538,7 @@ window.ACCMED_DATA = {
       "lng": 72.8609
     },
     {
-      "id": "bb-410",
+      "id": "bb-409",
       "category": "Blood Bank",
       "name": "G.T. Hospital Blood Bank, Mumbai",
       "type": "Hospital Blood Centre",
@@ -14570,7 +14557,7 @@ window.ACCMED_DATA = {
       "lng": 72.8553
     },
     {
-      "id": "bb-411",
+      "id": "bb-410",
       "category": "Blood Bank",
       "name": "Navjivan Blood Bank (Borivali), Mumbai",
       "type": "Blood Centre",
@@ -14589,7 +14576,7 @@ window.ACCMED_DATA = {
       "lng": 72.8833
     },
     {
-      "id": "bb-412",
+      "id": "bb-411",
       "category": "Blood Bank",
       "name": "Indian Red Cross Society Blood Bank, Mumbai",
       "type": "Red Cross Blood Centre",
@@ -14609,7 +14596,7 @@ window.ACCMED_DATA = {
       "lng": 72.8889
     },
     {
-      "id": "bb-413",
+      "id": "bb-412",
       "category": "Blood Bank",
       "name": "Kokilaben Dhirubhai Ambani Hospital Blood Bank, Mumbai",
       "type": "Hospital Blood Centre",
@@ -14629,7 +14616,7 @@ window.ACCMED_DATA = {
       "lng": 72.8609
     },
     {
-      "id": "bb-414",
+      "id": "bb-413",
       "category": "Blood Bank",
       "name": "Tata Memorial Hospital Blood Bank, Mumbai",
       "type": "Hospital Blood Centre",
@@ -14649,7 +14636,7 @@ window.ACCMED_DATA = {
       "lng": 72.8553
     },
     {
-      "id": "bb-415",
+      "id": "bb-414",
       "category": "Blood Bank",
       "name": "Lions Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14668,7 +14655,7 @@ window.ACCMED_DATA = {
       "lng": 77.6002
     },
     {
-      "id": "bb-416",
+      "id": "bb-415",
       "category": "Blood Bank",
       "name": "Naveen Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14687,7 +14674,7 @@ window.ACCMED_DATA = {
       "lng": 77.6058
     },
     {
-      "id": "bb-417",
+      "id": "bb-416",
       "category": "Blood Bank",
       "name": "Navarang Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14706,7 +14693,7 @@ window.ACCMED_DATA = {
       "lng": 77.5778
     },
     {
-      "id": "bb-418",
+      "id": "bb-417",
       "category": "Blood Bank",
       "name": "Unique Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14725,7 +14712,7 @@ window.ACCMED_DATA = {
       "lng": 77.5722
     },
     {
-      "id": "bb-419",
+      "id": "bb-418",
       "category": "Blood Bank",
       "name": "Grace Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14744,7 +14731,7 @@ window.ACCMED_DATA = {
       "lng": 77.6002
     },
     {
-      "id": "bb-420",
+      "id": "bb-419",
       "category": "Blood Bank",
       "name": "BKF Voluntary Blood Bank, Bengaluru",
       "type": "Blood Centre",
@@ -14763,7 +14750,7 @@ window.ACCMED_DATA = {
       "lng": 77.6058
     },
     {
-      "id": "bb-421",
+      "id": "bb-420",
       "category": "Blood Bank",
       "name": "Indian Red Cross Society Blood Bank, Chennai",
       "type": "Red Cross Blood Centre",
@@ -14783,7 +14770,7 @@ window.ACCMED_DATA = {
       "lng": 80.2763
     },
     {
-      "id": "bb-422",
+      "id": "bb-421",
       "category": "Blood Bank",
       "name": "Janseva Blood Services, Chennai",
       "type": "Blood Centre",
@@ -14802,7 +14789,7 @@ window.ACCMED_DATA = {
       "lng": 80.2819
     },
     {
-      "id": "bb-423",
+      "id": "bb-422",
       "category": "Blood Bank",
       "name": "Jeevan Blood Bank, Chennai",
       "type": "Blood Centre",
@@ -14821,7 +14808,7 @@ window.ACCMED_DATA = {
       "lng": 80.2539
     },
     {
-      "id": "bb-424",
+      "id": "bb-423",
       "category": "Blood Bank",
       "name": "Lions Blood Bank, Chennai",
       "type": "Blood Centre",
@@ -14840,7 +14827,7 @@ window.ACCMED_DATA = {
       "lng": 80.2483
     },
     {
-      "id": "bb-425",
+      "id": "bb-424",
       "category": "Blood Bank",
       "name": "Rotary Blood Bank Vijaya Hospital, Chennai",
       "type": "Hospital Blood Centre",
@@ -14859,7 +14846,7 @@ window.ACCMED_DATA = {
       "lng": 80.2763
     },
     {
-      "id": "bb-426",
+      "id": "bb-425",
       "category": "Blood Bank",
       "name": "Surat Raktdan Kendra, Surat",
       "type": "Blood Centre",
@@ -14878,7 +14865,7 @@ window.ACCMED_DATA = {
       "lng": 72.8367
     },
     {
-      "id": "bb-427",
+      "id": "bb-426",
       "category": "Blood Bank",
       "name": "Lok Samarpan Raktdan Kendra, Surat",
       "type": "Blood Centre",
@@ -14897,7 +14884,7 @@ window.ACCMED_DATA = {
       "lng": 72.8423
     },
     {
-      "id": "bb-428",
+      "id": "bb-427",
       "category": "Blood Bank",
       "name": "Mahavir Cardiac Blood Bank, Surat",
       "type": "Hospital Blood Centre",
@@ -14916,7 +14903,7 @@ window.ACCMED_DATA = {
       "lng": 72.8143
     },
     {
-      "id": "bb-429",
+      "id": "bb-428",
       "category": "Blood Bank",
       "name": "IGIMS Blood Bank, Patna",
       "type": "Hospital Blood Centre",
@@ -14935,7 +14922,7 @@ window.ACCMED_DATA = {
       "lng": 85.1432
     },
     {
-      "id": "bb-430",
+      "id": "bb-429",
       "category": "Blood Bank",
       "name": "Kurji Holy Family Blood Bank, Patna",
       "type": "Hospital Blood Centre",
@@ -14954,7 +14941,7 @@ window.ACCMED_DATA = {
       "lng": 85.1488
     },
     {
-      "id": "bb-431",
+      "id": "bb-430",
       "category": "Blood Bank",
       "name": "Life Line Blood Bank, Patna",
       "type": "Blood Centre",
@@ -14973,7 +14960,7 @@ window.ACCMED_DATA = {
       "lng": 85.1208
     },
     {
-      "id": "bb-432",
+      "id": "bb-431",
       "category": "Blood Bank",
       "name": "Patliputra Blood Bank, Patna",
       "type": "Blood Centre",
@@ -14992,7 +14979,7 @@ window.ACCMED_DATA = {
       "lng": 85.1152
     },
     {
-      "id": "bb-433",
+      "id": "bb-432",
       "category": "Blood Bank",
       "name": "General Hospital Blood Bank, Ambala",
       "type": "Hospital Blood Centre",
@@ -15011,7 +14998,7 @@ window.ACCMED_DATA = {
       "lng": 76.7823
     },
     {
-      "id": "bb-434",
+      "id": "bb-433",
       "category": "Blood Bank",
       "name": "Sanjeevani Blood Bank, Ambala",
       "type": "Blood Centre",
@@ -15030,7 +15017,7 @@ window.ACCMED_DATA = {
       "lng": 76.7879
     },
     {
-      "id": "bb-435",
+      "id": "bb-434",
       "category": "Blood Bank",
       "name": "Faridabad General Hospital Blood Bank",
       "type": "Hospital Blood Centre",
@@ -15049,7 +15036,7 @@ window.ACCMED_DATA = {
       "lng": 77.3234
     },
     {
-      "id": "bb-436",
+      "id": "bb-435",
       "category": "Blood Bank",
       "name": "Gurugram General Hospital Blood Bank",
       "type": "Hospital Blood Centre",
@@ -15068,7 +15055,7 @@ window.ACCMED_DATA = {
       "lng": 77.0322
     },
     {
-      "id": "bb-437",
+      "id": "bb-436",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Hyderabad",
       "type": "Red Cross Blood Centre",
@@ -15088,7 +15075,7 @@ window.ACCMED_DATA = {
       "lng": 78.4923
     },
     {
-      "id": "bb-438",
+      "id": "bb-437",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Karimnagar",
       "type": "Red Cross Blood Centre",
@@ -15107,7 +15094,7 @@ window.ACCMED_DATA = {
       "lng": 79.1344
     },
     {
-      "id": "bb-439",
+      "id": "bb-438",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Nalgonda",
       "type": "Red Cross Blood Centre",
@@ -15126,7 +15113,7 @@ window.ACCMED_DATA = {
       "lng": 79.274
     },
     {
-      "id": "bb-440",
+      "id": "bb-439",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Nizamabad",
       "type": "Red Cross Blood Centre",
@@ -15145,7 +15132,7 @@ window.ACCMED_DATA = {
       "lng": 78.0997
     },
     {
-      "id": "bb-441",
+      "id": "bb-440",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Warangal",
       "type": "Red Cross Blood Centre",
@@ -15164,7 +15151,7 @@ window.ACCMED_DATA = {
       "lng": 79.5997
     },
     {
-      "id": "bb-442",
+      "id": "bb-441",
       "category": "Blood Bank",
       "name": "IRCS Blood Centre, Anantapur",
       "type": "Red Cross Blood Centre",
@@ -15183,7 +15170,7 @@ window.ACCMED_DATA = {
       "lng": 77.6062
     },
     {
-      "id": "bb-443",
+      "id": "bb-442",
       "category": "Blood Bank",
       "name": "IRCS Red Cross Blood Bank, Guntur",
       "type": "Red Cross Blood Centre",
@@ -15202,7 +15189,7 @@ window.ACCMED_DATA = {
       "lng": 80.4421
     },
     {
-      "id": "bb-444",
+      "id": "bb-443",
       "category": "Blood Bank",
       "name": "IRCS Blood Centre, Kadapa",
       "type": "Red Cross Blood Centre",
@@ -15221,7 +15208,7 @@ window.ACCMED_DATA = {
       "lng": 78.8298
     },
     {
-      "id": "bb-445",
+      "id": "bb-444",
       "category": "Blood Bank",
       "name": "IRCS Blood Bank, Kurnool",
       "type": "Red Cross Blood Centre",
@@ -15240,7 +15227,7 @@ window.ACCMED_DATA = {
       "lng": 78.0429
     },
     {
-      "id": "bb-446",
+      "id": "bb-445",
       "category": "Blood Bank",
       "name": "IRCS Blood Bank, Vijayawada",
       "type": "Red Cross Blood Centre",
@@ -15259,7 +15246,7 @@ window.ACCMED_DATA = {
       "lng": 80.6536
     },
     {
-      "id": "bb-447",
+      "id": "bb-446",
       "category": "Blood Bank",
       "name": "IRCS Blood Bank, Visakhapatnam",
       "type": "Red Cross Blood Centre",
@@ -15279,8 +15266,8 @@ window.ACCMED_DATA = {
     }
   ],
   "mapMeta": {
-    "totalMarkers": 447,
-    "hospitalsCount": 336,
+    "totalMarkers": 446,
+    "hospitalsCount": 335,
     "ambulancesCount": 50,
     "bloodBanksCount": 61,
     "defaultCenter": [
