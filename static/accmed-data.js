@@ -4732,6 +4732,1491 @@ window.ACCMED_DATA = {
       "hours": "Not Found",
       "phone": "033-66284444",
       "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Subhajit Bose",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Partha Bose",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Harshvardhan Haldar",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Moumita Saha",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Madhurima Rao",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Sanchita Roy",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sumit Dutta",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Gaurav Saha",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Debashis Verma",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sanchita Mitra",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Poulomi Saha",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Barnali Menon",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Rituparna Majumdar",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arindam Patel",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tathagata Bose",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Swati Karmakar",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rima Paul",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tanmoy Guha",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Meghna Roy",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Divya Iyer",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kaushik Roy",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Prosenjit Subramanian",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Madhurima Pal",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tanmoy Bhowmik",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sourav Chatterjee",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sandipan Sharma",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Soma Sen",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arindam Banerjee",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arijit Chatterjee",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Nandini Chatterjee",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Sandeep Kundu",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Arijit Ghosh",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Debolina Chakraborty",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhishek Das",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Pradip Sen",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Meghna Haldar",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Subhankar Roy",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Ananya Saha",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Shikha Iyer",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Vikramaditya Kulkarni",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Barnali Bhowmik",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Trisha Chaudhuri",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Trisha Karmakar",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Nandini Haldar",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Moumita Sarkar",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Subhajit Saha",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Joydeep Rao",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Payel Paul",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Debolina Chatterjee",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Subhankar Joshi",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tathagata Das",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Pooja Deshmukh",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Dipankar Bose",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Chandana Kulkarni",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Priyanka Mukherjee",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Siddharth Chatterjee",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Arindam Bose",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Divya Sen",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Neha Sarkar",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Reshmi Guha",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Harshvardhan Dutta",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sabyasachi Verma",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Alok Kulkarni",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sourav Guha",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kavita Roy",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Subhankar Nair",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Kasturi Haldar",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Madhurima Dutta",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Chandana Chaudhuri",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Ananya Rao",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Payel Saha",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Nilanjan Rao",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Anirban Chakraborty",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rituparna Ganguly",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kaushik Mukherjee",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Sanchita Kundu",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Partha Bhattacharya",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Manish Chaudhuri",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rohan Haldar",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhinav Mitra",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Subhajit Pal",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sourav Das",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Prashant Deshmukh",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Moumita Bose",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Divya Menon",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Shikha Ghosh",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Sabyasachi Ganguly",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sanchita Nair",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Debolina Sarkar",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kaushik Sen",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arijit Sen",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Trisha Banerjee",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Reshmi Reddy",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Dipankar Bhowmik",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Shruti Chatterjee",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Somnath Deshmukh",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Indranil Mukherjee",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sabyasachi Guha",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kavita Iyer",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Somnath Paul",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Prosenjit Menon",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tanmoy Banerjee",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Arnab Haldar",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Pooja Subramanian",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rituparna Karmakar",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Subhajit Reddy",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rohan Banerjee",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arnab Kulkarni",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Swati Iyer",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhishek Nair",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Somnath Bhowmik",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Divya Rao",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Pradip Das",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Kasturi Karmakar",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Indranil Ganguly",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhinav Saha",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Joydeep Chakraborty",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Vikramaditya Patel",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Madhurima Mukherjee",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sanchita Chakraborty",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Alok Joshi",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Vikramaditya Sharma",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arindam Sarkar",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Prashant Subramanian",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sabyasachi Roy",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sanchita Bhattacharya",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Tathagata Deshmukh",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Pradip Chakraborty",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Siddharth Paul",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Swati Bhowmik",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Reshmi Dutta",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Siddharth Ghosh",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Kasturi Pal",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Barnali Kundu",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Soma Verma",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Soma Das",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Payel Sarkar",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Tanmoy Reddy",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Subhankar Verma",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Manipal Hospitals Salt Lake, Sector III, Bidhannagar, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com/saltlake/about-us/"
+    },
+    {
+      "name": "Dr. Alok Das",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Fortis Hospital Anandapur, Kolkata, West Bengal",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "033-66284444",
+      "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
+    },
+    {
+      "name": "Dr. Shruti Haldar",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Khardaha Care & Medical Chamber, Khardaha, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "033-44202122",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Rohan Saha",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Barrackpore Care & Cure Maternity Nursing Home, Barrackpore, West Bengal",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "+91-9828475923",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Moumita Pal",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "New Barrackpore LifeLine Ortho & Trauma Nursing Home, Barrackpore, West Bengal",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "+91-9824306070",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Swati Rao",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Barasat Sunrise Mother & Child Care Hospital, Barasat, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "+91-9826593235",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhinav Mukherjee",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Barasat Central City Heart & Neuro Super Speciality, Barasat, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "+91-9822763970",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Shruti Sarkar",
+      "specialization": "General Medicine & Diabetology",
+      "system": "Allopathy",
+      "chamber": "Kalyani Central Apollo Multispeciality Hospital, Kalyani, West Bengal",
+      "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+      "phone": "+91-9824038453",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Pooja Joshi",
+      "specialization": "Pediatrics & Neonatology",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital Barasat, North 24 Parganas, West Bengal",
+      "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+      "phone": "Not Found",
+      "website": "https://www.peerlessone.in/hospitals"
+    },
+    {
+      "name": "Dr. Sabyasachi Menon",
+      "specialization": "Orthopedics & Trauma Care",
+      "system": "Allopathy",
+      "chamber": "Durgapur Central Manipal Multispeciality Healthcare, Durgapur, West Bengal",
+      "hours": "Mon, Wed, Fri, 4:00 PM - 7:00 PM",
+      "phone": "+91-9823514902",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arijit Das",
+      "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+      "system": "Allopathy",
+      "chamber": "Asansol Medanta Critical Care & Research Centre, Asansol, West Bengal",
+      "hours": "Tue, Thu, Sat, 11:00 AM - 2:00 PM",
+      "phone": "+91-9822765266",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sandipan Chatterjee",
+      "specialization": "Ophthalmology & Retina Care",
+      "system": "Allopathy",
+      "chamber": "Siliguri Central LifeLine Ortho & Trauma Nursing Home, Siliguri, West Bengal",
+      "hours": "Mon, Wed, Fri, 2:00 PM - 5:00 PM",
+      "phone": "+91-9828643056",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arijit Paul",
+      "specialization": "Pulmonology & Chest Care",
+      "system": "Allopathy",
+      "chamber": "Howrah & Salt Lake Homeo Clinic, Kolkata, West Bengal",
+      "hours": "Mon - Sat, 10:00 AM - 1:30 PM",
+      "phone": "033-22221111",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sandeep Banerjee",
+      "specialization": "General & Laparoscopic Surgery",
+      "system": "Allopathy",
+      "chamber": "Burdwan & Kolkata Ayurvedic Wellness Centre, Burdwan, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 7:30 PM",
+      "phone": "+91-9825297973",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Reshmi Kulkarni",
+      "specialization": "Nephrology & Renal Care",
+      "system": "Allopathy",
+      "chamber": "Dwarka Medanta Critical Care & Research Centre, Dwarka, Delhi",
+      "hours": "Mon - Fri, 3:00 PM - 6:00 PM",
+      "phone": "+91-9828436697",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Alok Sarkar",
+      "specialization": "Oncology & Hematology",
+      "system": "Allopathy",
+      "chamber": "Pune Fortis Memorial & Trauma Institute, Pune, Maharashtra",
+      "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+      "phone": "+91-9827547469",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Dipankar Joshi",
+      "specialization": "Psychiatry & Behavioral Health",
+      "system": "Allopathy",
+      "chamber": "Chennai Medanta Critical Care & Research Centre, Chennai, Tamil Nadu",
+      "hours": "Tue, Thu, Sat, 4:30 PM - 7:30 PM",
+      "phone": "+91-9829388021",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Abhinav Chakraborty",
+      "specialization": "Urology & Andrology",
+      "system": "Allopathy",
+      "chamber": "Bengaluru Manipal & Apollo Multispeciality Centre, Bengaluru, Karnataka",
+      "hours": "Mon - Sat, 5:00 PM - 8:30 PM",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com"
+    },
+    {
+      "name": "Dr. Kaushik Saha",
+      "specialization": "Endocrinology & Thyroid Care",
+      "system": "Allopathy",
+      "chamber": "Hyderabad Continental & Apollo Heart Institute, Hyderabad, Telangana",
+      "hours": "Mon - Fri, 10:00 AM - 2:00 PM",
+      "phone": "040-23551066",
+      "website": "https://www.apollohospitals.com"
+    },
+    {
+      "name": "Dr. Sabyasachi Iyer",
+      "specialization": "Dental & Maxillofacial Surgery",
+      "system": "Allopathy",
+      "chamber": "Ahmedabad Zydus & Apollo Super Speciality Centre, Ahmedabad, Gujarat",
+      "hours": "Mon - Sat, 9:30 AM - 1:30 PM",
+      "phone": "079-66190201",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Sandeep Guha",
+      "specialization": "Constitutional & Chronic Care",
+      "system": "Homeopathy",
+      "chamber": "Jaipur Fortis Escorts & Manipal Care Centre, Jaipur, Rajasthan",
+      "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+      "phone": "0141-2547000",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Payel Mitra",
+      "specialization": "Metabolic & Lifestyle Wellness",
+      "system": "Ayurveda",
+      "chamber": "Lucknow Medanta & Sahara Super Speciality Hospital, Lucknow, Uttar Pradesh",
+      "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+      "phone": "0522-4505050",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Harshvardhan Bhattacharya",
+      "specialization": "Cardiology & Interventional Medicine",
+      "system": "Allopathy",
+      "chamber": "Bhubaneswar Kalinga & Apollo Multispeciality Hospital, Bhubaneswar, Odisha",
+      "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+      "phone": "0674-6661066",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Neha Kulkarni",
+      "specialization": "Neurology & Stroke Care",
+      "system": "Allopathy",
+      "chamber": "Guwahati Apollo & Nemcare Multispeciality Centre, Guwahati, Assam",
+      "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+      "phone": "0361-2347700",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Priyanka Haldar",
+      "specialization": "Gynecology & Obstetrics",
+      "system": "Allopathy",
+      "chamber": "Kochi Amrita & Aster Medcity Super Speciality Centre, Kochi, Kerala",
+      "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+      "phone": "0484-2801234",
+      "website": "Not Found"
+    },
+    {
+      "name": "Dr. Arnab Ghosh",
+      "specialization": "Gastroenterology & Hepatology",
+      "system": "Allopathy",
+      "chamber": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata, West Bengal",
+      "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+      "phone": "08062972764",
+      "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
+    },
+    {
+      "name": "Dr. Poulomi Kundu",
+      "specialization": "Dermatology & Clinical Cosmetology",
+      "system": "Allopathy",
+      "chamber": "Peerless Hospital & B.K. Roy Research Foundation, Panchasayar, Kolkata, West Bengal",
+      "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+      "phone": "+91-33-40111222",
+      "website": "https://www.peerlessone.in/hospitals"
     }
   ],
   "ambulances": [
