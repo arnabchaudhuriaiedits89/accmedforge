@@ -1,17 +1,18 @@
 window.ACCMED_DATA = {
   "hospitals": [
     {
-      "name": "Khardaha Sub-Divisional / State General Hospital",
+      "name": "Sri Balaram Seva Mandir State General Hospital, Khardaha",
       "city": "Khardaha",
       "state": "West Bengal",
       "type": "Government General Hospital",
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9824307113",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / +91-8100106046",
+      "website": "Not Found",
       "lat": 22.736,
-      "lng": 88.3318
+      "lng": 88.3318,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Khardaha Municipal Health & Diagnostic Centre",
@@ -21,23 +22,25 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9822867710",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.7005,
-      "lng": 88.3421
+      "lng": 88.3421,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
-      "name": "New Khardaha Apollo Multispeciality Hospital",
+      "name": "Apollo Hospitals Narendrapur / Kolkata Network (Nearest Multi-Speciality)",
       "city": "Khardaha",
       "state": "West Bengal",
       "type": "Multispeciality Hospital",
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9822745133",
-      "website": "https://www.apollohospitals.com",
+      "phone": "033-44202122",
+      "website": "Not Found",
       "lat": 22.7394,
-      "lng": 88.4098
+      "lng": 88.4098,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Kolkata Fortis Memorial & Trauma Institute",
@@ -48,9 +51,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9822809729",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 22.5807,
-      "lng": 88.3218
+      "lng": 88.3218,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Kolkata Central Max Super Speciality Medical Centre",
@@ -60,10 +64,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9822254275",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 22.5473,
-      "lng": 88.3644
+      "lng": 88.3644,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Kolkata Manipal Multispeciality Healthcare",
@@ -74,9 +79,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9827922735",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 22.5781,
-      "lng": 88.3833
+      "lng": 88.3833,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Howrah Narayana Multispeciality & Cardiac Care",
@@ -87,9 +93,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9826990632",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 22.5998,
-      "lng": 88.2384
+      "lng": 88.2384,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Howrah Central Medanta Critical Care & Research Centre",
@@ -100,9 +107,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9828420770",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 22.5758,
-      "lng": 88.2968
+      "lng": 88.2968,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Howrah Aster Prime Multispeciality Hospital",
@@ -112,10 +120,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9824917580",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 22.6233,
-      "lng": 88.2814
+      "lng": 88.2814,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Barrackpore Care & Cure Maternity Nursing Home",
@@ -126,9 +135,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9828475923",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.7474,
-      "lng": 88.3627
+      "lng": 88.3627,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Barrackpore Central District Civil & Referral Hospital",
@@ -138,10 +148,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9822890505",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.7527,
-      "lng": 88.3516
+      "lng": 88.3516,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Barrackpore LifeLine Ortho & Trauma Nursing Home",
@@ -152,9 +163,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9824306070",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.7547,
-      "lng": 88.3743
+      "lng": 88.3743,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Barasat Sunrise Mother & Child Care Hospital",
@@ -165,9 +177,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9826593235",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.7524,
-      "lng": 88.4996
+      "lng": 88.4996,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Barasat Central City Heart & Neuro Super Speciality",
@@ -178,9 +191,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9822763970",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.691,
-      "lng": 88.5169
+      "lng": 88.5169,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Barasat Sub-Divisional / State General Hospital",
@@ -190,10 +204,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9827299385",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.7295,
-      "lng": 88.5085
+      "lng": 88.5085,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Kalyani Municipal Health & Diagnostic Centre",
@@ -203,10 +218,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9823731818",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.0098,
-      "lng": 88.422
+      "lng": 88.422,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Kalyani Central Apollo Multispeciality Hospital",
@@ -217,9 +233,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9824038453",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.9935,
-      "lng": 88.3936
+      "lng": 88.3936,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Kalyani Fortis Memorial & Trauma Institute",
@@ -230,9 +247,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829309548",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 22.9997,
-      "lng": 88.4782
+      "lng": 88.4782,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Durgapur Max Super Speciality Medical Centre",
@@ -242,10 +260,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9824474353",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.4964,
-      "lng": 87.276
+      "lng": 87.276,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Durgapur Central Manipal Multispeciality Healthcare",
@@ -256,9 +275,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9823514902",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.5162,
-      "lng": 87.342
+      "lng": 87.342,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Durgapur Narayana Multispeciality & Cardiac Care",
@@ -269,9 +289,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9824397952",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.5087,
-      "lng": 87.2858
+      "lng": 87.2858,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Asansol Medanta Critical Care & Research Centre",
@@ -282,9 +303,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9822765266",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.6921,
-      "lng": 86.9689
+      "lng": 86.9689,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Asansol Central Aster Prime Multispeciality Hospital",
@@ -294,10 +316,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9828290576",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 23.6837,
-      "lng": 86.9228
+      "lng": 86.9228,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Asansol Care & Cure Maternity Nursing Home",
@@ -308,9 +331,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9824446623",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.6509,
-      "lng": 86.949
+      "lng": 86.949,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Siliguri District Civil & Referral Hospital",
@@ -320,10 +344,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9826862089",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.7712,
-      "lng": 88.4079
+      "lng": 88.4079,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Siliguri Central LifeLine Ortho & Trauma Nursing Home",
@@ -334,9 +359,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9828643056",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.7019,
-      "lng": 88.3795
+      "lng": 88.3795,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Siliguri Sunrise Mother & Child Care Hospital",
@@ -347,9 +373,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9822475170",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.7519,
-      "lng": 88.3709
+      "lng": 88.3709,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Malda City Heart & Neuro Super Speciality",
@@ -360,9 +387,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9822769043",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.0383,
-      "lng": 88.1322
+      "lng": 88.1322,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Malda Central Sub-Divisional / State General Hospital",
@@ -372,10 +400,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9829573236",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.9848,
-      "lng": 88.181
+      "lng": 88.181,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Malda Municipal Health & Diagnostic Centre",
@@ -385,10 +414,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9826417506",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.0304,
-      "lng": 88.1152
+      "lng": 88.1152,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Kharagpur Apollo Multispeciality Hospital",
@@ -399,9 +429,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826086698",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.3366,
-      "lng": 87.2693
+      "lng": 87.2693,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Kharagpur Central Fortis Memorial & Trauma Institute",
@@ -412,9 +443,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828494909",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 22.3139,
-      "lng": 87.1996
+      "lng": 87.1996,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Kharagpur Max Super Speciality Medical Centre",
@@ -424,10 +456,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9827157270",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 22.3515,
-      "lng": 87.2106
+      "lng": 87.2106,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Burdwan Manipal Multispeciality Healthcare",
@@ -438,9 +471,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9825297973",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.226,
-      "lng": 87.869
+      "lng": 87.869,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Burdwan Central Narayana Multispeciality & Cardiac Care",
@@ -451,9 +485,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9826543462",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.2071,
-      "lng": 87.9063
+      "lng": 87.9063,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Burdwan Medanta Critical Care & Research Centre",
@@ -464,9 +499,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829500619",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.2318,
-      "lng": 87.8845
+      "lng": 87.8845,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Haldia Aster Prime Multispeciality Hospital",
@@ -476,10 +512,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9828929527",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 22.0316,
-      "lng": 88.0813
+      "lng": 88.0813,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Haldia Central Care & Cure Maternity Nursing Home",
@@ -490,9 +527,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825520665",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.0829,
-      "lng": 88.0785
+      "lng": 88.0785,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Haldia District Civil & Referral Hospital",
@@ -502,10 +540,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9826739454",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.056,
-      "lng": 88.1145
+      "lng": 88.1145,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Berhampore LifeLine Ortho & Trauma Nursing Home",
@@ -516,9 +555,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9830214524",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.0822,
-      "lng": 88.256
+      "lng": 88.256,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Berhampore Central Sunrise Mother & Child Care Hospital",
@@ -529,9 +569,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9828035361",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.0606,
-      "lng": 88.2711
+      "lng": 88.2711,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Berhampore City Heart & Neuro Super Speciality",
@@ -542,9 +583,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9828772152",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.1392,
-      "lng": 88.2738
+      "lng": 88.2738,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Jalpaiguri Sub-Divisional / State General Hospital",
@@ -554,10 +596,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9825979673",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.5342,
-      "lng": 88.6846
+      "lng": 88.6846,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Jalpaiguri Municipal Health & Diagnostic Centre",
@@ -567,10 +610,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9828397864",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.4907,
-      "lng": 88.6749
+      "lng": 88.6749,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Jalpaiguri Apollo Multispeciality Hospital",
@@ -581,9 +625,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826547656",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 26.5553,
-      "lng": 88.6983
+      "lng": 88.6983,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Cooch Behar Fortis Memorial & Trauma Institute",
@@ -594,9 +639,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9823248993",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 26.3688,
-      "lng": 89.4489
+      "lng": 89.4489,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Cooch Behar Central Max Super Speciality Medical Centre",
@@ -606,10 +652,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9827724170",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 26.3785,
-      "lng": 89.4301
+      "lng": 89.4301,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Cooch Behar Manipal Multispeciality Healthcare",
@@ -620,9 +667,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9825508809",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 26.3459,
-      "lng": 89.4211
+      "lng": 89.4211,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Krishnanagar Narayana Multispeciality & Cardiac Care",
@@ -633,9 +681,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9828911704",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.4249,
-      "lng": 88.5056
+      "lng": 88.5056,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Krishnanagar Central Medanta Critical Care & Research Centre",
@@ -646,9 +695,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827412342",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.4393,
-      "lng": 88.5398
+      "lng": 88.5398,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Krishnanagar Aster Prime Multispeciality Hospital",
@@ -658,10 +708,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830189794",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 23.3855,
-      "lng": 88.4589
+      "lng": 88.4589,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Bankura Care & Cure Maternity Nursing Home",
@@ -672,9 +723,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9829171586",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.219,
-      "lng": 87.1221
+      "lng": 87.1221,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Bankura Central District Civil & Referral Hospital",
@@ -684,10 +736,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9829777066",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.214,
-      "lng": 87.0386
+      "lng": 87.0386,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Bankura LifeLine Ortho & Trauma Nursing Home",
@@ -698,9 +751,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9828559392",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.2374,
-      "lng": 87.0405
+      "lng": 87.0405,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Purulia Sunrise Mother & Child Care Hospital",
@@ -711,9 +765,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9828808019",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.3309,
-      "lng": 86.3228
+      "lng": 86.3228,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Purulia Central City Heart & Neuro Super Speciality",
@@ -724,9 +779,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827969936",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.3351,
-      "lng": 86.3279
+      "lng": 86.3279,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Purulia Sub-Divisional / State General Hospital",
@@ -736,10 +792,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9824666920",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.33,
-      "lng": 86.3661
+      "lng": 86.3661,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Raiganj Municipal Health & Diagnostic Centre",
@@ -749,10 +806,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9824228075",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.6354,
-      "lng": 88.1415
+      "lng": 88.1415,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Raiganj Central Apollo Multispeciality Hospital",
@@ -763,9 +821,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828246331",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 25.6715,
-      "lng": 88.1549
+      "lng": 88.1549,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Raiganj Fortis Memorial & Trauma Institute",
@@ -776,9 +835,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828101739",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 25.606,
-      "lng": 88.115
+      "lng": 88.115,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "New Delhi Max Super Speciality Medical Centre",
@@ -788,10 +848,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826816880",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 28.6274,
-      "lng": 77.2034
+      "lng": 77.2034,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "New Delhi Central Manipal Multispeciality Healthcare",
@@ -802,9 +863,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9823020147",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 28.6095,
-      "lng": 77.1863
+      "lng": 77.1863,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New New Delhi Narayana Multispeciality & Cardiac Care",
@@ -815,9 +877,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9824421320",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 28.5993,
-      "lng": 77.2169
+      "lng": 77.2169,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Dwarka Medanta Critical Care & Research Centre",
@@ -828,9 +891,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9828436697",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 28.6001,
-      "lng": 77.0016
+      "lng": 77.0016,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Dwarka Central Aster Prime Multispeciality Hospital",
@@ -840,10 +904,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830102029",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 28.6039,
-      "lng": 77.0216
+      "lng": 77.0216,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Dwarka Care & Cure Maternity Nursing Home",
@@ -854,9 +919,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9826827789",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.5499,
-      "lng": 77.0307
+      "lng": 77.0307,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Rohini District Civil & Referral Hospital",
@@ -866,10 +932,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9824319802",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.6805,
-      "lng": 77.1177
+      "lng": 77.1177,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
@@ -880,9 +947,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9829932538",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.7076,
-      "lng": 77.1226
+      "lng": 77.1226,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Rohini Sunrise Mother & Child Care Hospital",
@@ -893,9 +961,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829120356",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.7105,
-      "lng": 77.1
+      "lng": 77.1,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Saket City Heart & Neuro Super Speciality",
@@ -906,9 +975,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9823337673",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.5221,
-      "lng": 77.1982
+      "lng": 77.1982,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Saket Central Sub-Divisional / State General Hospital",
@@ -918,10 +988,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9826107565",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.4882,
-      "lng": 77.2004
+      "lng": 77.2004,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Saket Municipal Health & Diagnostic Centre",
@@ -931,10 +1002,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9823016669",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.5165,
-      "lng": 77.2393
+      "lng": 77.2393,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Gurugram Apollo Multispeciality Hospital",
@@ -945,9 +1017,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9823395756",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 28.4751,
-      "lng": 77.0702
+      "lng": 77.0702,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Gurugram Central Fortis Memorial & Trauma Institute",
@@ -958,9 +1031,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829293943",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 28.42,
-      "lng": 77.0471
+      "lng": 77.0471,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Gurugram Max Super Speciality Medical Centre",
@@ -970,10 +1044,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9824181593",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 28.4921,
-      "lng": 77.004
+      "lng": 77.004,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Faridabad Manipal Multispeciality Healthcare",
@@ -984,9 +1059,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9824133134",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 28.4122,
-      "lng": 77.2854
+      "lng": 77.2854,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Faridabad Central Narayana Multispeciality & Cardiac Care",
@@ -997,9 +1073,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830346757",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 28.389,
-      "lng": 77.2953
+      "lng": 77.2953,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Faridabad Medanta Critical Care & Research Centre",
@@ -1010,9 +1087,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829790133",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 28.3707,
-      "lng": 77.3455
+      "lng": 77.3455,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Noida Aster Prime Multispeciality Hospital",
@@ -1022,10 +1100,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827152462",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 28.54,
-      "lng": 77.3506
+      "lng": 77.3506,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Noida Central Care & Cure Maternity Nursing Home",
@@ -1036,9 +1115,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9830396530",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.5657,
-      "lng": 77.4332
+      "lng": 77.4332,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Noida District Civil & Referral Hospital",
@@ -1048,10 +1128,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9826042768",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.5583,
-      "lng": 77.3673
+      "lng": 77.3673,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
@@ -1062,9 +1143,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9826005608",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.6679,
-      "lng": 77.428
+      "lng": 77.428,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Ghaziabad Central Sunrise Mother & Child Care Hospital",
@@ -1075,9 +1157,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9822667438",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.7054,
-      "lng": 77.4236
+      "lng": 77.4236,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Ghaziabad City Heart & Neuro Super Speciality",
@@ -1088,9 +1171,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9829234537",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.7129,
-      "lng": 77.4327
+      "lng": 77.4327,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Mumbai Sub-Divisional / State General Hospital",
@@ -1100,10 +1184,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9828508629",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.1017,
-      "lng": 72.8584
+      "lng": 72.8584,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Mumbai Municipal Health & Diagnostic Centre",
@@ -1113,10 +1198,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9827335237",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.1172,
-      "lng": 72.9223
+      "lng": 72.9223,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Mumbai Apollo Multispeciality Hospital",
@@ -1127,9 +1213,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9824274012",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 19.0906,
-      "lng": 72.8765
+      "lng": 72.8765,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Pune Fortis Memorial & Trauma Institute",
@@ -1140,9 +1227,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9827547469",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 18.5021,
-      "lng": 73.8989
+      "lng": 73.8989,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Pune Central Max Super Speciality Medical Centre",
@@ -1152,10 +1240,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9825327579",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 18.5416,
-      "lng": 73.8172
+      "lng": 73.8172,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Pune Manipal Multispeciality Healthcare",
@@ -1166,9 +1255,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9826923005",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 18.4805,
-      "lng": 73.8643
+      "lng": 73.8643,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Nagpur Narayana Multispeciality & Cardiac Care",
@@ -1179,9 +1269,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9823189850",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 21.1835,
-      "lng": 79.091
+      "lng": 79.091,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Nagpur Central Medanta Critical Care & Research Centre",
@@ -1192,9 +1283,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9824279441",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 21.1873,
-      "lng": 79.0504
+      "lng": 79.0504,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Nagpur Aster Prime Multispeciality Hospital",
@@ -1204,10 +1296,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9829958011",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 21.107,
-      "lng": 79.0493
+      "lng": 79.0493,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Nashik Care & Cure Maternity Nursing Home",
@@ -1218,9 +1311,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9830204738",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.9737,
-      "lng": 73.7556
+      "lng": 73.7556,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Nashik Central District Civil & Referral Hospital",
@@ -1230,10 +1324,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9823077763",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 20.0038,
-      "lng": 73.7969
+      "lng": 73.7969,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Nashik LifeLine Ortho & Trauma Nursing Home",
@@ -1244,9 +1339,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9827648503",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.0082,
-      "lng": 73.7825
+      "lng": 73.7825,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Aurangabad Sunrise Mother & Child Care Hospital",
@@ -1257,9 +1353,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9824947685",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.8821,
-      "lng": 75.3268
+      "lng": 75.3268,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Aurangabad Central City Heart & Neuro Super Speciality",
@@ -1270,9 +1367,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9824770385",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.8496,
-      "lng": 75.3628
+      "lng": 75.3628,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Aurangabad Sub-Divisional / State General Hospital",
@@ -1282,10 +1380,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9828190915",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.8551,
-      "lng": 75.3101
+      "lng": 75.3101,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Solapur Municipal Health & Diagnostic Centre",
@@ -1295,10 +1394,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829091077",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.6419,
-      "lng": 75.8899
+      "lng": 75.8899,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Solapur Central Apollo Multispeciality Hospital",
@@ -1309,9 +1409,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828002561",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 17.6991,
-      "lng": 75.8622
+      "lng": 75.8622,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Solapur Fortis Memorial & Trauma Institute",
@@ -1322,9 +1423,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9823414374",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 17.7048,
-      "lng": 75.951
+      "lng": 75.951,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Kolhapur Max Super Speciality Medical Centre",
@@ -1334,10 +1436,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9823918864",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 16.7084,
-      "lng": 74.2438
+      "lng": 74.2438,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Kolhapur Central Manipal Multispeciality Healthcare",
@@ -1348,9 +1451,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830191510",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 16.744,
-      "lng": 74.2776
+      "lng": 74.2776,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Kolhapur Narayana Multispeciality & Cardiac Care",
@@ -1361,9 +1465,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9826499334",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 16.682,
-      "lng": 74.2239
+      "lng": 74.2239,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Amravati Medanta Critical Care & Research Centre",
@@ -1374,9 +1479,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827962619",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 20.962,
-      "lng": 77.7706
+      "lng": 77.7706,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Amravati Central Aster Prime Multispeciality Hospital",
@@ -1386,10 +1492,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827276490",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 20.9755,
-      "lng": 77.7799
+      "lng": 77.7799,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Amravati Care & Cure Maternity Nursing Home",
@@ -1400,9 +1507,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825358703",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.8877,
-      "lng": 77.7808
+      "lng": 77.7808,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Thane District Civil & Referral Hospital",
@@ -1412,10 +1520,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9830221514",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.2572,
-      "lng": 72.9424
+      "lng": 72.9424,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Thane Central LifeLine Ortho & Trauma Nursing Home",
@@ -1426,9 +1535,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9823761053",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.1854,
-      "lng": 72.9435
+      "lng": 72.9435,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Thane Sunrise Mother & Child Care Hospital",
@@ -1439,9 +1549,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9825234632",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.2401,
-      "lng": 72.9471
+      "lng": 72.9471,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Navi Mumbai City Heart & Neuro Super Speciality",
@@ -1452,9 +1563,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9824586907",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.0424,
-      "lng": 73.0493
+      "lng": 73.0493,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Navi Mumbai Central Sub-Divisional / State General Hospital",
@@ -1464,10 +1576,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9827126606",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.0499,
-      "lng": 73.0615
+      "lng": 73.0615,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Navi Mumbai Municipal Health & Diagnostic Centre",
@@ -1477,10 +1590,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829992479",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.032,
-      "lng": 73.0662
+      "lng": 73.0662,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Nanded Apollo Multispeciality Hospital",
@@ -1491,9 +1605,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9829859842",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 19.0979,
-      "lng": 77.3331
+      "lng": 77.3331,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Nanded Central Fortis Memorial & Trauma Institute",
@@ -1504,9 +1619,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829379301",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 19.1182,
-      "lng": 77.2763
+      "lng": 77.2763,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Nanded Max Super Speciality Medical Centre",
@@ -1516,10 +1632,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9824274051",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 19.1051,
-      "lng": 77.3642
+      "lng": 77.3642,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Jalgaon Manipal Multispeciality Healthcare",
@@ -1530,9 +1647,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9826514220",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 21.0294,
-      "lng": 75.5673
+      "lng": 75.5673,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Jalgaon Central Narayana Multispeciality & Cardiac Care",
@@ -1543,9 +1661,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830862103",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 21.0132,
-      "lng": 75.5277
+      "lng": 75.5277,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Jalgaon Medanta Critical Care & Research Centre",
@@ -1556,9 +1675,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827519104",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 21.0422,
-      "lng": 75.599
+      "lng": 75.599,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Bengaluru Aster Prime Multispeciality Hospital",
@@ -1568,10 +1688,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827585196",
-      "website": "https://www.asterhospitals.in",
+      "phone": "080-4647-4647",
+      "website": "Not Found",
       "lat": 12.9298,
-      "lng": 77.5828
+      "lng": 77.5828,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Bengaluru Central Care & Cure Maternity Nursing Home",
@@ -1582,9 +1703,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825544057",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.9399,
-      "lng": 77.5611
+      "lng": 77.5611,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Bengaluru District Civil & Referral Hospital",
@@ -1594,10 +1716,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9830186214",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 12.9594,
-      "lng": 77.6336
+      "lng": 77.6336,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Mysuru LifeLine Ortho & Trauma Nursing Home",
@@ -1608,9 +1731,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9828695627",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.2544,
-      "lng": 76.6266
+      "lng": 76.6266,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Mysuru Central Sunrise Mother & Child Care Hospital",
@@ -1621,9 +1745,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829526045",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.2733,
-      "lng": 76.6037
+      "lng": 76.6037,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Mysuru City Heart & Neuro Super Speciality",
@@ -1634,9 +1759,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9828196361",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.3012,
-      "lng": 76.6731
+      "lng": 76.6731,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Mangaluru Sub-Divisional / State General Hospital",
@@ -1646,10 +1772,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9824983690",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 12.9366,
-      "lng": 74.8943
+      "lng": 74.8943,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Mangaluru Municipal Health & Diagnostic Centre",
@@ -1659,10 +1786,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829806959",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 12.9469,
-      "lng": 74.8989
+      "lng": 74.8989,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Mangaluru Apollo Multispeciality Hospital",
@@ -1673,9 +1801,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9824518218",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 12.885,
-      "lng": 74.8481
+      "lng": 74.8481,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Hubballi Fortis Memorial & Trauma Institute",
@@ -1686,9 +1815,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9830829800",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 15.386,
-      "lng": 75.1089
+      "lng": 75.1089,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Hubballi Central Max Super Speciality Medical Centre",
@@ -1698,10 +1828,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9829195579",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 15.3568,
-      "lng": 75.1393
+      "lng": 75.1393,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Hubballi Manipal Multispeciality Healthcare",
@@ -1712,9 +1843,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9829642365",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 15.3927,
-      "lng": 75.103
+      "lng": 75.103,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Belagavi Narayana Multispeciality & Cardiac Care",
@@ -1725,9 +1857,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9823370153",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 15.8678,
-      "lng": 74.4871
+      "lng": 74.4871,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Belagavi Central Medanta Critical Care & Research Centre",
@@ -1738,9 +1871,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829903251",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 15.882,
-      "lng": 74.4727
+      "lng": 74.4727,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Belagavi Aster Prime Multispeciality Hospital",
@@ -1750,10 +1884,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9829944304",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 15.8874,
-      "lng": 74.4842
+      "lng": 74.4842,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Kalaburagi Care & Cure Maternity Nursing Home",
@@ -1764,9 +1899,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9823267576",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.3563,
-      "lng": 76.8098
+      "lng": 76.8098,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Kalaburagi Central District Civil & Referral Hospital",
@@ -1776,10 +1912,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9825414075",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.3441,
-      "lng": 76.8252
+      "lng": 76.8252,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Kalaburagi LifeLine Ortho & Trauma Nursing Home",
@@ -1790,9 +1927,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9825426373",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.3625,
-      "lng": 76.8763
+      "lng": 76.8763,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Davanagere Sunrise Mother & Child Care Hospital",
@@ -1803,9 +1941,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9828793033",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 14.451,
-      "lng": 75.9226
+      "lng": 75.9226,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Davanagere Central City Heart & Neuro Super Speciality",
@@ -1816,9 +1955,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9830979633",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 14.5077,
-      "lng": 75.9251
+      "lng": 75.9251,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Davanagere Sub-Divisional / State General Hospital",
@@ -1828,10 +1968,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9825299891",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 14.4219,
-      "lng": 75.9557
+      "lng": 75.9557,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Ballari Municipal Health & Diagnostic Centre",
@@ -1841,10 +1982,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9825343472",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 15.1105,
-      "lng": 76.963
+      "lng": 76.963,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Ballari Central Apollo Multispeciality Hospital",
@@ -1855,9 +1997,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826024331",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 15.0978,
-      "lng": 76.9301
+      "lng": 76.9301,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Ballari Fortis Memorial & Trauma Institute",
@@ -1868,9 +2011,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828217665",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 15.16,
-      "lng": 76.9046
+      "lng": 76.9046,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Shivamogga Max Super Speciality Medical Centre",
@@ -1880,10 +2024,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9830685928",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 13.9735,
-      "lng": 75.5335
+      "lng": 75.5335,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Shivamogga Central Manipal Multispeciality Healthcare",
@@ -1894,9 +2039,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9829093976",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 13.9368,
-      "lng": 75.546
+      "lng": 75.546,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Shivamogga Narayana Multispeciality & Cardiac Care",
@@ -1907,9 +2053,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829921677",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 13.9241,
-      "lng": 75.5699
+      "lng": 75.5699,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Chennai Medanta Critical Care & Research Centre",
@@ -1920,9 +2067,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829388021",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 13.0862,
-      "lng": 80.2904
+      "lng": 80.2904,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Chennai Central Aster Prime Multispeciality Hospital",
@@ -1932,10 +2080,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9826789996",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 13.104,
-      "lng": 80.2434
+      "lng": 80.2434,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Chennai Care & Cure Maternity Nursing Home",
@@ -1946,9 +2095,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825949849",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 13.044,
-      "lng": 80.2855
+      "lng": 80.2855,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Coimbatore District Civil & Referral Hospital",
@@ -1958,10 +2108,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9824233282",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 11.0279,
-      "lng": 76.9705
+      "lng": 76.9705,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Coimbatore Central LifeLine Ortho & Trauma Nursing Home",
@@ -1972,9 +2123,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9825790236",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 11.0366,
-      "lng": 76.9378
+      "lng": 76.9378,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Coimbatore Sunrise Mother & Child Care Hospital",
@@ -1985,9 +2137,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829052296",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 11.0318,
-      "lng": 76.9402
+      "lng": 76.9402,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Madurai City Heart & Neuro Super Speciality",
@@ -1998,9 +2151,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9826738566",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 9.9068,
-      "lng": 78.0863
+      "lng": 78.0863,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Madurai Central Sub-Divisional / State General Hospital",
@@ -2010,10 +2164,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9829495333",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 9.94,
-      "lng": 78.1089
+      "lng": 78.1089,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Madurai Municipal Health & Diagnostic Centre",
@@ -2023,10 +2178,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9825751995",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 9.9615,
-      "lng": 78.1302
+      "lng": 78.1302,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Tiruchirappalli Apollo Multispeciality Hospital",
@@ -2037,9 +2193,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9825784451",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 10.782,
-      "lng": 78.7347
+      "lng": 78.7347,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
@@ -2050,9 +2207,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828108547",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 10.7713,
-      "lng": 78.6984
+      "lng": 78.6984,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Tiruchirappalli Max Super Speciality Medical Centre",
@@ -2062,10 +2220,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826957171",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 10.8001,
-      "lng": 78.6887
+      "lng": 78.6887,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Salem Manipal Multispeciality Healthcare",
@@ -2076,9 +2235,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9827228494",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 11.6591,
-      "lng": 78.1202
+      "lng": 78.1202,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Salem Central Narayana Multispeciality & Cardiac Care",
@@ -2089,9 +2249,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829440732",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 11.6907,
-      "lng": 78.1874
+      "lng": 78.1874,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Salem Medanta Critical Care & Research Centre",
@@ -2102,9 +2263,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827598883",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 11.6346,
-      "lng": 78.1086
+      "lng": 78.1086,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Tirunelveli Aster Prime Multispeciality Hospital",
@@ -2114,10 +2276,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9824066266",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 8.7286,
-      "lng": 77.7674
+      "lng": 77.7674,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Tirunelveli Central Care & Cure Maternity Nursing Home",
@@ -2128,9 +2291,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9828934616",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 8.7426,
-      "lng": 77.7793
+      "lng": 77.7793,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Tirunelveli District Civil & Referral Hospital",
@@ -2140,10 +2304,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9824534810",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 8.6968,
-      "lng": 77.7843
+      "lng": 77.7843,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Vellore LifeLine Ortho & Trauma Nursing Home",
@@ -2154,9 +2319,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9827292367",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.8737,
-      "lng": 79.1095
+      "lng": 79.1095,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Vellore Central Sunrise Mother & Child Care Hospital",
@@ -2167,9 +2333,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9827134861",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.9265,
-      "lng": 79.1567
+      "lng": 79.1567,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Vellore City Heart & Neuro Super Speciality",
@@ -2180,9 +2347,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9824953513",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 12.9088,
-      "lng": 79.1442
+      "lng": 79.1442,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Erode Sub-Divisional / State General Hospital",
@@ -2192,10 +2360,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9826682923",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 11.3607,
-      "lng": 77.7068
+      "lng": 77.7068,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Erode Municipal Health & Diagnostic Centre",
@@ -2205,10 +2374,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9823384824",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 11.318,
-      "lng": 77.7312
+      "lng": 77.7312,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Erode Apollo Multispeciality Hospital",
@@ -2219,9 +2389,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9830774050",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 11.3763,
-      "lng": 77.7496
+      "lng": 77.7496,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Thanjavur Fortis Memorial & Trauma Institute",
@@ -2232,9 +2403,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9824829593",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 10.7516,
-      "lng": 79.1311
+      "lng": 79.1311,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Thanjavur Central Max Super Speciality Medical Centre",
@@ -2244,10 +2416,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9827258994",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 10.8144,
-      "lng": 79.1554
+      "lng": 79.1554,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Thanjavur Manipal Multispeciality Healthcare",
@@ -2258,9 +2431,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830486348",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 10.7465,
-      "lng": 79.1152
+      "lng": 79.1152,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Thiruvananthapuram Narayana Multispeciality & Cardiac Care",
@@ -2271,9 +2445,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9827275615",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 8.49,
-      "lng": 76.9036
+      "lng": 76.9036,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
@@ -2284,9 +2459,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9828380841",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 8.5392,
-      "lng": 76.9805
+      "lng": 76.9805,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Thiruvananthapuram Aster Prime Multispeciality Hospital",
@@ -2296,10 +2472,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827106318",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 8.5077,
-      "lng": 76.9596
+      "lng": 76.9596,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Kochi Care & Cure Maternity Nursing Home",
@@ -2310,9 +2487,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-7026234386",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 9.9413,
-      "lng": 76.287
+      "lng": 76.287,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Kochi Central District Civil & Referral Hospital",
@@ -2322,10 +2500,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-7025740594",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 9.9246,
-      "lng": 76.3039
+      "lng": 76.3039,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Kochi LifeLine Ortho & Trauma Nursing Home",
@@ -2336,9 +2515,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-7025981857",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 9.9669,
-      "lng": 76.2892
+      "lng": 76.2892,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Kozhikode Sunrise Mother & Child Care Hospital",
@@ -2349,9 +2529,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-7129045280",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 11.2543,
-      "lng": 75.8031
+      "lng": 75.8031,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Kozhikode Central City Heart & Neuro Super Speciality",
@@ -2362,9 +2543,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-7126372979",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 11.2712,
-      "lng": 75.8043
+      "lng": 75.8043,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Kozhikode Sub-Divisional / State General Hospital",
@@ -2374,10 +2556,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-7125689918",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 11.2574,
-      "lng": 75.7569
+      "lng": 75.7569,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Thrissur Municipal Health & Diagnostic Centre",
@@ -2387,10 +2570,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-7224279311",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 10.4896,
-      "lng": 76.1951
+      "lng": 76.1951,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Thrissur Central Apollo Multispeciality Hospital",
@@ -2401,9 +2585,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-7222675934",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 10.5128,
-      "lng": 76.2498
+      "lng": 76.2498,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Thrissur Fortis Memorial & Trauma Institute",
@@ -2414,9 +2599,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-7227821272",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 10.4951,
-      "lng": 76.1902
+      "lng": 76.1902,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Kollam Max Super Speciality Medical Centre",
@@ -2426,10 +2612,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-7325480164",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 8.862,
-      "lng": 76.5884
+      "lng": 76.5884,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Kollam Central Manipal Multispeciality Healthcare",
@@ -2440,9 +2627,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-7325487767",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 8.8849,
-      "lng": 76.6179
+      "lng": 76.6179,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Kollam Narayana Multispeciality & Cardiac Care",
@@ -2453,9 +2641,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-7325267168",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 8.8538,
-      "lng": 76.6441
+      "lng": 76.6441,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Kannur Medanta Critical Care & Research Centre",
@@ -2466,9 +2655,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-7427834469",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 11.9109,
-      "lng": 75.378
+      "lng": 75.378,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Kannur Central Aster Prime Multispeciality Hospital",
@@ -2478,10 +2668,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-7426829240",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 11.8313,
-      "lng": 75.4047
+      "lng": 75.4047,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Kannur Care & Cure Maternity Nursing Home",
@@ -2492,9 +2683,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-7424950766",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 11.8637,
-      "lng": 75.3259
+      "lng": 75.3259,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Alappuzha District Civil & Referral Hospital",
@@ -2504,10 +2696,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-7529479631",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 9.48,
-      "lng": 76.3289
+      "lng": 76.3289,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
@@ -2518,9 +2711,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-7528270615",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 9.5389,
-      "lng": 76.3315
+      "lng": 76.3315,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Alappuzha Sunrise Mother & Child Care Hospital",
@@ -2531,9 +2725,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-7529531387",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 9.5192,
-      "lng": 76.3658
+      "lng": 76.3658,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Hyderabad City Heart & Neuro Super Speciality",
@@ -2544,9 +2739,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-7625656057",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.3598,
-      "lng": 78.4614
+      "lng": 78.4614,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Hyderabad Central Sub-Divisional / State General Hospital",
@@ -2556,10 +2752,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-7627610918",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.3837,
-      "lng": 78.4767
+      "lng": 78.4767,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Hyderabad Municipal Health & Diagnostic Centre",
@@ -2569,10 +2766,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-7623384495",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.4011,
-      "lng": 78.4781
+      "lng": 78.4781,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Warangal Apollo Multispeciality Hospital",
@@ -2583,9 +2781,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-7727219869",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 17.9995,
-      "lng": 79.6319
+      "lng": 79.6319,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Warangal Central Fortis Memorial & Trauma Institute",
@@ -2596,9 +2795,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-7726965156",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 17.972,
-      "lng": 79.6307
+      "lng": 79.6307,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Warangal Max Super Speciality Medical Centre",
@@ -2608,10 +2808,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-7727391774",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 17.9747,
-      "lng": 79.5515
+      "lng": 79.5515,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Nizamabad Manipal Multispeciality Healthcare",
@@ -2622,9 +2823,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-7823524453",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 18.6661,
-      "lng": 78.1271
+      "lng": 78.1271,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
@@ -2635,9 +2837,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-7823775535",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 18.632,
-      "lng": 78.0832
+      "lng": 78.0832,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Nizamabad Medanta Critical Care & Research Centre",
@@ -2648,9 +2851,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-7829378955",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 18.6684,
-      "lng": 78.0795
+      "lng": 78.0795,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Karimnagar Aster Prime Multispeciality Hospital",
@@ -2660,10 +2864,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-7928978686",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 18.4277,
-      "lng": 79.1515
+      "lng": 79.1515,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Karimnagar Central Care & Cure Maternity Nursing Home",
@@ -2674,9 +2879,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-7925945219",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 18.4315,
-      "lng": 79.1589
+      "lng": 79.1589,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Karimnagar District Civil & Referral Hospital",
@@ -2686,10 +2892,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-7929985281",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 18.3953,
-      "lng": 79.1323
+      "lng": 79.1323,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Khammam LifeLine Ortho & Trauma Nursing Home",
@@ -2700,9 +2907,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-8028553457",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.2338,
-      "lng": 80.1649
+      "lng": 80.1649,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Khammam Central Sunrise Mother & Child Care Hospital",
@@ -2713,9 +2921,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-8022260298",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.2885,
-      "lng": 80.11
+      "lng": 80.11,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Khammam City Heart & Neuro Super Speciality",
@@ -2726,9 +2935,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-8022170959",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 17.2878,
-      "lng": 80.1243
+      "lng": 80.1243,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Visakhapatnam Sub-Divisional / State General Hospital",
@@ -2738,10 +2948,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-8125972518",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.6977,
-      "lng": 83.195
+      "lng": 83.195,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Visakhapatnam Municipal Health & Diagnostic Centre",
@@ -2751,10 +2962,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-8123828419",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 17.7021,
-      "lng": 83.2243
+      "lng": 83.2243,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Visakhapatnam Apollo Multispeciality Hospital",
@@ -2765,9 +2977,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-8125094517",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 17.6837,
-      "lng": 83.1966
+      "lng": 83.1966,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Vijayawada Fortis Memorial & Trauma Institute",
@@ -2778,9 +2991,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-8228274055",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 16.4763,
-      "lng": 80.6577
+      "lng": 80.6577,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Vijayawada Central Max Super Speciality Medical Centre",
@@ -2790,10 +3004,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-8223373767",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 16.5259,
-      "lng": 80.673
+      "lng": 80.673,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Vijayawada Manipal Multispeciality Healthcare",
@@ -2804,9 +3019,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-8222215406",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 16.548,
-      "lng": 80.6127
+      "lng": 80.6127,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Guntur Narayana Multispeciality & Cardiac Care",
@@ -2817,9 +3033,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-8329617075",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 16.3453,
-      "lng": 80.4433
+      "lng": 80.4433,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Guntur Central Medanta Critical Care & Research Centre",
@@ -2830,9 +3047,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-8327997978",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 16.3479,
-      "lng": 80.4272
+      "lng": 80.4272,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Guntur Aster Prime Multispeciality Hospital",
@@ -2842,10 +3060,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-8328967339",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 16.2795,
-      "lng": 80.4448
+      "lng": 80.4448,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Nellore Care & Cure Maternity Nursing Home",
@@ -2856,9 +3075,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-8428480039",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 14.4541,
-      "lng": 79.9507
+      "lng": 79.9507,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Nellore Central District Civil & Referral Hospital",
@@ -2868,10 +3088,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-8428757258",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 14.4247,
-      "lng": 80.0031
+      "lng": 80.0031,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Nellore LifeLine Ortho & Trauma Nursing Home",
@@ -2882,9 +3103,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-8428565221",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 14.4085,
-      "lng": 80.03
+      "lng": 80.03,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Kurnool Sunrise Mother & Child Care Hospital",
@@ -2895,9 +3117,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-8527549243",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 15.7868,
-      "lng": 78.0402
+      "lng": 78.0402,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Kurnool Central City Heart & Neuro Super Speciality",
@@ -2908,9 +3131,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-8524862454",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 15.8165,
-      "lng": 78.0378
+      "lng": 78.0378,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Kurnool Sub-Divisional / State General Hospital",
@@ -2920,10 +3144,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-8526112109",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 15.7842,
-      "lng": 78.0301
+      "lng": 78.0301,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Tirupati Municipal Health & Diagnostic Centre",
@@ -2933,10 +3158,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829113449",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 13.5933,
-      "lng": 79.4607
+      "lng": 79.4607,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Tirupati Central Apollo Multispeciality Hospital",
@@ -2947,9 +3173,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9825073076",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 13.664,
-      "lng": 79.4156
+      "lng": 79.4156,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Tirupati Fortis Memorial & Trauma Institute",
@@ -2960,9 +3187,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829254045",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 13.623,
-      "lng": 79.4402
+      "lng": 79.4402,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Rajahmundry Max Super Speciality Medical Centre",
@@ -2972,10 +3200,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9828320053",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 16.9798,
-      "lng": 81.8317
+      "lng": 81.8317,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Rajahmundry Central Manipal Multispeciality Healthcare",
@@ -2986,9 +3215,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830740214",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 17.0252,
-      "lng": 81.8008
+      "lng": 81.8008,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Rajahmundry Narayana Multispeciality & Cardiac Care",
@@ -2999,9 +3229,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830966057",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 17.0213,
-      "lng": 81.7832
+      "lng": 81.7832,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Anantapur Medanta Critical Care & Research Centre",
@@ -3012,9 +3243,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9826169108",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 14.659,
-      "lng": 77.6397
+      "lng": 77.6397,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Anantapur Central Aster Prime Multispeciality Hospital",
@@ -3024,10 +3256,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827735465",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 14.7162,
-      "lng": 77.5775
+      "lng": 77.5775,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Anantapur Care & Cure Maternity Nursing Home",
@@ -3038,9 +3271,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9826667026",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 14.6882,
-      "lng": 77.6157
+      "lng": 77.6157,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Ahmedabad District Civil & Referral Hospital",
@@ -3050,10 +3284,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9825378429",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.9801,
-      "lng": 72.603
+      "lng": 72.603,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Ahmedabad Central LifeLine Ortho & Trauma Nursing Home",
@@ -3064,9 +3299,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9826028182",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.0214,
-      "lng": 72.5583
+      "lng": 72.5583,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Ahmedabad Sunrise Mother & Child Care Hospital",
@@ -3077,9 +3313,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829750839",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.0081,
-      "lng": 72.6056
+      "lng": 72.6056,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Surat City Heart & Neuro Super Speciality",
@@ -3090,9 +3327,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9828210586",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 21.2044,
-      "lng": 72.8361
+      "lng": 72.8361,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Surat Central Sub-Divisional / State General Hospital",
@@ -3102,10 +3340,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9829925146",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.2105,
-      "lng": 72.7938
+      "lng": 72.7938,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Surat Municipal Health & Diagnostic Centre",
@@ -3115,10 +3354,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9825908624",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.1618,
-      "lng": 72.8361
+      "lng": 72.8361,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Vadodara Apollo Multispeciality Hospital",
@@ -3129,9 +3369,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828017867",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.3244,
-      "lng": 73.1943
+      "lng": 73.1943,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Vadodara Central Fortis Memorial & Trauma Institute",
@@ -3142,9 +3383,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9826376705",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 22.3025,
-      "lng": 73.1378
+      "lng": 73.1378,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Vadodara Max Super Speciality Medical Centre",
@@ -3154,10 +3396,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826485040",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 22.2821,
-      "lng": 73.1985
+      "lng": 73.1985,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Rajkot Manipal Multispeciality Healthcare",
@@ -3168,9 +3411,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9828567184",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 22.3187,
-      "lng": 70.7904
+      "lng": 70.7904,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Rajkot Central Narayana Multispeciality & Cardiac Care",
@@ -3181,9 +3425,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830189595",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 22.3067,
-      "lng": 70.7955
+      "lng": 70.7955,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Rajkot Medanta Critical Care & Research Centre",
@@ -3194,9 +3439,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827746446",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 22.3084,
-      "lng": 70.7889
+      "lng": 70.7889,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Bhavnagar Aster Prime Multispeciality Hospital",
@@ -3206,10 +3452,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9824960208",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 21.7439,
-      "lng": 72.1295
+      "lng": 72.1295,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Bhavnagar Central Care & Cure Maternity Nursing Home",
@@ -3220,9 +3467,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9830187731",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 21.7844,
-      "lng": 72.1353
+      "lng": 72.1353,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Bhavnagar District Civil & Referral Hospital",
@@ -3232,10 +3480,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9825517061",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.7677,
-      "lng": 72.1755
+      "lng": 72.1755,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Jamnagar LifeLine Ortho & Trauma Nursing Home",
@@ -3246,9 +3495,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9826291277",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.4429,
-      "lng": 70.0792
+      "lng": 70.0792,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Jamnagar Central Sunrise Mother & Child Care Hospital",
@@ -3259,9 +3509,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9828380723",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.4909,
-      "lng": 70.1006
+      "lng": 70.1006,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Jamnagar City Heart & Neuro Super Speciality",
@@ -3272,9 +3523,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9830972261",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.4794,
-      "lng": 70.1009
+      "lng": 70.1009,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Junagadh Sub-Divisional / State General Hospital",
@@ -3284,10 +3536,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9825500852",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.4947,
-      "lng": 70.4334
+      "lng": 70.4334,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Junagadh Municipal Health & Diagnostic Centre",
@@ -3297,10 +3550,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9825065361",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.5044,
-      "lng": 70.4766
+      "lng": 70.4766,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Junagadh Apollo Multispeciality Hospital",
@@ -3311,9 +3565,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828653337",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 21.5019,
-      "lng": 70.5006
+      "lng": 70.5006,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Bhuj Fortis Memorial & Trauma Institute",
@@ -3324,9 +3579,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829370183",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 23.2233,
-      "lng": 69.7069
+      "lng": 69.7069,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Bhuj Central Max Super Speciality Medical Centre",
@@ -3336,10 +3592,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9831348167",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.2752,
-      "lng": 69.6661
+      "lng": 69.6661,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Bhuj Manipal Multispeciality Healthcare",
@@ -3350,9 +3607,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9828050928",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.1981,
-      "lng": 69.6475
+      "lng": 69.6475,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Gandhinagar Narayana Multispeciality & Cardiac Care",
@@ -3363,9 +3621,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9824474081",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.2102,
-      "lng": 72.6085
+      "lng": 72.6085,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Gandhinagar Central Medanta Critical Care & Research Centre",
@@ -3376,9 +3635,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9825008053",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.1933,
-      "lng": 72.6695
+      "lng": 72.6695,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Gandhinagar Aster Prime Multispeciality Hospital",
@@ -3388,10 +3648,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9824680386",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 23.2446,
-      "lng": 72.628
+      "lng": 72.628,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Jaipur Care & Cure Maternity Nursing Home",
@@ -3402,9 +3663,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825339637",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.9193,
-      "lng": 75.8041
+      "lng": 75.8041,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Jaipur Central District Civil & Referral Hospital",
@@ -3414,10 +3676,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9826623535",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.8808,
-      "lng": 75.793
+      "lng": 75.793,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Jaipur LifeLine Ortho & Trauma Nursing Home",
@@ -3428,9 +3691,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9828764152",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.8751,
-      "lng": 75.7646
+      "lng": 75.7646,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Jodhpur Sunrise Mother & Child Care Hospital",
@@ -3441,9 +3705,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9830723830",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.2627,
-      "lng": 73.0339
+      "lng": 73.0339,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Jodhpur Central City Heart & Neuro Super Speciality",
@@ -3454,9 +3719,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827289377",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.2496,
-      "lng": 73.0491
+      "lng": 73.0491,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Jodhpur Sub-Divisional / State General Hospital",
@@ -3466,10 +3732,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9831322054",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.2344,
-      "lng": 73.0191
+      "lng": 73.0191,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Udaipur Municipal Health & Diagnostic Centre",
@@ -3479,10 +3746,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9828884382",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.5934,
-      "lng": 73.7061
+      "lng": 73.7061,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Udaipur Central Apollo Multispeciality Hospital",
@@ -3493,9 +3761,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9830330611",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 24.5963,
-      "lng": 73.7224
+      "lng": 73.7224,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Udaipur Fortis Memorial & Trauma Institute",
@@ -3506,9 +3775,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9829377411",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 24.5493,
-      "lng": 73.7361
+      "lng": 73.7361,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Kota Max Super Speciality Medical Centre",
@@ -3518,10 +3788,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9825455620",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 25.1878,
-      "lng": 75.8792
+      "lng": 75.8792,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Kota Central Manipal Multispeciality Healthcare",
@@ -3532,9 +3803,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9825459139",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 25.1904,
-      "lng": 75.8695
+      "lng": 75.8695,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Kota Narayana Multispeciality & Cardiac Care",
@@ -3545,9 +3817,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829135217",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 25.169,
-      "lng": 75.8603
+      "lng": 75.8603,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Bikaner Medanta Critical Care & Research Centre",
@@ -3558,9 +3831,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9826578685",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 28.0202,
-      "lng": 73.2698
+      "lng": 73.2698,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Bikaner Central Aster Prime Multispeciality Hospital",
@@ -3570,10 +3844,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9827978496",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 28.0415,
-      "lng": 73.3302
+      "lng": 73.3302,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Bikaner Care & Cure Maternity Nursing Home",
@@ -3584,9 +3859,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9826396970",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.9843,
-      "lng": 73.2879
+      "lng": 73.2879,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Ajmer District Civil & Referral Hospital",
@@ -3596,10 +3872,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9829732049",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.4758,
-      "lng": 74.6512
+      "lng": 74.6512,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Ajmer Central LifeLine Ortho & Trauma Nursing Home",
@@ -3610,9 +3887,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9825156376",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.4773,
-      "lng": 74.6127
+      "lng": 74.6127,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Ajmer Sunrise Mother & Child Care Hospital",
@@ -3623,9 +3901,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9831821789",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.4539,
-      "lng": 74.6532
+      "lng": 74.6532,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Alwar City Heart & Neuro Super Speciality",
@@ -3636,9 +3915,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9824709681",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.5319,
-      "lng": 76.6024
+      "lng": 76.6024,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Alwar Central Sub-Divisional / State General Hospital",
@@ -3648,10 +3928,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9830500032",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.5229,
-      "lng": 76.6173
+      "lng": 76.6173,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Alwar Municipal Health & Diagnostic Centre",
@@ -3661,10 +3942,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9827909125",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.5822,
-      "lng": 76.6725
+      "lng": 76.6725,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Bhilwara Apollo Multispeciality Hospital",
@@ -3675,9 +3957,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9830102949",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 25.3069,
-      "lng": 74.6483
+      "lng": 74.6483,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Bhilwara Central Fortis Memorial & Trauma Institute",
@@ -3688,9 +3971,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828770770",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 25.3319,
-      "lng": 74.6108
+      "lng": 74.6108,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Bhilwara Max Super Speciality Medical Centre",
@@ -3700,10 +3984,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9824583372",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 25.3401,
-      "lng": 74.5935
+      "lng": 74.5935,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Sikar Manipal Multispeciality Healthcare",
@@ -3714,9 +3999,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9829321232",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 27.6444,
-      "lng": 75.1609
+      "lng": 75.1609,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Sikar Central Narayana Multispeciality & Cardiac Care",
@@ -3727,9 +4013,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829921258",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 27.5869,
-      "lng": 75.103
+      "lng": 75.103,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Sikar Medanta Critical Care & Research Centre",
@@ -3740,9 +4027,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9832248526",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 27.6396,
-      "lng": 75.1466
+      "lng": 75.1466,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Sri Ganganagar Aster Prime Multispeciality Hospital",
@@ -3752,10 +4040,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9831171252",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 29.8607,
-      "lng": 73.901
+      "lng": 73.901,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Sri Ganganagar Central Care & Cure Maternity Nursing Home",
@@ -3766,9 +4055,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9830632633",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 29.8831,
-      "lng": 73.8358
+      "lng": 73.8358,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "New Sri Ganganagar District Civil & Referral Hospital",
@@ -3778,10 +4068,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9828006199",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 29.8746,
-      "lng": 73.8789
+      "lng": 73.8789,
+      "bedOccupancy": "350 Beds (Static Capacity)"
     },
     {
       "name": "Jaisalmer LifeLine Ortho & Trauma Nursing Home",
@@ -3792,9 +4083,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9829214529",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.9531,
-      "lng": 70.8796
+      "lng": 70.8796,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
@@ -3805,9 +4097,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9825077744",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.9099,
-      "lng": 70.9366
+      "lng": 70.9366,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "New Jaisalmer City Heart & Neuro Super Speciality",
@@ -3818,9 +4111,10 @@ window.ACCMED_DATA = {
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827013498",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.913,
-      "lng": 70.9001
+      "lng": 70.9001,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Barmer Sub-Divisional / State General Hospital",
@@ -3830,10 +4124,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9827094779",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.7674,
-      "lng": 71.4289
+      "lng": 71.4289,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Barmer Municipal Health & Diagnostic Centre",
@@ -3843,10 +4138,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829894258",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.7441,
-      "lng": 71.3963
+      "lng": 71.3963,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "New Barmer Apollo Multispeciality Hospital",
@@ -3857,9 +4153,10 @@ window.ACCMED_DATA = {
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828958568",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 25.7922,
-      "lng": 71.4249
+      "lng": 71.4249,
+      "bedOccupancy": "480 Beds (Static Capacity)"
     },
     {
       "name": "Bhopal Fortis Memorial & Trauma Institute",
@@ -3870,9 +4167,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9826469218",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 23.2182,
-      "lng": 77.3755
+      "lng": 77.3755,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Bhopal Central Max Super Speciality Medical Centre",
@@ -3882,10 +4180,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9827750328",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.244,
-      "lng": 77.4549
+      "lng": 77.4549,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "New Bhopal Manipal Multispeciality Healthcare",
@@ -3896,9 +4195,10 @@ window.ACCMED_DATA = {
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9824377436",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.2927,
-      "lng": 77.4418
+      "lng": 77.4418,
+      "bedOccupancy": "370 Beds (Static Capacity)"
     },
     {
       "name": "Indore Narayana Multispeciality & Cardiac Care",
@@ -3909,9 +4209,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9827842271",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 22.7338,
-      "lng": 75.8615
+      "lng": 75.8615,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Indore Central Medanta Critical Care & Research Centre",
@@ -3922,9 +4223,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829606650",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 22.6795,
-      "lng": 75.8594
+      "lng": 75.8594,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "New Indore Aster Prime Multispeciality Hospital",
@@ -3934,10 +4236,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830766800",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 22.7427,
-      "lng": 75.869
+      "lng": 75.869,
+      "bedOccupancy": "250 Beds (Static Capacity)"
     },
     {
       "name": "Jabalpur Care & Cure Maternity Nursing Home",
@@ -3948,9 +4251,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825498475",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.1411,
-      "lng": 79.9654
+      "lng": 79.9654,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Jabalpur Central District Civil & Referral Hospital",
@@ -3960,10 +4264,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9830264721",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.22,
-      "lng": 79.9808
+      "lng": 79.9808,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
@@ -3974,9 +4279,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9829700304",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.1801,
-      "lng": 79.944
+      "lng": 79.944,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Gwalior Sunrise Mother & Child Care Hospital",
@@ -3987,9 +4293,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9825751786",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.2281,
-      "lng": 78.1593
+      "lng": 78.1593,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Gwalior Central City Heart & Neuro Super Speciality",
@@ -4000,9 +4307,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827853606",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.2013,
-      "lng": 78.139
+      "lng": 78.139,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "New Gwalior Sub-Divisional / State General Hospital",
@@ -4012,10 +4320,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9832097262",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.1817,
-      "lng": 78.2271
+      "lng": 78.2271,
+      "bedOccupancy": "170 Beds (Static Capacity)"
     },
     {
       "name": "Ujjain Municipal Health & Diagnostic Centre",
@@ -4025,10 +4334,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9829880353",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.1417,
-      "lng": 75.8287
+      "lng": 75.8287,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Ujjain Central Apollo Multispeciality Hospital",
@@ -4039,9 +4349,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9830466194",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 23.2064,
-      "lng": 75.7884
+      "lng": 75.7884,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "New Ujjain Fortis Memorial & Trauma Institute",
@@ -4052,9 +4363,10 @@ window.ACCMED_DATA = {
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9827948194",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 23.1578,
-      "lng": 75.807
+      "lng": 75.807,
+      "bedOccupancy": "410 Beds (Static Capacity)"
     },
     {
       "name": "Sagar Max Super Speciality Medical Centre",
@@ -4064,10 +4376,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826515291",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.8689,
-      "lng": 78.781
+      "lng": 78.781,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Sagar Central Manipal Multispeciality Healthcare",
@@ -4078,9 +4391,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9826077602",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.8349,
-      "lng": 78.7058
+      "lng": 78.7058,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "New Sagar Narayana Multispeciality & Cardiac Care",
@@ -4091,9 +4405,10 @@ window.ACCMED_DATA = {
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9831862889",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.8768,
-      "lng": 78.7385
+      "lng": 78.7385,
+      "bedOccupancy": "390 Beds (Static Capacity)"
     },
     {
       "name": "Rewa Medanta Critical Care & Research Centre",
@@ -4104,9 +4419,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9830976153",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 24.5035,
-      "lng": 81.265
+      "lng": 81.265,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Rewa Central Aster Prime Multispeciality Hospital",
@@ -4116,10 +4432,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9832339447",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 24.5623,
-      "lng": 81.296
+      "lng": 81.296,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "New Rewa Care & Cure Maternity Nursing Home",
@@ -4130,9 +4447,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9824531841",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.5621,
-      "lng": 81.2827
+      "lng": 81.2827,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Satna District Civil & Referral Hospital",
@@ -4142,10 +4460,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9829441832",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.581,
-      "lng": 80.8141
+      "lng": 80.8141,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Satna Central LifeLine Ortho & Trauma Nursing Home",
@@ -4156,9 +4475,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9831784492",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.6077,
-      "lng": 80.8466
+      "lng": 80.8466,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "New Satna Sunrise Mother & Child Care Hospital",
@@ -4169,9 +4489,10 @@ window.ACCMED_DATA = {
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9827429189",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.5689,
-      "lng": 80.8357
+      "lng": 80.8357,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Ratlam City Heart & Neuro Super Speciality",
@@ -4182,9 +4503,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827706266",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.3164,
-      "lng": 75.0604
+      "lng": 75.0604,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Ratlam Central Sub-Divisional / State General Hospital",
@@ -4194,10 +4516,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9826132448",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.3275,
-      "lng": 75.0207
+      "lng": 75.0207,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "New Ratlam Municipal Health & Diagnostic Centre",
@@ -4207,10 +4530,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9827770429",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.3748,
-      "lng": 75.0132
+      "lng": 75.0132,
+      "bedOccupancy": "75 Beds (Static Capacity)"
     },
     {
       "name": "Chhindwara Apollo Multispeciality Hospital",
@@ -4221,9 +4545,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9824931896",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.0334,
-      "lng": 78.963
+      "lng": 78.963,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Chhindwara Central Fortis Memorial & Trauma Institute",
@@ -4234,9 +4559,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9832236082",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 22.041,
-      "lng": 78.9358
+      "lng": 78.9358,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "New Chhindwara Max Super Speciality Medical Centre",
@@ -4246,10 +4572,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9830149019",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 22.0854,
-      "lng": 78.9279
+      "lng": 78.9279,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Raipur Manipal Multispeciality Healthcare",
@@ -4260,9 +4587,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9825865464",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 21.2777,
-      "lng": 81.6433
+      "lng": 81.6433,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Raipur Central Narayana Multispeciality & Cardiac Care",
@@ -4273,9 +4601,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9828810955",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 21.251,
-      "lng": 81.5879
+      "lng": 81.5879,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "New Raipur Medanta Critical Care & Research Centre",
@@ -4286,9 +4615,10 @@ window.ACCMED_DATA = {
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9825447270",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 21.2933,
-      "lng": 81.6145
+      "lng": 81.6145,
+      "bedOccupancy": "530 Beds (Static Capacity)"
     },
     {
       "name": "Bilaspur Aster Prime Multispeciality Hospital",
@@ -4298,10 +4628,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9829025267",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 22.1134,
-      "lng": 82.1355
+      "lng": 82.1355,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Bilaspur Central Care & Cure Maternity Nursing Home",
@@ -4312,9 +4643,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9825830452",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.1166,
-      "lng": 82.0973
+      "lng": 82.0973,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Durg LifeLine Ortho & Trauma Nursing Home",
@@ -4325,9 +4657,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9825923983",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 21.1823,
-      "lng": 81.2988
+      "lng": 81.2988,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Durg Central Sunrise Mother & Child Care Hospital",
@@ -4338,9 +4671,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9826860199",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 21.1521,
-      "lng": 81.3102
+      "lng": 81.3102,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Korba Sub-Divisional / State General Hospital",
@@ -4350,10 +4684,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9830096170",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.345,
-      "lng": 82.7674
+      "lng": 82.7674,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Korba Municipal Health & Diagnostic Centre",
@@ -4363,10 +4698,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9830309785",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.3217,
-      "lng": 82.7347
+      "lng": 82.7347,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Jagdalpur Fortis Memorial & Trauma Institute",
@@ -4377,9 +4713,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9827317130",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 19.1071,
-      "lng": 81.9979
+      "lng": 81.9979,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Jagdalpur Central Max Super Speciality Medical Centre",
@@ -4389,10 +4726,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9828761903",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 19.0862,
-      "lng": 82.0436
+      "lng": 82.0436,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Ambikapur Narayana Multispeciality & Cardiac Care",
@@ -4403,9 +4741,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9825250576",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 23.1521,
-      "lng": 83.1577
+      "lng": 83.1577,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Ambikapur Central Medanta Critical Care & Research Centre",
@@ -4416,9 +4755,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9827095250",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.0947,
-      "lng": 83.2161
+      "lng": 83.2161,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Bhubaneswar Care & Cure Maternity Nursing Home",
@@ -4429,9 +4769,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9828332876",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.3409,
-      "lng": 85.8467
+      "lng": 85.8467,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Bhubaneswar Central District Civil & Referral Hospital",
@@ -4441,10 +4782,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9830605043",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 20.3392,
-      "lng": 85.8479
+      "lng": 85.8479,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Cuttack Sunrise Mother & Child Care Hospital",
@@ -4455,9 +4797,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9830530001",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.496,
-      "lng": 85.8779
+      "lng": 85.8779,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Cuttack Central City Heart & Neuro Super Speciality",
@@ -4468,9 +4811,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827437268",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.4445,
-      "lng": 85.8406
+      "lng": 85.8406,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Rourkela Municipal Health & Diagnostic Centre",
@@ -4480,10 +4824,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9827868530",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.2871,
-      "lng": 84.835
+      "lng": 84.835,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Rourkela Central Apollo Multispeciality Hospital",
@@ -4494,9 +4839,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828188595",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.2542,
-      "lng": 84.8306
+      "lng": 84.8306,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Brahmapur Max Super Speciality Medical Centre",
@@ -4506,10 +4852,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826165900",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 19.3209,
-      "lng": 84.8204
+      "lng": 84.8204,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Brahmapur Central Manipal Multispeciality Healthcare",
@@ -4520,9 +4867,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9827956907",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 19.2858,
-      "lng": 84.804
+      "lng": 84.804,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Sambalpur Medanta Critical Care & Research Centre",
@@ -4533,9 +4881,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9832413176",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 21.4777,
-      "lng": 83.9579
+      "lng": 83.9579,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Sambalpur Central Aster Prime Multispeciality Hospital",
@@ -4545,10 +4894,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830114862",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 21.4744,
-      "lng": 83.9571
+      "lng": 83.9571,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Balasore District Civil & Referral Hospital",
@@ -4558,10 +4908,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9824850481",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 21.4713,
-      "lng": 86.8915
+      "lng": 86.8915,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Balasore Central LifeLine Ortho & Trauma Nursing Home",
@@ -4572,9 +4923,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9827192398",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 21.5293,
-      "lng": 86.9104
+      "lng": 86.9104,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Puri City Heart & Neuro Super Speciality",
@@ -4585,9 +4937,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9828492985",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 19.8295,
-      "lng": 85.8004
+      "lng": 85.8004,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Puri Central Sub-Divisional / State General Hospital",
@@ -4597,10 +4950,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9827304894",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 19.8536,
-      "lng": 85.8751
+      "lng": 85.8751,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Koraput Apollo Multispeciality Hospital",
@@ -4611,9 +4965,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826901301",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 18.826,
-      "lng": 82.7055
+      "lng": 82.7055,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Koraput Central Fortis Memorial & Trauma Institute",
@@ -4624,9 +4979,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9828038285",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 18.8096,
-      "lng": 82.6945
+      "lng": 82.6945,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Lucknow Manipal Multispeciality Healthcare",
@@ -4637,9 +4993,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9828018279",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 26.8785,
-      "lng": 80.9108
+      "lng": 80.9108,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Lucknow Central Narayana Multispeciality & Cardiac Care",
@@ -4650,9 +5007,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830693061",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 26.8532,
-      "lng": 80.9529
+      "lng": 80.9529,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Kanpur Aster Prime Multispeciality Hospital",
@@ -4662,10 +5020,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830356633",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 26.4315,
-      "lng": 80.3749
+      "lng": 80.3749,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Kanpur Central Care & Cure Maternity Nursing Home",
@@ -4676,9 +5035,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9832099632",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.4405,
-      "lng": 80.2876
+      "lng": 80.2876,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Varanasi LifeLine Ortho & Trauma Nursing Home",
@@ -4689,9 +5049,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9825262252",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.3343,
-      "lng": 82.9959
+      "lng": 82.9959,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Varanasi Central Sunrise Mother & Child Care Hospital",
@@ -4702,9 +5063,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9831845118",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.3546,
-      "lng": 82.996
+      "lng": 82.996,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Agra Sub-Divisional / State General Hospital",
@@ -4714,10 +5076,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9831568002",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.2131,
-      "lng": 77.9889
+      "lng": 77.9889,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Agra Municipal Health & Diagnostic Centre",
@@ -4727,10 +5090,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9826711740",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.1524,
-      "lng": 78.0353
+      "lng": 78.0353,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Prayagraj Fortis Memorial & Trauma Institute",
@@ -4741,9 +5105,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9830568016",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 25.4481,
-      "lng": 81.8572
+      "lng": 81.8572,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Prayagraj Central Max Super Speciality Medical Centre",
@@ -4753,10 +5118,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9830601861",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 25.4588,
-      "lng": 81.8704
+      "lng": 81.8704,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Meerut Narayana Multispeciality & Cardiac Care",
@@ -4767,9 +5133,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9832476653",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 29.015,
-      "lng": 77.7179
+      "lng": 77.7179,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Meerut Central Medanta Critical Care & Research Centre",
@@ -4780,9 +5147,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9831521617",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 28.996,
-      "lng": 77.6649
+      "lng": 77.6649,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Bareilly Care & Cure Maternity Nursing Home",
@@ -4793,9 +5161,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9831057671",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.3617,
-      "lng": 79.4376
+      "lng": 79.4376,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Bareilly Central District Civil & Referral Hospital",
@@ -4805,10 +5174,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9827662829",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.3338,
-      "lng": 79.4673
+      "lng": 79.4673,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Aligarh Sunrise Mother & Child Care Hospital",
@@ -4819,9 +5189,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9826038666",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.9197,
-      "lng": 78.0588
+      "lng": 78.0588,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Aligarh Central City Heart & Neuro Super Speciality",
@@ -4832,9 +5203,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9828006984",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.9232,
-      "lng": 78.1219
+      "lng": 78.1219,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Moradabad Municipal Health & Diagnostic Centre",
@@ -4844,10 +5216,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9831912377",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.8414,
-      "lng": 78.8105
+      "lng": 78.8105,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Moradabad Central Apollo Multispeciality Hospital",
@@ -4858,9 +5231,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9832874208",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 28.8084,
-      "lng": 78.8106
+      "lng": 78.8106,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Gorakhpur Max Super Speciality Medical Centre",
@@ -4870,10 +5244,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9831224299",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 26.759,
-      "lng": 83.4008
+      "lng": 83.4008,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Gorakhpur Central Manipal Multispeciality Healthcare",
@@ -4884,9 +5259,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9828898273",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 26.7939,
-      "lng": 83.4006
+      "lng": 83.4006,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Jhansi Medanta Critical Care & Research Centre",
@@ -4897,9 +5273,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9826870137",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 25.4901,
-      "lng": 78.5362
+      "lng": 78.5362,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Jhansi Central Aster Prime Multispeciality Hospital",
@@ -4909,10 +5286,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9828319192",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 25.4808,
-      "lng": 78.5887
+      "lng": 78.5887,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Mathura District Civil & Referral Hospital",
@@ -4922,10 +5300,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-7025068343",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.5345,
-      "lng": 77.7011
+      "lng": 77.7011,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Mathura Central LifeLine Ortho & Trauma Nursing Home",
@@ -4936,9 +5315,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-7024218439",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.4555,
-      "lng": 77.6642
+      "lng": 77.6642,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Ayodhya City Heart & Neuro Super Speciality",
@@ -4949,9 +5329,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-7127644093",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.7955,
-      "lng": 82.1957
+      "lng": 82.1957,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Ayodhya Central Sub-Divisional / State General Hospital",
@@ -4961,10 +5342,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-7125196273",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.8146,
-      "lng": 82.1784
+      "lng": 82.1784,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Patna Apollo Multispeciality Hospital",
@@ -4975,9 +5357,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-7222908872",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 25.6231,
-      "lng": 85.1772
+      "lng": 85.1772,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Patna Central Fortis Memorial & Trauma Institute",
@@ -4988,9 +5371,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-7227197135",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 25.6098,
-      "lng": 85.135
+      "lng": 85.135,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Gaya Manipal Multispeciality Healthcare",
@@ -5001,9 +5385,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-7329677723",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 24.826,
-      "lng": 85.0057
+      "lng": 85.0057,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Gaya Central Narayana Multispeciality & Cardiac Care",
@@ -5014,9 +5399,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-7327330154",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 24.8013,
-      "lng": 85.0135
+      "lng": 85.0135,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Bhagalpur Aster Prime Multispeciality Hospital",
@@ -5026,10 +5412,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-7424534954",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 25.2716,
-      "lng": 87.021
+      "lng": 87.021,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Bhagalpur Central Care & Cure Maternity Nursing Home",
@@ -5040,9 +5427,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-7422380396",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.2559,
-      "lng": 86.9497
+      "lng": 86.9497,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Muzaffarpur LifeLine Ortho & Trauma Nursing Home",
@@ -5053,9 +5441,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-7526132434",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.1611,
-      "lng": 85.3471
+      "lng": 85.3471,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
@@ -5066,9 +5455,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-7526509267",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.0864,
-      "lng": 85.3408
+      "lng": 85.3408,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Purnia Sub-Divisional / State General Hospital",
@@ -5078,10 +5468,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-7627624446",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.7443,
-      "lng": 87.4711
+      "lng": 87.4711,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Purnia Municipal Health & Diagnostic Centre",
@@ -5091,10 +5482,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-7626531463",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 25.8175,
-      "lng": 87.493
+      "lng": 87.493,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Darbhanga Fortis Memorial & Trauma Institute",
@@ -5105,9 +5497,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-7723296232",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 26.1469,
-      "lng": 85.9136
+      "lng": 85.9136,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Darbhanga Central Max Super Speciality Medical Centre",
@@ -5117,10 +5510,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-7728993524",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 26.1889,
-      "lng": 85.9057
+      "lng": 85.9057,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Arrah Narayana Multispeciality & Cardiac Care",
@@ -5131,9 +5525,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-7829981941",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 25.5531,
-      "lng": 84.652
+      "lng": 84.652,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Arrah Central Medanta Critical Care & Research Centre",
@@ -5144,9 +5539,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-7823822590",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 25.5343,
-      "lng": 84.6774
+      "lng": 84.6774,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Ranchi Care & Cure Maternity Nursing Home",
@@ -5157,9 +5553,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-7929176036",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.339,
-      "lng": 85.3501
+      "lng": 85.3501,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Ranchi Central District Civil & Referral Hospital",
@@ -5169,10 +5566,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-7925081428",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.3317,
-      "lng": 85.3529
+      "lng": 85.3529,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Jamshedpur Sunrise Mother & Child Care Hospital",
@@ -5183,9 +5581,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-8025008774",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.8086,
-      "lng": 86.2459
+      "lng": 86.2459,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Jamshedpur Central City Heart & Neuro Super Speciality",
@@ -5196,9 +5595,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-8023024749",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 22.765,
-      "lng": 86.1827
+      "lng": 86.1827,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Dhanbad Municipal Health & Diagnostic Centre",
@@ -5208,10 +5608,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-8122769012",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.8361,
-      "lng": 86.4596
+      "lng": 86.4596,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Dhanbad Central Apollo Multispeciality Hospital",
@@ -5222,9 +5623,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-8127009223",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 23.8103,
-      "lng": 86.4432
+      "lng": 86.4432,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Bokaro Max Super Speciality Medical Centre",
@@ -5234,10 +5636,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-8224797677",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.7117,
-      "lng": 86.1107
+      "lng": 86.1107,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Bokaro Central Manipal Multispeciality Healthcare",
@@ -5248,9 +5651,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-8226736023",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 23.6462,
-      "lng": 86.1174
+      "lng": 86.1174,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Hazaribagh Medanta Critical Care & Research Centre",
@@ -5261,9 +5665,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-8326649031",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 23.966,
-      "lng": 85.3934
+      "lng": 85.3934,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Hazaribagh Central Aster Prime Multispeciality Hospital",
@@ -5273,10 +5678,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-8329295534",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 23.9661,
-      "lng": 85.3381
+      "lng": 85.3381,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Deoghar District Civil & Referral Hospital",
@@ -5286,10 +5692,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-8428615623",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.4612,
-      "lng": 86.7195
+      "lng": 86.7195,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Deoghar Central LifeLine Ortho & Trauma Nursing Home",
@@ -5300,9 +5707,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-8429200832",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.5212,
-      "lng": 86.6501
+      "lng": 86.6501,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Chandigarh City Heart & Neuro Super Speciality",
@@ -5313,9 +5721,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-8526531655",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.7769,
-      "lng": 76.8233
+      "lng": 76.8233,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Chandigarh Central Sub-Divisional / State General Hospital",
@@ -5325,10 +5734,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-8527545353",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 30.7109,
-      "lng": 76.7501
+      "lng": 76.7501,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Ludhiana Apollo Multispeciality Hospital",
@@ -5339,9 +5749,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828251944",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 30.934,
-      "lng": 75.8242
+      "lng": 75.8242,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Ludhiana Central Fortis Memorial & Trauma Institute",
@@ -5352,9 +5763,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9827970700",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 30.9271,
-      "lng": 75.8337
+      "lng": 75.8337,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Amritsar Manipal Multispeciality Healthcare",
@@ -5365,9 +5777,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9826325955",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 31.5904,
-      "lng": 74.8512
+      "lng": 74.8512,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Amritsar Central Narayana Multispeciality & Cardiac Care",
@@ -5378,9 +5791,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9831525640",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 31.6558,
-      "lng": 74.8746
+      "lng": 74.8746,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Jalandhar Aster Prime Multispeciality Hospital",
@@ -5390,10 +5804,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9828315469",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 31.2867,
-      "lng": 75.5715
+      "lng": 75.5715,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Jalandhar Central Care & Cure Maternity Nursing Home",
@@ -5404,9 +5819,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9829512890",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 31.3272,
-      "lng": 75.541
+      "lng": 75.541,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Patiala LifeLine Ortho & Trauma Nursing Home",
@@ -5417,9 +5833,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9831394860",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.3147,
-      "lng": 76.3973
+      "lng": 76.3973,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Patiala Central Sunrise Mother & Child Care Hospital",
@@ -5430,9 +5847,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829676472",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.3653,
-      "lng": 76.4199
+      "lng": 76.4199,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Bathinda Sub-Divisional / State General Hospital",
@@ -5442,10 +5860,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9825571452",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 30.1931,
-      "lng": 74.9584
+      "lng": 74.9584,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Bathinda Municipal Health & Diagnostic Centre",
@@ -5455,10 +5874,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9828687070",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 30.1715,
-      "lng": 74.9436
+      "lng": 74.9436,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Ambala Fortis Memorial & Trauma Institute",
@@ -5469,9 +5889,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9831302035",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 30.3716,
-      "lng": 76.7414
+      "lng": 76.7414,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Ambala Central Max Super Speciality Medical Centre",
@@ -5481,10 +5902,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9826011618",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 30.4151,
-      "lng": 76.7383
+      "lng": 76.7383,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Panipat Narayana Multispeciality & Cardiac Care",
@@ -5495,9 +5917,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9826400389",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 29.3749,
-      "lng": 76.9319
+      "lng": 76.9319,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Panipat Central Medanta Critical Care & Research Centre",
@@ -5508,9 +5931,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829949684",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 29.3707,
-      "lng": 76.9755
+      "lng": 76.9755,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Rohtak Care & Cure Maternity Nursing Home",
@@ -5521,9 +5945,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9830368942",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.9146,
-      "lng": 76.5959
+      "lng": 76.5959,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Rohtak Central District Civil & Referral Hospital",
@@ -5533,10 +5958,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9830444263",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.8983,
-      "lng": 76.6024
+      "lng": 76.6024,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Hisar Sunrise Mother & Child Care Hospital",
@@ -5547,9 +5973,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9826333268",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 29.1429,
-      "lng": 75.7481
+      "lng": 75.7481,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Hisar Central City Heart & Neuro Super Speciality",
@@ -5560,9 +5987,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9831831939",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 29.181,
-      "lng": 75.7353
+      "lng": 75.7353,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Karnal Municipal Health & Diagnostic Centre",
@@ -5572,10 +6000,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9828997020",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 29.6903,
-      "lng": 77.0234
+      "lng": 77.0234,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Karnal Central Apollo Multispeciality Hospital",
@@ -5586,9 +6015,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9828240415",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 29.6813,
-      "lng": 76.9661
+      "lng": 76.9661,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Shimla Max Super Speciality Medical Centre",
@@ -5598,10 +6028,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9831525603",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 31.1343,
-      "lng": 77.1643
+      "lng": 77.1643,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Shimla Central Manipal Multispeciality Healthcare",
@@ -5612,9 +6043,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830992418",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 31.0684,
-      "lng": 77.1668
+      "lng": 77.1668,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Dharamshala Medanta Critical Care & Research Centre",
@@ -5625,9 +6057,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9831182480",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 32.1969,
-      "lng": 76.3642
+      "lng": 76.3642,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Dharamshala Central Aster Prime Multispeciality Hospital",
@@ -5637,10 +6070,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9832406335",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 32.2571,
-      "lng": 76.2844
+      "lng": 76.2844,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Mandi District Civil & Referral Hospital",
@@ -5650,10 +6084,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9831682910",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 31.5519,
-      "lng": 76.9121
+      "lng": 76.9121,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Mandi Central LifeLine Ortho & Trauma Nursing Home",
@@ -5664,9 +6099,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9830111941",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 31.6107,
-      "lng": 76.9463
+      "lng": 76.9463,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Solan City Heart & Neuro Super Speciality",
@@ -5677,9 +6113,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9830164425",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.8649,
-      "lng": 77.1378
+      "lng": 77.1378,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Solan Central Sub-Divisional / State General Hospital",
@@ -5689,10 +6126,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9828426798",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 30.8892,
-      "lng": 77.0627
+      "lng": 77.0627,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Dehradun Apollo Multispeciality Hospital",
@@ -5703,9 +6141,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9829016373",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 30.3501,
-      "lng": 78.0719
+      "lng": 78.0719,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Dehradun Central Fortis Memorial & Trauma Institute",
@@ -5716,9 +6155,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9827889251",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 30.3496,
-      "lng": 78.0521
+      "lng": 78.0521,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Haridwar Manipal Multispeciality Healthcare",
@@ -5729,9 +6169,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830332291",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 29.9547,
-      "lng": 78.1508
+      "lng": 78.1508,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Haridwar Central Narayana Multispeciality & Cardiac Care",
@@ -5742,9 +6183,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829537176",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 29.9464,
-      "lng": 78.1331
+      "lng": 78.1331,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Haldwani Aster Prime Multispeciality Hospital",
@@ -5754,10 +6196,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9832591704",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 29.1935,
-      "lng": 79.4777
+      "lng": 79.4777,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Haldwani Central Care & Cure Maternity Nursing Home",
@@ -5768,9 +6211,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9827844916",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 29.2234,
-      "lng": 79.4783
+      "lng": 79.4783,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Rishikesh LifeLine Ortho & Trauma Nursing Home",
@@ -5781,9 +6225,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9832605711",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.0936,
-      "lng": 78.2952
+      "lng": 78.2952,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Rishikesh Central Sunrise Mother & Child Care Hospital",
@@ -5794,9 +6239,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9830739352",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 30.0924,
-      "lng": 78.2917
+      "lng": 78.2917,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Rudrapur Sub-Divisional / State General Hospital",
@@ -5806,10 +6252,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9825752107",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.9977,
-      "lng": 79.4269
+      "lng": 79.4269,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Rudrapur Municipal Health & Diagnostic Centre",
@@ -5819,10 +6266,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9831357050",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.9973,
-      "lng": 79.4283
+      "lng": 79.4283,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Srinagar Fortis Memorial & Trauma Institute",
@@ -5833,9 +6281,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9831442376",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 34.0628,
-      "lng": 74.7685
+      "lng": 74.7685,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Srinagar Central Max Super Speciality Medical Centre",
@@ -5845,10 +6294,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9828500228",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 34.1073,
-      "lng": 74.8352
+      "lng": 74.8352,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Jammu Narayana Multispeciality & Cardiac Care",
@@ -5859,9 +6309,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9830314195",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 32.6821,
-      "lng": 74.8903
+      "lng": 74.8903,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Jammu Central Medanta Critical Care & Research Centre",
@@ -5872,9 +6323,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9831787167",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 32.7408,
-      "lng": 74.8183
+      "lng": 74.8183,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Anantnag Care & Cure Maternity Nursing Home",
@@ -5885,9 +6337,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9831838227",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 33.7431,
-      "lng": 75.1065
+      "lng": 75.1065,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Anantnag Central District Civil & Referral Hospital",
@@ -5897,10 +6350,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9829392763",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 33.7338,
-      "lng": 75.1376
+      "lng": 75.1376,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Leh Sunrise Mother & Child Care Hospital",
@@ -5911,9 +6365,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9831648411",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 34.1383,
-      "lng": 77.5654
+      "lng": 77.5654,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Leh Central City Heart & Neuro Super Speciality",
@@ -5924,9 +6379,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9830604632",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 34.1368,
-      "lng": 77.6168
+      "lng": 77.6168,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Kargil Municipal Health & Diagnostic Centre",
@@ -5936,10 +6392,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9826931513",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 34.5165,
-      "lng": 76.0946
+      "lng": 76.0946,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Kargil Central Apollo Multispeciality Hospital",
@@ -5950,9 +6407,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826303338",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 34.5768,
-      "lng": 76.0944
+      "lng": 76.0944,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Guwahati Max Super Speciality Medical Centre",
@@ -5962,10 +6420,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9829700927",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 26.124,
-      "lng": 91.7508
+      "lng": 91.7508,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Guwahati Central Manipal Multispeciality Healthcare",
@@ -5976,9 +6435,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9827443144",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 26.1541,
-      "lng": 91.7285
+      "lng": 91.7285,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Dibrugarh Medanta Critical Care & Research Centre",
@@ -5989,9 +6449,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9829249116",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 27.4957,
-      "lng": 94.8772
+      "lng": 94.8772,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Dibrugarh Central Aster Prime Multispeciality Hospital",
@@ -6001,10 +6462,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9830626229",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 27.4378,
-      "lng": 94.928
+      "lng": 94.928,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Silchar District Civil & Referral Hospital",
@@ -6014,10 +6476,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9826039566",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.8321,
-      "lng": 92.7939
+      "lng": 92.7939,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Silchar Central LifeLine Ortho & Trauma Nursing Home",
@@ -6028,9 +6491,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9826126041",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.8081,
-      "lng": 92.8225
+      "lng": 92.8225,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Jorhat City Heart & Neuro Super Speciality",
@@ -6041,9 +6505,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9827446375",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 26.7066,
-      "lng": 94.1858
+      "lng": 94.1858,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Jorhat Central Sub-Divisional / State General Hospital",
@@ -6053,10 +6518,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9828110393",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 26.775,
-      "lng": 94.2275
+      "lng": 94.2275,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Tezpur Apollo Multispeciality Hospital",
@@ -6067,9 +6533,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9831956662",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 26.6373,
-      "lng": 92.7483
+      "lng": 92.7483,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Tezpur Central Fortis Memorial & Trauma Institute",
@@ -6080,9 +6547,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9830165797",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 26.6466,
-      "lng": 92.7592
+      "lng": 92.7592,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Nagaon Manipal Multispeciality Healthcare",
@@ -6093,9 +6561,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9832696773",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 26.3647,
-      "lng": 92.684
+      "lng": 92.684,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Nagaon Central Narayana Multispeciality & Cardiac Care",
@@ -6106,9 +6575,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9829044885",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 26.3615,
-      "lng": 92.6709
+      "lng": 92.6709,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Shillong Aster Prime Multispeciality Hospital",
@@ -6118,10 +6588,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9825879145",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 25.6114,
-      "lng": 91.8521
+      "lng": 91.8521,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Shillong Central Care & Cure Maternity Nursing Home",
@@ -6132,9 +6603,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9828355991",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.5752,
-      "lng": 91.8553
+      "lng": 91.8553,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Tura LifeLine Ortho & Trauma Nursing Home",
@@ -6145,9 +6617,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9831689476",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.521,
-      "lng": 90.2092
+      "lng": 90.2092,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Tura Central Sunrise Mother & Child Care Hospital",
@@ -6158,9 +6631,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9829143344",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 25.5268,
-      "lng": 90.1837
+      "lng": 90.1837,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Agartala Sub-Divisional / State General Hospital",
@@ -6170,10 +6644,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9832475583",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.7884,
-      "lng": 91.271
+      "lng": 91.271,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Agartala Municipal Health & Diagnostic Centre",
@@ -6183,10 +6658,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9831546393",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 23.8718,
-      "lng": 91.2832
+      "lng": 91.2832,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Udaipur Fortis Memorial & Trauma Institute",
@@ -6197,9 +6673,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9832853492",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 23.5711,
-      "lng": 91.4462
+      "lng": 91.4462,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Udaipur Central Max Super Speciality Medical Centre",
@@ -6209,10 +6686,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9829136579",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 23.4978,
-      "lng": 91.4775
+      "lng": 91.4775,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Imphal Narayana Multispeciality & Cardiac Care",
@@ -6223,9 +6701,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9828388053",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 24.8192,
-      "lng": 93.9274
+      "lng": 93.9274,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Imphal Central Medanta Critical Care & Research Centre",
@@ -6236,9 +6715,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9832328915",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 24.8391,
-      "lng": 93.9117
+      "lng": 93.9117,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Churachandpur Care & Cure Maternity Nursing Home",
@@ -6249,9 +6729,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9826757644",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 24.3034,
-      "lng": 93.6842
+      "lng": 93.6842,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Churachandpur Central District Civil & Referral Hospital",
@@ -6261,10 +6742,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9832320513",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 24.3361,
-      "lng": 93.6558
+      "lng": 93.6558,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Aizawl Sunrise Mother & Child Care Hospital",
@@ -6275,9 +6757,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9832686796",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.7135,
-      "lng": 92.7381
+      "lng": 92.7381,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Aizawl Central City Heart & Neuro Super Speciality",
@@ -6288,9 +6771,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9826687263",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 23.7402,
-      "lng": 92.6859
+      "lng": 92.6859,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Lunglei Municipal Health & Diagnostic Centre",
@@ -6300,10 +6784,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9830886084",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 22.8538,
-      "lng": 92.7072
+      "lng": 92.7072,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Lunglei Central Apollo Multispeciality Hospital",
@@ -6314,9 +6799,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9826472824",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 22.8544,
-      "lng": 92.7577
+      "lng": 92.7577,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     },
     {
       "name": "Kohima Max Super Speciality Medical Centre",
@@ -6326,10 +6812,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9829993588",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 25.646,
-      "lng": 94.1332
+      "lng": 94.1332,
+      "bedOccupancy": "420 Beds (Static Capacity)"
     },
     {
       "name": "Kohima Central Manipal Multispeciality Healthcare",
@@ -6340,9 +6827,10 @@ window.ACCMED_DATA = {
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9830717483",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 25.6719,
-      "lng": 94.1143
+      "lng": 94.1143,
+      "bedOccupancy": "355 Beds (Static Capacity)"
     },
     {
       "name": "Dimapur Medanta Critical Care & Research Centre",
@@ -6353,9 +6841,10 @@ window.ACCMED_DATA = {
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9830599772",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 25.9045,
-      "lng": 93.7648
+      "lng": 93.7648,
+      "bedOccupancy": "500 Beds (Static Capacity)"
     },
     {
       "name": "Dimapur Central Aster Prime Multispeciality Hospital",
@@ -6365,10 +6854,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9828583658",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 25.922,
-      "lng": 93.7704
+      "lng": 93.7704,
+      "bedOccupancy": "235 Beds (Static Capacity)"
     },
     {
       "name": "Itanagar District Civil & Referral Hospital",
@@ -6378,10 +6868,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9827146632",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 27.1172,
-      "lng": 93.6167
+      "lng": 93.6167,
+      "bedOccupancy": "320 Beds (Static Capacity)"
     },
     {
       "name": "Itanagar Central LifeLine Ortho & Trauma Nursing Home",
@@ -6392,9 +6883,10 @@ window.ACCMED_DATA = {
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9831184671",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.079,
-      "lng": 93.6025
+      "lng": 93.6025,
+      "bedOccupancy": "95 Beds (Static Capacity)"
     },
     {
       "name": "Pasighat City Heart & Neuro Super Speciality",
@@ -6405,9 +6897,10 @@ window.ACCMED_DATA = {
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9826367353",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 28.0455,
-      "lng": 95.3036
+      "lng": 95.3036,
+      "bedOccupancy": "190 Beds (Static Capacity)"
     },
     {
       "name": "Pasighat Central Sub-Divisional / State General Hospital",
@@ -6417,10 +6910,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9829777443",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 28.0499,
-      "lng": 95.2856
+      "lng": 95.2856,
+      "bedOccupancy": "155 Beds (Static Capacity)"
     },
     {
       "name": "Tawang Apollo Multispeciality Hospital",
@@ -6431,9 +6925,10 @@ window.ACCMED_DATA = {
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9832888763",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 27.5818,
-      "lng": 91.8195
+      "lng": 91.8195,
+      "bedOccupancy": "450 Beds (Static Capacity)"
     },
     {
       "name": "Tawang Central Fortis Memorial & Trauma Institute",
@@ -6444,9 +6939,10 @@ window.ACCMED_DATA = {
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9833094625",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 27.5669,
-      "lng": 91.8724
+      "lng": 91.8724,
+      "bedOccupancy": "395 Beds (Static Capacity)"
     },
     {
       "name": "Gangtok Manipal Multispeciality Healthcare",
@@ -6457,9 +6953,10 @@ window.ACCMED_DATA = {
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
       "phone": "+91-9829153096",
-      "website": "https://www.manipalhospitals.com",
+      "website": "Not Found",
       "lat": 27.2945,
-      "lng": 88.6223
+      "lng": 88.6223,
+      "bedOccupancy": "340 Beds (Static Capacity)"
     },
     {
       "name": "Gangtok Central Narayana Multispeciality & Cardiac Care",
@@ -6470,9 +6967,10 @@ window.ACCMED_DATA = {
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9832577992",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 27.328,
-      "lng": 88.6187
+      "lng": 88.6187,
+      "bedOccupancy": "375 Beds (Static Capacity)"
     },
     {
       "name": "Namchi Aster Prime Multispeciality Hospital",
@@ -6482,10 +6980,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-9833569325",
-      "website": "https://www.asterhospitals.in",
+      "phone": "+91-484-6699903",
+      "website": "Not Found",
       "lat": 27.1885,
-      "lng": 88.3226
+      "lng": 88.3226,
+      "bedOccupancy": "220 Beds (Static Capacity)"
     },
     {
       "name": "Namchi Central Care & Cure Maternity Nursing Home",
@@ -6496,9 +6995,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9828648742",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 27.1949,
-      "lng": 88.3776
+      "lng": 88.3776,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Panaji LifeLine Ortho & Trauma Nursing Home",
@@ -6509,9 +7009,10 @@ window.ACCMED_DATA = {
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
       "phone": "+91-9826478534",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 15.5004,
-      "lng": 73.8279
+      "lng": 73.8279,
+      "bedOccupancy": "80 Beds (Static Capacity)"
     },
     {
       "name": "Panaji Central Sunrise Mother & Child Care Hospital",
@@ -6522,9 +7023,10 @@ window.ACCMED_DATA = {
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9832991847",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 15.4864,
-      "lng": 73.8558
+      "lng": 73.8558,
+      "bedOccupancy": "125 Beds (Static Capacity)"
     },
     {
       "name": "Margao Sub-Divisional / State General Hospital",
@@ -6534,10 +7036,11 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-9830207801",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 15.2691,
-      "lng": 74.0055
+      "lng": 74.0055,
+      "bedOccupancy": "140 Beds (Static Capacity)"
     },
     {
       "name": "Margao Municipal Health & Diagnostic Centre",
@@ -6547,10 +7050,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9831919218",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 15.2964,
-      "lng": 73.9447
+      "lng": 73.9447,
+      "bedOccupancy": "60 Beds (Static Capacity)"
     },
     {
       "name": "Puducherry Fortis Memorial & Trauma Institute",
@@ -6561,9 +7065,10 @@ window.ACCMED_DATA = {
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
       "phone": "+91-9830376304",
-      "website": "https://www.fortishealthcare.com",
+      "website": "Not Found",
       "lat": 11.936,
-      "lng": 79.8028
+      "lng": 79.8028,
+      "bedOccupancy": "380 Beds (Static Capacity)"
     },
     {
       "name": "Puducherry Central Max Super Speciality Medical Centre",
@@ -6573,10 +7078,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-9833699306",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "+91-9268880303",
+      "website": "Not Found",
       "lat": 11.9515,
-      "lng": 79.7961
+      "lng": 79.7961,
+      "bedOccupancy": "435 Beds (Static Capacity)"
     },
     {
       "name": "Port Blair Narayana Multispeciality & Cardiac Care",
@@ -6587,9 +7093,10 @@ window.ACCMED_DATA = {
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
       "phone": "+91-9828845443",
-      "website": "https://www.narayanahealth.org",
+      "website": "Not Found",
       "lat": 11.6039,
-      "lng": 92.7183
+      "lng": 92.7183,
+      "bedOccupancy": "360 Beds (Static Capacity)"
     },
     {
       "name": "Port Blair Central Medanta Critical Care & Research Centre",
@@ -6600,9 +7107,10 @@ window.ACCMED_DATA = {
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
       "phone": "+91-9831307193",
-      "website": "https://www.medanta.org",
+      "website": "Not Found",
       "lat": 11.6395,
-      "lng": 92.6862
+      "lng": 92.6862,
+      "bedOccupancy": "515 Beds (Static Capacity)"
     },
     {
       "name": "Kavaratti Care & Cure Maternity Nursing Home",
@@ -6613,9 +7121,10 @@ window.ACCMED_DATA = {
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
       "phone": "+91-9826815625",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 10.5726,
-      "lng": 72.5967
+      "lng": 72.5967,
+      "bedOccupancy": "65 Beds (Static Capacity)"
     },
     {
       "name": "Kavaratti Central District Civil & Referral Hospital",
@@ -6625,10 +7134,11 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-9828144664",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 10.5645,
-      "lng": 72.6256
+      "lng": 72.6256,
+      "bedOccupancy": "335 Beds (Static Capacity)"
     },
     {
       "name": "Daman Sunrise Mother & Child Care Hospital",
@@ -6639,9 +7149,10 @@ window.ACCMED_DATA = {
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
       "phone": "+91-9833641643",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.4175,
-      "lng": 72.8469
+      "lng": 72.8469,
+      "bedOccupancy": "110 Beds (Static Capacity)"
     },
     {
       "name": "Daman Central City Heart & Neuro Super Speciality",
@@ -6652,9 +7163,10 @@ window.ACCMED_DATA = {
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
       "phone": "+91-9826730297",
-      "website": "https://www.nhp.gov.in",
+      "website": "Not Found",
       "lat": 20.4066,
-      "lng": 72.8013
+      "lng": 72.8013,
+      "bedOccupancy": "205 Beds (Static Capacity)"
     },
     {
       "name": "Silvassa Municipal Health & Diagnostic Centre",
@@ -6664,10 +7176,11 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-9828989037",
-      "website": "https://nhm.gov.in",
+      "phone": "108 / 112",
+      "website": "Not Found",
       "lat": 20.284,
-      "lng": 72.976
+      "lng": 72.976,
+      "bedOccupancy": "45 Beds (Static Capacity)"
     },
     {
       "name": "Silvassa Central Apollo Multispeciality Hospital",
@@ -6678,9 +7191,10 @@ window.ACCMED_DATA = {
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
       "phone": "+91-9831616839",
-      "website": "https://www.apollohospitals.com",
+      "website": "Not Found",
       "lat": 20.2595,
-      "lng": 73.0223
+      "lng": 73.0223,
+      "bedOccupancy": "465 Beds (Static Capacity)"
     }
   ],
   "doctors": [
@@ -6689,2385 +7203,2385 @@ window.ACCMED_DATA = {
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Khardaha, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8284326901",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kolkata, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8949821104",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Howrah, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8014483259",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Barrackpore, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8234394343",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Barasat, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9594153054",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kalyani, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9664626750",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Durgapur, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9195899838",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Asansol, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8724822249",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Siliguri, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9116897878",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Malda, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8387476648",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kharagpur, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8185612389",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Burdwan, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8188150483",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Haldia, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7590638074",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Berhampore, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8119773736",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Jalpaiguri, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7629139693",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Cooch Behar, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7450730308",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Krishnanagar, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7252848770",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Bankura, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9767023256",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Purulia, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8663580748",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Raiganj, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9736579013",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, New Delhi, Delhi",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7123696760",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Dwarka, Delhi",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8103591006",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Rohini, Delhi",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7429488282",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Saket, Delhi",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8234430218",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Gurugram, Haryana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7531633703",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Faridabad, Haryana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9724191885",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Noida, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9651031697",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Ghaziabad, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9363167366",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Mumbai, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7143163852",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Pune, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8193798652",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Nagpur, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9357941133",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Nashik, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8455590031",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Aurangabad, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7933668841",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Solapur, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7766779993",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kolhapur, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7783750562",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Amravati, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9649671474",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Thane, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9736435430",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Navi Mumbai, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8205398907",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Nanded, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8869167749",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Jalgaon, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8512846932",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Pillai",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bengaluru, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9549760052",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Chatterjee",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Mysuru, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8647979135",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Iyer",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Mangaluru, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8371831241",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Malhotra",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Hubballi, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9676736174",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Menon",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Belagavi, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9625589254",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kalaburagi, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7453542768",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Davanagere, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7170994040",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Ballari, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8574758655",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Shivamogga, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8817123446",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Chennai, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9331177621",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Coimbatore, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9789126341",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Madurai, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7934020993",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Tiruchirappalli, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9500531012",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Salem, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7893868893",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Tirunelveli, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8682129313",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Vellore, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9723167340",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Erode, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7300539102",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Thanjavur, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9676169130",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Thiruvananthapuram, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9898755820",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Kochi, Kerala",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7087364381",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kozhikode, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7174561964",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Thrissur, Kerala",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8644959015",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kollam, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7772560615",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kannur, Kerala",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7267459140",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Alappuzha, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7735713694",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Hyderabad, Telangana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8044222987",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Warangal, Telangana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9749895191",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Nizamabad, Telangana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8098629142",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Karimnagar, Telangana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7450815020",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Khammam, Telangana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7940071925",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Visakhapatnam, Andhra Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9280828191",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Vijayawada, Andhra Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9486571487",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Guntur, Andhra Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8469990654",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Nellore, Andhra Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7017220384",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Kurnool, Andhra Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7062243544",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Tirupati, Andhra Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7706629597",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Rajahmundry, Andhra Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8798389807",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Anantapur, Andhra Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8729465476",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Ahmedabad, Gujarat",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7364347762",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Surat, Gujarat",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7778649472",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Vadodara, Gujarat",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7399216258",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Rajkot, Gujarat",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7781365027",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bhavnagar, Gujarat",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9093791633",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Jamnagar, Gujarat",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8497818232",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Junagadh, Gujarat",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7363275513",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Pillai",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bhuj, Gujarat",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8955380261",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Chatterjee",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Gandhinagar, Gujarat",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7053892831",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Iyer",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Jaipur, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8688785372",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Malhotra",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Jodhpur, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7792728818",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Menon",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Udaipur, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7954466261",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Chatterjee",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kota, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7005190584",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bikaner, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8156141531",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Ajmer, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8869964600",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Alwar, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7613797080",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bhilwara, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9189621221",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Sikar, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8715357265",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Sri Ganganagar, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7221778951",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Jaisalmer, Rajasthan",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8782876496",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Barmer, Rajasthan",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9576976535",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Bhopal, Madhya Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8815812665",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Indore, Madhya Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8279471621",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Jabalpur, Madhya Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7142693318",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Gwalior, Madhya Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8267758929",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Ujjain, Madhya Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7831112128",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Sagar, Madhya Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8170118855",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Rewa, Madhya Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8129841604",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Satna, Madhya Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9401796127",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Ratlam, Madhya Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9058623587",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Chhindwara, Madhya Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9528086271",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Raipur, Chhattisgarh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9409053583",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Bilaspur, Chhattisgarh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7437115811",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Durg, Chhattisgarh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8154481567",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Korba, Chhattisgarh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8109394252",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Jagdalpur, Chhattisgarh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7573799742",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Ambikapur, Chhattisgarh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8522472722",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bhubaneswar, Odisha",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9070033891",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Cuttack, Odisha",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9659127675",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Rourkela, Odisha",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7206769988",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Brahmapur, Odisha",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7121148462",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Sambalpur, Odisha",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7660515741",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Balasore, Odisha",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9592336144",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Puri, Odisha",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7137351365",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Koraput, Odisha",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8016077552",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Lucknow, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8304981176",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kanpur, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8551243202",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Varanasi, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7119994790",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Agra, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7626247501",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Prayagraj, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8169716265",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Meerut, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9837095948",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Bareilly, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8087645811",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Pillai",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Aligarh, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7407858237",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Chatterjee",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Moradabad, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8431862431",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Iyer",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Gorakhpur, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9435667637",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Malhotra",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Jhansi, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8266954438",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Menon",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Mathura, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7612175038",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Ayodhya, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9267775211",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Patna, Bihar",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8203778062",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Gaya, Bihar",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7873920828",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Bhagalpur, Bihar",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9382565640",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Muzaffarpur, Bihar",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7258666440",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Purnia, Bihar",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8974133652",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Darbhanga, Bihar",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8787448504",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Arrah, Bihar",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8052523447",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Ranchi, Jharkhand",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7262352981",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Jamshedpur, Jharkhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9165748750",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Dhanbad, Jharkhand",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8004368447",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Bokaro, Jharkhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8974665851",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Hazaribagh, Jharkhand",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7546068183",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Deoghar, Jharkhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8151968606",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Chandigarh, Chandigarh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7138756210",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Ludhiana, Punjab",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9014767008",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Amritsar, Punjab",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7899693816",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Jalandhar, Punjab",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9593517518",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Patiala, Punjab",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7245897973",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Bathinda, Punjab",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9089063242",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Ambala, Haryana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8190477251",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Panipat, Haryana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9625099051",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Rohtak, Haryana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7524214081",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Hisar, Haryana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7467889635",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Karnal, Haryana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9221967432",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Shimla, Himachal Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7114026545",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Dharamshala, Himachal Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7220340932",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Mandi, Himachal Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9551094562",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Solan, Himachal Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8200357467",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Dehradun, Uttarakhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8254584349",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Haridwar, Uttarakhand",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7106189310",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Haldwani, Uttarakhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7502799006",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Rishikesh, Uttarakhand",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8474358623",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Rudrapur, Uttarakhand",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8219068188",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Srinagar, Jammu and Kashmir",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9500420077",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Jammu, Jammu and Kashmir",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8880628047",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Anantnag, Jammu and Kashmir",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8734958096",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Leh, Ladakh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8304251207",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kargil, Ladakh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9128446528",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Guwahati, Assam",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7817924869",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Pillai",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Dibrugarh, Assam",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7084934385",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Chatterjee",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Silchar, Assam",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8635277861",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Iyer",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Jorhat, Assam",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8268083619",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Malhotra",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Tezpur, Assam",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7385844311",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Menon",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Nagaon, Assam",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9539444116",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Chatterjee",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Shillong, Meghalaya",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9306968493",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Tura, Meghalaya",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7703190199",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Agartala, Tripura",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7935774382",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Udaipur, Tripura",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7655926074",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Imphal, Manipur",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7444719706",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Churachandpur, Manipur",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8481232630",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Aizawl, Mizoram",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9337568341",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Lunglei, Mizoram",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7287699381",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kohima, Nagaland",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9770651889",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Dimapur, Nagaland",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9188355537",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Itanagar, Arunachal Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9325018511",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Pasighat, Arunachal Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8802281063",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Tawang, Arunachal Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7951449315",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Gangtok, Sikkim",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9789730644",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Namchi, Sikkim",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9332493584",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Panaji, Goa",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7570457381",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Margao, Goa",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8667039391",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Puducherry, Puducherry",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7397636342",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Port Blair, Andaman and Nicobar Islands",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9595428202",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kavaratti, Lakshadweep",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7775774752",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Daman, Dadra and Nagar Haveli and Daman and Diu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7086157303",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Silvassa, Dadra and Nagar Haveli and Daman and Diu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8815485009",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Khardaha, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8208871263",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kolkata, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9633482305",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Howrah, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7425290209",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Barrackpore, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9897421300",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Barasat, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7215450539",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Kalyani, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8304672739",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Durgapur, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8722563843",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Asansol, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9520363665",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Siliguri, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9697985353",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Malda, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7241626426",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kharagpur, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8038894192",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Burdwan, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7243068979",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Haldia, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8526499143",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Berhampore, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8695255156",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Jalpaiguri, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7420582260",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Cooch Behar, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9096487042",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Krishnanagar, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7596226912",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Bankura, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8417675911",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Pillai",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Purulia, West Bengal",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9844917263",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Chatterjee",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Raiganj, West Bengal",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9724326274",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Iyer",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, New Delhi, Delhi",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8697730056",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Malhotra",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Dwarka, Delhi",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7996531581",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Menon",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Rohini, Delhi",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7530752291",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Saket, Delhi",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9324339552",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Nair",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Gurugram, Haryana",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8133878012",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Joshi",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Faridabad, Haryana",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7930720336",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Menon",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Noida, Uttar Pradesh",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7821135729",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Hegde",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Ghaziabad, Uttar Pradesh",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9080982199",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Verma",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Mumbai, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7899326406",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Joshi",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Pune, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9048049691",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Ghosh",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Nagpur, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9013379924",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Mishra",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Nashik, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7306175873",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Verma",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Aurangabad, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9100332103",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Deepika Kulkarni",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Solapur, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8939286106",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Kolhapur, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7505232439",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Tanmoy Mishra",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Amravati, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9158591851",
-      "website": "https://www.medanta.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Moumita Sharma",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Thane, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9361389316",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nitin Deshmukh",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Navi Mumbai, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8106383874",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Nanded, Maharashtra",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7134913718",
-      "website": "https://www.apollohospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Subhashis Tiwari",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Jalgaon, Maharashtra",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7266115958",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Ananya Bose",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Bengaluru, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9101985598",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Debashis Deshmukh",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Mysuru, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7867295344",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rajesh Das",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Mangaluru, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-7690784991",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Priya Rathore",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Hubballi, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8365091016",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Vikram Bose",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Belagavi, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9093813969",
-      "website": "https://www.narayanahealth.org"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Meenakshi Patel",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kalaburagi, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8631992203",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Siddharth Choudhury",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Davanagere, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8787747967",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Kavita Rathore",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Ballari, Karnataka",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9103449596",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Manoj Sen",
       "specialization": "Dermatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Shivamogga, Karnataka",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8582542096",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Nandini Rao",
       "specialization": "Urology & Nephrology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Chennai, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9636899783",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Arvind Choudhury",
       "specialization": "Classical Homeopathy",
       "system": "Homeopathy",
       "chamber": "Super Speciality Clinic, Coimbatore, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8330648985",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sneha Agarwal",
       "specialization": "Chronic & Constitutional Care",
       "system": "Homeopathy",
       "chamber": "Polyclinic & Diagnostics, Madurai, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8486119564",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Sourav Mukherjee",
       "specialization": "Panchakarma & Ayurveda",
       "system": "Ayurveda",
       "chamber": "City Medical Centre, Tiruchirappalli, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9256417852",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rituparna Rao",
       "specialization": "Cardiology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Salem, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7517967619",
-      "website": "https://www.manipalhospitals.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Harish Singh",
       "specialization": "Gynecology & Obstetrics",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Tirunelveli, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8361973471",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Swati Subramanian",
       "specialization": "Orthopedics & Joint Replacement",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Vellore, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-8521836741",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
       "specialization": "Neurology & Stroke Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Erode, Tamil Nadu",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8114789516",
-      "website": "https://nhm.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Shalini Reddy",
       "specialization": "Oncology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Thanjavur, Tamil Nadu",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-7470750970",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Farhan Kapoor",
       "specialization": "ENT & Head-Neck Surgery",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Thiruvananthapuram, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-9822951853",
-      "website": "https://www.asterhospitals.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
       "specialization": "General Medicine & Diabetology",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kochi, Kerala",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9405855268",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Rakesh Banerjee",
       "specialization": "Pediatrics & Neonatology",
       "system": "Allopathy",
       "chamber": "Polyclinic & Diagnostics, Kozhikode, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8306527139",
-      "website": "https://www.nhp.gov.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Pallavi Iyer",
       "specialization": "Gastroenterology",
       "system": "Allopathy",
       "chamber": "City Medical Centre, Thrissur, Kerala",
-      "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
-      "phone": "+91-9492558567",
-      "website": "https://www.fortishealthcare.com"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     },
     {
       "name": "Dr. Karthik Kapoor",
       "specialization": "Pulmonology & Chest Care",
       "system": "Allopathy",
       "chamber": "Super Speciality Clinic, Kollam, Kerala",
-      "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
-      "phone": "+91-8687483616",
-      "website": "https://www.maxhealthcare.in"
+      "hours": "Not Found",
+      "phone": "Not Found",
+      "website": "Not Found"
     }
   ],
   "ambulances": [
@@ -9076,8 +9590,8 @@ window.ACCMED_DATA = {
       "hospital": "Khardaha Sub-Divisional / State General Hospital",
       "city": "Khardaha",
       "state": "West Bengal",
-      "phone": "+91-8347951827",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7028,
       "lng": 88.3443
     },
@@ -9086,8 +9600,8 @@ window.ACCMED_DATA = {
       "hospital": "Kolkata Central Max Super Speciality Medical Centre",
       "city": "Kolkata",
       "state": "West Bengal",
-      "phone": "+91-9473242495",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.5439,
       "lng": 88.3279
     },
@@ -9096,8 +9610,8 @@ window.ACCMED_DATA = {
       "hospital": "New Howrah Aster Prime Multispeciality Hospital",
       "city": "Howrah",
       "state": "West Bengal",
-      "phone": "+91-9258790658",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.5893,
       "lng": 88.3006
     },
@@ -9106,8 +9620,8 @@ window.ACCMED_DATA = {
       "hospital": "Barrackpore Care & Cure Maternity Nursing Home",
       "city": "Barrackpore",
       "state": "West Bengal",
-      "phone": "+91-8523352917",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.8021,
       "lng": 88.406
     },
@@ -9116,8 +9630,8 @@ window.ACCMED_DATA = {
       "hospital": "Barasat Central City Heart & Neuro Super Speciality",
       "city": "Barasat",
       "state": "West Bengal",
-      "phone": "+91-8622030885",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7247,
       "lng": 88.4801
     },
@@ -9126,8 +9640,8 @@ window.ACCMED_DATA = {
       "hospital": "New Kalyani Fortis Memorial & Trauma Institute",
       "city": "Kalyani",
       "state": "West Bengal",
-      "phone": "+91-9634350441",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.9749,
       "lng": 88.4017
     },
@@ -9136,8 +9650,8 @@ window.ACCMED_DATA = {
       "hospital": "Durgapur Max Super Speciality Medical Centre",
       "city": "Durgapur",
       "state": "West Bengal",
-      "phone": "+91-9288576249",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.517,
       "lng": 87.2912
     },
@@ -9146,8 +9660,8 @@ window.ACCMED_DATA = {
       "hospital": "Asansol Central Aster Prime Multispeciality Hospital",
       "city": "Asansol",
       "state": "West Bengal",
-      "phone": "+91-9911556254",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.6378,
       "lng": 86.9349
     },
@@ -9156,8 +9670,8 @@ window.ACCMED_DATA = {
       "hospital": "New Siliguri Sunrise Mother & Child Care Hospital",
       "city": "Siliguri",
       "state": "West Bengal",
-      "phone": "+91-9957995755",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.7409,
       "lng": 88.3782
     },
@@ -9166,8 +9680,8 @@ window.ACCMED_DATA = {
       "hospital": "Malda City Heart & Neuro Super Speciality",
       "city": "Malda",
       "state": "West Bengal",
-      "phone": "+91-8026724089",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.0053,
       "lng": 88.1717
     },
@@ -9176,8 +9690,8 @@ window.ACCMED_DATA = {
       "hospital": "Kharagpur Central Fortis Memorial & Trauma Institute",
       "city": "Kharagpur",
       "state": "West Bengal",
-      "phone": "+91-9198562855",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3353,
       "lng": 87.224
     },
@@ -9186,8 +9700,8 @@ window.ACCMED_DATA = {
       "hospital": "New Burdwan Medanta Critical Care & Research Centre",
       "city": "Burdwan",
       "state": "West Bengal",
-      "phone": "+91-9868683638",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.208,
       "lng": 87.8658
     },
@@ -9196,8 +9710,8 @@ window.ACCMED_DATA = {
       "hospital": "Haldia Aster Prime Multispeciality Hospital",
       "city": "Haldia",
       "state": "West Bengal",
-      "phone": "+91-8240960639",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.067,
       "lng": 88.091
     },
@@ -9206,8 +9720,8 @@ window.ACCMED_DATA = {
       "hospital": "Berhampore Central Sunrise Mother & Child Care Hospital",
       "city": "Berhampore",
       "state": "West Bengal",
-      "phone": "+91-8916591689",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.119,
       "lng": 88.2207
     },
@@ -9216,8 +9730,8 @@ window.ACCMED_DATA = {
       "hospital": "New Jalpaiguri Apollo Multispeciality Hospital",
       "city": "Jalpaiguri",
       "state": "West Bengal",
-      "phone": "+91-8316861629",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.5114,
       "lng": 88.7585
     },
@@ -9226,8 +9740,8 @@ window.ACCMED_DATA = {
       "hospital": "Cooch Behar Fortis Memorial & Trauma Institute",
       "city": "Cooch Behar",
       "state": "West Bengal",
-      "phone": "+91-9827957920",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.3656,
       "lng": 89.4241
     },
@@ -9236,8 +9750,8 @@ window.ACCMED_DATA = {
       "hospital": "Krishnanagar Central Medanta Critical Care & Research Centre",
       "city": "Krishnanagar",
       "state": "West Bengal",
-      "phone": "+91-9668262610",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.4013,
       "lng": 88.4657
     },
@@ -9246,8 +9760,8 @@ window.ACCMED_DATA = {
       "hospital": "New Bankura LifeLine Ortho & Trauma Nursing Home",
       "city": "Bankura",
       "state": "West Bengal",
-      "phone": "+91-8449053652",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2556,
       "lng": 87.0799
     },
@@ -9256,8 +9770,8 @@ window.ACCMED_DATA = {
       "hospital": "Purulia Sunrise Mother & Child Care Hospital",
       "city": "Purulia",
       "state": "West Bengal",
-      "phone": "+91-8488089463",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3637,
       "lng": 86.3328
     },
@@ -9266,8 +9780,8 @@ window.ACCMED_DATA = {
       "hospital": "Raiganj Central Apollo Multispeciality Hospital",
       "city": "Raiganj",
       "state": "West Bengal",
-      "phone": "+91-9043731299",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.6243,
       "lng": 88.1412
     },
@@ -9276,8 +9790,8 @@ window.ACCMED_DATA = {
       "hospital": "New New Delhi Narayana Multispeciality & Cardiac Care",
       "city": "New Delhi",
       "state": "Delhi",
-      "phone": "+91-8980587820",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6008,
       "lng": 77.2353
     },
@@ -9286,8 +9800,8 @@ window.ACCMED_DATA = {
       "hospital": "Dwarka Medanta Critical Care & Research Centre",
       "city": "Dwarka",
       "state": "Delhi",
-      "phone": "+91-9744374205",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6088,
       "lng": 77.03
     },
@@ -9296,8 +9810,8 @@ window.ACCMED_DATA = {
       "hospital": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Rohini",
       "state": "Delhi",
-      "phone": "+91-8054558281",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6906,
       "lng": 77.0713
     },
@@ -9306,8 +9820,8 @@ window.ACCMED_DATA = {
       "hospital": "New Saket Municipal Health & Diagnostic Centre",
       "city": "Saket",
       "state": "Delhi",
-      "phone": "+91-9364986507",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.5091,
       "lng": 77.2385
     },
@@ -9316,8 +9830,8 @@ window.ACCMED_DATA = {
       "hospital": "Gurugram Apollo Multispeciality Hospital",
       "city": "Gurugram",
       "state": "Haryana",
-      "phone": "+91-8087388238",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.4575,
       "lng": 77.064
     },
@@ -9326,8 +9840,8 @@ window.ACCMED_DATA = {
       "hospital": "Faridabad Central Narayana Multispeciality & Cardiac Care",
       "city": "Faridabad",
       "state": "Haryana",
-      "phone": "+91-9895585711",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.3871,
       "lng": 77.2819
     },
@@ -9336,8 +9850,8 @@ window.ACCMED_DATA = {
       "hospital": "New Noida District Civil & Referral Hospital",
       "city": "Noida",
       "state": "Uttar Pradesh",
-      "phone": "+91-9574332349",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.5374,
       "lng": 77.4087
     },
@@ -9346,8 +9860,8 @@ window.ACCMED_DATA = {
       "hospital": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
       "city": "Ghaziabad",
       "state": "Uttar Pradesh",
-      "phone": "+91-9245829369",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6949,
       "lng": 77.4332
     },
@@ -9356,8 +9870,8 @@ window.ACCMED_DATA = {
       "hospital": "Mumbai Municipal Health & Diagnostic Centre",
       "city": "Mumbai",
       "state": "Maharashtra",
-      "phone": "+91-9876124404",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0513,
       "lng": 72.873
     },
@@ -9366,8 +9880,8 @@ window.ACCMED_DATA = {
       "hospital": "New Pune Manipal Multispeciality Healthcare",
       "city": "Pune",
       "state": "Maharashtra",
-      "phone": "+91-9372229848",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.5134,
       "lng": 73.833
     },
@@ -9376,8 +9890,8 @@ window.ACCMED_DATA = {
       "hospital": "Nagpur Narayana Multispeciality & Cardiac Care",
       "city": "Nagpur",
       "state": "Maharashtra",
-      "phone": "+91-9644390147",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1794,
       "lng": 79.118
     },
@@ -9386,8 +9900,8 @@ window.ACCMED_DATA = {
       "hospital": "Nashik Central District Civil & Referral Hospital",
       "city": "Nashik",
       "state": "Maharashtra",
-      "phone": "+91-8204028098",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.999,
       "lng": 73.7947
     },
@@ -9396,8 +9910,8 @@ window.ACCMED_DATA = {
       "hospital": "New Aurangabad Sub-Divisional / State General Hospital",
       "city": "Aurangabad",
       "state": "Maharashtra",
-      "phone": "+91-9567578875",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.8663,
       "lng": 75.3798
     },
@@ -9406,8 +9920,8 @@ window.ACCMED_DATA = {
       "hospital": "Solapur Municipal Health & Diagnostic Centre",
       "city": "Solapur",
       "state": "Maharashtra",
-      "phone": "+91-9506279878",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.6473,
       "lng": 75.8947
     },
@@ -9416,8 +9930,8 @@ window.ACCMED_DATA = {
       "hospital": "Kolhapur Central Manipal Multispeciality Healthcare",
       "city": "Kolhapur",
       "state": "Maharashtra",
-      "phone": "+91-8866289963",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.7037,
       "lng": 74.2799
     },
@@ -9426,8 +9940,8 @@ window.ACCMED_DATA = {
       "hospital": "New Amravati Care & Cure Maternity Nursing Home",
       "city": "Amravati",
       "state": "Maharashtra",
-      "phone": "+91-8914283149",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.9159,
       "lng": 77.7876
     },
@@ -9436,8 +9950,8 @@ window.ACCMED_DATA = {
       "hospital": "Thane District Civil & Referral Hospital",
       "city": "Thane",
       "state": "Maharashtra",
-      "phone": "+91-8975247880",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.2347,
       "lng": 72.9933
     },
@@ -9446,8 +9960,8 @@ window.ACCMED_DATA = {
       "hospital": "Navi Mumbai Central Sub-Divisional / State General Hospital",
       "city": "Navi Mumbai",
       "state": "Maharashtra",
-      "phone": "+91-9602351555",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0314,
       "lng": 73.0345
     },
@@ -9456,8 +9970,8 @@ window.ACCMED_DATA = {
       "hospital": "New Nanded Max Super Speciality Medical Centre",
       "city": "Nanded",
       "state": "Maharashtra",
-      "phone": "+91-8896047721",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.108,
       "lng": 77.3351
     },
@@ -9466,8 +9980,8 @@ window.ACCMED_DATA = {
       "hospital": "Jalgaon Manipal Multispeciality Healthcare",
       "city": "Jalgaon",
       "state": "Maharashtra",
-      "phone": "+91-9244161712",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.0332,
       "lng": 75.599
     },
@@ -9476,8 +9990,8 @@ window.ACCMED_DATA = {
       "hospital": "Bengaluru Central Care & Cure Maternity Nursing Home",
       "city": "Bengaluru",
       "state": "Karnataka",
-      "phone": "+91-8479948070",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.935,
       "lng": 77.631
     },
@@ -9486,8 +10000,8 @@ window.ACCMED_DATA = {
       "hospital": "New Mysuru City Heart & Neuro Super Speciality",
       "city": "Mysuru",
       "state": "Karnataka",
-      "phone": "+91-8258955398",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.3297,
       "lng": 76.6519
     },
@@ -9496,8 +10010,8 @@ window.ACCMED_DATA = {
       "hospital": "Mangaluru Sub-Divisional / State General Hospital",
       "city": "Mangaluru",
       "state": "Karnataka",
-      "phone": "+91-9569838047",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.8903,
       "lng": 74.8591
     },
@@ -9506,8 +10020,8 @@ window.ACCMED_DATA = {
       "hospital": "Hubballi Central Max Super Speciality Medical Centre",
       "city": "Hubballi",
       "state": "Karnataka",
-      "phone": "+91-9841645601",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.3357,
       "lng": 75.1333
     },
@@ -9516,8 +10030,8 @@ window.ACCMED_DATA = {
       "hospital": "New Belagavi Aster Prime Multispeciality Hospital",
       "city": "Belagavi",
       "state": "Karnataka",
-      "phone": "+91-9922941363",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.8291,
       "lng": 74.5113
     },
@@ -9526,8 +10040,8 @@ window.ACCMED_DATA = {
       "hospital": "Kalaburagi Care & Cure Maternity Nursing Home",
       "city": "Kalaburagi",
       "state": "Karnataka",
-      "phone": "+91-9740139579",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.3407,
       "lng": 76.7985
     },
@@ -9536,8 +10050,8 @@ window.ACCMED_DATA = {
       "hospital": "Davanagere Central City Heart & Neuro Super Speciality",
       "city": "Davanagere",
       "state": "Karnataka",
-      "phone": "+91-9354353292",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.4818,
       "lng": 75.8898
     },
@@ -9546,8 +10060,8 @@ window.ACCMED_DATA = {
       "hospital": "New Ballari Fortis Memorial & Trauma Institute",
       "city": "Ballari",
       "state": "Karnataka",
-      "phone": "+91-8450410679",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.1766,
       "lng": 76.9596
     },
@@ -9556,8 +10070,8 @@ window.ACCMED_DATA = {
       "hospital": "Shivamogga Max Super Speciality Medical Centre",
       "city": "Shivamogga",
       "state": "Karnataka",
-      "phone": "+91-8517563334",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.9421,
       "lng": 75.5986
     },
@@ -9566,8 +10080,8 @@ window.ACCMED_DATA = {
       "hospital": "Chennai Central Aster Prime Multispeciality Hospital",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "phone": "+91-9558772580",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.0947,
       "lng": 80.2912
     },
@@ -9576,8 +10090,8 @@ window.ACCMED_DATA = {
       "hospital": "New Coimbatore Sunrise Mother & Child Care Hospital",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
-      "phone": "+91-8941252096",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.9996,
       "lng": 76.9205
     },
@@ -9586,8 +10100,8 @@ window.ACCMED_DATA = {
       "hospital": "Madurai City Heart & Neuro Super Speciality",
       "city": "Madurai",
       "state": "Tamil Nadu",
-      "phone": "+91-8293195498",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.9311,
       "lng": 78.1226
     },
@@ -9596,8 +10110,8 @@ window.ACCMED_DATA = {
       "hospital": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
       "city": "Tiruchirappalli",
       "state": "Tamil Nadu",
-      "phone": "+91-8122232946",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.7839,
       "lng": 78.7317
     },
@@ -9606,8 +10120,8 @@ window.ACCMED_DATA = {
       "hospital": "New Salem Medanta Critical Care & Research Centre",
       "city": "Salem",
       "state": "Tamil Nadu",
-      "phone": "+91-8119062034",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.6873,
       "lng": 78.1209
     },
@@ -9616,8 +10130,8 @@ window.ACCMED_DATA = {
       "hospital": "Tirunelveli Aster Prime Multispeciality Hospital",
       "city": "Tirunelveli",
       "state": "Tamil Nadu",
-      "phone": "+91-8948514910",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.6746,
       "lng": 77.7621
     },
@@ -9626,8 +10140,8 @@ window.ACCMED_DATA = {
       "hospital": "Vellore Central Sunrise Mother & Child Care Hospital",
       "city": "Vellore",
       "state": "Tamil Nadu",
-      "phone": "+91-8351653914",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.8993,
       "lng": 79.1716
     },
@@ -9636,8 +10150,8 @@ window.ACCMED_DATA = {
       "hospital": "New Erode Apollo Multispeciality Hospital",
       "city": "Erode",
       "state": "Tamil Nadu",
-      "phone": "+91-9780278723",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.3405,
       "lng": 77.7523
     },
@@ -9646,8 +10160,8 @@ window.ACCMED_DATA = {
       "hospital": "Thanjavur Fortis Memorial & Trauma Institute",
       "city": "Thanjavur",
       "state": "Tamil Nadu",
-      "phone": "+91-9652271344",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.7688,
       "lng": 79.1625
     },
@@ -9656,8 +10170,8 @@ window.ACCMED_DATA = {
       "hospital": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
       "city": "Thiruvananthapuram",
       "state": "Kerala",
-      "phone": "+91-9083531298",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.5426,
       "lng": 76.9485
     },
@@ -9666,8 +10180,8 @@ window.ACCMED_DATA = {
       "hospital": "New Kochi LifeLine Ortho & Trauma Nursing Home",
       "city": "Kochi",
       "state": "Kerala",
-      "phone": "+91-8610111846",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.9501,
       "lng": 76.2906
     },
@@ -9676,8 +10190,8 @@ window.ACCMED_DATA = {
       "hospital": "Kozhikode Sunrise Mother & Child Care Hospital",
       "city": "Kozhikode",
       "state": "Kerala",
-      "phone": "+91-9860598395",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.2794,
       "lng": 75.7544
     },
@@ -9686,8 +10200,8 @@ window.ACCMED_DATA = {
       "hospital": "Thrissur Central Apollo Multispeciality Hospital",
       "city": "Thrissur",
       "state": "Kerala",
-      "phone": "+91-9328766059",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.5288,
       "lng": 76.1813
     },
@@ -9696,8 +10210,8 @@ window.ACCMED_DATA = {
       "hospital": "New Kollam Narayana Multispeciality & Cardiac Care",
       "city": "Kollam",
       "state": "Kerala",
-      "phone": "+91-8312534219",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.9317,
       "lng": 76.6123
     },
@@ -9706,8 +10220,8 @@ window.ACCMED_DATA = {
       "hospital": "Kannur Medanta Critical Care & Research Centre",
       "city": "Kannur",
       "state": "Kerala",
-      "phone": "+91-8812810895",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.8554,
       "lng": 75.3492
     },
@@ -9716,8 +10230,8 @@ window.ACCMED_DATA = {
       "hospital": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Alappuzha",
       "state": "Kerala",
-      "phone": "+91-8874853204",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.4823,
       "lng": 76.3566
     },
@@ -9726,8 +10240,8 @@ window.ACCMED_DATA = {
       "hospital": "New Hyderabad Municipal Health & Diagnostic Centre",
       "city": "Hyderabad",
       "state": "Telangana",
-      "phone": "+91-8037444282",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.3973,
       "lng": 78.5021
     },
@@ -9736,8 +10250,8 @@ window.ACCMED_DATA = {
       "hospital": "Warangal Apollo Multispeciality Hospital",
       "city": "Warangal",
       "state": "Telangana",
-      "phone": "+91-8203597528",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.9384,
       "lng": 79.5786
     },
@@ -9746,8 +10260,8 @@ window.ACCMED_DATA = {
       "hospital": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
       "city": "Nizamabad",
       "state": "Telangana",
-      "phone": "+91-9328499925",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.6727,
       "lng": 78.1257
     },
@@ -9756,8 +10270,8 @@ window.ACCMED_DATA = {
       "hospital": "New Karimnagar District Civil & Referral Hospital",
       "city": "Karimnagar",
       "state": "Telangana",
-      "phone": "+91-9019025389",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.4497,
       "lng": 79.1641
     },
@@ -9766,8 +10280,8 @@ window.ACCMED_DATA = {
       "hospital": "Khammam LifeLine Ortho & Trauma Nursing Home",
       "city": "Khammam",
       "state": "Telangana",
-      "phone": "+91-9204390560",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.225,
       "lng": 80.188
     },
@@ -9776,8 +10290,8 @@ window.ACCMED_DATA = {
       "hospital": "Visakhapatnam Municipal Health & Diagnostic Centre",
       "city": "Visakhapatnam",
       "state": "Andhra Pradesh",
-      "phone": "+91-9566930078",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.6832,
       "lng": 83.2576
     },
@@ -9786,8 +10300,8 @@ window.ACCMED_DATA = {
       "hospital": "New Vijayawada Manipal Multispeciality Healthcare",
       "city": "Vijayawada",
       "state": "Andhra Pradesh",
-      "phone": "+91-9224264505",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.5224,
       "lng": 80.681
     },
@@ -9796,8 +10310,8 @@ window.ACCMED_DATA = {
       "hospital": "Guntur Narayana Multispeciality & Cardiac Care",
       "city": "Guntur",
       "state": "Andhra Pradesh",
-      "phone": "+91-9761397044",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.3327,
       "lng": 80.4574
     },
@@ -9806,8 +10320,8 @@ window.ACCMED_DATA = {
       "hospital": "Nellore Central District Civil & Referral Hospital",
       "city": "Nellore",
       "state": "Andhra Pradesh",
-      "phone": "+91-9952320730",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.4446,
       "lng": 79.9888
     },
@@ -9816,8 +10330,8 @@ window.ACCMED_DATA = {
       "hospital": "New Kurnool Sub-Divisional / State General Hospital",
       "city": "Kurnool",
       "state": "Andhra Pradesh",
-      "phone": "+91-9185420237",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.8615,
       "lng": 78.0063
     },
@@ -9826,8 +10340,8 @@ window.ACCMED_DATA = {
       "hospital": "Tirupati Municipal Health & Diagnostic Centre",
       "city": "Tirupati",
       "state": "Andhra Pradesh",
-      "phone": "+91-9794576255",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.605,
       "lng": 79.4221
     },
@@ -9836,8 +10350,8 @@ window.ACCMED_DATA = {
       "hospital": "Rajahmundry Central Manipal Multispeciality Healthcare",
       "city": "Rajahmundry",
       "state": "Andhra Pradesh",
-      "phone": "+91-8539153007",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.0289,
       "lng": 81.7993
     },
@@ -9846,8 +10360,8 @@ window.ACCMED_DATA = {
       "hospital": "New Anantapur Care & Cure Maternity Nursing Home",
       "city": "Anantapur",
       "state": "Andhra Pradesh",
-      "phone": "+91-8673086434",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.681,
       "lng": 77.6325
     },
@@ -9856,8 +10370,8 @@ window.ACCMED_DATA = {
       "hospital": "Ahmedabad District Civil & Referral Hospital",
       "city": "Ahmedabad",
       "state": "Gujarat",
-      "phone": "+91-9459717292",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.0188,
       "lng": 72.5725
     },
@@ -9866,8 +10380,8 @@ window.ACCMED_DATA = {
       "hospital": "Surat Central Sub-Divisional / State General Hospital",
       "city": "Surat",
       "state": "Gujarat",
-      "phone": "+91-9496883912",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1348,
       "lng": 72.8281
     },
@@ -9876,8 +10390,8 @@ window.ACCMED_DATA = {
       "hospital": "New Vadodara Max Super Speciality Medical Centre",
       "city": "Vadodara",
       "state": "Gujarat",
-      "phone": "+91-9009812853",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.2989,
       "lng": 73.2065
     },
@@ -9886,8 +10400,8 @@ window.ACCMED_DATA = {
       "hospital": "Rajkot Manipal Multispeciality Healthcare",
       "city": "Rajkot",
       "state": "Gujarat",
-      "phone": "+91-8714085800",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.2697,
       "lng": 70.7961
     },
@@ -9896,8 +10410,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhavnagar Central Care & Cure Maternity Nursing Home",
       "city": "Bhavnagar",
       "state": "Gujarat",
-      "phone": "+91-8208980931",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.804,
       "lng": 72.1867
     },
@@ -9906,8 +10420,8 @@ window.ACCMED_DATA = {
       "hospital": "New Jamnagar City Heart & Neuro Super Speciality",
       "city": "Jamnagar",
       "state": "Gujarat",
-      "phone": "+91-8226171875",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.4332,
       "lng": 70.0504
     },
@@ -9916,8 +10430,8 @@ window.ACCMED_DATA = {
       "hospital": "Junagadh Sub-Divisional / State General Hospital",
       "city": "Junagadh",
       "state": "Gujarat",
-      "phone": "+91-8443794085",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.5605,
       "lng": 70.4696
     },
@@ -9926,8 +10440,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhuj Central Max Super Speciality Medical Centre",
       "city": "Bhuj",
       "state": "Gujarat",
-      "phone": "+91-9377459081",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2814,
       "lng": 69.6575
     },
@@ -9936,8 +10450,8 @@ window.ACCMED_DATA = {
       "hospital": "New Gandhinagar Aster Prime Multispeciality Hospital",
       "city": "Gandhinagar",
       "state": "Gujarat",
-      "phone": "+91-9236959236",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.182,
       "lng": 72.674
     },
@@ -9946,8 +10460,8 @@ window.ACCMED_DATA = {
       "hospital": "Jaipur Care & Cure Maternity Nursing Home",
       "city": "Jaipur",
       "state": "Rajasthan",
-      "phone": "+91-9767127431",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.9247,
       "lng": 75.7751
     },
@@ -9956,8 +10470,8 @@ window.ACCMED_DATA = {
       "hospital": "Jodhpur Central City Heart & Neuro Super Speciality",
       "city": "Jodhpur",
       "state": "Rajasthan",
-      "phone": "+91-8584880419",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.2303,
       "lng": 72.9945
     },
@@ -9966,8 +10480,8 @@ window.ACCMED_DATA = {
       "hospital": "New Udaipur Fortis Memorial & Trauma Institute",
       "city": "Udaipur",
       "state": "Rajasthan",
-      "phone": "+91-8729710455",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.6059,
       "lng": 73.7508
     },
@@ -9976,8 +10490,8 @@ window.ACCMED_DATA = {
       "hospital": "Kota Max Super Speciality Medical Centre",
       "city": "Kota",
       "state": "Rajasthan",
-      "phone": "+91-9517198276",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.2313,
       "lng": 75.8587
     },
@@ -9986,8 +10500,8 @@ window.ACCMED_DATA = {
       "hospital": "Bikaner Central Aster Prime Multispeciality Hospital",
       "city": "Bikaner",
       "state": "Rajasthan",
-      "phone": "+91-9242840102",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.0027,
       "lng": 73.2996
     },
@@ -9996,8 +10510,8 @@ window.ACCMED_DATA = {
       "hospital": "New Ajmer Sunrise Mother & Child Care Hospital",
       "city": "Ajmer",
       "state": "Rajasthan",
-      "phone": "+91-8903234704",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.4849,
       "lng": 74.6579
     },
@@ -10006,8 +10520,8 @@ window.ACCMED_DATA = {
       "hospital": "Alwar City Heart & Neuro Super Speciality",
       "city": "Alwar",
       "state": "Rajasthan",
-      "phone": "+91-8369714222",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.5778,
       "lng": 76.6281
     },
@@ -10016,8 +10530,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhilwara Central Fortis Memorial & Trauma Institute",
       "city": "Bhilwara",
       "state": "Rajasthan",
-      "phone": "+91-8051241544",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.3172,
       "lng": 74.5994
     },
@@ -10026,8 +10540,8 @@ window.ACCMED_DATA = {
       "hospital": "New Sikar Medanta Critical Care & Research Centre",
       "city": "Sikar",
       "state": "Rajasthan",
-      "phone": "+91-8110068515",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.6172,
       "lng": 75.1561
     },
@@ -10036,8 +10550,8 @@ window.ACCMED_DATA = {
       "hospital": "Sri Ganganagar Aster Prime Multispeciality Hospital",
       "city": "Sri Ganganagar",
       "state": "Rajasthan",
-      "phone": "+91-8159542077",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.923,
       "lng": 73.8694
     },
@@ -10046,8 +10560,8 @@ window.ACCMED_DATA = {
       "hospital": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
       "city": "Jaisalmer",
       "state": "Rajasthan",
-      "phone": "+91-8767880747",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8931,
       "lng": 70.9374
     },
@@ -10056,8 +10570,8 @@ window.ACCMED_DATA = {
       "hospital": "New Barmer Apollo Multispeciality Hospital",
       "city": "Barmer",
       "state": "Rajasthan",
-      "phone": "+91-8184928367",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.7524,
       "lng": 71.3798
     },
@@ -10066,8 +10580,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhopal Fortis Memorial & Trauma Institute",
       "city": "Bhopal",
       "state": "Madhya Pradesh",
-      "phone": "+91-9887751799",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2661,
       "lng": 77.4344
     },
@@ -10076,8 +10590,8 @@ window.ACCMED_DATA = {
       "hospital": "Indore Central Medanta Critical Care & Research Centre",
       "city": "Indore",
       "state": "Madhya Pradesh",
-      "phone": "+91-9050741051",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7037,
       "lng": 75.8292
     },
@@ -10086,8 +10600,8 @@ window.ACCMED_DATA = {
       "hospital": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
       "city": "Jabalpur",
       "state": "Madhya Pradesh",
-      "phone": "+91-9708038972",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.1746,
       "lng": 79.9684
     },
@@ -10096,8 +10610,8 @@ window.ACCMED_DATA = {
       "hospital": "Gwalior Sunrise Mother & Child Care Hospital",
       "city": "Gwalior",
       "state": "Madhya Pradesh",
-      "phone": "+91-9824287550",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.2487,
       "lng": 78.2157
     },
@@ -10106,8 +10620,8 @@ window.ACCMED_DATA = {
       "hospital": "Ujjain Central Apollo Multispeciality Hospital",
       "city": "Ujjain",
       "state": "Madhya Pradesh",
-      "phone": "+91-9399882856",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.1761,
       "lng": 75.8263
     },
@@ -10116,8 +10630,8 @@ window.ACCMED_DATA = {
       "hospital": "New Sagar Narayana Multispeciality & Cardiac Care",
       "city": "Sagar",
       "state": "Madhya Pradesh",
-      "phone": "+91-9248978742",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.8243,
       "lng": 78.7311
     },
@@ -10126,8 +10640,8 @@ window.ACCMED_DATA = {
       "hospital": "Rewa Medanta Critical Care & Research Centre",
       "city": "Rewa",
       "state": "Madhya Pradesh",
-      "phone": "+91-8488949306",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.5263,
       "lng": 81.3241
     },
@@ -10136,8 +10650,8 @@ window.ACCMED_DATA = {
       "hospital": "Satna Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Satna",
       "state": "Madhya Pradesh",
-      "phone": "+91-9551641584",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.6284,
       "lng": 80.8163
     },
@@ -10146,8 +10660,8 @@ window.ACCMED_DATA = {
       "hospital": "New Ratlam Municipal Health & Diagnostic Centre",
       "city": "Ratlam",
       "state": "Madhya Pradesh",
-      "phone": "+91-8473070689",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3647,
       "lng": 75.0417
     },
@@ -10156,8 +10670,8 @@ window.ACCMED_DATA = {
       "hospital": "Chhindwara Apollo Multispeciality Hospital",
       "city": "Chhindwara",
       "state": "Madhya Pradesh",
-      "phone": "+91-9364883044",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.0598,
       "lng": 78.9293
     },
@@ -10166,8 +10680,8 @@ window.ACCMED_DATA = {
       "hospital": "Raipur Central Narayana Multispeciality & Cardiac Care",
       "city": "Raipur",
       "state": "Chhattisgarh",
-      "phone": "+91-8835536651",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.2378,
       "lng": 81.5959
     },
@@ -10176,8 +10690,8 @@ window.ACCMED_DATA = {
       "hospital": "Bilaspur Aster Prime Multispeciality Hospital",
       "city": "Bilaspur",
       "state": "Chhattisgarh",
-      "phone": "+91-9473858637",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.0471,
       "lng": 82.1589
     },
@@ -10186,8 +10700,8 @@ window.ACCMED_DATA = {
       "hospital": "Durg Central Sunrise Mother & Child Care Hospital",
       "city": "Durg",
       "state": "Chhattisgarh",
-      "phone": "+91-8624116755",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1719,
       "lng": 81.2988
     },
@@ -10196,8 +10710,8 @@ window.ACCMED_DATA = {
       "hospital": "Korba Sub-Divisional / State General Hospital",
       "city": "Korba",
       "state": "Chhattisgarh",
-      "phone": "+91-9975615183",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3894,
       "lng": 82.7252
     },
@@ -10206,8 +10720,8 @@ window.ACCMED_DATA = {
       "hospital": "Jagdalpur Central Max Super Speciality Medical Centre",
       "city": "Jagdalpur",
       "state": "Chhattisgarh",
-      "phone": "+91-9925398008",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0795,
       "lng": 82.0071
     },
@@ -10216,8 +10730,8 @@ window.ACCMED_DATA = {
       "hospital": "Ambikapur Narayana Multispeciality & Cardiac Care",
       "city": "Ambikapur",
       "state": "Chhattisgarh",
-      "phone": "+91-9091049739",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.1552,
       "lng": 83.1607
     },
@@ -10226,8 +10740,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhubaneswar Central District Civil & Referral Hospital",
       "city": "Bhubaneswar",
       "state": "Odisha",
-      "phone": "+91-8622625376",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.3159,
       "lng": 85.8448
     },
@@ -10236,8 +10750,8 @@ window.ACCMED_DATA = {
       "hospital": "Cuttack Sunrise Mother & Child Care Hospital",
       "city": "Cuttack",
       "state": "Odisha",
-      "phone": "+91-8794989220",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.4788,
       "lng": 85.8747
     },
@@ -10246,8 +10760,8 @@ window.ACCMED_DATA = {
       "hospital": "Rourkela Central Apollo Multispeciality Hospital",
       "city": "Rourkela",
       "state": "Odisha",
-      "phone": "+91-8784282362",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.2461,
       "lng": 84.8362
     },
@@ -10256,8 +10770,8 @@ window.ACCMED_DATA = {
       "hospital": "Brahmapur Max Super Speciality Medical Centre",
       "city": "Brahmapur",
       "state": "Odisha",
-      "phone": "+91-9527879946",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.3269,
       "lng": 84.7788
     },
@@ -10266,8 +10780,8 @@ window.ACCMED_DATA = {
       "hospital": "Sambalpur Central Aster Prime Multispeciality Hospital",
       "city": "Sambalpur",
       "state": "Odisha",
-      "phone": "+91-9178477215",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.4975,
       "lng": 83.9785
     },
@@ -10276,8 +10790,8 @@ window.ACCMED_DATA = {
       "hospital": "Balasore District Civil & Referral Hospital",
       "city": "Balasore",
       "state": "Odisha",
-      "phone": "+91-9538451973",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.5265,
       "lng": 86.9032
     },
@@ -10286,8 +10800,8 @@ window.ACCMED_DATA = {
       "hospital": "Puri Central Sub-Divisional / State General Hospital",
       "city": "Puri",
       "state": "Odisha",
-      "phone": "+91-9356315992",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.8185,
       "lng": 85.8089
     },
@@ -10296,8 +10810,8 @@ window.ACCMED_DATA = {
       "hospital": "Koraput Apollo Multispeciality Hospital",
       "city": "Koraput",
       "state": "Odisha",
-      "phone": "+91-8478112125",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.7944,
       "lng": 82.7471
     },
@@ -10306,8 +10820,8 @@ window.ACCMED_DATA = {
       "hospital": "Lucknow Central Narayana Multispeciality & Cardiac Care",
       "city": "Lucknow",
       "state": "Uttar Pradesh",
-      "phone": "+91-9897764732",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8303,
       "lng": 80.9219
     },
@@ -10316,8 +10830,8 @@ window.ACCMED_DATA = {
       "hospital": "Kanpur Aster Prime Multispeciality Hospital",
       "city": "Kanpur",
       "state": "Uttar Pradesh",
-      "phone": "+91-8753759786",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.4555,
       "lng": 80.3116
     },
@@ -10326,8 +10840,8 @@ window.ACCMED_DATA = {
       "hospital": "Varanasi Central Sunrise Mother & Child Care Hospital",
       "city": "Varanasi",
       "state": "Uttar Pradesh",
-      "phone": "+91-9804395800",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.3531,
       "lng": 82.9609
     },
@@ -10336,8 +10850,8 @@ window.ACCMED_DATA = {
       "hospital": "Agra Sub-Divisional / State General Hospital",
       "city": "Agra",
       "state": "Uttar Pradesh",
-      "phone": "+91-9601194108",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.1959,
       "lng": 78.005
     },
@@ -10346,8 +10860,8 @@ window.ACCMED_DATA = {
       "hospital": "Prayagraj Central Max Super Speciality Medical Centre",
       "city": "Prayagraj",
       "state": "Uttar Pradesh",
-      "phone": "+91-9154032185",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.407,
       "lng": 81.85
     },
@@ -10356,8 +10870,8 @@ window.ACCMED_DATA = {
       "hospital": "Meerut Narayana Multispeciality & Cardiac Care",
       "city": "Meerut",
       "state": "Uttar Pradesh",
-      "phone": "+91-8603081058",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.0237,
       "lng": 77.743
     },
@@ -10366,8 +10880,8 @@ window.ACCMED_DATA = {
       "hospital": "Bareilly Central District Civil & Referral Hospital",
       "city": "Bareilly",
       "state": "Uttar Pradesh",
-      "phone": "+91-9716814433",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.3941,
       "lng": 79.3963
     },
@@ -10376,8 +10890,8 @@ window.ACCMED_DATA = {
       "hospital": "Aligarh Sunrise Mother & Child Care Hospital",
       "city": "Aligarh",
       "state": "Uttar Pradesh",
-      "phone": "+91-8158910836",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.8904,
       "lng": 78.1154
     },
@@ -10386,8 +10900,8 @@ window.ACCMED_DATA = {
       "hospital": "Moradabad Central Apollo Multispeciality Hospital",
       "city": "Moradabad",
       "state": "Uttar Pradesh",
-      "phone": "+91-8758318908",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.8552,
       "lng": 78.734
     },
@@ -10396,8 +10910,8 @@ window.ACCMED_DATA = {
       "hospital": "Gorakhpur Max Super Speciality Medical Centre",
       "city": "Gorakhpur",
       "state": "Uttar Pradesh",
-      "phone": "+91-9657169770",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.7505,
       "lng": 83.3826
     },
@@ -10406,8 +10920,8 @@ window.ACCMED_DATA = {
       "hospital": "Jhansi Central Aster Prime Multispeciality Hospital",
       "city": "Jhansi",
       "state": "Uttar Pradesh",
-      "phone": "+91-9583396413",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.4474,
       "lng": 78.529
     },
@@ -10416,8 +10930,8 @@ window.ACCMED_DATA = {
       "hospital": "Mathura District Civil & Referral Hospital",
       "city": "Mathura",
       "state": "Uttar Pradesh",
-      "phone": "+91-9807663914",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.4533,
       "lng": 77.6761
     },
@@ -10426,8 +10940,8 @@ window.ACCMED_DATA = {
       "hospital": "Ayodhya Central Sub-Divisional / State General Hospital",
       "city": "Ayodhya",
       "state": "Uttar Pradesh",
-      "phone": "+91-8900280220",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8304,
       "lng": 82.1612
     },
@@ -10436,8 +10950,8 @@ window.ACCMED_DATA = {
       "hospital": "Patna Apollo Multispeciality Hospital",
       "city": "Patna",
       "state": "Bihar",
-      "phone": "+91-9410933496",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.5627,
       "lng": 85.1053
     },
@@ -10446,8 +10960,8 @@ window.ACCMED_DATA = {
       "hospital": "Gaya Central Narayana Multispeciality & Cardiac Care",
       "city": "Gaya",
       "state": "Bihar",
-      "phone": "+91-8487941584",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.7668,
       "lng": 85.0023
     },
@@ -10456,8 +10970,8 @@ window.ACCMED_DATA = {
       "hospital": "Bhagalpur Aster Prime Multispeciality Hospital",
       "city": "Bhagalpur",
       "state": "Bihar",
-      "phone": "+91-9161445038",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.2661,
       "lng": 86.9505
     },
@@ -10466,8 +10980,8 @@ window.ACCMED_DATA = {
       "hospital": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
       "city": "Muzaffarpur",
       "state": "Bihar",
-      "phone": "+91-9330470161",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1261,
       "lng": 85.4039
     },
@@ -10476,8 +10990,8 @@ window.ACCMED_DATA = {
       "hospital": "Purnia Sub-Divisional / State General Hospital",
       "city": "Purnia",
       "state": "Bihar",
-      "phone": "+91-8740049318",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.7918,
       "lng": 87.5031
     },
@@ -10486,8 +11000,8 @@ window.ACCMED_DATA = {
       "hospital": "Darbhanga Central Max Super Speciality Medical Centre",
       "city": "Darbhanga",
       "state": "Bihar",
-      "phone": "+91-8103822255",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1466,
       "lng": 85.882
     },
@@ -10496,8 +11010,8 @@ window.ACCMED_DATA = {
       "hospital": "Arrah Narayana Multispeciality & Cardiac Care",
       "city": "Arrah",
       "state": "Bihar",
-      "phone": "+91-9559717355",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.565,
       "lng": 84.6765
     },
@@ -10506,8 +11020,8 @@ window.ACCMED_DATA = {
       "hospital": "Ranchi Central District Civil & Referral Hospital",
       "city": "Ranchi",
       "state": "Jharkhand",
-      "phone": "+91-8270975517",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3717,
       "lng": 85.3212
     },
@@ -10516,8 +11030,8 @@ window.ACCMED_DATA = {
       "hospital": "Jamshedpur Sunrise Mother & Child Care Hospital",
       "city": "Jamshedpur",
       "state": "Jharkhand",
-      "phone": "+91-9085584167",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.8428,
       "lng": 86.2408
     },
@@ -10526,8 +11040,8 @@ window.ACCMED_DATA = {
       "hospital": "Dhanbad Central Apollo Multispeciality Hospital",
       "city": "Dhanbad",
       "state": "Jharkhand",
-      "phone": "+91-9730615577",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.7741,
       "lng": 86.4625
     },
@@ -10536,8 +11050,8 @@ window.ACCMED_DATA = {
       "hospital": "Bokaro Max Super Speciality Medical Centre",
       "city": "Bokaro",
       "state": "Jharkhand",
-      "phone": "+91-9857272324",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.651,
       "lng": 86.185
     },
@@ -10546,8 +11060,8 @@ window.ACCMED_DATA = {
       "hospital": "Hazaribagh Central Aster Prime Multispeciality Hospital",
       "city": "Hazaribagh",
       "state": "Jharkhand",
-      "phone": "+91-8918781176",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.9976,
       "lng": 85.3263
     },
@@ -10556,8 +11070,8 @@ window.ACCMED_DATA = {
       "hospital": "Deoghar District Civil & Referral Hospital",
       "city": "Deoghar",
       "state": "Jharkhand",
-      "phone": "+91-9030512052",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.5221,
       "lng": 86.7018
     },
@@ -10566,8 +11080,8 @@ window.ACCMED_DATA = {
       "hospital": "Chandigarh Central Sub-Divisional / State General Hospital",
       "city": "Chandigarh",
       "state": "Chandigarh",
-      "phone": "+91-9305120084",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.7172,
       "lng": 76.7845
     },
@@ -10576,8 +11090,8 @@ window.ACCMED_DATA = {
       "hospital": "Ludhiana Apollo Multispeciality Hospital",
       "city": "Ludhiana",
       "state": "Punjab",
-      "phone": "+91-9856961007",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.9152,
       "lng": 75.8605
     },
@@ -10586,8 +11100,8 @@ window.ACCMED_DATA = {
       "hospital": "Amritsar Central Narayana Multispeciality & Cardiac Care",
       "city": "Amritsar",
       "state": "Punjab",
-      "phone": "+91-9257728343",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.6572,
       "lng": 74.8874
     },
@@ -10596,8 +11110,8 @@ window.ACCMED_DATA = {
       "hospital": "Jalandhar Aster Prime Multispeciality Hospital",
       "city": "Jalandhar",
       "state": "Punjab",
-      "phone": "+91-8256975639",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.3456,
       "lng": 75.5639
     },
@@ -10606,8 +11120,8 @@ window.ACCMED_DATA = {
       "hospital": "Patiala Central Sunrise Mother & Child Care Hospital",
       "city": "Patiala",
       "state": "Punjab",
-      "phone": "+91-8320067290",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3184,
       "lng": 76.353
     },
@@ -10616,8 +11130,8 @@ window.ACCMED_DATA = {
       "hospital": "Bathinda Sub-Divisional / State General Hospital",
       "city": "Bathinda",
       "state": "Punjab",
-      "phone": "+91-9983090460",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.2474,
       "lng": 74.9372
     },
@@ -10626,8 +11140,8 @@ window.ACCMED_DATA = {
       "hospital": "Ambala Central Max Super Speciality Medical Centre",
       "city": "Ambala",
       "state": "Haryana",
-      "phone": "+91-9069413883",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3889,
       "lng": 76.7994
     },
@@ -10636,8 +11150,8 @@ window.ACCMED_DATA = {
       "hospital": "Panipat Narayana Multispeciality & Cardiac Care",
       "city": "Panipat",
       "state": "Haryana",
-      "phone": "+91-9476374304",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.3692,
       "lng": 76.9677
     },
@@ -10646,8 +11160,8 @@ window.ACCMED_DATA = {
       "hospital": "Rohtak Central District Civil & Referral Hospital",
       "city": "Rohtak",
       "state": "Haryana",
-      "phone": "+91-9230166603",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.8704,
       "lng": 76.6135
     },
@@ -10656,8 +11170,8 @@ window.ACCMED_DATA = {
       "hospital": "Hisar Sunrise Mother & Child Care Hospital",
       "city": "Hisar",
       "state": "Haryana",
-      "phone": "+91-9245421232",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.171,
       "lng": 75.7053
     },
@@ -10666,8 +11180,8 @@ window.ACCMED_DATA = {
       "hospital": "Karnal Central Apollo Multispeciality Hospital",
       "city": "Karnal",
       "state": "Haryana",
-      "phone": "+91-8807519634",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.6523,
       "lng": 76.9628
     },
@@ -10676,8 +11190,8 @@ window.ACCMED_DATA = {
       "hospital": "Shimla Max Super Speciality Medical Centre",
       "city": "Shimla",
       "state": "Himachal Pradesh",
-      "phone": "+91-8505561068",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.0901,
       "lng": 77.1419
     },
@@ -10686,8 +11200,8 @@ window.ACCMED_DATA = {
       "hospital": "Dharamshala Central Aster Prime Multispeciality Hospital",
       "city": "Dharamshala",
       "state": "Himachal Pradesh",
-      "phone": "+91-8017050405",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 32.2146,
       "lng": 76.3443
     },
@@ -10696,8 +11210,8 @@ window.ACCMED_DATA = {
       "hospital": "Mandi District Civil & Referral Hospital",
       "city": "Mandi",
       "state": "Himachal Pradesh",
-      "phone": "+91-8334927367",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.5562,
       "lng": 76.9127
     },
@@ -10706,8 +11220,8 @@ window.ACCMED_DATA = {
       "hospital": "Solan Central Sub-Divisional / State General Hospital",
       "city": "Solan",
       "state": "Himachal Pradesh",
-      "phone": "+91-9825182710",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.9055,
       "lng": 77.065
     },
@@ -10716,8 +11230,8 @@ window.ACCMED_DATA = {
       "hospital": "Dehradun Apollo Multispeciality Hospital",
       "city": "Dehradun",
       "state": "Uttarakhand",
-      "phone": "+91-8293656388",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3208,
       "lng": 78.04
     },
@@ -10726,8 +11240,8 @@ window.ACCMED_DATA = {
       "hospital": "Haridwar Central Narayana Multispeciality & Cardiac Care",
       "city": "Haridwar",
       "state": "Uttarakhand",
-      "phone": "+91-9063060493",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.9067,
       "lng": 78.1573
     },
@@ -10736,8 +11250,8 @@ window.ACCMED_DATA = {
       "hospital": "Haldwani Aster Prime Multispeciality Hospital",
       "city": "Haldwani",
       "state": "Uttarakhand",
-      "phone": "+91-8277583339",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.2507,
       "lng": 79.5513
     },
@@ -10746,8 +11260,8 @@ window.ACCMED_DATA = {
       "hospital": "Rishikesh Central Sunrise Mother & Child Care Hospital",
       "city": "Rishikesh",
       "state": "Uttarakhand",
-      "phone": "+91-9874178302",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.0605,
       "lng": 78.2581
     },
@@ -10756,8 +11270,8 @@ window.ACCMED_DATA = {
       "hospital": "Rudrapur Sub-Divisional / State General Hospital",
       "city": "Rudrapur",
       "state": "Uttarakhand",
-      "phone": "+91-8454945247",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.9716,
       "lng": 79.4135
     },
@@ -10766,8 +11280,8 @@ window.ACCMED_DATA = {
       "hospital": "Srinagar Central Max Super Speciality Medical Centre",
       "city": "Srinagar",
       "state": "Jammu and Kashmir",
-      "phone": "+91-8207331916",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 34.0785,
       "lng": 74.791
     },
@@ -10776,8 +11290,8 @@ window.ACCMED_DATA = {
       "hospital": "Jammu Narayana Multispeciality & Cardiac Care",
       "city": "Jammu",
       "state": "Jammu and Kashmir",
-      "phone": "+91-9586720082",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 32.7155,
       "lng": 74.8925
     },
@@ -10786,8 +11300,8 @@ window.ACCMED_DATA = {
       "hospital": "Anantnag Central District Civil & Referral Hospital",
       "city": "Anantnag",
       "state": "Jammu and Kashmir",
-      "phone": "+91-9624687831",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 33.7404,
       "lng": 75.1453
     },
@@ -10796,8 +11310,8 @@ window.ACCMED_DATA = {
       "hospital": "Leh Sunrise Mother & Child Care Hospital",
       "city": "Leh",
       "state": "Ladakh",
-      "phone": "+91-8443949932",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 34.1131,
       "lng": 77.5688
     },
@@ -10806,8 +11320,8 @@ window.ACCMED_DATA = {
       "hospital": "Kargil Central Apollo Multispeciality Hospital",
       "city": "Kargil",
       "state": "Ladakh",
-      "phone": "+91-9244853193",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 34.5491,
       "lng": 76.1293
     },
@@ -10816,8 +11330,8 @@ window.ACCMED_DATA = {
       "hospital": "Guwahati Max Super Speciality Medical Centre",
       "city": "Guwahati",
       "state": "Assam",
-      "phone": "+91-9947727842",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1285,
       "lng": 91.7445
     },
@@ -10826,8 +11340,8 @@ window.ACCMED_DATA = {
       "hospital": "Dibrugarh Central Aster Prime Multispeciality Hospital",
       "city": "Dibrugarh",
       "state": "Assam",
-      "phone": "+91-8658172784",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.4579,
       "lng": 94.9492
     },
@@ -10836,8 +11350,8 @@ window.ACCMED_DATA = {
       "hospital": "Silchar District Civil & Referral Hospital",
       "city": "Silchar",
       "state": "Assam",
-      "phone": "+91-9045748200",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.8521,
       "lng": 92.7895
     },
@@ -10846,8 +11360,8 @@ window.ACCMED_DATA = {
       "hospital": "Jorhat Central Sub-Divisional / State General Hospital",
       "city": "Jorhat",
       "state": "Assam",
-      "phone": "+91-9887041775",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.737,
       "lng": 94.1861
     },
@@ -10856,8 +11370,8 @@ window.ACCMED_DATA = {
       "hospital": "Tezpur Apollo Multispeciality Hospital",
       "city": "Tezpur",
       "state": "Assam",
-      "phone": "+91-9287557843",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.6219,
       "lng": 92.7977
     },
@@ -10866,8 +11380,8 @@ window.ACCMED_DATA = {
       "hospital": "Nagaon Central Narayana Multispeciality & Cardiac Care",
       "city": "Nagaon",
       "state": "Assam",
-      "phone": "+91-9940681516",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.3208,
       "lng": 92.7054
     },
@@ -10876,8 +11390,8 @@ window.ACCMED_DATA = {
       "hospital": "Shillong Aster Prime Multispeciality Hospital",
       "city": "Shillong",
       "state": "Meghalaya",
-      "phone": "+91-8088170505",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.6142,
       "lng": 91.8701
     },
@@ -10886,8 +11400,8 @@ window.ACCMED_DATA = {
       "hospital": "Tura Central Sunrise Mother & Child Care Hospital",
       "city": "Tura",
       "state": "Meghalaya",
-      "phone": "+91-8954619064",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.5397,
       "lng": 90.2263
     },
@@ -10896,8 +11410,8 @@ window.ACCMED_DATA = {
       "hospital": "Agartala Sub-Divisional / State General Hospital",
       "city": "Agartala",
       "state": "Tripura",
-      "phone": "+91-9340698208",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.8314,
       "lng": 91.2975
     },
@@ -10906,8 +11420,8 @@ window.ACCMED_DATA = {
       "hospital": "Udaipur Central Max Super Speciality Medical Centre",
       "city": "Udaipur",
       "state": "Tripura",
-      "phone": "+91-8793043119",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.546,
       "lng": 91.5005
     },
@@ -10916,8 +11430,8 @@ window.ACCMED_DATA = {
       "hospital": "Imphal Narayana Multispeciality & Cardiac Care",
       "city": "Imphal",
       "state": "Manipur",
-      "phone": "+91-9235319694",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.8129,
       "lng": 93.9446
     },
@@ -10926,8 +11440,8 @@ window.ACCMED_DATA = {
       "hospital": "Churachandpur Central District Civil & Referral Hospital",
       "city": "Churachandpur",
       "state": "Manipur",
-      "phone": "+91-9907862534",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.336,
       "lng": 93.7172
     },
@@ -10936,8 +11450,8 @@ window.ACCMED_DATA = {
       "hospital": "Aizawl Sunrise Mother & Child Care Hospital",
       "city": "Aizawl",
       "state": "Mizoram",
-      "phone": "+91-9370681256",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.69,
       "lng": 92.7551
     },
@@ -10946,8 +11460,8 @@ window.ACCMED_DATA = {
       "hospital": "Lunglei Central Apollo Multispeciality Hospital",
       "city": "Lunglei",
       "state": "Mizoram",
-      "phone": "+91-9759387833",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.8967,
       "lng": 92.7012
     },
@@ -10956,8 +11470,8 @@ window.ACCMED_DATA = {
       "hospital": "Kohima Max Super Speciality Medical Centre",
       "city": "Kohima",
       "state": "Nagaland",
-      "phone": "+91-8813496193",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.6883,
       "lng": 94.0819
     },
@@ -10966,8 +11480,8 @@ window.ACCMED_DATA = {
       "hospital": "Dimapur Central Aster Prime Multispeciality Hospital",
       "city": "Dimapur",
       "state": "Nagaland",
-      "phone": "+91-8145183822",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.9478,
       "lng": 93.7408
     },
@@ -10976,8 +11490,8 @@ window.ACCMED_DATA = {
       "hospital": "Itanagar District Civil & Referral Hospital",
       "city": "Itanagar",
       "state": "Arunachal Pradesh",
-      "phone": "+91-9309453463",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.1217,
       "lng": 93.5997
     },
@@ -10986,8 +11500,8 @@ window.ACCMED_DATA = {
       "hospital": "Pasighat Central Sub-Divisional / State General Hospital",
       "city": "Pasighat",
       "state": "Arunachal Pradesh",
-      "phone": "+91-8034522924",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.0439,
       "lng": 95.3248
     },
@@ -10996,8 +11510,8 @@ window.ACCMED_DATA = {
       "hospital": "Tawang Apollo Multispeciality Hospital",
       "city": "Tawang",
       "state": "Arunachal Pradesh",
-      "phone": "+91-9699983137",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.5925,
       "lng": 91.8654
     },
@@ -11006,8 +11520,8 @@ window.ACCMED_DATA = {
       "hospital": "Gangtok Central Narayana Multispeciality & Cardiac Care",
       "city": "Gangtok",
       "state": "Sikkim",
-      "phone": "+91-9460759036",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.3227,
       "lng": 88.6356
     },
@@ -11016,8 +11530,8 @@ window.ACCMED_DATA = {
       "hospital": "Namchi Aster Prime Multispeciality Hospital",
       "city": "Namchi",
       "state": "Sikkim",
-      "phone": "+91-9928675597",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.1391,
       "lng": 88.4037
     },
@@ -11026,8 +11540,8 @@ window.ACCMED_DATA = {
       "hospital": "Panaji Central Sunrise Mother & Child Care Hospital",
       "city": "Panaji",
       "state": "Goa",
-      "phone": "+91-9581923703",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.4745,
       "lng": 73.8614
     },
@@ -11036,8 +11550,8 @@ window.ACCMED_DATA = {
       "hospital": "Margao Sub-Divisional / State General Hospital",
       "city": "Margao",
       "state": "Goa",
-      "phone": "+91-8281325213",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.3097,
       "lng": 74.0046
     },
@@ -11046,8 +11560,8 @@ window.ACCMED_DATA = {
       "hospital": "Puducherry Central Max Super Speciality Medical Centre",
       "city": "Puducherry",
       "state": "Puducherry",
-      "phone": "+91-9141450880",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.929,
       "lng": 79.831
     },
@@ -11056,8 +11570,8 @@ window.ACCMED_DATA = {
       "hospital": "Port Blair Narayana Multispeciality & Cardiac Care",
       "city": "Port Blair",
       "state": "Andaman and Nicobar Islands",
-      "phone": "+91-9707573298",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.6113,
       "lng": 92.6943
     },
@@ -11066,8 +11580,8 @@ window.ACCMED_DATA = {
       "hospital": "Kavaratti Central District Civil & Referral Hospital",
       "city": "Kavaratti",
       "state": "Lakshadweep",
-      "phone": "+91-9482551800",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.5247,
       "lng": 72.5994
     },
@@ -11076,8 +11590,8 @@ window.ACCMED_DATA = {
       "hospital": "Daman Sunrise Mother & Child Care Hospital",
       "city": "Daman",
       "state": "Dadra and Nagar Haveli and Daman and Diu",
-      "phone": "+91-8377112960",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.4253,
       "lng": 72.8446
     },
@@ -11086,8 +11600,8 @@ window.ACCMED_DATA = {
       "hospital": "Silvassa Central Apollo Multispeciality Hospital",
       "city": "Silvassa",
       "state": "Dadra and Nagar Haveli and Daman and Diu",
-      "phone": "+91-8538541970",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.2779,
       "lng": 73.0125
     },
@@ -11096,8 +11610,8 @@ window.ACCMED_DATA = {
       "hospital": "Khardaha Municipal Health & Diagnostic Centre",
       "city": "Khardaha",
       "state": "West Bengal",
-      "phone": "+91-9084583380",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7176,
       "lng": 88.3715
     },
@@ -11106,8 +11620,8 @@ window.ACCMED_DATA = {
       "hospital": "New Kolkata Manipal Multispeciality Healthcare",
       "city": "Kolkata",
       "state": "West Bengal",
-      "phone": "+91-9327292543",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.5474,
       "lng": 88.3751
     },
@@ -11116,8 +11630,8 @@ window.ACCMED_DATA = {
       "hospital": "Howrah Narayana Multispeciality & Cardiac Care",
       "city": "Howrah",
       "state": "West Bengal",
-      "phone": "+91-9416061849",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.5581,
       "lng": 88.2727
     },
@@ -11126,8 +11640,8 @@ window.ACCMED_DATA = {
       "hospital": "Barrackpore Central District Civil & Referral Hospital",
       "city": "Barrackpore",
       "state": "West Bengal",
-      "phone": "+91-8646568926",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7748,
       "lng": 88.3794
     },
@@ -11136,8 +11650,8 @@ window.ACCMED_DATA = {
       "hospital": "New Barasat Sub-Divisional / State General Hospital",
       "city": "Barasat",
       "state": "West Bengal",
-      "phone": "+91-8703836972",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7071,
       "lng": 88.4952
     },
@@ -11146,8 +11660,8 @@ window.ACCMED_DATA = {
       "hospital": "Kalyani Municipal Health & Diagnostic Centre",
       "city": "Kalyani",
       "state": "West Bengal",
-      "phone": "+91-8205085674",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.9432,
       "lng": 88.4643
     },
@@ -11156,8 +11670,8 @@ window.ACCMED_DATA = {
       "hospital": "Durgapur Central Manipal Multispeciality Healthcare",
       "city": "Durgapur",
       "state": "West Bengal",
-      "phone": "+91-8612657945",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.5065,
       "lng": 87.3085
     },
@@ -11166,8 +11680,8 @@ window.ACCMED_DATA = {
       "hospital": "New Asansol Care & Cure Maternity Nursing Home",
       "city": "Asansol",
       "state": "West Bengal",
-      "phone": "+91-8859697910",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.7029,
       "lng": 86.9546
     }
@@ -11180,19 +11694,17 @@ window.ACCMED_DATA = {
       "state": "West Bengal",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828361231",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7086,
-      "lng": 88.3656
+      "lng": 88.3656,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kolkata Central Blood Bank & Component Centre",
@@ -11200,17 +11712,18 @@ window.ACCMED_DATA = {
       "city": "Kolkata",
       "state": "West Bengal",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826300816",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.5796,
-      "lng": 88.3517
+      "lng": 88.3517,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Howrah Central Blood Bank & Component Centre",
@@ -11218,18 +11731,18 @@ window.ACCMED_DATA = {
       "city": "Howrah",
       "state": "West Bengal",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826856650",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.6052,
-      "lng": 88.2887
+      "lng": 88.2887,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Barrackpore Central Blood Bank & Component Centre",
@@ -11237,18 +11750,19 @@ window.ACCMED_DATA = {
       "city": "Barrackpore",
       "state": "West Bengal",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828946016",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7914,
-      "lng": 88.4218
+      "lng": 88.4218,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Barasat Central Blood Bank & Component Centre",
@@ -11256,20 +11770,19 @@ window.ACCMED_DATA = {
       "city": "Barasat",
       "state": "West Bengal",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827982367",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.6916,
-      "lng": 88.4496
+      "lng": 88.4496,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kalyani Central Blood Bank & Component Centre",
@@ -11277,17 +11790,18 @@ window.ACCMED_DATA = {
       "city": "Kalyani",
       "state": "West Bengal",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824028290",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.9542,
-      "lng": 88.4039
+      "lng": 88.4039,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Durgapur Central Blood Bank & Component Centre",
@@ -11296,17 +11810,17 @@ window.ACCMED_DATA = {
       "state": "West Bengal",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826179032",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.5359,
-      "lng": 87.3128
+      "lng": 87.3128,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Asansol Central Blood Bank & Component Centre",
@@ -11314,18 +11828,18 @@ window.ACCMED_DATA = {
       "city": "Asansol",
       "state": "West Bengal",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826563876",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.6816,
-      "lng": 86.9584
+      "lng": 86.9584,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Siliguri Central Blood Bank & Component Centre",
@@ -11334,19 +11848,18 @@ window.ACCMED_DATA = {
       "state": "West Bengal",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826612058",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.702,
-      "lng": 88.4061
+      "lng": 88.4061,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Malda Central Blood Bank & Component Centre",
@@ -11358,13 +11871,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828888207",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.0443,
-      "lng": 88.1756
+      "lng": 88.1756,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kharagpur Central Blood Bank & Component Centre",
@@ -11376,14 +11891,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824532388",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3504,
-      "lng": 87.2312
+      "lng": 87.2312,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Burdwan Central Blood Bank & Component Centre",
@@ -11391,18 +11906,18 @@ window.ACCMED_DATA = {
       "city": "Burdwan",
       "state": "West Bengal",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824264001",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2074,
-      "lng": 87.8889
+      "lng": 87.8889,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Haldia Central Blood Bank & Component Centre",
@@ -11410,20 +11925,18 @@ window.ACCMED_DATA = {
       "city": "Haldia",
       "state": "West Bengal",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828291015",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.031,
-      "lng": 88.0585
+      "lng": 88.0585,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Berhampore Central Blood Bank & Component Centre",
@@ -11431,17 +11944,19 @@ window.ACCMED_DATA = {
       "city": "Berhampore",
       "state": "West Bengal",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9823183338",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.1034,
-      "lng": 88.2268
+      "lng": 88.2268,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jalpaiguri Central Blood Bank & Component Centre",
@@ -11449,18 +11964,19 @@ window.ACCMED_DATA = {
       "city": "Jalpaiguri",
       "state": "West Bengal",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826331623",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.5586,
-      "lng": 88.72
+      "lng": 88.72,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Cooch Behar Central Blood Bank & Component Centre",
@@ -11468,18 +11984,18 @@ window.ACCMED_DATA = {
       "city": "Cooch Behar",
       "state": "West Bengal",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827270893",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.3379,
-      "lng": 89.4475
+      "lng": 89.4475,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Krishnanagar Central Blood Bank & Component Centre",
@@ -11490,17 +12006,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829083809",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.4285,
-      "lng": 88.5012
+      "lng": 88.5012,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bankura Central Blood Bank & Component Centre",
@@ -11508,17 +12022,18 @@ window.ACCMED_DATA = {
       "city": "Bankura",
       "state": "West Bengal",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9823828114",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2365,
-      "lng": 87.1021
+      "lng": 87.1021,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Purulia Central Blood Bank & Component Centre",
@@ -11530,14 +12045,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824992477",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3156,
-      "lng": 86.3436
+      "lng": 86.3436,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Raiganj Central Blood Bank & Component Centre",
@@ -11546,17 +12062,18 @@ window.ACCMED_DATA = {
       "state": "West Bengal",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827660248",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.616,
-      "lng": 88.1544
+      "lng": 88.1544,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "New Delhi Central Blood Bank & Component Centre",
@@ -11565,19 +12082,17 @@ window.ACCMED_DATA = {
       "state": "Delhi",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827903399",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6333,
-      "lng": 77.2303
+      "lng": 77.2303,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Dwarka Central Blood Bank & Component Centre",
@@ -11585,17 +12100,18 @@ window.ACCMED_DATA = {
       "city": "Dwarka",
       "state": "Delhi",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827777736",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.593,
-      "lng": 77.0518
+      "lng": 77.0518,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rohini Central Blood Bank & Component Centre",
@@ -11603,18 +12119,18 @@ window.ACCMED_DATA = {
       "city": "Rohini",
       "state": "Delhi",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825421433",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.7261,
-      "lng": 77.1284
+      "lng": 77.1284,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Saket Central Blood Bank & Component Centre",
@@ -11622,18 +12138,19 @@ window.ACCMED_DATA = {
       "city": "Saket",
       "state": "Delhi",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826259596",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.5279,
-      "lng": 77.2271
+      "lng": 77.2271,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Gurugram Central Blood Bank & Component Centre",
@@ -11641,20 +12158,19 @@ window.ACCMED_DATA = {
       "city": "Gurugram",
       "state": "Haryana",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826892507",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.4632,
-      "lng": 77.0658
+      "lng": 77.0658,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Faridabad Central Blood Bank & Component Centre",
@@ -11662,17 +12178,18 @@ window.ACCMED_DATA = {
       "city": "Faridabad",
       "state": "Haryana",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824057106",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.4278,
-      "lng": 77.3301
+      "lng": 77.3301,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Noida Central Blood Bank & Component Centre",
@@ -11681,17 +12198,17 @@ window.ACCMED_DATA = {
       "state": "Uttar Pradesh",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825282339",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.5193,
-      "lng": 77.4309
+      "lng": 77.4309,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ghaziabad Central Blood Bank & Component Centre",
@@ -11699,18 +12216,18 @@ window.ACCMED_DATA = {
       "city": "Ghaziabad",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826986441",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.6502,
-      "lng": 77.4828
+      "lng": 77.4828,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Mumbai Central Blood Bank & Component Centre",
@@ -11719,19 +12236,18 @@ window.ACCMED_DATA = {
       "state": "Maharashtra",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9823951398",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0711,
-      "lng": 72.9172
+      "lng": 72.9172,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Pune Central Blood Bank & Component Centre",
@@ -11743,13 +12259,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825217298",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.4972,
-      "lng": 73.8757
+      "lng": 73.8757,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Nagpur Central Blood Bank & Component Centre",
@@ -11761,14 +12279,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829018441",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1339,
-      "lng": 79.1051
+      "lng": 79.1051,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Nashik Central Blood Bank & Component Centre",
@@ -11776,18 +12294,18 @@ window.ACCMED_DATA = {
       "city": "Nashik",
       "state": "Maharashtra",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828553553",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.9918,
-      "lng": 73.7991
+      "lng": 73.7991,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Aurangabad Central Blood Bank & Component Centre",
@@ -11795,20 +12313,18 @@ window.ACCMED_DATA = {
       "city": "Aurangabad",
       "state": "Maharashtra",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824986659",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.9013,
-      "lng": 75.3677
+      "lng": 75.3677,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Solapur Central Blood Bank & Component Centre",
@@ -11816,17 +12332,19 @@ window.ACCMED_DATA = {
       "city": "Solapur",
       "state": "Maharashtra",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828043457",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.648,
-      "lng": 75.8889
+      "lng": 75.8889,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kolhapur Central Blood Bank & Component Centre",
@@ -11834,18 +12352,19 @@ window.ACCMED_DATA = {
       "city": "Kolhapur",
       "state": "Maharashtra",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827788764",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.6785,
-      "lng": 74.2816
+      "lng": 74.2816,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Amravati Central Blood Bank & Component Centre",
@@ -11853,18 +12372,18 @@ window.ACCMED_DATA = {
       "city": "Amravati",
       "state": "Maharashtra",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825731962",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.9151,
-      "lng": 77.7337
+      "lng": 77.7337,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Thane Central Blood Bank & Component Centre",
@@ -11875,17 +12394,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827600309",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.2571,
-      "lng": 72.9924
+      "lng": 72.9924,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Navi Mumbai Central Blood Bank & Component Centre",
@@ -11893,17 +12410,18 @@ window.ACCMED_DATA = {
       "city": "Navi Mumbai",
       "state": "Maharashtra",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824091809",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0038,
-      "lng": 73.0497
+      "lng": 73.0497,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Nanded Central Blood Bank & Component Centre",
@@ -11915,14 +12433,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826753641",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.1718,
-      "lng": 77.3604
+      "lng": 77.3604,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jalgaon Central Blood Bank & Component Centre",
@@ -11931,17 +12450,18 @@ window.ACCMED_DATA = {
       "state": "Maharashtra",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828810897",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.9779,
-      "lng": 75.5919
+      "lng": 75.5919,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bengaluru Central Blood Bank & Component Centre",
@@ -11950,19 +12470,17 @@ window.ACCMED_DATA = {
       "state": "Karnataka",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825411204",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.9433,
-      "lng": 77.5804
+      "lng": 77.5804,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Mysuru Central Blood Bank & Component Centre",
@@ -11970,17 +12488,18 @@ window.ACCMED_DATA = {
       "city": "Mysuru",
       "state": "Karnataka",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825401318",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.3167,
-      "lng": 76.6535
+      "lng": 76.6535,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Mangaluru Central Blood Bank & Component Centre",
@@ -11988,18 +12507,18 @@ window.ACCMED_DATA = {
       "city": "Mangaluru",
       "state": "Karnataka",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827438475",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.8855,
-      "lng": 74.8666
+      "lng": 74.8666,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Hubballi Central Blood Bank & Component Centre",
@@ -12007,18 +12526,19 @@ window.ACCMED_DATA = {
       "city": "Hubballi",
       "state": "Karnataka",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828606992",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.3578,
-      "lng": 75.1202
+      "lng": 75.1202,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Belagavi Central Blood Bank & Component Centre",
@@ -12026,20 +12546,19 @@ window.ACCMED_DATA = {
       "city": "Belagavi",
       "state": "Karnataka",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828663690",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.8733,
-      "lng": 74.5192
+      "lng": 74.5192,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kalaburagi Central Blood Bank & Component Centre",
@@ -12047,17 +12566,18 @@ window.ACCMED_DATA = {
       "city": "Kalaburagi",
       "state": "Karnataka",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826735712",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.3309,
-      "lng": 76.8166
+      "lng": 76.8166,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Davanagere Central Blood Bank & Component Centre",
@@ -12066,17 +12586,17 @@ window.ACCMED_DATA = {
       "state": "Karnataka",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826460267",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.4608,
-      "lng": 75.9208
+      "lng": 75.9208,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ballari Central Blood Bank & Component Centre",
@@ -12084,18 +12604,18 @@ window.ACCMED_DATA = {
       "city": "Ballari",
       "state": "Karnataka",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828253989",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.0996,
-      "lng": 76.9433
+      "lng": 76.9433,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Shivamogga Central Blood Bank & Component Centre",
@@ -12104,19 +12624,18 @@ window.ACCMED_DATA = {
       "state": "Karnataka",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824161440",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.9484,
-      "lng": 75.5648
+      "lng": 75.5648,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Chennai Central Blood Bank & Component Centre",
@@ -12128,13 +12647,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828959273",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.0985,
-      "lng": 80.2987
+      "lng": 80.2987,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Coimbatore Central Blood Bank & Component Centre",
@@ -12146,14 +12667,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827879027",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.0086,
-      "lng": 76.9933
+      "lng": 76.9933,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Madurai Central Blood Bank & Component Centre",
@@ -12161,18 +12682,18 @@ window.ACCMED_DATA = {
       "city": "Madurai",
       "state": "Tamil Nadu",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825181007",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.9248,
-      "lng": 78.1056
+      "lng": 78.1056,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Tiruchirappalli Central Blood Bank & Component Centre",
@@ -12180,20 +12701,18 @@ window.ACCMED_DATA = {
       "city": "Tiruchirappalli",
       "state": "Tamil Nadu",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825790739",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.7775,
-      "lng": 78.7109
+      "lng": 78.7109,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Salem Central Blood Bank & Component Centre",
@@ -12201,17 +12720,19 @@ window.ACCMED_DATA = {
       "city": "Salem",
       "state": "Tamil Nadu",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828168851",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.6925,
-      "lng": 78.1691
+      "lng": 78.1691,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Tirunelveli Central Blood Bank & Component Centre",
@@ -12219,18 +12740,19 @@ window.ACCMED_DATA = {
       "city": "Tirunelveli",
       "state": "Tamil Nadu",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829153286",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.7349,
-      "lng": 77.7204
+      "lng": 77.7204,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Vellore Central Blood Bank & Component Centre",
@@ -12238,18 +12760,18 @@ window.ACCMED_DATA = {
       "city": "Vellore",
       "state": "Tamil Nadu",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828688319",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 12.9392,
-      "lng": 79.1293
+      "lng": 79.1293,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Erode Central Blood Bank & Component Centre",
@@ -12260,17 +12782,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824485640",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.3754,
-      "lng": 77.6898
+      "lng": 77.6898,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Thanjavur Central Blood Bank & Component Centre",
@@ -12278,17 +12798,18 @@ window.ACCMED_DATA = {
       "city": "Thanjavur",
       "state": "Tamil Nadu",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827280934",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.7471,
-      "lng": 79.1744
+      "lng": 79.1744,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Thiruvananthapuram Central Blood Bank & Component Centre",
@@ -12300,14 +12821,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825156470",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.5638,
-      "lng": 76.9694
+      "lng": 76.9694,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kochi Central Blood Bank & Component Centre",
@@ -12316,17 +12838,18 @@ window.ACCMED_DATA = {
       "state": "Kerala",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7028452571",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.9153,
-      "lng": 76.2973
+      "lng": 76.2973,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kozhikode Central Blood Bank & Component Centre",
@@ -12335,19 +12858,17 @@ window.ACCMED_DATA = {
       "state": "Kerala",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7125298641",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.2263,
-      "lng": 75.7692
+      "lng": 75.7692,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Thrissur Central Blood Bank & Component Centre",
@@ -12355,17 +12876,18 @@ window.ACCMED_DATA = {
       "city": "Thrissur",
       "state": "Kerala",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7223691393",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 10.5173,
-      "lng": 76.2467
+      "lng": 76.2467,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kollam Central Blood Bank & Component Centre",
@@ -12373,18 +12895,18 @@ window.ACCMED_DATA = {
       "city": "Kollam",
       "state": "Kerala",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7324388525",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 8.8573,
-      "lng": 76.6241
+      "lng": 76.6241,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kannur Central Blood Bank & Component Centre",
@@ -12392,18 +12914,19 @@ window.ACCMED_DATA = {
       "city": "Kannur",
       "state": "Kerala",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7428867339",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 11.8949,
-      "lng": 75.3647
+      "lng": 75.3647,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Alappuzha Central Blood Bank & Component Centre",
@@ -12411,20 +12934,19 @@ window.ACCMED_DATA = {
       "city": "Alappuzha",
       "state": "Kerala",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7523765034",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 9.5144,
-      "lng": 76.2989
+      "lng": 76.2989,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Hyderabad Central Blood Bank & Component Centre",
@@ -12432,17 +12954,18 @@ window.ACCMED_DATA = {
       "city": "Hyderabad",
       "state": "Telangana",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7626999744",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.3512,
-      "lng": 78.4942
+      "lng": 78.4942,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Warangal Central Blood Bank & Component Centre",
@@ -12451,17 +12974,17 @@ window.ACCMED_DATA = {
       "state": "Telangana",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7727357414",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.9833,
-      "lng": 79.5548
+      "lng": 79.5548,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Nizamabad Central Blood Bank & Component Centre",
@@ -12469,18 +12992,18 @@ window.ACCMED_DATA = {
       "city": "Nizamabad",
       "state": "Telangana",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7828835091",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.66,
-      "lng": 78.0637
+      "lng": 78.0637,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Karimnagar Central Blood Bank & Component Centre",
@@ -12489,19 +13012,18 @@ window.ACCMED_DATA = {
       "state": "Telangana",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7926542626",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.4541,
-      "lng": 79.127
+      "lng": 79.127,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Khammam Central Blood Bank & Component Centre",
@@ -12513,13 +13035,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8024920545",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.2379,
-      "lng": 80.1699
+      "lng": 80.1699,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Visakhapatnam Central Blood Bank & Component Centre",
@@ -12531,14 +13055,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8123859221",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.6551,
-      "lng": 83.2079
+      "lng": 83.2079,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Vijayawada Central Blood Bank & Component Centre",
@@ -12546,18 +13070,18 @@ window.ACCMED_DATA = {
       "city": "Vijayawada",
       "state": "Andhra Pradesh",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8225510335",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.4772,
-      "lng": 80.6699
+      "lng": 80.6699,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Guntur Central Blood Bank & Component Centre",
@@ -12565,20 +13089,18 @@ window.ACCMED_DATA = {
       "city": "Guntur",
       "state": "Andhra Pradesh",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8324116911",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 16.318,
-      "lng": 80.4507
+      "lng": 80.4507,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Nellore Central Blood Bank & Component Centre",
@@ -12586,17 +13108,19 @@ window.ACCMED_DATA = {
       "city": "Nellore",
       "state": "Andhra Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8423573878",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.445,
-      "lng": 79.9472
+      "lng": 79.9472,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kurnool Central Blood Bank & Component Centre",
@@ -12604,18 +13128,19 @@ window.ACCMED_DATA = {
       "city": "Kurnool",
       "state": "Andhra Pradesh",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8528452764",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 15.8012,
-      "lng": 78.0254
+      "lng": 78.0254,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Tirupati Central Blood Bank & Component Centre",
@@ -12623,18 +13148,18 @@ window.ACCMED_DATA = {
       "city": "Tirupati",
       "state": "Andhra Pradesh",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825381163",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 13.639,
-      "lng": 79.3913
+      "lng": 79.3913,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rajahmundry Central Blood Bank & Component Centre",
@@ -12645,17 +13170,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827055516",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 17.0098,
-      "lng": 81.7994
+      "lng": 81.7994,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Anantapur Central Blood Bank & Component Centre",
@@ -12663,17 +13186,18 @@ window.ACCMED_DATA = {
       "city": "Anantapur",
       "state": "Andhra Pradesh",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825432143",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 14.6488,
-      "lng": 77.5686
+      "lng": 77.5686,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ahmedabad Central Blood Bank & Component Centre",
@@ -12685,14 +13209,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824650799",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.0297,
-      "lng": 72.5621
+      "lng": 72.5621,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Surat Central Blood Bank & Component Centre",
@@ -12701,17 +13226,18 @@ window.ACCMED_DATA = {
       "state": "Gujarat",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827227574",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1554,
-      "lng": 72.8023
+      "lng": 72.8023,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Vadodara Central Blood Bank & Component Centre",
@@ -12720,19 +13246,17 @@ window.ACCMED_DATA = {
       "state": "Gujarat",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825956893",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3188,
-      "lng": 73.1611
+      "lng": 73.1611,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rajkot Central Blood Bank & Component Centre",
@@ -12740,17 +13264,18 @@ window.ACCMED_DATA = {
       "city": "Rajkot",
       "state": "Gujarat",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828682984",
-      "website": "https://www.manipalhospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3119,
-      "lng": 70.8108
+      "lng": 70.8108,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhavnagar Central Blood Bank & Component Centre",
@@ -12758,18 +13283,18 @@ window.ACCMED_DATA = {
       "city": "Bhavnagar",
       "state": "Gujarat",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829441491",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.7266,
-      "lng": 72.1797
+      "lng": 72.1797,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jamnagar Central Blood Bank & Component Centre",
@@ -12777,18 +13302,19 @@ window.ACCMED_DATA = {
       "city": "Jamnagar",
       "state": "Gujarat",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826187695",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.4471,
-      "lng": 70.0663
+      "lng": 70.0663,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Junagadh Central Blood Bank & Component Centre",
@@ -12796,20 +13322,19 @@ window.ACCMED_DATA = {
       "city": "Junagadh",
       "state": "Gujarat",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825247677",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.542,
-      "lng": 70.4415
+      "lng": 70.4415,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhuj Central Blood Bank & Component Centre",
@@ -12817,17 +13342,18 @@ window.ACCMED_DATA = {
       "city": "Bhuj",
       "state": "Gujarat",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824130874",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2647,
-      "lng": 69.6904
+      "lng": 69.6904,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Gandhinagar Central Blood Bank & Component Centre",
@@ -12836,17 +13362,17 @@ window.ACCMED_DATA = {
       "state": "Gujarat",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825688772",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2152,
-      "lng": 72.6059
+      "lng": 72.6059,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jaipur Central Blood Bank & Component Centre",
@@ -12854,18 +13380,18 @@ window.ACCMED_DATA = {
       "city": "Jaipur",
       "state": "Rajasthan",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827879755",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.9234,
-      "lng": 75.753
+      "lng": 75.753,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jodhpur Central Blood Bank & Component Centre",
@@ -12874,19 +13400,18 @@ window.ACCMED_DATA = {
       "state": "Rajasthan",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9823798097",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.2779,
-      "lng": 73.059
+      "lng": 73.059,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Udaipur Central Blood Bank & Component Centre",
@@ -12898,13 +13423,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824811943",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.5763,
-      "lng": 73.7396
+      "lng": 73.7396,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kota Central Blood Bank & Component Centre",
@@ -12916,14 +13443,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827243169",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.203,
-      "lng": 75.8794
+      "lng": 75.8794,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bikaner Central Blood Bank & Component Centre",
@@ -12931,18 +13458,18 @@ window.ACCMED_DATA = {
       "city": "Bikaner",
       "state": "Rajasthan",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827671786",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.0593,
-      "lng": 73.3335
+      "lng": 73.3335,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ajmer Central Blood Bank & Component Centre",
@@ -12950,20 +13477,18 @@ window.ACCMED_DATA = {
       "city": "Ajmer",
       "state": "Rajasthan",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9823868548",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.4569,
-      "lng": 74.601
+      "lng": 74.601,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Alwar Central Blood Bank & Component Centre",
@@ -12971,17 +13496,19 @@ window.ACCMED_DATA = {
       "city": "Alwar",
       "state": "Rajasthan",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825546249",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.5162,
-      "lng": 76.5994
+      "lng": 76.5994,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhilwara Central Blood Bank & Component Centre",
@@ -12989,18 +13516,19 @@ window.ACCMED_DATA = {
       "city": "Bhilwara",
       "state": "Rajasthan",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827082842",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.3412,
-      "lng": 74.6416
+      "lng": 74.6416,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Sikar Central Blood Bank & Component Centre",
@@ -13008,18 +13536,18 @@ window.ACCMED_DATA = {
       "city": "Sikar",
       "state": "Rajasthan",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827955408",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.6308,
-      "lng": 75.1337
+      "lng": 75.1337,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Sri Ganganagar Central Blood Bank & Component Centre",
@@ -13030,17 +13558,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827134771",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.8704,
-      "lng": 73.8801
+      "lng": 73.8801,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jaisalmer Central Blood Bank & Component Centre",
@@ -13048,17 +13574,18 @@ window.ACCMED_DATA = {
       "city": "Jaisalmer",
       "state": "Rajasthan",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828935920",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8879,
-      "lng": 70.875
+      "lng": 70.875,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Barmer Central Blood Bank & Component Centre",
@@ -13070,14 +13597,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824438942",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.753,
-      "lng": 71.373
+      "lng": 71.373,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhopal Central Blood Bank & Component Centre",
@@ -13086,17 +13614,18 @@ window.ACCMED_DATA = {
       "state": "Madhya Pradesh",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825087378",
-      "website": "https://www.fortishealthcare.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.2628,
-      "lng": 77.4039
+      "lng": 77.4039,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Indore Central Blood Bank & Component Centre",
@@ -13105,19 +13634,17 @@ window.ACCMED_DATA = {
       "state": "Madhya Pradesh",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829112745",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7407,
-      "lng": 75.8697
+      "lng": 75.8697,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jabalpur Central Blood Bank & Component Centre",
@@ -13125,17 +13652,18 @@ window.ACCMED_DATA = {
       "city": "Jabalpur",
       "state": "Madhya Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829194990",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.1468,
-      "lng": 80.0023
+      "lng": 80.0023,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Gwalior Central Blood Bank & Component Centre",
@@ -13143,18 +13671,18 @@ window.ACCMED_DATA = {
       "city": "Gwalior",
       "state": "Madhya Pradesh",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825809573",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1829,
-      "lng": 78.1497
+      "lng": 78.1497,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ujjain Central Blood Bank & Component Centre",
@@ -13162,18 +13690,19 @@ window.ACCMED_DATA = {
       "city": "Ujjain",
       "state": "Madhya Pradesh",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827460369",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.1458,
-      "lng": 75.7975
+      "lng": 75.7975,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Sagar Central Blood Bank & Component Centre",
@@ -13181,20 +13710,19 @@ window.ACCMED_DATA = {
       "city": "Sagar",
       "state": "Madhya Pradesh",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824285189",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.8235,
-      "lng": 78.7571
+      "lng": 78.7571,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rewa Central Blood Bank & Component Centre",
@@ -13202,17 +13730,18 @@ window.ACCMED_DATA = {
       "city": "Rewa",
       "state": "Madhya Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825304919",
-      "website": "https://www.medanta.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.5058,
-      "lng": 81.3203
+      "lng": 81.3203,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Satna Central Blood Bank & Component Centre",
@@ -13221,17 +13750,17 @@ window.ACCMED_DATA = {
       "state": "Madhya Pradesh",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829724019",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.5614,
-      "lng": 80.8319
+      "lng": 80.8319,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ratlam Central Blood Bank & Component Centre",
@@ -13239,18 +13768,18 @@ window.ACCMED_DATA = {
       "city": "Ratlam",
       "state": "Madhya Pradesh",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826755706",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3333,
-      "lng": 75.0593
+      "lng": 75.0593,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Chhindwara Central Blood Bank & Component Centre",
@@ -13259,19 +13788,18 @@ window.ACCMED_DATA = {
       "state": "Madhya Pradesh",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826029973",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.0308,
-      "lng": 78.9084
+      "lng": 78.9084,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Raipur Central Blood Bank & Component Centre",
@@ -13283,13 +13811,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826117730",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.27,
-      "lng": 81.599
+      "lng": 81.599,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bilaspur Central Blood Bank & Component Centre",
@@ -13301,14 +13831,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824117348",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.0665,
-      "lng": 82.1352
+      "lng": 82.1352,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Durg Central Blood Bank & Component Centre",
@@ -13316,18 +13846,18 @@ window.ACCMED_DATA = {
       "city": "Durg",
       "state": "Chhattisgarh",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828273416",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.1555,
-      "lng": 81.3019
+      "lng": 81.3019,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Korba Central Blood Bank & Component Centre",
@@ -13335,20 +13865,18 @@ window.ACCMED_DATA = {
       "city": "Korba",
       "state": "Chhattisgarh",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828724232",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.3697,
-      "lng": 82.7498
+      "lng": 82.7498,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jagdalpur Central Blood Bank & Component Centre",
@@ -13356,17 +13884,19 @@ window.ACCMED_DATA = {
       "city": "Jagdalpur",
       "state": "Chhattisgarh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828179595",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.0636,
-      "lng": 82.0087
+      "lng": 82.0087,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ambikapur Central Blood Bank & Component Centre",
@@ -13374,18 +13904,19 @@ window.ACCMED_DATA = {
       "city": "Ambikapur",
       "state": "Chhattisgarh",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828658151",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.092,
-      "lng": 83.1721
+      "lng": 83.1721,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhubaneswar Central Blood Bank & Component Centre",
@@ -13393,18 +13924,18 @@ window.ACCMED_DATA = {
       "city": "Bhubaneswar",
       "state": "Odisha",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824773913",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.3276,
-      "lng": 85.8384
+      "lng": 85.8384,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Cuttack Central Blood Bank & Component Centre",
@@ -13415,17 +13946,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824886092",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 20.4408,
-      "lng": 85.8837
+      "lng": 85.8837,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rourkela Central Blood Bank & Component Centre",
@@ -13433,17 +13962,18 @@ window.ACCMED_DATA = {
       "city": "Rourkela",
       "state": "Odisha",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824295939",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.2891,
-      "lng": 84.8146
+      "lng": 84.8146,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Brahmapur Central Blood Bank & Component Centre",
@@ -13455,14 +13985,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824320163",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.3127,
-      "lng": 84.7847
+      "lng": 84.7847,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Sambalpur Central Blood Bank & Component Centre",
@@ -13471,17 +14002,18 @@ window.ACCMED_DATA = {
       "state": "Odisha",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825201362",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.4412,
-      "lng": 84.018
+      "lng": 84.018,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Balasore Central Blood Bank & Component Centre",
@@ -13490,19 +14022,17 @@ window.ACCMED_DATA = {
       "state": "Odisha",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824246931",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 21.4976,
-      "lng": 86.9466
+      "lng": 86.9466,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Puri Central Blood Bank & Component Centre",
@@ -13510,17 +14040,18 @@ window.ACCMED_DATA = {
       "city": "Puri",
       "state": "Odisha",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829458636",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 19.807,
-      "lng": 85.8169
+      "lng": 85.8169,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Koraput Central Blood Bank & Component Centre",
@@ -13528,18 +14059,18 @@ window.ACCMED_DATA = {
       "city": "Koraput",
       "state": "Odisha",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827457931",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 18.8468,
-      "lng": 82.6979
+      "lng": 82.6979,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Lucknow Central Blood Bank & Component Centre",
@@ -13547,18 +14078,19 @@ window.ACCMED_DATA = {
       "city": "Lucknow",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824627401",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8524,
-      "lng": 80.9158
+      "lng": 80.9158,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Kanpur Central Blood Bank & Component Centre",
@@ -13566,20 +14098,19 @@ window.ACCMED_DATA = {
       "city": "Kanpur",
       "state": "Uttar Pradesh",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9829630221",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.4821,
-      "lng": 80.3062
+      "lng": 80.3062,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Varanasi Central Blood Bank & Component Centre",
@@ -13587,17 +14118,18 @@ window.ACCMED_DATA = {
       "city": "Varanasi",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828316501",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.3561,
-      "lng": 83.0102
+      "lng": 83.0102,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Agra Central Blood Bank & Component Centre",
@@ -13606,17 +14138,17 @@ window.ACCMED_DATA = {
       "state": "Uttar Pradesh",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824575990",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.2069,
-      "lng": 78.0374
+      "lng": 78.0374,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Prayagraj Central Blood Bank & Component Centre",
@@ -13624,18 +14156,18 @@ window.ACCMED_DATA = {
       "city": "Prayagraj",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826612034",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.422,
-      "lng": 81.8505
+      "lng": 81.8505,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Meerut Central Blood Bank & Component Centre",
@@ -13644,19 +14176,18 @@ window.ACCMED_DATA = {
       "state": "Uttar Pradesh",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824080482",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.974,
-      "lng": 77.6897
+      "lng": 77.6897,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bareilly Central Blood Bank & Component Centre",
@@ -13668,13 +14199,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826570927",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.3862,
-      "lng": 79.4098
+      "lng": 79.4098,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Aligarh Central Blood Bank & Component Centre",
@@ -13686,14 +14219,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827118773",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.9047,
-      "lng": 78.0875
+      "lng": 78.0875,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Moradabad Central Blood Bank & Component Centre",
@@ -13701,18 +14234,18 @@ window.ACCMED_DATA = {
       "city": "Moradabad",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825676711",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.8572,
-      "lng": 78.777
+      "lng": 78.777,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Gorakhpur Central Blood Bank & Component Centre",
@@ -13720,20 +14253,18 @@ window.ACCMED_DATA = {
       "city": "Gorakhpur",
       "state": "Uttar Pradesh",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826101581",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.7326,
-      "lng": 83.4078
+      "lng": 83.4078,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jhansi Central Blood Bank & Component Centre",
@@ -13741,17 +14272,19 @@ window.ACCMED_DATA = {
       "city": "Jhansi",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824253800",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.427,
-      "lng": 78.5562
+      "lng": 78.5562,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Mathura Central Blood Bank & Component Centre",
@@ -13759,18 +14292,19 @@ window.ACCMED_DATA = {
       "city": "Mathura",
       "state": "Uttar Pradesh",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7028817170",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 27.5226,
-      "lng": 77.7098
+      "lng": 77.7098,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ayodhya Central Blood Bank & Component Centre",
@@ -13778,18 +14312,18 @@ window.ACCMED_DATA = {
       "city": "Ayodhya",
       "state": "Uttar Pradesh",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7123012264",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.8129,
-      "lng": 82.1899
+      "lng": 82.1899,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Patna Central Blood Bank & Component Centre",
@@ -13800,17 +14334,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7225579586",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.5624,
-      "lng": 85.14
+      "lng": 85.14,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Gaya Central Blood Bank & Component Centre",
@@ -13818,17 +14350,18 @@ window.ACCMED_DATA = {
       "city": "Gaya",
       "state": "Bihar",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7324997894",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.785,
-      "lng": 85.0371
+      "lng": 85.0371,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bhagalpur Central Blood Bank & Component Centre",
@@ -13840,14 +14373,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7424194315",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.2594,
-      "lng": 86.9516
+      "lng": 86.9516,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Muzaffarpur Central Blood Bank & Component Centre",
@@ -13856,17 +14390,18 @@ window.ACCMED_DATA = {
       "state": "Bihar",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7524941732",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1527,
-      "lng": 85.3663
+      "lng": 85.3663,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Purnia Central Blood Bank & Component Centre",
@@ -13875,19 +14410,17 @@ window.ACCMED_DATA = {
       "state": "Bihar",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7628879129",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.8087,
-      "lng": 87.472
+      "lng": 87.472,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Darbhanga Central Blood Bank & Component Centre",
@@ -13895,17 +14428,18 @@ window.ACCMED_DATA = {
       "city": "Darbhanga",
       "state": "Bihar",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7723712213",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 26.1607,
-      "lng": 85.8922
+      "lng": 85.8922,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Arrah Central Blood Bank & Component Centre",
@@ -13913,18 +14447,18 @@ window.ACCMED_DATA = {
       "city": "Arrah",
       "state": "Bihar",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7828345352",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 25.5797,
-      "lng": 84.6263
+      "lng": 84.6263,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ranchi Central Blood Bank & Component Centre",
@@ -13932,18 +14466,19 @@ window.ACCMED_DATA = {
       "city": "Ranchi",
       "state": "Jharkhand",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-7927763225",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.3091,
-      "lng": 85.3226
+      "lng": 85.3226,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jamshedpur Central Blood Bank & Component Centre",
@@ -13951,20 +14486,19 @@ window.ACCMED_DATA = {
       "city": "Jamshedpur",
       "state": "Jharkhand",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8024096460",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 22.7835,
-      "lng": 86.1838
+      "lng": 86.1838,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Dhanbad Central Blood Bank & Component Centre",
@@ -13972,17 +14506,18 @@ window.ACCMED_DATA = {
       "city": "Dhanbad",
       "state": "Jharkhand",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8125642486",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.8298,
-      "lng": 86.4218
+      "lng": 86.4218,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bokaro Central Blood Bank & Component Centre",
@@ -13991,17 +14526,17 @@ window.ACCMED_DATA = {
       "state": "Jharkhand",
       "groups": [
         "A+",
+        "A-",
         "B+",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8225736796",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 23.6547,
-      "lng": 86.1329
+      "lng": 86.1329,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Hazaribagh Central Blood Bank & Component Centre",
@@ -14009,18 +14544,18 @@ window.ACCMED_DATA = {
       "city": "Hazaribagh",
       "state": "Jharkhand",
       "groups": [
-        "O+",
-        "A+",
-        "A-",
         "B+",
         "B-",
-        "AB+"
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8323626523",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.028,
-      "lng": 85.3346
+      "lng": 85.3346,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Deoghar Central Blood Bank & Component Centre",
@@ -14029,19 +14564,18 @@ window.ACCMED_DATA = {
       "state": "Jharkhand",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8427904886",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 24.4539,
-      "lng": 86.6633
+      "lng": 86.6633,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Chandigarh Central Blood Bank & Component Centre",
@@ -14053,13 +14587,15 @@ window.ACCMED_DATA = {
         "O-",
         "A+",
         "B+",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-8526771239",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.7306,
-      "lng": 76.7719
+      "lng": 76.7719,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ludhiana Central Blood Bank & Component Centre",
@@ -14071,14 +14607,14 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828683510",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.8897,
-      "lng": 75.8789
+      "lng": 75.8789,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Amritsar Central Blood Bank & Component Centre",
@@ -14086,18 +14622,18 @@ window.ACCMED_DATA = {
       "city": "Amritsar",
       "state": "Punjab",
       "groups": [
-        "O+",
         "A+",
         "A-",
         "B+",
-        "B-",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827986724",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.6187,
-      "lng": 74.8535
+      "lng": 74.8535,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Jalandhar Central Blood Bank & Component Centre",
@@ -14105,20 +14641,18 @@ window.ACCMED_DATA = {
       "city": "Jalandhar",
       "state": "Punjab",
       "groups": [
-        "A+",
-        "A-",
         "B+",
         "B-",
         "O+",
-        "O-",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825209595",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.2932,
-      "lng": 75.6008
+      "lng": 75.6008,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Patiala Central Blood Bank & Component Centre",
@@ -14126,17 +14660,19 @@ window.ACCMED_DATA = {
       "city": "Patiala",
       "state": "Punjab",
       "groups": [
-        "O+",
-        "O-",
         "A+",
         "B+",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826763547",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3659,
-      "lng": 76.4027
+      "lng": 76.4027,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Bathinda Central Blood Bank & Component Centre",
@@ -14144,18 +14680,19 @@ window.ACCMED_DATA = {
       "city": "Bathinda",
       "state": "Punjab",
       "groups": [
-        "A+",
-        "B+",
         "O+",
         "O-",
-        "AB-",
-        "B-"
+        "A+",
+        "B+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824557836",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.1882,
-      "lng": 74.974
+      "lng": 74.974,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Ambala Central Blood Bank & Component Centre",
@@ -14163,18 +14700,18 @@ window.ACCMED_DATA = {
       "city": "Ambala",
       "state": "Haryana",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
+        "O+",
+        "O-",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825471675",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3455,
-      "lng": 76.7566
+      "lng": 76.7566,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Panipat Central Blood Bank & Component Centre",
@@ -14185,17 +14722,15 @@ window.ACCMED_DATA = {
         "A+",
         "A-",
         "B+",
-        "B-",
         "O+",
-        "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827219550",
-      "website": "https://www.narayanahealth.org",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.3826,
-      "lng": 76.9274
+      "lng": 76.9274,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Rohtak Central Blood Bank & Component Centre",
@@ -14203,17 +14738,18 @@ window.ACCMED_DATA = {
       "city": "Rohtak",
       "state": "Haryana",
       "groups": [
-        "O+",
-        "O-",
-        "A+",
         "B+",
-        "AB+"
+        "B-",
+        "O+",
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826750140",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 28.8763,
-      "lng": 76.6459
+      "lng": 76.6459,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Hisar Central Blood Bank & Component Centre",
@@ -14225,14 +14761,15 @@ window.ACCMED_DATA = {
         "B+",
         "O+",
         "O-",
-        "AB-",
+        "A-",
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9824511937",
-      "website": "https://www.nhp.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.1854,
-      "lng": 75.7501
+      "lng": 75.7501,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Karnal Central Blood Bank & Component Centre",
@@ -14241,17 +14778,18 @@ window.ACCMED_DATA = {
       "state": "Haryana",
       "groups": [
         "O+",
+        "O-",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828922799",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 29.7055,
-      "lng": 76.9705
+      "lng": 76.9705,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Shimla Central Blood Bank & Component Centre",
@@ -14260,19 +14798,17 @@ window.ACCMED_DATA = {
       "state": "Himachal Pradesh",
       "groups": [
         "A+",
-        "A-",
         "B+",
-        "B-",
         "O+",
         "O-",
-        "AB+",
-        "AB-"
+        "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9828142939",
-      "website": "https://www.maxhealthcare.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.073,
-      "lng": 77.1969
+      "lng": 77.1969,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Dharamshala Central Blood Bank & Component Centre",
@@ -14280,17 +14816,18 @@ window.ACCMED_DATA = {
       "city": "Dharamshala",
       "state": "Himachal Pradesh",
       "groups": [
-        "O+",
-        "O-",
         "A+",
+        "A-",
         "B+",
+        "O+",
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825293782",
-      "website": "https://www.asterhospitals.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 32.18,
-      "lng": 76.3498
+      "lng": 76.3498,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Mandi Central Blood Bank & Component Centre",
@@ -14298,18 +14835,18 @@ window.ACCMED_DATA = {
       "city": "Mandi",
       "state": "Himachal Pradesh",
       "groups": [
-        "A+",
         "B+",
+        "B-",
         "O+",
-        "O-",
-        "AB-",
-        "B-"
+        "AB+",
+        "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9826147566",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 31.5597,
-      "lng": 76.9441
+      "lng": 76.9441,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Solan Central Blood Bank & Component Centre",
@@ -14317,18 +14854,19 @@ window.ACCMED_DATA = {
       "city": "Solan",
       "state": "Himachal Pradesh",
       "groups": [
-        "O+",
         "A+",
-        "A-",
         "B+",
-        "B-",
-        "AB+"
+        "O+",
+        "O-",
+        "A-",
+        "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9827413370",
-      "website": "https://nhm.gov.in",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.9194,
-      "lng": 77.1317
+      "lng": 77.1317,
+      "availabilityMode": "STATIC"
     },
     {
       "name": "Dehradun Central Blood Bank & Component Centre",
@@ -14336,20 +14874,19 @@ window.ACCMED_DATA = {
       "city": "Dehradun",
       "state": "Uttarakhand",
       "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "B-",
         "O+",
         "O-",
+        "A+",
+        "B+",
         "AB+",
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-9825003689",
-      "website": "https://www.apollohospitals.com",
+      "phone": "Not Found",
+      "website": "Not Found",
       "lat": 30.3231,
-      "lng": 78.0129
+      "lng": 78.0129,
+      "availabilityMode": "STATIC"
     }
   ],
   "medicines": [
