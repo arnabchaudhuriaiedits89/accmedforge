@@ -40,9 +40,6 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
   <style>
     body {
       background-color: #0F172A;
@@ -59,12 +56,12 @@
       background-color: #1E293B;
       border: 1px solid #334155;
       box-shadow: 0 12px 28px -12px rgba(2, 6, 23, 0.7);
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.24s ease;
     }
     .classy-panel:hover {
-      transform: translateY(-2px);
+      transform: translateY(-3px);
       border-color: #38BDF8;
-      box-shadow: 0 16px 32px -12px rgba(56, 189, 248, 0.16);
+      box-shadow: 0 18px 36px -12px rgba(56, 189, 248, 0.18);
     }
 
     /* Subtle Pulse Ring around Favicon Badge */
@@ -81,19 +78,61 @@
       mix-blend-mode: screen;
     }
 
-    /* Smooth Section Entry Animation */
-    @keyframes sectionEnter {
+    /* Distinct Entry Animations Per View */
+    @keyframes homeFadeUp {
       0% {
         opacity: 0;
-        transform: translateY(16px) scale(0.985);
+        transform: translateY(18px);
       }
       100% {
         opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: translateY(0);
       }
     }
-    .section-animate {
-      animation: sectionEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    .anim-home {
+      animation: homeFadeUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes directorySlideIn {
+      0% {
+        opacity: 0;
+        transform: translateX(22px) scale(0.99);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+      }
+    }
+    .anim-directory {
+      animation: directorySlideIn 0.36s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes detailZoomReveal {
+      0% {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .anim-detail {
+      animation: detailZoomReveal 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes modalPop {
+      0% {
+        opacity: 0;
+        transform: scale(0.92) translateY(8px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .anim-modal {
+      animation: modalPop 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     /* Custom Scrollbar */
@@ -154,7 +193,13 @@
                 title="Toggle Logo Audio (Restarts from 0:00)"
                 class="ml-2 mb-0.5 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
               >
-                <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
+                <span id="audioIconWrap">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    <line x1="23" y1="9" x2="17" y2="15"></line>
+                    <line x1="17" y1="9" x2="23" y2="15"></line>
+                  </svg>
+                </span>
               </button>
             </div>
 
@@ -169,14 +214,18 @@
       <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
         <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
-          <i data-lucide="home" class="w-3.5 h-3.5 text-accent"></i> Home
+          <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          Home
         </button>
         <span id="crumbRoomWrap" class="hidden items-center gap-1.5">
-          <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+          <svg class="w-3.5 h-3.5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-200 hover:text-accent font-medium transition">Directory</button>
         </span>
         <span id="crumbBathWrap" class="hidden items-center gap-1.5">
-          <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
+          <svg class="w-3.5 h-3.5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           <span id="crumbBathLabel" class="text-accent font-semibold">Details</span>
         </span>
       </nav>
@@ -184,7 +233,10 @@
       <!-- Right: Quick Emergency & Login -->
       <div class="flex items-center gap-2.5">
         <a href="tel:112" class="hidden md:inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold transition">
-          <i data-lucide="phone-call" class="w-3.5 h-3.5"></i> SOS 112 / 108
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          SOS 112 / 108
         </a>
 
         <button
@@ -192,7 +244,10 @@
           onclick="openLoginModal()"
           class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-base font-heading font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-md shadow-sky-500/20 transition"
         >
-          <i data-lucide="user-check" class="w-4 h-4"></i>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
           <span id="loginBtnText">Quick Login</span>
         </button>
       </div>
@@ -203,11 +258,16 @@
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
 
     <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
-    <section id="view-home" class="section-animate space-y-8">
+    <section id="view-home" class="anim-home space-y-8">
       <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
         <div class="max-w-3xl space-y-4">
           <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-semibold">
-            <i data-lucide="shield-plus" class="w-3.5 h-3.5"></i> Pan-India Medical & Emergency Portal
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M12 8v8"></path>
+              <path d="M8 12h8"></path>
+            </svg>
+            Pan-India Medical & Emergency Portal
           </span>
           <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
             Trusted <span class="text-accent">Hospitals, Doctors</span> & Emergency Care.
@@ -219,7 +279,10 @@
           <!-- Global Quick Search -->
           <div class="pt-2 flex flex-col sm:flex-row gap-3">
             <div class="relative flex-1">
-              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+              <svg class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
               <input
                 id="globalSearchInput"
                 type="text"
@@ -238,11 +301,17 @@
         </div>
       </div>
 
-      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID -->
+      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID WITH CRISP INLINE ICONS -->
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
-            <i data-lucide="layout-grid" class="w-5 h-5 text-accent"></i> Healthcare & Emergency Sections
+            <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            Healthcare & Emergency Sections
           </h2>
           <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Sections</span>
         </div>
@@ -252,14 +321,19 @@
           <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
-                <i data-lucide="building-2" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                  <path d="M12 7v6"></path>
+                  <path d="M9 10h6"></path>
+                  <path d="M9 22v-4h6v4"></path>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-accent transition">1. Hospitals & Nursing Homes</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Large multispeciality hospitals & medium nursing homes with bed count, OPD timings & direct contacts.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-accent">
               <span>View Hospitals</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
 
@@ -267,14 +341,18 @@
           <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
-                <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"></path>
+                  <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"></path>
+                  <circle cx="20" cy="10" r="2"></circle>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-emerald-400 transition">2. Specialized Doctors</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Cardiologists, Gynecologists, Orthopedics, Oncologists, ENT & Homeopathic consultants.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-emerald-400">
               <span>View Doctors</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
 
@@ -282,14 +360,21 @@
           <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
-                <i data-lucide="ambulance" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 17h4V5H2v12h3"></path>
+                  <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5"></path>
+                  <circle cx="7.5" cy="17.5" r="2.5"></circle>
+                  <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                  <path d="M7 9v4"></path>
+                  <path d="M5 11h4"></path>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-rose-400 transition">3. 24×7 Ambulance Fleet</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital-linked ALS/ICU ambulances & rapid trauma response numbers across major states.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-rose-400">
               <span>View Ambulances</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
 
@@ -297,14 +382,16 @@
           <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
-                <i data-lucide="droplets" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition">4. Blood Banks & Donors</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital blood centres & regional blood banks searchable by blood group (A+, O-, AB+ etc.).</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-red-400">
               <span>View Blood Banks</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
 
@@ -312,14 +399,17 @@
           <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
-                <i data-lucide="pill" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path>
+                  <path d="m8.5 8.5 7 7"></path>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition">5. Standard & Advanced Medicines</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Common fever, cold, gastric, migraine & orthopedic medicine reference with dosage safety notes.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-amber-400">
               <span>View Medicines</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
 
@@ -327,22 +417,27 @@
           <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
-                <i data-lucide="radar" class="w-6 h-6"></i>
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <line x1="12" y1="2" x2="12" y2="6"></line>
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. Live India Health Radar Map</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Interactive radar view of hospitals, ambulances & blood banks pinned across India.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-indigo-400">
               <span>Launch Radar</span>
-              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+              <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- VIEW 2: DIRECTORY WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
-    <section id="view-rooms" class="hidden section-animate space-y-6">
+    <!-- VIEW 2: DIRECTORY WORKSPACE (SLIDE-IN ANIMATION) -->
+    <section id="view-rooms" class="hidden anim-directory space-y-6">
       <div class="flex flex-wrap items-center gap-2 bg-surface p-2.5 rounded-2xl border border-slate-700">
         <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
         <button onclick="openRoom('doctors')" data-tab="doctors" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Doctors</button>
@@ -397,11 +492,11 @@
       </div>
     </section>
 
-    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
-    <section id="view-bathroom" class="hidden section-animate">
+    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW (ZOOM REVEAL ANIMATION) -->
+    <section id="view-bathroom" class="hidden anim-detail">
       <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Directory
+          ← Back to Directory
         </button>
         <div id="bathroomDetailContent" class="space-y-5"></div>
       </div>
@@ -419,23 +514,21 @@
     </div>
   </footer>
 
-  <!-- QUICK LOGIN MODAL -->
+  <!-- QUICK LOGIN MODAL (MODAL POP ANIMATION) -->
   <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl section-animate">
+    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl anim-modal">
       <div class="flex items-center justify-between">
         <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
-        <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
+        <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white text-lg font-bold px-2">✕</button>
       </div>
       <p class="text-xs text-slate-300">Sign in to bookmark hospitals, save emergency contacts, and access personalized health alerts on accmedforge.in.</p>
 
       <div class="space-y-3">
         <button onclick="completeQuickLogin('Google User')" class="w-full flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-900 font-semibold py-3 rounded-2xl text-sm transition">
-          <i data-lucide="chrome" class="w-4 h-4 text-sky-600"></i> Continue with Google
+          Continue with Google
         </button>
         <button onclick="completeQuickLogin('Facebook User')" class="w-full flex items-center justify-center gap-3 bg-[#1877F2] hover:bg-blue-600 text-white font-semibold py-3 rounded-2xl text-sm transition">
-          <i data-lucide="facebook" class="w-4 h-4"></i> Continue with Facebook
+          Continue with Facebook
         </button>
       </div>
 
@@ -459,7 +552,6 @@
     let radarMapInstance = null;
 
     document.addEventListener('DOMContentLoaded', () => {
-      lucide.createIcons();
       const savedUser = localStorage.getItem('accmed_user');
       if (savedUser) {
         document.getElementById('loginBtnText').textContent = savedUser;
@@ -469,35 +561,307 @@
     // Logo Audio Toggle (Restarts from 0:00 on Mute/Unmute as requested)
     function toggleLogoAudio() {
       const video = document.getElementById('brandLogoVideo');
-      const icon = document.getElementById('audioIcon');
+      const wrap = document.getElementById('audioIconWrap');
       video.currentTime = 0;
       if (video.muted) {
         video.muted = false;
         video.play();
-        icon.setAttribute('data-lucide', 'volume-2');
+        wrap.innerHTML = `
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        `;
       } else {
         video.muted = true;
         video.play();
-        icon.setAttribute('data-lucide', 'volume-x');
+        wrap.innerHTML = `
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        `;
       }
-      lucide.createIcons();
     }
 
-    // Breadcrumb Navigation
+    function replayAnimation(el, animClass) {
+      el.classList.remove(animClass);
+      void el.offsetWidth;
+      el.classList.add(animClass);
+    }
+
+    // Breadcrumb Navigation with Distinct Section Animations
     function navigateTo(view, label = '') {
       currentView = view;
-      document.getElementById('view-home').classList.add('hidden');
-      document.getElementById('view-rooms').classList.add('hidden');
-      document.getElementById('view-bathroom').classList.add('hidden');
+      const homeEl = document.getElementById('view-home');
+      const roomsEl = document.getElementById('view-rooms');
+      const bathEl = document.getElementById('view-bathroom');
+
+      homeEl.classList.add('hidden');
+      roomsEl.classList.add('hidden');
+      bathEl.classList.add('hidden');
 
       const crumbRoomWrap = document.getElementById('crumbRoomWrap');
       const crumbBathWrap = document.getElementById('crumbBathWrap');
 
       if (view === 'home') {
-        document.getElementById('view-home').classList.remove('hidden');
+        homeEl.classList.remove('hidden');
+        replayAnimation(homeEl, 'anim-home');
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'rooms') {
-        document.getElementById('view-rooms').classList.remove('hidden');
+        roomsEl.classList.remove('hidden');
+        replayAnimation(roomsEl, 'anim-directory');
+        crumbRoomWrap.classList.remove('hidden');
+        crumbRoomWrap.classList.add('flex');
+        document.getElementById('crumbRoomBtn').textContent = capitalize(currentRoom);
+        crumbBathWrap.classList.add('hidden');
+        crumbBathWrap.classList.remove('flex');
+      } else if (view === 'bathroom') {
+        bathEl.classList.remove('hidden');
+        replayAnimation(bathEl, 'anim-detail');
+        crumbRoomWrap.classList.remove('hidden');
+        crumbRoomWrap.classList.add('flex');
+        crumbBathWrap.classList.remove('hidden');
+        crumbBathWrap.classList.add('flex');
+        document.getElementById('crumbBathLabel').textContent = label || 'Details';
+      }
+    }
+
+    function openRoom(roomName) {
+      currentRoom = roomName;
+      navigateTo('rooms');
+
+      document.querySelectorAll('.room-tab').forEach(btn => {
+        if (btn.dataset.tab === roomName) {
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent text-base shadow transition';
+        } else {
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-700/80 transition';
+        }
+      });
+
+      const mapWrap = document.getElementById('indiaMapWrapper');
+      const grid = document.getElementById('roomContentGrid');
+      const filterBar = document.getElementById('roomFilterBar');
+
+      if (roomName === 'map') {
+        grid.classList.add('hidden');
+        filterBar.classList.add('hidden');
+        mapWrap.classList.remove('hidden');
+        replayAnimation(mapWrap, 'anim-detail');
+        setTimeout(initIndiaRadarMap, 120);
+      } else {
+        mapWrap.classList.add('hidden');
+        grid.classList.remove('hidden');
+        filterBar.classList.remove('hidden');
+        renderActiveRoom();
+      }
+    }
+
+    function handleGlobalSearch(e) {
+      const q = e.target.value.trim();
+      if (e.key === 'Enter' && q.length > 0) {
+        document.getElementById('roomSearchInput').value = q;
+        openRoom('hospitals');
+      }
+    }
+
+    function renderActiveRoom() {
+      const data = window.ACCMED_DATA || {};
+      const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
+      const stateVal = document.getElementById('stateFilterSelect').value;
+      const grid = document.getElementById('roomContentGrid');
+      grid.innerHTML = '';
+
+      if (currentRoom === 'hospitals') {
+        const items = (data.hospitals || []).filter(h =>
+          (stateVal === 'ALL' || h.state === stateVal) &&
+          (h.name.toLowerCase().includes(query) || h.city.toLowerCase().includes(query) || h.type.toLowerCase().includes(query))
+        );
+        items.forEach((h, idx) => {
+          grid.innerHTML += `
+            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type} • ${h.size}</span>
+                  <span class="text-xs text-slate-200 font-semibold">${h.beds} Beds</span>
+                </div>
+                <h3 class="text-lg font-bold text-white">${h.name}</h3>
+                <p class="text-xs text-slate-300 mt-1">${h.city}, ${h.state}</p>
+                <p class="text-xs text-emerald-300 mt-2.5">🕒 ${h.hours}</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
+                <a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${h.phone}</a>
+                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'doctors') {
+        const items = (data.doctors || []).filter(d =>
+          d.name.toLowerCase().includes(query) || d.specialization.toLowerCase().includes(query) || d.chamber.toLowerCase().includes(query)
+        );
+        items.forEach((d, idx) => {
+          grid.innerHTML += `
+            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system}</span>
+                  <span class="text-xs font-semibold text-accent">${d.specialization}</span>
+                </div>
+                <h3 class="text-lg font-bold text-white">${d.name}</h3>
+                <p class="text-xs text-slate-300 mt-1">📍 ${d.chamber}</p>
+                <p class="text-xs text-slate-200 mt-2.5">🕒 ${d.hours}</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                <a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 Book / Call</a>
+                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'ambulances') {
+        const items = (data.ambulances || []).filter(a =>
+          (stateVal === 'ALL' || a.state === stateVal) &&
+          (a.serviceName.toLowerCase().includes(query) || a.city.toLowerCase().includes(query) || a.hospital.toLowerCase().includes(query))
+        );
+        items.forEach((a, idx) => {
+          grid.innerHTML += `
+            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
+                <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName}</h3>
+                <p class="text-xs text-slate-300 mt-1">🏥 ${a.hospital} (${a.city}, ${a.state})</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                <a href="tel:${a.phone}" class="text-xs font-bold text-white bg-rose-600 hover:bg-rose-500 px-3.5 py-2 rounded-xl transition">🚑 Call ${a.phone}</a>
+                <a href="${a.website}" target="_blank" class="text-xs text-accent hover:underline">Portal ↗</a>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'blood') {
+        const items = (data.bloodBanks || []).filter(b =>
+          (stateVal === 'ALL' || b.state === stateVal) &&
+          (b.name.toLowerCase().includes(query) || b.city.toLowerCase().includes(query) || b.groups.join(' ').toLowerCase().includes(query))
+        );
+        items.forEach((b, idx) => {
+          const badges = b.groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
+          grid.innerHTML += `
+            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">${b.name}</h3>
+                <p class="text-xs text-slate-300 mt-1">${b.affiliation} • ${b.city}, ${b.state}</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">${badges}</div>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                <a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${b.phone}</a>
+                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'medicines') {
+        const items = (data.medicines || []).filter(m =>
+          m.name.toLowerCase().includes(query) || m.category.toLowerCase().includes(query) || m.usage.toLowerCase().includes(query)
+        );
+        items.forEach((m, idx) => {
+          grid.innerHTML += `
+            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier} Care</span>
+                  <span class="text-xs text-slate-300">${m.category}</span>
+                </div>
+                <h3 class="text-base font-bold text-white">${m.name}</h3>
+                <p class="text-xs text-slate-200 mt-2">${m.usage}</p>
+              </div>
+              <p class="text-[11px] text-amber-300 bg-base p-2.5 rounded-2xl border border-slate-700">⚠️ ${m.note}</p>
+            </div>`;
+        });
+      }
+
+      if (grid.innerHTML === '') {
+        grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
+      }
+    }
+
+    // Single Record Detail View
+    function openBathroomDetail(type, item) {
+      navigateTo('bathroom', item.name || item.serviceName);
+      const box = document.getElementById('bathroomDetailContent');
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/30">${type} Profile</span>
+          <span class="text-xs text-slate-300">${capitalize(currentRoom)} Directory</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${item.name || item.serviceName}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base border border-slate-700 p-5 rounded-2xl text-sm">
+          ${item.city ? `<div><span class="text-slate-400 block text-xs">Location</span><strong class="text-white">${item.city}, ${item.state}</strong></div>` : ''}
+          ${item.beds ? `<div><span class="text-slate-400 block text-xs">Capacity</span><strong class="text-white">${item.beds} Beds (${item.size})</strong></div>` : ''}
+          ${item.specialization ? `<div><span class="text-slate-400 block text-xs">Specialization</span><strong class="text-white">${item.specialization} (${item.system})</strong></div>` : ''}
+          ${item.chamber ? `<div><span class="text-slate-400 block text-xs">Chamber</span><strong class="text-white">${item.chamber}</strong></div>` : ''}
+          ${item.hours ? `<div><span class="text-slate-400 block text-xs">Timings</span><strong class="text-white">${item.hours}</strong></div>` : ''}
+          ${item.phone ? `<div><span class="text-slate-400 block text-xs">Direct Helpline</span><strong class="text-accent">${item.phone}</strong></div>` : ''}
+        </div>
+        <div class="flex flex-wrap gap-3 pt-1">
+          ${item.phone ? `<a href="tel:${item.phone}" class="bg-accent hover:bg-accentHover text-base font-bold px-5 py-2.5 rounded-2xl text-sm shadow-md">📞 Call Now</a>` : ''}
+          ${item.website ? `<a href="${item.website}" target="_blank" class="bg-base hover:bg-slate-900 text-white font-semibold px-5 py-2.5 rounded-2xl text-sm border border-slate-700">🌐 Official Website ↗</a>` : ''}
+        </div>
+      `;
+    }
+
+    // FlightRadar-Style Interactive India Map
+    function initIndiaRadarMap() {
+      if (!radarMapInstance) {
+        radarMapInstance = L.map('indiaRadarMap').setView([22.5937, 82.9629], 5);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap | ACC Med Forge Radar',
+          className: 'dark-map-tiles'
+        }).addTo(radarMapInstance);
+
+        const data = window.ACCMED_DATA || {};
+        (data.hospitals || []).forEach(h => {
+          L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
+        });
+
+        (data.ambulances || []).forEach(a => {
+          L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
+        });
+
+        (data.bloodBanks || []).forEach(b => {
+          L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${b.groups.join(', ')}<br/>📞 ${b.phone}`);
+        });
+      } else {
+        radarMapInstance.invalidateSize();
+      }
+    }
+
+    // Quick Login Modal Controls
+    function openLoginModal() {
+      const modal = document.getElementById('loginModal');
+      modal.classList.remove('hidden');
+      const card = modal.querySelector('.anim-modal');
+      if (card) replayAnimation(card, 'anim-modal');
+    }
+    function closeLoginModal() {
+      document.getElementById('loginModal').classList.add('hidden');
+    }
+    function completeQuickLogin(name) {
+      localStorage.setItem('accmed_user', name);
+      document.getElementById('loginBtnText').textContent = name;
+      closeLoginModal();
+    }
+
+    function capitalize(str) {
+      return str.charAt(0).toUpperCase() + str.slice(1);
+    }
+  </script>
+</body>
+</html>
