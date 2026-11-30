@@ -77,8 +77,7 @@
       animation: pulseRing 2.4s infinite;
     }
 
-    /* Blend dark/black areas into header */
-    .blend-screen {
+    .forge-anim-blend {
       mix-blend-mode: screen;
     }
 
@@ -115,7 +114,7 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Transparent Favicon + Logo with Video Positioned Over FORGE -->
+      <!-- Left: Transparent Favicon + Logo Lowered + Animation Over F/O Area -->
       <div class="flex items-center gap-3.5">
         <div
           onclick="navigateTo('home')"
@@ -131,18 +130,19 @@
 
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-center pr-2">
+            <!-- Brand Block with Logo Lowered & Animation Raised Near F / O -->
+            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-3">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="h-10 sm:h-12 w-auto max-w-[210px] sm:max-w-[250px] object-contain blend-screen"
+                class="h-9 sm:h-11 w-auto max-w-[205px] sm:max-w-[245px] object-contain rounded-lg mt-1"
               />
 
-              <!-- Video overlaid on the FORGE side -->
+              <!-- Video raised above and shifted left toward F and O -->
               <video
                 id="brandLogoVideo"
                 src="/static/logo-video.mp4"
-                class="pointer-events-none absolute right-1 -top-1 h-9 sm:h-11 w-12 sm:w-14 object-contain blend-screen opacity-95"
+                class="pointer-events-none absolute left-[52%] -top-2 h-8 sm:h-9 w-11 sm:w-12 object-contain forge-anim-blend opacity-95"
                 autoplay
                 loop
                 muted
@@ -154,7 +154,7 @@
                 type="button"
                 onclick="event.stopPropagation(); toggleLogoAudio();"
                 title="Toggle Logo Audio (Restarts from 0:00)"
-                class="ml-2 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
+                class="ml-2 mb-0.5 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
               >
                 <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
               </button>
@@ -164,7 +164,7 @@
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
             </span>
           </div>
-          <p class="text-xs text-slate-300 mt-0.5">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
+          <p class="text-xs text-slate-300 mt-1">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
         </div>
       </div>
 
