@@ -81,8 +81,8 @@
       mix-blend-mode: screen;
     }
 
-    /* Smooth Room Entry Animation */
-    @keyframes roomEnter {
+    /* Smooth Section Entry Animation */
+    @keyframes sectionEnter {
       0% {
         opacity: 0;
         transform: translateY(16px) scale(0.985);
@@ -92,8 +92,8 @@
         transform: translateY(0) scale(1);
       }
     }
-    .room-animate {
-      animation: roomEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    .section-animate {
+      animation: sectionEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     /* Custom Scrollbar */
@@ -130,7 +130,6 @@
 
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <!-- Brand Block with Blended Logo & Shifted Animation -->
             <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-3">
               <img
                 src="/static/logo.png"
@@ -138,7 +137,6 @@
                 class="h-9 sm:h-11 w-auto max-w-[205px] sm:max-w-[245px] object-contain rounded-lg mt-1 blend-screen"
               />
 
-              <!-- Video shifted left near F/O and sized so it doesn't pass E -->
               <video
                 id="brandLogoVideo"
                 src="/static/logo-video.mp4"
@@ -168,18 +166,18 @@
         </div>
       </div>
 
-      <!-- Center: House -> Room -> Bathroom Spatial Breadcrumb -->
+      <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
         <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
-          <i data-lucide="home" class="w-3.5 h-3.5 text-accent"></i> House
+          <i data-lucide="home" class="w-3.5 h-3.5 text-accent"></i> Home
         </button>
         <span id="crumbRoomWrap" class="hidden items-center gap-1.5">
           <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
-          <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-200 hover:text-accent font-medium transition">Room</button>
+          <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-200 hover:text-accent font-medium transition">Directory</button>
         </span>
         <span id="crumbBathWrap" class="hidden items-center gap-1.5">
           <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i>
-          <span id="crumbBathLabel" class="text-accent font-semibold">Bathroom</span>
+          <span id="crumbBathLabel" class="text-accent font-semibold">Details</span>
         </span>
       </nav>
 
@@ -212,9 +210,8 @@
   <!-- MAIN CONTENT CONTAINER -->
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
 
-    <!-- VIEW 1: HOUSE (LOBBY + 6 ROOMS ENTRY) -->
-    <section id="view-home" class="room-animate space-y-8">
-      <!-- Clean Classy Header & Search -->
+    <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
+    <section id="view-home" class="section-animate space-y-8">
       <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
         <div class="max-w-3xl space-y-4">
           <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-semibold">
@@ -224,7 +221,7 @@
             Trusted <span class="text-accent">Hospitals, Doctors</span> & Emergency Care.
           </h1>
           <p style="color: #F1F5F9; font-size: 16px; font-weight: 500; line-height: 1.65;">
-            Move seamlessly from the House to any Room and inside any Bathroom detail view—covering hospitals, nursing homes, doctors, 24×7 ambulances, blood banks, medicines, and the India radar map.
+            Quickly browse hospitals, nursing homes, specialized doctors, 24×7 ambulances, blood banks, medicine references, and the interactive India radar map from one place.
           </p>
 
           <!-- Global Quick Search -->
@@ -243,23 +240,23 @@
               onclick="openRoom('hospitals')"
               class="bg-accent hover:bg-accentHover text-base font-heading font-bold px-6 py-3 rounded-2xl text-sm transition shrink-0"
             >
-              Enter Rooms
+              Browse Directory
             </button>
           </div>
         </div>
       </div>
 
-      <!-- 6 INTERACTIVE MEDICAL ROOMS GRID -->
+      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID -->
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
-            <i data-lucide="layout-grid" class="w-5 h-5 text-accent"></i> Rooms Inside the House
+            <i data-lucide="layout-grid" class="w-5 h-5 text-accent"></i> Healthcare & Emergency Sections
           </h2>
-          <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Rooms</span>
+          <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Sections</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <!-- Room 1: Hospitals & Nursing Homes -->
+          <!-- Section 1: Hospitals & Nursing Homes -->
           <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
@@ -269,12 +266,12 @@
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Large multispeciality hospitals & medium nursing homes with bed count, OPD timings & direct contacts.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-accent">
-              <span>Enter Room</span>
+              <span>View Hospitals</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
-          <!-- Room 2: Doctors Directory -->
+          <!-- Section 2: Doctors Directory -->
           <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
@@ -284,12 +281,12 @@
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Cardiologists, Gynecologists, Orthopedics, Oncologists, ENT & Homeopathic consultants.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-emerald-400">
-              <span>Enter Room</span>
+              <span>View Doctors</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
-          <!-- Room 3: 24x7 Ambulance Radar -->
+          <!-- Section 3: 24x7 Ambulance Fleet -->
           <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
@@ -299,12 +296,12 @@
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital-linked ALS/ICU ambulances & rapid trauma response numbers across major states.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-rose-400">
-              <span>Enter Room</span>
+              <span>View Ambulances</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
-          <!-- Room 4: Blood Banks -->
+          <!-- Section 4: Blood Banks -->
           <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
@@ -314,12 +311,12 @@
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital blood centres & regional blood banks searchable by blood group (A+, O-, AB+ etc.).</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-red-400">
-              <span>Enter Room</span>
+              <span>View Blood Banks</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
-          <!-- Room 5: Medicines Guide -->
+          <!-- Section 5: Medicines Guide -->
           <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
@@ -329,12 +326,12 @@
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Common fever, cold, gastric, migraine & orthopedic medicine reference with dosage safety notes.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-amber-400">
-              <span>Enter Room</span>
+              <span>View Medicines</span>
               <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
             </div>
           </div>
 
-          <!-- Room 6: FlightRadar-Style Interactive India Map -->
+          <!-- Section 6: Interactive India Radar Map -->
           <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
@@ -352,9 +349,8 @@
       </div>
     </section>
 
-    <!-- VIEW 2: ROOMS WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
-    <section id="view-rooms" class="hidden room-animate space-y-6">
-      <!-- Room Tabs Switcher -->
+    <!-- VIEW 2: DIRECTORY WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
+    <section id="view-rooms" class="hidden section-animate space-y-6">
       <div class="flex flex-wrap items-center gap-2 bg-surface p-2.5 rounded-2xl border border-slate-700">
         <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
         <button onclick="openRoom('doctors')" data-tab="doctors" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Doctors</button>
@@ -392,7 +388,7 @@
       <!-- Dynamic Cards Grid -->
       <div id="roomContentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
 
-      <!-- Interactive India Radar Map Container (Shown when 'map' tab is active) -->
+      <!-- Interactive India Radar Map Container -->
       <div id="indiaMapWrapper" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
           <div class="flex items-center gap-2">
@@ -409,11 +405,11 @@
       </div>
     </section>
 
-    <!-- VIEW 3: BATHROOM (GRANULAR SINGLE ENTITY DEEP-DIVE VIEW INSIDE A ROOM) -->
-    <section id="view-bathroom" class="hidden room-animate">
+    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
+    <section id="view-bathroom" class="hidden section-animate">
       <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Room
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Directory
         </button>
         <div id="bathroomDetailContent" class="space-y-5"></div>
       </div>
@@ -436,7 +432,7 @@
 
   <!-- QUICK LOGIN MODAL -->
   <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl room-animate">
+    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl section-animate">
       <div class="flex items-center justify-between">
         <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
         <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white">
@@ -498,7 +494,7 @@
       lucide.createIcons();
     }
 
-    // Spatial Breadcrumb Navigation (House -> Room -> Bathroom)
+    // Breadcrumb Navigation
     function navigateTo(view, label = '') {
       currentView = view;
       document.getElementById('view-home').classList.add('hidden');
@@ -527,7 +523,7 @@
         crumbRoomWrap.classList.add('flex');
         crumbBathWrap.classList.remove('hidden');
         crumbBathWrap.classList.add('flex');
-        document.getElementById('crumbBathLabel').textContent = label || 'Bathroom';
+        document.getElementById('crumbBathLabel').textContent = label || 'Details';
       }
       lucide.createIcons();
     }
@@ -595,7 +591,7 @@
               </div>
               <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
                 <a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${h.phone}</a>
-                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">Open Bathroom →</button>
+                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
               </div>
             </div>`;
         });
@@ -617,7 +613,7 @@
               </div>
               <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
                 <a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 Book / Call</a>
-                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">Open Bathroom →</button>
+                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">View Details →</button>
               </div>
             </div>`;
         });
@@ -656,7 +652,7 @@
               </div>
               <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
                 <a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${b.phone}</a>
-                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">Open Bathroom →</button>
+                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">View Details →</button>
               </div>
             </div>`;
         });
@@ -686,14 +682,14 @@
       lucide.createIcons();
     }
 
-    // Bathroom (Inner Unit View inside a Room)
+    // Single Record Detail View
     function openBathroomDetail(type, item) {
       navigateTo('bathroom', item.name || item.serviceName);
       const box = document.getElementById('bathroomDetailContent');
       box.innerHTML = `
         <div class="flex flex-wrap items-center gap-2">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/30">${type} Bathroom Unit</span>
-          <span class="text-xs text-slate-300">Inner Space of ${capitalize(currentRoom)} Room</span>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/30">${type} Profile</span>
+          <span class="text-xs text-slate-300">${capitalize(currentRoom)} Directory</span>
         </div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${item.name || item.serviceName}</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base border border-slate-700 p-5 rounded-2xl text-sm">
