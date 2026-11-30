@@ -66,32 +66,6 @@ window.ACCMED_DATA = {
       "lng": 88.4812
     },
     {
-      "name": "Sri Balaram Seva Mandir State General Hospital, Khardaha",
-      "type": "Government General Hospital",
-      "city": "Khardaha",
-      "state": "West Bengal",
-      "address": "Khardaha, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 22.736,
-      "lng": 88.3318
-    },
-    {
-      "name": "Khardaha Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Khardaha",
-      "state": "West Bengal",
-      "address": "Khardaha, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 22.7005,
-      "lng": 88.3421
-    },
-    {
       "name": "Apollo Hospitals Narendrapur / Kolkata Network (Nearest Multi-Speciality)",
       "type": "Multispeciality Hospital",
       "city": "Khardaha",
@@ -196,19 +170,6 @@ window.ACCMED_DATA = {
       "lng": 88.3627
     },
     {
-      "name": "Barrackpore Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Barrackpore",
-      "state": "West Bengal",
-      "address": "Barrackpore, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 22.7527,
-      "lng": 88.3516
-    },
-    {
       "name": "New Barrackpore LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Barrackpore",
@@ -248,32 +209,6 @@ window.ACCMED_DATA = {
       "lng": 88.5169
     },
     {
-      "name": "New Barasat Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Barasat",
-      "state": "West Bengal",
-      "address": "Barasat, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 22.7295,
-      "lng": 88.5085
-    },
-    {
-      "name": "Kalyani Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Kalyani",
-      "state": "West Bengal",
-      "address": "Kalyani, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 23.0098,
-      "lng": 88.422
-    },
-    {
       "name": "Kalyani Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Kalyani",
@@ -298,19 +233,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 22.9997,
       "lng": 88.4782
-    },
-    {
-      "name": "Durgapur Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Durgapur",
-      "state": "West Bengal",
-      "address": "Durgapur, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 23.4964,
-      "lng": 87.276
     },
     {
       "name": "Durgapur Central Manipal Multispeciality Healthcare",
@@ -352,19 +274,6 @@ window.ACCMED_DATA = {
       "lng": 86.9689
     },
     {
-      "name": "Asansol Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Asansol",
-      "state": "West Bengal",
-      "address": "Asansol, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 23.6837,
-      "lng": 86.9228
-    },
-    {
       "name": "New Asansol Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Asansol",
@@ -376,19 +285,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 23.6509,
       "lng": 86.949
-    },
-    {
-      "name": "Siliguri District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Siliguri",
-      "state": "West Bengal",
-      "address": "Siliguri, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 26.7712,
-      "lng": 88.4079
     },
     {
       "name": "Siliguri Central LifeLine Ortho & Trauma Nursing Home",
@@ -430,32 +326,6 @@ window.ACCMED_DATA = {
       "lng": 88.1322
     },
     {
-      "name": "Malda Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Malda",
-      "state": "West Bengal",
-      "address": "Malda, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 24.9848,
-      "lng": 88.181
-    },
-    {
-      "name": "New Malda Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Malda",
-      "state": "West Bengal",
-      "address": "Malda, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 25.0304,
-      "lng": 88.1152
-    },
-    {
       "name": "Kharagpur Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Kharagpur",
@@ -480,19 +350,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.3139,
       "lng": 87.1996
-    },
-    {
-      "name": "New Kharagpur Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Kharagpur",
-      "state": "West Bengal",
-      "address": "Kharagpur, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 22.3515,
-      "lng": 87.2106
     },
     {
       "name": "Burdwan Manipal Multispeciality Healthcare",
@@ -534,19 +391,6 @@ window.ACCMED_DATA = {
       "lng": 87.8845
     },
     {
-      "name": "Haldia Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Haldia",
-      "state": "West Bengal",
-      "address": "Haldia, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 22.0316,
-      "lng": 88.0813
-    },
-    {
       "name": "Haldia Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Haldia",
@@ -558,19 +402,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 22.0829,
       "lng": 88.0785
-    },
-    {
-      "name": "New Haldia District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Haldia",
-      "state": "West Bengal",
-      "address": "Haldia, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 22.056,
-      "lng": 88.1145
     },
     {
       "name": "Berhampore LifeLine Ortho & Trauma Nursing Home",
@@ -612,32 +443,6 @@ window.ACCMED_DATA = {
       "lng": 88.2738
     },
     {
-      "name": "Jalpaiguri Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Jalpaiguri",
-      "state": "West Bengal",
-      "address": "Jalpaiguri, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 26.5342,
-      "lng": 88.6846
-    },
-    {
-      "name": "Jalpaiguri Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Jalpaiguri",
-      "state": "West Bengal",
-      "address": "Jalpaiguri, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 26.4907,
-      "lng": 88.6749
-    },
-    {
       "name": "New Jalpaiguri Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Jalpaiguri",
@@ -662,19 +467,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 26.3688,
       "lng": 89.4489
-    },
-    {
-      "name": "Cooch Behar Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Cooch Behar",
-      "state": "West Bengal",
-      "address": "Cooch Behar, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 26.3785,
-      "lng": 89.4301
     },
     {
       "name": "New Cooch Behar Manipal Multispeciality Healthcare",
@@ -716,19 +508,6 @@ window.ACCMED_DATA = {
       "lng": 88.5398
     },
     {
-      "name": "New Krishnanagar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Krishnanagar",
-      "state": "West Bengal",
-      "address": "Krishnanagar, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 23.3855,
-      "lng": 88.4589
-    },
-    {
       "name": "Bankura Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Bankura",
@@ -740,19 +519,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 23.219,
       "lng": 87.1221
-    },
-    {
-      "name": "Bankura Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Bankura",
-      "state": "West Bengal",
-      "address": "Bankura, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 23.214,
-      "lng": 87.0386
     },
     {
       "name": "New Bankura LifeLine Ortho & Trauma Nursing Home",
@@ -794,32 +560,6 @@ window.ACCMED_DATA = {
       "lng": 86.3279
     },
     {
-      "name": "New Purulia Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Purulia",
-      "state": "West Bengal",
-      "address": "Purulia, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 23.33,
-      "lng": 86.3661
-    },
-    {
-      "name": "Raiganj Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Raiganj",
-      "state": "West Bengal",
-      "address": "Raiganj, West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 25.6354,
-      "lng": 88.1415
-    },
-    {
       "name": "Raiganj Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Raiganj",
@@ -844,19 +584,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 25.606,
       "lng": 88.115
-    },
-    {
-      "name": "New Delhi Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "New Delhi",
-      "state": "Delhi",
-      "address": "New Delhi, Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 28.6274,
-      "lng": 77.2034
     },
     {
       "name": "New Delhi Central Manipal Multispeciality Healthcare",
@@ -898,19 +625,6 @@ window.ACCMED_DATA = {
       "lng": 77.0016
     },
     {
-      "name": "Dwarka Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Dwarka",
-      "state": "Delhi",
-      "address": "Dwarka, Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 28.6039,
-      "lng": 77.0216
-    },
-    {
       "name": "New Dwarka Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Dwarka",
@@ -922,19 +636,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 28.5499,
       "lng": 77.0307
-    },
-    {
-      "name": "Rohini District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Rohini",
-      "state": "Delhi",
-      "address": "Rohini, Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 28.6805,
-      "lng": 77.1177
     },
     {
       "name": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
@@ -976,32 +677,6 @@ window.ACCMED_DATA = {
       "lng": 77.1982
     },
     {
-      "name": "Saket Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Saket",
-      "state": "Delhi",
-      "address": "Saket, Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 28.4882,
-      "lng": 77.2004
-    },
-    {
-      "name": "New Saket Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Saket",
-      "state": "Delhi",
-      "address": "Saket, Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 28.5165,
-      "lng": 77.2393
-    },
-    {
       "name": "Gurugram Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Gurugram",
@@ -1026,19 +701,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 28.42,
       "lng": 77.0471
-    },
-    {
-      "name": "New Gurugram Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Gurugram",
-      "state": "Haryana",
-      "address": "Gurugram, Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 28.4921,
-      "lng": 77.004
     },
     {
       "name": "Faridabad Manipal Multispeciality Healthcare",
@@ -1080,19 +742,6 @@ window.ACCMED_DATA = {
       "lng": 77.3455
     },
     {
-      "name": "Noida Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Noida",
-      "state": "Uttar Pradesh",
-      "address": "Noida, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 28.54,
-      "lng": 77.3506
-    },
-    {
       "name": "Noida Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Noida",
@@ -1104,19 +753,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 28.5657,
       "lng": 77.4332
-    },
-    {
-      "name": "New Noida District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Noida",
-      "state": "Uttar Pradesh",
-      "address": "Noida, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 28.5583,
-      "lng": 77.3673
     },
     {
       "name": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
@@ -1158,32 +794,6 @@ window.ACCMED_DATA = {
       "lng": 77.4327
     },
     {
-      "name": "Mumbai Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "address": "Mumbai, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 19.1017,
-      "lng": 72.8584
-    },
-    {
-      "name": "Mumbai Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "address": "Mumbai, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 19.1172,
-      "lng": 72.9223
-    },
-    {
       "name": "New Mumbai Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Mumbai",
@@ -1208,19 +818,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 18.5021,
       "lng": 73.8989
-    },
-    {
-      "name": "Pune Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Pune",
-      "state": "Maharashtra",
-      "address": "Pune, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 18.5416,
-      "lng": 73.8172
     },
     {
       "name": "New Pune Manipal Multispeciality Healthcare",
@@ -1262,19 +859,6 @@ window.ACCMED_DATA = {
       "lng": 79.0504
     },
     {
-      "name": "New Nagpur Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Nagpur",
-      "state": "Maharashtra",
-      "address": "Nagpur, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 21.107,
-      "lng": 79.0493
-    },
-    {
       "name": "Nashik Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Nashik",
@@ -1286,19 +870,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 19.9737,
       "lng": 73.7556
-    },
-    {
-      "name": "Nashik Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Nashik",
-      "state": "Maharashtra",
-      "address": "Nashik, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 20.0038,
-      "lng": 73.7969
     },
     {
       "name": "New Nashik LifeLine Ortho & Trauma Nursing Home",
@@ -1340,32 +911,6 @@ window.ACCMED_DATA = {
       "lng": 75.3628
     },
     {
-      "name": "New Aurangabad Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Aurangabad",
-      "state": "Maharashtra",
-      "address": "Aurangabad, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 19.8551,
-      "lng": 75.3101
-    },
-    {
-      "name": "Solapur Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Solapur",
-      "state": "Maharashtra",
-      "address": "Solapur, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 17.6419,
-      "lng": 75.8899
-    },
-    {
       "name": "Solapur Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Solapur",
@@ -1390,19 +935,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 17.7048,
       "lng": 75.951
-    },
-    {
-      "name": "Kolhapur Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Kolhapur",
-      "state": "Maharashtra",
-      "address": "Kolhapur, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 16.7084,
-      "lng": 74.2438
     },
     {
       "name": "Kolhapur Central Manipal Multispeciality Healthcare",
@@ -1444,19 +976,6 @@ window.ACCMED_DATA = {
       "lng": 77.7706
     },
     {
-      "name": "Amravati Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Amravati",
-      "state": "Maharashtra",
-      "address": "Amravati, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 20.9755,
-      "lng": 77.7799
-    },
-    {
       "name": "New Amravati Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Amravati",
@@ -1468,19 +987,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 20.8877,
       "lng": 77.7808
-    },
-    {
-      "name": "Thane District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Thane",
-      "state": "Maharashtra",
-      "address": "Thane, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 19.2572,
-      "lng": 72.9424
     },
     {
       "name": "Thane Central LifeLine Ortho & Trauma Nursing Home",
@@ -1522,32 +1028,6 @@ window.ACCMED_DATA = {
       "lng": 73.0493
     },
     {
-      "name": "Navi Mumbai Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Navi Mumbai",
-      "state": "Maharashtra",
-      "address": "Navi Mumbai, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 19.0499,
-      "lng": 73.0615
-    },
-    {
-      "name": "New Navi Mumbai Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Navi Mumbai",
-      "state": "Maharashtra",
-      "address": "Navi Mumbai, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 19.032,
-      "lng": 73.0662
-    },
-    {
       "name": "Nanded Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Nanded",
@@ -1572,19 +1052,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 19.1182,
       "lng": 77.2763
-    },
-    {
-      "name": "New Nanded Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Nanded",
-      "state": "Maharashtra",
-      "address": "Nanded, Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 19.1051,
-      "lng": 77.3642
     },
     {
       "name": "Jalgaon Manipal Multispeciality Healthcare",
@@ -1652,19 +1119,6 @@ window.ACCMED_DATA = {
       "lng": 77.5611
     },
     {
-      "name": "New Bengaluru District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "address": "Bengaluru, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 12.9594,
-      "lng": 77.6336
-    },
-    {
       "name": "Mysuru LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Mysuru",
@@ -1704,32 +1158,6 @@ window.ACCMED_DATA = {
       "lng": 76.6731
     },
     {
-      "name": "Mangaluru Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Mangaluru",
-      "state": "Karnataka",
-      "address": "Mangaluru, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 12.9366,
-      "lng": 74.8943
-    },
-    {
-      "name": "Mangaluru Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Mangaluru",
-      "state": "Karnataka",
-      "address": "Mangaluru, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 12.9469,
-      "lng": 74.8989
-    },
-    {
       "name": "New Mangaluru Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Mangaluru",
@@ -1754,19 +1182,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 15.386,
       "lng": 75.1089
-    },
-    {
-      "name": "Hubballi Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Hubballi",
-      "state": "Karnataka",
-      "address": "Hubballi, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 15.3568,
-      "lng": 75.1393
     },
     {
       "name": "New Hubballi Manipal Multispeciality Healthcare",
@@ -1808,19 +1223,6 @@ window.ACCMED_DATA = {
       "lng": 74.4727
     },
     {
-      "name": "New Belagavi Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Belagavi",
-      "state": "Karnataka",
-      "address": "Belagavi, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 15.8874,
-      "lng": 74.4842
-    },
-    {
       "name": "Kalaburagi Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Kalaburagi",
@@ -1832,19 +1234,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 17.3563,
       "lng": 76.8098
-    },
-    {
-      "name": "Kalaburagi Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Kalaburagi",
-      "state": "Karnataka",
-      "address": "Kalaburagi, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 17.3441,
-      "lng": 76.8252
     },
     {
       "name": "New Kalaburagi LifeLine Ortho & Trauma Nursing Home",
@@ -1886,32 +1275,6 @@ window.ACCMED_DATA = {
       "lng": 75.9251
     },
     {
-      "name": "New Davanagere Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Davanagere",
-      "state": "Karnataka",
-      "address": "Davanagere, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 14.4219,
-      "lng": 75.9557
-    },
-    {
-      "name": "Ballari Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Ballari",
-      "state": "Karnataka",
-      "address": "Ballari, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 15.1105,
-      "lng": 76.963
-    },
-    {
       "name": "Ballari Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Ballari",
@@ -1936,19 +1299,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 15.16,
       "lng": 76.9046
-    },
-    {
-      "name": "Shivamogga Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Shivamogga",
-      "state": "Karnataka",
-      "address": "Shivamogga, Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 13.9735,
-      "lng": 75.5335
     },
     {
       "name": "Shivamogga Central Manipal Multispeciality Healthcare",
@@ -1990,19 +1340,6 @@ window.ACCMED_DATA = {
       "lng": 80.2904
     },
     {
-      "name": "Chennai Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "address": "Chennai, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 13.104,
-      "lng": 80.2434
-    },
-    {
       "name": "New Chennai Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Chennai",
@@ -2014,19 +1351,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 13.044,
       "lng": 80.2855
-    },
-    {
-      "name": "Coimbatore District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Coimbatore",
-      "state": "Tamil Nadu",
-      "address": "Coimbatore, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 11.0279,
-      "lng": 76.9705
     },
     {
       "name": "Coimbatore Central LifeLine Ortho & Trauma Nursing Home",
@@ -2068,32 +1392,6 @@ window.ACCMED_DATA = {
       "lng": 78.0863
     },
     {
-      "name": "Madurai Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Madurai",
-      "state": "Tamil Nadu",
-      "address": "Madurai, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 9.94,
-      "lng": 78.1089
-    },
-    {
-      "name": "New Madurai Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Madurai",
-      "state": "Tamil Nadu",
-      "address": "Madurai, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 9.9615,
-      "lng": 78.1302
-    },
-    {
       "name": "Tiruchirappalli Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Tiruchirappalli",
@@ -2105,32 +1403,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 10.782,
       "lng": 78.7347
-    },
-    {
-      "name": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
-      "type": "Super Speciality Hospital",
-      "city": "Tiruchirappalli",
-      "state": "Tamil Nadu",
-      "address": "Tiruchirappalli, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 395,
-      "bedOccupancy": "395 Beds (Static Capacity)",
-      "lat": 10.7713,
-      "lng": 78.6984
-    },
-    {
-      "name": "New Tiruchirappalli Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Tiruchirappalli",
-      "state": "Tamil Nadu",
-      "address": "Tiruchirappalli, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 10.8001,
-      "lng": 78.6887
     },
     {
       "name": "Salem Manipal Multispeciality Healthcare",
@@ -2172,19 +1444,6 @@ window.ACCMED_DATA = {
       "lng": 78.1086
     },
     {
-      "name": "Tirunelveli Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Tirunelveli",
-      "state": "Tamil Nadu",
-      "address": "Tirunelveli, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 8.7286,
-      "lng": 77.7674
-    },
-    {
       "name": "Tirunelveli Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Tirunelveli",
@@ -2196,19 +1455,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 8.7426,
       "lng": 77.7793
-    },
-    {
-      "name": "New Tirunelveli District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Tirunelveli",
-      "state": "Tamil Nadu",
-      "address": "Tirunelveli, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 8.6968,
-      "lng": 77.7843
     },
     {
       "name": "Vellore LifeLine Ortho & Trauma Nursing Home",
@@ -2250,32 +1496,6 @@ window.ACCMED_DATA = {
       "lng": 79.1442
     },
     {
-      "name": "Erode Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Erode",
-      "state": "Tamil Nadu",
-      "address": "Erode, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 11.3607,
-      "lng": 77.7068
-    },
-    {
-      "name": "Erode Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Erode",
-      "state": "Tamil Nadu",
-      "address": "Erode, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 11.318,
-      "lng": 77.7312
-    },
-    {
       "name": "New Erode Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Erode",
@@ -2300,19 +1520,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 10.7516,
       "lng": 79.1311
-    },
-    {
-      "name": "Thanjavur Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Thanjavur",
-      "state": "Tamil Nadu",
-      "address": "Thanjavur, Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 10.8144,
-      "lng": 79.1554
     },
     {
       "name": "New Thanjavur Manipal Multispeciality Healthcare",
@@ -2354,19 +1561,6 @@ window.ACCMED_DATA = {
       "lng": 76.9805
     },
     {
-      "name": "New Thiruvananthapuram Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Thiruvananthapuram",
-      "state": "Kerala",
-      "address": "Thiruvananthapuram, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 8.5077,
-      "lng": 76.9596
-    },
-    {
       "name": "Kochi Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Kochi",
@@ -2378,19 +1572,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 9.9413,
       "lng": 76.287
-    },
-    {
-      "name": "Kochi Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Kochi",
-      "state": "Kerala",
-      "address": "Kochi, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 9.9246,
-      "lng": 76.3039
     },
     {
       "name": "New Kochi LifeLine Ortho & Trauma Nursing Home",
@@ -2432,32 +1613,6 @@ window.ACCMED_DATA = {
       "lng": 75.8043
     },
     {
-      "name": "New Kozhikode Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Kozhikode",
-      "state": "Kerala",
-      "address": "Kozhikode, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 11.2574,
-      "lng": 75.7569
-    },
-    {
-      "name": "Thrissur Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Thrissur",
-      "state": "Kerala",
-      "address": "Thrissur, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 10.4896,
-      "lng": 76.1951
-    },
-    {
       "name": "Thrissur Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Thrissur",
@@ -2482,19 +1637,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 10.4951,
       "lng": 76.1902
-    },
-    {
-      "name": "Kollam Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Kollam",
-      "state": "Kerala",
-      "address": "Kollam, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 8.862,
-      "lng": 76.5884
     },
     {
       "name": "Kollam Central Manipal Multispeciality Healthcare",
@@ -2536,19 +1678,6 @@ window.ACCMED_DATA = {
       "lng": 75.378
     },
     {
-      "name": "Kannur Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Kannur",
-      "state": "Kerala",
-      "address": "Kannur, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 11.8313,
-      "lng": 75.4047
-    },
-    {
       "name": "New Kannur Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Kannur",
@@ -2560,19 +1689,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 11.8637,
       "lng": 75.3259
-    },
-    {
-      "name": "Alappuzha District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Alappuzha",
-      "state": "Kerala",
-      "address": "Alappuzha, Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 9.48,
-      "lng": 76.3289
     },
     {
       "name": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
@@ -2614,32 +1730,6 @@ window.ACCMED_DATA = {
       "lng": 78.4614
     },
     {
-      "name": "Hyderabad Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "address": "Hyderabad, Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 17.3837,
-      "lng": 78.4767
-    },
-    {
-      "name": "New Hyderabad Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "address": "Hyderabad, Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 17.4011,
-      "lng": 78.4781
-    },
-    {
       "name": "Warangal Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Warangal",
@@ -2664,19 +1754,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 17.972,
       "lng": 79.6307
-    },
-    {
-      "name": "New Warangal Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Warangal",
-      "state": "Telangana",
-      "address": "Warangal, Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 17.9747,
-      "lng": 79.5515
     },
     {
       "name": "Nizamabad Manipal Multispeciality Healthcare",
@@ -2718,19 +1795,6 @@ window.ACCMED_DATA = {
       "lng": 78.0795
     },
     {
-      "name": "Karimnagar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Karimnagar",
-      "state": "Telangana",
-      "address": "Karimnagar, Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 18.4277,
-      "lng": 79.1515
-    },
-    {
       "name": "Karimnagar Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Karimnagar",
@@ -2742,19 +1806,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 18.4315,
       "lng": 79.1589
-    },
-    {
-      "name": "New Karimnagar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Karimnagar",
-      "state": "Telangana",
-      "address": "Karimnagar, Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 18.3953,
-      "lng": 79.1323
     },
     {
       "name": "Khammam LifeLine Ortho & Trauma Nursing Home",
@@ -2796,32 +1847,6 @@ window.ACCMED_DATA = {
       "lng": 80.1243
     },
     {
-      "name": "Visakhapatnam Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Visakhapatnam",
-      "state": "Andhra Pradesh",
-      "address": "Visakhapatnam, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 17.6977,
-      "lng": 83.195
-    },
-    {
-      "name": "Visakhapatnam Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Visakhapatnam",
-      "state": "Andhra Pradesh",
-      "address": "Visakhapatnam, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 17.7021,
-      "lng": 83.2243
-    },
-    {
       "name": "New Visakhapatnam Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Visakhapatnam",
@@ -2846,19 +1871,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 16.4763,
       "lng": 80.6577
-    },
-    {
-      "name": "Vijayawada Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Vijayawada",
-      "state": "Andhra Pradesh",
-      "address": "Vijayawada, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 16.5259,
-      "lng": 80.673
     },
     {
       "name": "New Vijayawada Manipal Multispeciality Healthcare",
@@ -2900,19 +1912,6 @@ window.ACCMED_DATA = {
       "lng": 80.4272
     },
     {
-      "name": "New Guntur Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Guntur",
-      "state": "Andhra Pradesh",
-      "address": "Guntur, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 16.2795,
-      "lng": 80.4448
-    },
-    {
       "name": "Nellore Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Nellore",
@@ -2924,19 +1923,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 14.4541,
       "lng": 79.9507
-    },
-    {
-      "name": "Nellore Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Nellore",
-      "state": "Andhra Pradesh",
-      "address": "Nellore, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 14.4247,
-      "lng": 80.0031
     },
     {
       "name": "New Nellore LifeLine Ortho & Trauma Nursing Home",
@@ -2978,32 +1964,6 @@ window.ACCMED_DATA = {
       "lng": 78.0378
     },
     {
-      "name": "New Kurnool Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Kurnool",
-      "state": "Andhra Pradesh",
-      "address": "Kurnool, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 15.7842,
-      "lng": 78.0301
-    },
-    {
-      "name": "Tirupati Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Tirupati",
-      "state": "Andhra Pradesh",
-      "address": "Tirupati, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 13.5933,
-      "lng": 79.4607
-    },
-    {
       "name": "Tirupati Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Tirupati",
@@ -3028,19 +1988,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 13.623,
       "lng": 79.4402
-    },
-    {
-      "name": "Rajahmundry Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Rajahmundry",
-      "state": "Andhra Pradesh",
-      "address": "Rajahmundry, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 16.9798,
-      "lng": 81.8317
     },
     {
       "name": "Rajahmundry Central Manipal Multispeciality Healthcare",
@@ -3069,32 +2016,6 @@ window.ACCMED_DATA = {
       "lng": 81.7832
     },
     {
-      "name": "Anantapur Medanta Critical Care & Research Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Anantapur",
-      "state": "Andhra Pradesh",
-      "address": "Anantapur, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 500,
-      "bedOccupancy": "500 Beds (Static Capacity)",
-      "lat": 14.659,
-      "lng": 77.6397
-    },
-    {
-      "name": "Anantapur Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Anantapur",
-      "state": "Andhra Pradesh",
-      "address": "Anantapur, Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 14.7162,
-      "lng": 77.5775
-    },
-    {
       "name": "New Anantapur Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Anantapur",
@@ -3106,19 +2027,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 14.6882,
       "lng": 77.6157
-    },
-    {
-      "name": "Ahmedabad District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "address": "Ahmedabad, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 22.9801,
-      "lng": 72.603
     },
     {
       "name": "Ahmedabad Central LifeLine Ortho & Trauma Nursing Home",
@@ -3160,32 +2068,6 @@ window.ACCMED_DATA = {
       "lng": 72.8361
     },
     {
-      "name": "Surat Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Surat",
-      "state": "Gujarat",
-      "address": "Surat, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 21.2105,
-      "lng": 72.7938
-    },
-    {
-      "name": "New Surat Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Surat",
-      "state": "Gujarat",
-      "address": "Surat, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 21.1618,
-      "lng": 72.8361
-    },
-    {
       "name": "Vadodara Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Vadodara",
@@ -3210,19 +2092,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.3025,
       "lng": 73.1378
-    },
-    {
-      "name": "New Vadodara Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Vadodara",
-      "state": "Gujarat",
-      "address": "Vadodara, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 22.2821,
-      "lng": 73.1985
     },
     {
       "name": "Rajkot Manipal Multispeciality Healthcare",
@@ -3264,19 +2133,6 @@ window.ACCMED_DATA = {
       "lng": 70.7889
     },
     {
-      "name": "Bhavnagar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Bhavnagar",
-      "state": "Gujarat",
-      "address": "Bhavnagar, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 21.7439,
-      "lng": 72.1295
-    },
-    {
       "name": "Bhavnagar Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Bhavnagar",
@@ -3288,19 +2144,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 21.7844,
       "lng": 72.1353
-    },
-    {
-      "name": "New Bhavnagar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Bhavnagar",
-      "state": "Gujarat",
-      "address": "Bhavnagar, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 21.7677,
-      "lng": 72.1755
     },
     {
       "name": "Jamnagar LifeLine Ortho & Trauma Nursing Home",
@@ -3342,32 +2185,6 @@ window.ACCMED_DATA = {
       "lng": 70.1009
     },
     {
-      "name": "Junagadh Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Junagadh",
-      "state": "Gujarat",
-      "address": "Junagadh, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 21.4947,
-      "lng": 70.4334
-    },
-    {
-      "name": "Junagadh Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Junagadh",
-      "state": "Gujarat",
-      "address": "Junagadh, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 21.5044,
-      "lng": 70.4766
-    },
-    {
       "name": "New Junagadh Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Junagadh",
@@ -3392,19 +2209,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.2233,
       "lng": 69.7069
-    },
-    {
-      "name": "Bhuj Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Bhuj",
-      "state": "Gujarat",
-      "address": "Bhuj, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 23.2752,
-      "lng": 69.6661
     },
     {
       "name": "New Bhuj Manipal Multispeciality Healthcare",
@@ -3446,19 +2250,6 @@ window.ACCMED_DATA = {
       "lng": 72.6695
     },
     {
-      "name": "New Gandhinagar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Gandhinagar",
-      "state": "Gujarat",
-      "address": "Gandhinagar, Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 23.2446,
-      "lng": 72.628
-    },
-    {
       "name": "Jaipur Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Jaipur",
@@ -3470,19 +2261,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 26.9193,
       "lng": 75.8041
-    },
-    {
-      "name": "Jaipur Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Jaipur",
-      "state": "Rajasthan",
-      "address": "Jaipur, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 26.8808,
-      "lng": 75.793
     },
     {
       "name": "New Jaipur LifeLine Ortho & Trauma Nursing Home",
@@ -3524,32 +2302,6 @@ window.ACCMED_DATA = {
       "lng": 73.0491
     },
     {
-      "name": "New Jodhpur Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Jodhpur",
-      "state": "Rajasthan",
-      "address": "Jodhpur, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 26.2344,
-      "lng": 73.0191
-    },
-    {
-      "name": "Udaipur Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Udaipur",
-      "state": "Rajasthan",
-      "address": "Udaipur, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 24.5934,
-      "lng": 73.7061
-    },
-    {
       "name": "Udaipur Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Udaipur",
@@ -3574,19 +2326,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 24.5493,
       "lng": 73.7361
-    },
-    {
-      "name": "Kota Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Kota",
-      "state": "Rajasthan",
-      "address": "Kota, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 25.1878,
-      "lng": 75.8792
     },
     {
       "name": "Kota Central Manipal Multispeciality Healthcare",
@@ -3628,19 +2367,6 @@ window.ACCMED_DATA = {
       "lng": 73.2698
     },
     {
-      "name": "Bikaner Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Bikaner",
-      "state": "Rajasthan",
-      "address": "Bikaner, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 28.0415,
-      "lng": 73.3302
-    },
-    {
       "name": "New Bikaner Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Bikaner",
@@ -3652,19 +2378,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 27.9843,
       "lng": 73.2879
-    },
-    {
-      "name": "Ajmer District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Ajmer",
-      "state": "Rajasthan",
-      "address": "Ajmer, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 26.4758,
-      "lng": 74.6512
     },
     {
       "name": "Ajmer Central LifeLine Ortho & Trauma Nursing Home",
@@ -3706,32 +2419,6 @@ window.ACCMED_DATA = {
       "lng": 76.6024
     },
     {
-      "name": "Alwar Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Alwar",
-      "state": "Rajasthan",
-      "address": "Alwar, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 27.5229,
-      "lng": 76.6173
-    },
-    {
-      "name": "New Alwar Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Alwar",
-      "state": "Rajasthan",
-      "address": "Alwar, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 27.5822,
-      "lng": 76.6725
-    },
-    {
       "name": "Bhilwara Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Bhilwara",
@@ -3756,19 +2443,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 25.3319,
       "lng": 74.6108
-    },
-    {
-      "name": "New Bhilwara Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Bhilwara",
-      "state": "Rajasthan",
-      "address": "Bhilwara, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 25.3401,
-      "lng": 74.5935
     },
     {
       "name": "Sikar Manipal Multispeciality Healthcare",
@@ -3810,19 +2484,6 @@ window.ACCMED_DATA = {
       "lng": 75.1466
     },
     {
-      "name": "Sri Ganganagar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Sri Ganganagar",
-      "state": "Rajasthan",
-      "address": "Sri Ganganagar, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 29.8607,
-      "lng": 73.901
-    },
-    {
       "name": "Sri Ganganagar Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Sri Ganganagar",
@@ -3834,19 +2495,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 29.8831,
       "lng": 73.8358
-    },
-    {
-      "name": "New Sri Ganganagar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Sri Ganganagar",
-      "state": "Rajasthan",
-      "address": "Sri Ganganagar, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 350,
-      "bedOccupancy": "350 Beds (Static Capacity)",
-      "lat": 29.8746,
-      "lng": 73.8789
     },
     {
       "name": "Jaisalmer LifeLine Ortho & Trauma Nursing Home",
@@ -3888,32 +2536,6 @@ window.ACCMED_DATA = {
       "lng": 70.9001
     },
     {
-      "name": "Barmer Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Barmer",
-      "state": "Rajasthan",
-      "address": "Barmer, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 25.7674,
-      "lng": 71.4289
-    },
-    {
-      "name": "Barmer Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Barmer",
-      "state": "Rajasthan",
-      "address": "Barmer, Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 25.7441,
-      "lng": 71.3963
-    },
-    {
       "name": "New Barmer Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Barmer",
@@ -3938,19 +2560,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.2182,
       "lng": 77.3755
-    },
-    {
-      "name": "Bhopal Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Bhopal",
-      "state": "Madhya Pradesh",
-      "address": "Bhopal, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 23.244,
-      "lng": 77.4549
     },
     {
       "name": "New Bhopal Manipal Multispeciality Healthcare",
@@ -3992,19 +2601,6 @@ window.ACCMED_DATA = {
       "lng": 75.8594
     },
     {
-      "name": "New Indore Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Indore",
-      "state": "Madhya Pradesh",
-      "address": "Indore, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 250,
-      "bedOccupancy": "250 Beds (Static Capacity)",
-      "lat": 22.7427,
-      "lng": 75.869
-    },
-    {
       "name": "Jabalpur Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Jabalpur",
@@ -4016,19 +2612,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 23.1411,
       "lng": 79.9654
-    },
-    {
-      "name": "Jabalpur Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Jabalpur",
-      "state": "Madhya Pradesh",
-      "address": "Jabalpur, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 23.22,
-      "lng": 79.9808
     },
     {
       "name": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
@@ -4070,32 +2653,6 @@ window.ACCMED_DATA = {
       "lng": 78.139
     },
     {
-      "name": "New Gwalior Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Gwalior",
-      "state": "Madhya Pradesh",
-      "address": "Gwalior, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 170,
-      "bedOccupancy": "170 Beds (Static Capacity)",
-      "lat": 26.1817,
-      "lng": 78.2271
-    },
-    {
-      "name": "Ujjain Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Ujjain",
-      "state": "Madhya Pradesh",
-      "address": "Ujjain, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 23.1417,
-      "lng": 75.8287
-    },
-    {
       "name": "Ujjain Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Ujjain",
@@ -4120,19 +2677,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 23.1578,
       "lng": 75.807
-    },
-    {
-      "name": "Sagar Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Sagar",
-      "state": "Madhya Pradesh",
-      "address": "Sagar, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 23.8689,
-      "lng": 78.781
     },
     {
       "name": "Sagar Central Manipal Multispeciality Healthcare",
@@ -4174,19 +2718,6 @@ window.ACCMED_DATA = {
       "lng": 81.265
     },
     {
-      "name": "Rewa Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Rewa",
-      "state": "Madhya Pradesh",
-      "address": "Rewa, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 24.5623,
-      "lng": 81.296
-    },
-    {
       "name": "New Rewa Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Rewa",
@@ -4198,19 +2729,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 24.5621,
       "lng": 81.2827
-    },
-    {
-      "name": "Satna District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Satna",
-      "state": "Madhya Pradesh",
-      "address": "Satna, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 24.581,
-      "lng": 80.8141
     },
     {
       "name": "Satna Central LifeLine Ortho & Trauma Nursing Home",
@@ -4252,32 +2770,6 @@ window.ACCMED_DATA = {
       "lng": 75.0604
     },
     {
-      "name": "Ratlam Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Ratlam",
-      "state": "Madhya Pradesh",
-      "address": "Ratlam, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 23.3275,
-      "lng": 75.0207
-    },
-    {
-      "name": "New Ratlam Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Ratlam",
-      "state": "Madhya Pradesh",
-      "address": "Ratlam, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 75,
-      "bedOccupancy": "75 Beds (Static Capacity)",
-      "lat": 23.3748,
-      "lng": 75.0132
-    },
-    {
       "name": "Chhindwara Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Chhindwara",
@@ -4302,19 +2794,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.041,
       "lng": 78.9358
-    },
-    {
-      "name": "New Chhindwara Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Chhindwara",
-      "state": "Madhya Pradesh",
-      "address": "Chhindwara, Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 450,
-      "bedOccupancy": "450 Beds (Static Capacity)",
-      "lat": 22.0854,
-      "lng": 78.9279
     },
     {
       "name": "Raipur Manipal Multispeciality Healthcare",
@@ -4356,19 +2835,6 @@ window.ACCMED_DATA = {
       "lng": 81.6145
     },
     {
-      "name": "Bilaspur Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Bilaspur",
-      "state": "Chhattisgarh",
-      "address": "Bilaspur, Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 22.1134,
-      "lng": 82.1355
-    },
-    {
       "name": "Bilaspur Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Bilaspur",
@@ -4408,32 +2874,6 @@ window.ACCMED_DATA = {
       "lng": 81.3102
     },
     {
-      "name": "Korba Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Korba",
-      "state": "Chhattisgarh",
-      "address": "Korba, Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 22.345,
-      "lng": 82.7674
-    },
-    {
-      "name": "Korba Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Korba",
-      "state": "Chhattisgarh",
-      "address": "Korba, Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 22.3217,
-      "lng": 82.7347
-    },
-    {
       "name": "Jagdalpur Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Jagdalpur",
@@ -4445,19 +2885,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 19.1071,
       "lng": 81.9979
-    },
-    {
-      "name": "Jagdalpur Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Jagdalpur",
-      "state": "Chhattisgarh",
-      "address": "Jagdalpur, Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 19.0862,
-      "lng": 82.0436
     },
     {
       "name": "Ambikapur Narayana Multispeciality & Cardiac Care",
@@ -4499,19 +2926,6 @@ window.ACCMED_DATA = {
       "lng": 85.8467
     },
     {
-      "name": "Bhubaneswar Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Bhubaneswar",
-      "state": "Odisha",
-      "address": "Bhubaneswar, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 20.3392,
-      "lng": 85.8479
-    },
-    {
       "name": "Cuttack Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Cuttack",
@@ -4538,19 +2952,6 @@ window.ACCMED_DATA = {
       "lng": 85.8406
     },
     {
-      "name": "Rourkela Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Rourkela",
-      "state": "Odisha",
-      "address": "Rourkela, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 22.2871,
-      "lng": 84.835
-    },
-    {
       "name": "Rourkela Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Rourkela",
@@ -4562,19 +2963,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 22.2542,
       "lng": 84.8306
-    },
-    {
-      "name": "Brahmapur Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Brahmapur",
-      "state": "Odisha",
-      "address": "Brahmapur, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 19.3209,
-      "lng": 84.8204
     },
     {
       "name": "Brahmapur Central Manipal Multispeciality Healthcare",
@@ -4603,32 +2991,6 @@ window.ACCMED_DATA = {
       "lng": 83.9579
     },
     {
-      "name": "Sambalpur Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Sambalpur",
-      "state": "Odisha",
-      "address": "Sambalpur, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 21.4744,
-      "lng": 83.9571
-    },
-    {
-      "name": "Balasore District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Balasore",
-      "state": "Odisha",
-      "address": "Balasore, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 21.4713,
-      "lng": 86.8915
-    },
-    {
       "name": "Balasore Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Balasore",
@@ -4653,19 +3015,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 19.8295,
       "lng": 85.8004
-    },
-    {
-      "name": "Puri Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Puri",
-      "state": "Odisha",
-      "address": "Puri, Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 19.8536,
-      "lng": 85.8751
     },
     {
       "name": "Koraput Apollo Multispeciality Hospital",
@@ -4720,19 +3069,6 @@ window.ACCMED_DATA = {
       "lng": 80.9529
     },
     {
-      "name": "Kanpur Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Kanpur",
-      "state": "Uttar Pradesh",
-      "address": "Kanpur, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 26.4315,
-      "lng": 80.3749
-    },
-    {
       "name": "Kanpur Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Kanpur",
@@ -4772,32 +3108,6 @@ window.ACCMED_DATA = {
       "lng": 82.996
     },
     {
-      "name": "Agra Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Agra",
-      "state": "Uttar Pradesh",
-      "address": "Agra, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 27.2131,
-      "lng": 77.9889
-    },
-    {
-      "name": "Agra Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Agra",
-      "state": "Uttar Pradesh",
-      "address": "Agra, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 27.1524,
-      "lng": 78.0353
-    },
-    {
       "name": "Prayagraj Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Prayagraj",
@@ -4809,19 +3119,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 25.4481,
       "lng": 81.8572
-    },
-    {
-      "name": "Prayagraj Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Prayagraj",
-      "state": "Uttar Pradesh",
-      "address": "Prayagraj, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 25.4588,
-      "lng": 81.8704
     },
     {
       "name": "Meerut Narayana Multispeciality & Cardiac Care",
@@ -4863,19 +3160,6 @@ window.ACCMED_DATA = {
       "lng": 79.4376
     },
     {
-      "name": "Bareilly Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Bareilly",
-      "state": "Uttar Pradesh",
-      "address": "Bareilly, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 28.3338,
-      "lng": 79.4673
-    },
-    {
       "name": "Aligarh Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Aligarh",
@@ -4902,19 +3186,6 @@ window.ACCMED_DATA = {
       "lng": 78.1219
     },
     {
-      "name": "Moradabad Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Moradabad",
-      "state": "Uttar Pradesh",
-      "address": "Moradabad, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 28.8414,
-      "lng": 78.8105
-    },
-    {
       "name": "Moradabad Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Moradabad",
@@ -4926,19 +3197,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 28.8084,
       "lng": 78.8106
-    },
-    {
-      "name": "Gorakhpur Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Gorakhpur",
-      "state": "Uttar Pradesh",
-      "address": "Gorakhpur, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 26.759,
-      "lng": 83.4008
     },
     {
       "name": "Gorakhpur Central Manipal Multispeciality Healthcare",
@@ -4967,32 +3225,6 @@ window.ACCMED_DATA = {
       "lng": 78.5362
     },
     {
-      "name": "Jhansi Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Jhansi",
-      "state": "Uttar Pradesh",
-      "address": "Jhansi, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 25.4808,
-      "lng": 78.5887
-    },
-    {
-      "name": "Mathura District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Mathura",
-      "state": "Uttar Pradesh",
-      "address": "Mathura, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 27.5345,
-      "lng": 77.7011
-    },
-    {
       "name": "Mathura Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Mathura",
@@ -5017,19 +3249,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 26.7955,
       "lng": 82.1957
-    },
-    {
-      "name": "Ayodhya Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Ayodhya",
-      "state": "Uttar Pradesh",
-      "address": "Ayodhya, Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 26.8146,
-      "lng": 82.1784
     },
     {
       "name": "Patna Apollo Multispeciality Hospital",
@@ -5084,19 +3303,6 @@ window.ACCMED_DATA = {
       "lng": 85.0135
     },
     {
-      "name": "Bhagalpur Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Bhagalpur",
-      "state": "Bihar",
-      "address": "Bhagalpur, Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 25.2716,
-      "lng": 87.021
-    },
-    {
       "name": "Bhagalpur Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Bhagalpur",
@@ -5136,32 +3342,6 @@ window.ACCMED_DATA = {
       "lng": 85.3408
     },
     {
-      "name": "Purnia Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Purnia",
-      "state": "Bihar",
-      "address": "Purnia, Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 25.7443,
-      "lng": 87.4711
-    },
-    {
-      "name": "Purnia Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Purnia",
-      "state": "Bihar",
-      "address": "Purnia, Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 25.8175,
-      "lng": 87.493
-    },
-    {
       "name": "Darbhanga Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Darbhanga",
@@ -5173,19 +3353,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 26.1469,
       "lng": 85.9136
-    },
-    {
-      "name": "Darbhanga Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Darbhanga",
-      "state": "Bihar",
-      "address": "Darbhanga, Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 26.1889,
-      "lng": 85.9057
     },
     {
       "name": "Arrah Narayana Multispeciality & Cardiac Care",
@@ -5227,19 +3394,6 @@ window.ACCMED_DATA = {
       "lng": 85.3501
     },
     {
-      "name": "Ranchi Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Ranchi",
-      "state": "Jharkhand",
-      "address": "Ranchi, Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 23.3317,
-      "lng": 85.3529
-    },
-    {
       "name": "Jamshedpur Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Jamshedpur",
@@ -5266,19 +3420,6 @@ window.ACCMED_DATA = {
       "lng": 86.1827
     },
     {
-      "name": "Dhanbad Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Dhanbad",
-      "state": "Jharkhand",
-      "address": "Dhanbad, Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 23.8361,
-      "lng": 86.4596
-    },
-    {
       "name": "Dhanbad Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Dhanbad",
@@ -5290,19 +3431,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 23.8103,
       "lng": 86.4432
-    },
-    {
-      "name": "Bokaro Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Bokaro",
-      "state": "Jharkhand",
-      "address": "Bokaro, Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 23.7117,
-      "lng": 86.1107
     },
     {
       "name": "Bokaro Central Manipal Multispeciality Healthcare",
@@ -5331,32 +3459,6 @@ window.ACCMED_DATA = {
       "lng": 85.3934
     },
     {
-      "name": "Hazaribagh Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Hazaribagh",
-      "state": "Jharkhand",
-      "address": "Hazaribagh, Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 23.9661,
-      "lng": 85.3381
-    },
-    {
-      "name": "Deoghar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Deoghar",
-      "state": "Jharkhand",
-      "address": "Deoghar, Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 24.4612,
-      "lng": 86.7195
-    },
-    {
       "name": "Deoghar Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Deoghar",
@@ -5381,19 +3483,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 30.7769,
       "lng": 76.8233
-    },
-    {
-      "name": "Chandigarh Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Chandigarh",
-      "state": "Chandigarh",
-      "address": "Chandigarh, Chandigarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 30.7109,
-      "lng": 76.7501
     },
     {
       "name": "Ludhiana Apollo Multispeciality Hospital",
@@ -5448,19 +3537,6 @@ window.ACCMED_DATA = {
       "lng": 74.8746
     },
     {
-      "name": "Jalandhar Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Jalandhar",
-      "state": "Punjab",
-      "address": "Jalandhar, Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 31.2867,
-      "lng": 75.5715
-    },
-    {
       "name": "Jalandhar Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Jalandhar",
@@ -5500,32 +3576,6 @@ window.ACCMED_DATA = {
       "lng": 76.4199
     },
     {
-      "name": "Bathinda Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Bathinda",
-      "state": "Punjab",
-      "address": "Bathinda, Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 30.1931,
-      "lng": 74.9584
-    },
-    {
-      "name": "Bathinda Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Bathinda",
-      "state": "Punjab",
-      "address": "Bathinda, Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 30.1715,
-      "lng": 74.9436
-    },
-    {
       "name": "Ambala Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Ambala",
@@ -5537,19 +3587,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 30.3716,
       "lng": 76.7414
-    },
-    {
-      "name": "Ambala Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Ambala",
-      "state": "Haryana",
-      "address": "Ambala, Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 30.4151,
-      "lng": 76.7383
     },
     {
       "name": "Panipat Narayana Multispeciality & Cardiac Care",
@@ -5591,19 +3628,6 @@ window.ACCMED_DATA = {
       "lng": 76.5959
     },
     {
-      "name": "Rohtak Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Rohtak",
-      "state": "Haryana",
-      "address": "Rohtak, Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 28.8983,
-      "lng": 76.6024
-    },
-    {
       "name": "Hisar Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Hisar",
@@ -5630,19 +3654,6 @@ window.ACCMED_DATA = {
       "lng": 75.7353
     },
     {
-      "name": "Karnal Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Karnal",
-      "state": "Haryana",
-      "address": "Karnal, Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 29.6903,
-      "lng": 77.0234
-    },
-    {
       "name": "Karnal Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Karnal",
@@ -5654,19 +3665,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 29.6813,
       "lng": 76.9661
-    },
-    {
-      "name": "Shimla Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Shimla",
-      "state": "Himachal Pradesh",
-      "address": "Shimla, Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 31.1343,
-      "lng": 77.1643
     },
     {
       "name": "Shimla Central Manipal Multispeciality Healthcare",
@@ -5695,32 +3693,6 @@ window.ACCMED_DATA = {
       "lng": 76.3642
     },
     {
-      "name": "Dharamshala Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Dharamshala",
-      "state": "Himachal Pradesh",
-      "address": "Dharamshala, Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 32.2571,
-      "lng": 76.2844
-    },
-    {
-      "name": "Mandi District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Mandi",
-      "state": "Himachal Pradesh",
-      "address": "Mandi, Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 31.5519,
-      "lng": 76.9121
-    },
-    {
       "name": "Mandi Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Mandi",
@@ -5745,19 +3717,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 30.8649,
       "lng": 77.1378
-    },
-    {
-      "name": "Solan Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Solan",
-      "state": "Himachal Pradesh",
-      "address": "Solan, Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 30.8892,
-      "lng": 77.0627
     },
     {
       "name": "Dehradun Apollo Multispeciality Hospital",
@@ -5812,19 +3771,6 @@ window.ACCMED_DATA = {
       "lng": 78.1331
     },
     {
-      "name": "Haldwani Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Haldwani",
-      "state": "Uttarakhand",
-      "address": "Haldwani, Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 29.1935,
-      "lng": 79.4777
-    },
-    {
       "name": "Haldwani Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Haldwani",
@@ -5864,32 +3810,6 @@ window.ACCMED_DATA = {
       "lng": 78.2917
     },
     {
-      "name": "Rudrapur Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Rudrapur",
-      "state": "Uttarakhand",
-      "address": "Rudrapur, Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 28.9977,
-      "lng": 79.4269
-    },
-    {
-      "name": "Rudrapur Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Rudrapur",
-      "state": "Uttarakhand",
-      "address": "Rudrapur, Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 28.9973,
-      "lng": 79.4283
-    },
-    {
       "name": "Srinagar Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Srinagar",
@@ -5901,19 +3821,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 34.0628,
       "lng": 74.7685
-    },
-    {
-      "name": "Srinagar Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Srinagar",
-      "state": "Jammu and Kashmir",
-      "address": "Srinagar, Jammu and Kashmir",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 34.1073,
-      "lng": 74.8352
     },
     {
       "name": "Jammu Narayana Multispeciality & Cardiac Care",
@@ -5955,19 +3862,6 @@ window.ACCMED_DATA = {
       "lng": 75.1065
     },
     {
-      "name": "Anantnag Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Anantnag",
-      "state": "Jammu and Kashmir",
-      "address": "Anantnag, Jammu and Kashmir",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 33.7338,
-      "lng": 75.1376
-    },
-    {
       "name": "Leh Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Leh",
@@ -5994,19 +3888,6 @@ window.ACCMED_DATA = {
       "lng": 77.6168
     },
     {
-      "name": "Kargil Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Kargil",
-      "state": "Ladakh",
-      "address": "Kargil, Ladakh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 34.5165,
-      "lng": 76.0946
-    },
-    {
       "name": "Kargil Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Kargil",
@@ -6018,19 +3899,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 34.5768,
       "lng": 76.0944
-    },
-    {
-      "name": "Guwahati Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Guwahati",
-      "state": "Assam",
-      "address": "Guwahati, Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 26.124,
-      "lng": 91.7508
     },
     {
       "name": "Guwahati Central Manipal Multispeciality Healthcare",
@@ -6059,32 +3927,6 @@ window.ACCMED_DATA = {
       "lng": 94.8772
     },
     {
-      "name": "Dibrugarh Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Dibrugarh",
-      "state": "Assam",
-      "address": "Dibrugarh, Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 27.4378,
-      "lng": 94.928
-    },
-    {
-      "name": "Silchar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Silchar",
-      "state": "Assam",
-      "address": "Silchar, Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 24.8321,
-      "lng": 92.7939
-    },
-    {
       "name": "Silchar Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Silchar",
@@ -6109,19 +3951,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 26.7066,
       "lng": 94.1858
-    },
-    {
-      "name": "Jorhat Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Jorhat",
-      "state": "Assam",
-      "address": "Jorhat, Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 26.775,
-      "lng": 94.2275
     },
     {
       "name": "Tezpur Apollo Multispeciality Hospital",
@@ -6176,19 +4005,6 @@ window.ACCMED_DATA = {
       "lng": 92.6709
     },
     {
-      "name": "Shillong Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Shillong",
-      "state": "Meghalaya",
-      "address": "Shillong, Meghalaya",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 25.6114,
-      "lng": 91.8521
-    },
-    {
       "name": "Shillong Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Shillong",
@@ -6228,32 +4044,6 @@ window.ACCMED_DATA = {
       "lng": 90.1837
     },
     {
-      "name": "Agartala Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Agartala",
-      "state": "Tripura",
-      "address": "Agartala, Tripura",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 23.7884,
-      "lng": 91.271
-    },
-    {
-      "name": "Agartala Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Agartala",
-      "state": "Tripura",
-      "address": "Agartala, Tripura",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 23.8718,
-      "lng": 91.2832
-    },
-    {
       "name": "Udaipur Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Udaipur",
@@ -6265,19 +4055,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.5711,
       "lng": 91.4462
-    },
-    {
-      "name": "Udaipur Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Udaipur",
-      "state": "Tripura",
-      "address": "Udaipur, Tripura",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 23.4978,
-      "lng": 91.4775
     },
     {
       "name": "Imphal Narayana Multispeciality & Cardiac Care",
@@ -6319,19 +4096,6 @@ window.ACCMED_DATA = {
       "lng": 93.6842
     },
     {
-      "name": "Churachandpur Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Churachandpur",
-      "state": "Manipur",
-      "address": "Churachandpur, Manipur",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 24.3361,
-      "lng": 93.6558
-    },
-    {
       "name": "Aizawl Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Aizawl",
@@ -6358,19 +4122,6 @@ window.ACCMED_DATA = {
       "lng": 92.6859
     },
     {
-      "name": "Lunglei Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Lunglei",
-      "state": "Mizoram",
-      "address": "Lunglei, Mizoram",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 22.8538,
-      "lng": 92.7072
-    },
-    {
       "name": "Lunglei Central Apollo Multispeciality Hospital",
       "type": "Multispeciality Hospital",
       "city": "Lunglei",
@@ -6382,19 +4133,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 22.8544,
       "lng": 92.7577
-    },
-    {
-      "name": "Kohima Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Kohima",
-      "state": "Nagaland",
-      "address": "Kohima, Nagaland",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 420,
-      "bedOccupancy": "420 Beds (Static Capacity)",
-      "lat": 25.646,
-      "lng": 94.1332
     },
     {
       "name": "Kohima Central Manipal Multispeciality Healthcare",
@@ -6423,32 +4161,6 @@ window.ACCMED_DATA = {
       "lng": 93.7648
     },
     {
-      "name": "Dimapur Central Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Dimapur",
-      "state": "Nagaland",
-      "address": "Dimapur, Nagaland",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 235,
-      "bedOccupancy": "235 Beds (Static Capacity)",
-      "lat": 25.922,
-      "lng": 93.7704
-    },
-    {
-      "name": "Itanagar District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Itanagar",
-      "state": "Arunachal Pradesh",
-      "address": "Itanagar, Arunachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 320,
-      "bedOccupancy": "320 Beds (Static Capacity)",
-      "lat": 27.1172,
-      "lng": 93.6167
-    },
-    {
       "name": "Itanagar Central LifeLine Ortho & Trauma Nursing Home",
       "type": "Nursing Home",
       "city": "Itanagar",
@@ -6473,19 +4185,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 28.0455,
       "lng": 95.3036
-    },
-    {
-      "name": "Pasighat Central Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Pasighat",
-      "state": "Arunachal Pradesh",
-      "address": "Pasighat, Arunachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 155,
-      "bedOccupancy": "155 Beds (Static Capacity)",
-      "lat": 28.0499,
-      "lng": 95.2856
     },
     {
       "name": "Tawang Apollo Multispeciality Hospital",
@@ -6540,19 +4239,6 @@ window.ACCMED_DATA = {
       "lng": 88.6187
     },
     {
-      "name": "Namchi Aster Prime Multispeciality Hospital",
-      "type": "Multispeciality Hospital",
-      "city": "Namchi",
-      "state": "Sikkim",
-      "address": "Namchi, Sikkim",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 220,
-      "bedOccupancy": "220 Beds (Static Capacity)",
-      "lat": 27.1885,
-      "lng": 88.3226
-    },
-    {
       "name": "Namchi Central Care & Cure Maternity Nursing Home",
       "type": "Nursing Home",
       "city": "Namchi",
@@ -6592,32 +4278,6 @@ window.ACCMED_DATA = {
       "lng": 73.8558
     },
     {
-      "name": "Margao Sub-Divisional / State General Hospital",
-      "type": "Government General Hospital",
-      "city": "Margao",
-      "state": "Goa",
-      "address": "Margao, Goa",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 140,
-      "bedOccupancy": "140 Beds (Static Capacity)",
-      "lat": 15.2691,
-      "lng": 74.0055
-    },
-    {
-      "name": "Margao Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Margao",
-      "state": "Goa",
-      "address": "Margao, Goa",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 60,
-      "bedOccupancy": "60 Beds (Static Capacity)",
-      "lat": 15.2964,
-      "lng": 73.9447
-    },
-    {
       "name": "Puducherry Fortis Memorial & Trauma Institute",
       "type": "Super Speciality Hospital",
       "city": "Puducherry",
@@ -6629,19 +4289,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 11.936,
       "lng": 79.8028
-    },
-    {
-      "name": "Puducherry Central Max Super Speciality Medical Centre",
-      "type": "Super Speciality Hospital",
-      "city": "Puducherry",
-      "state": "Puducherry",
-      "address": "Puducherry, Puducherry",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 435,
-      "bedOccupancy": "435 Beds (Static Capacity)",
-      "lat": 11.9515,
-      "lng": 79.7961
     },
     {
       "name": "Port Blair Narayana Multispeciality & Cardiac Care",
@@ -6683,19 +4330,6 @@ window.ACCMED_DATA = {
       "lng": 72.5967
     },
     {
-      "name": "Kavaratti Central District Civil & Referral Hospital",
-      "type": "District Government Hospital",
-      "city": "Kavaratti",
-      "state": "Lakshadweep",
-      "address": "Kavaratti, Lakshadweep",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 335,
-      "bedOccupancy": "335 Beds (Static Capacity)",
-      "lat": 10.5645,
-      "lng": 72.6256
-    },
-    {
       "name": "Daman Sunrise Mother & Child Care Hospital",
       "type": "Specialty Hospital",
       "city": "Daman",
@@ -6720,19 +4354,6 @@ window.ACCMED_DATA = {
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 20.4066,
       "lng": 72.8013
-    },
-    {
-      "name": "Silvassa Municipal Health & Diagnostic Centre",
-      "type": "Municipal Health & Diagnostic",
-      "city": "Silvassa",
-      "state": "Dadra and Nagar Haveli and Daman and Diu",
-      "address": "Silvassa, Dadra and Nagar Haveli and Daman and Diu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "beds": 45,
-      "bedOccupancy": "45 Beds (Static Capacity)",
-      "lat": 20.284,
-      "lng": 72.976
     },
     {
       "name": "Silvassa Central Apollo Multispeciality Hospital",
@@ -6775,816 +4396,6 @@ window.ACCMED_DATA = {
       "hours": "Not Found",
       "phone": "033-66284444",
       "website": "https://www.fortishealthcare.com/lp/fortis-hospital-anandapur-leading-multispecialty-hospital-kolkata"
-    },
-    {
-      "name": "Dr. Arijit Chatterjee",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Khardaha, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Subhashis Nair",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Kolkata, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Ananya Joshi",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Howrah, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Debashis Menon",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Barrackpore, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rajesh Hegde",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Barasat, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Priya Verma",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Kalyani, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Vikram Joshi",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Durgapur, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Meenakshi Ghosh",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Asansol, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Siddharth Mishra",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Siliguri, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Kavita Verma",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Malda, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Manoj Kulkarni",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Kharagpur, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nandini Bhattacharya",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Burdwan, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Arvind Mishra",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Haldia, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sneha Sharma",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Berhampore, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sourav Deshmukh",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Jalpaiguri, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rituparna Bhattacharya",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Cooch Behar, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Harish Tiwari",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Krishnanagar, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Swati Bose",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Bankura, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pradeep Deshmukh",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Purulia, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Shalini Das",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Raiganj, West Bengal",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Farhan Rathore",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, New Delhi, Delhi",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Gurpreet Bose",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Dwarka, Delhi",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rakesh Patel",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Rohini, Delhi",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pallavi Choudhury",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Saket, Delhi",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Karthik Rathore",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Gurugram, Haryana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Deepika Sen",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Faridabad, Haryana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Abhijit Rao",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Noida, Uttar Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Tanmoy Choudhury",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Ghaziabad, Uttar Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Moumita Agarwal",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Mumbai, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nitin Mukherjee",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Pune, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Arijit Rao",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Nagpur, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Subhashis Singh",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Nashik, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Ananya Subramanian",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Aurangabad, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Debashis Mukherjee",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Solapur, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rajesh Reddy",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Kolhapur, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Priya Kapoor",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Amravati, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Vikram Subramanian",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Thane, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Meenakshi Banerjee",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Navi Mumbai, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Siddharth Iyer",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Nanded, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Kavita Kapoor",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Jalgaon, Maharashtra",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Manoj Pillai",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Bengaluru, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nandini Chatterjee",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Mysuru, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Arvind Iyer",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Mangaluru, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sneha Malhotra",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Hubballi, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sourav Menon",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Belagavi, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rituparna Chatterjee",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Kalaburagi, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Harish Nair",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Davanagere, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Swati Joshi",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Ballari, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pradeep Menon",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Shivamogga, Karnataka",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Shalini Hegde",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Chennai, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Farhan Verma",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Coimbatore, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Gurpreet Joshi",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Madurai, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rakesh Ghosh",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Tiruchirappalli, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pallavi Mishra",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Salem, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Karthik Verma",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Tirunelveli, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Deepika Kulkarni",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Vellore, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Abhijit Bhattacharya",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Erode, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Tanmoy Mishra",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Thanjavur, Tamil Nadu",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Moumita Sharma",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Thiruvananthapuram, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nitin Deshmukh",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Kochi, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Arijit Bhattacharya",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Kozhikode, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Subhashis Tiwari",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Thrissur, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Ananya Bose",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Kollam, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Debashis Deshmukh",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Kannur, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rajesh Das",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Alappuzha, Kerala",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Priya Rathore",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Hyderabad, Telangana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Vikram Bose",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Warangal, Telangana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Meenakshi Patel",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Nizamabad, Telangana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Siddharth Choudhury",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Karimnagar, Telangana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Kavita Rathore",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Khammam, Telangana",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Manoj Sen",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Visakhapatnam, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nandini Rao",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Vijayawada, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Arvind Choudhury",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Guntur, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sneha Agarwal",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Nellore, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Sourav Mukherjee",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Kurnool, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rituparna Rao",
-      "specialization": "Cardiology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Tirupati, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Harish Singh",
-      "specialization": "Gynecology & Obstetrics",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Rajahmundry, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Swati Subramanian",
-      "specialization": "Orthopedics & Joint Replacement",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Anantapur, Andhra Pradesh",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pradeep Mukherjee",
-      "specialization": "Neurology & Stroke Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Ahmedabad, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Shalini Reddy",
-      "specialization": "Oncology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Surat, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Farhan Kapoor",
-      "specialization": "ENT & Head-Neck Surgery",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Vadodara, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Gurpreet Subramanian",
-      "specialization": "General Medicine & Diabetology",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Rajkot, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Rakesh Banerjee",
-      "specialization": "Pediatrics & Neonatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Bhavnagar, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Pallavi Iyer",
-      "specialization": "Gastroenterology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Jamnagar, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Karthik Kapoor",
-      "specialization": "Pulmonology & Chest Care",
-      "system": "Allopathy",
-      "chamber": "Super Speciality Clinic, Junagadh, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Deepika Pillai",
-      "specialization": "Dermatology",
-      "system": "Allopathy",
-      "chamber": "Polyclinic & Diagnostics, Bhuj, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Abhijit Chatterjee",
-      "specialization": "Urology & Nephrology",
-      "system": "Allopathy",
-      "chamber": "City Medical Centre, Gandhinagar, Gujarat",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Tanmoy Iyer",
-      "specialization": "Classical Homeopathy",
-      "system": "Homeopathy",
-      "chamber": "Super Speciality Clinic, Jaipur, Rajasthan",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Moumita Malhotra",
-      "specialization": "Chronic & Constitutional Care",
-      "system": "Homeopathy",
-      "chamber": "Polyclinic & Diagnostics, Jodhpur, Rajasthan",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
-    },
-    {
-      "name": "Dr. Nitin Menon",
-      "specialization": "Panchakarma & Ayurveda",
-      "system": "Ayurveda",
-      "chamber": "City Medical Centre, Udaipur, Rajasthan",
-      "hours": "Not Found",
-      "phone": "Not Found",
-      "website": "Not Found"
     }
   ],
   "ambulances": [
@@ -7597,5311 +4408,9 @@ window.ACCMED_DATA = {
       "website": "https://www.fortishealthcare.com",
       "lat": 22.5174,
       "lng": 88.3976
-    },
-    {
-      "serviceName": "Khardaha 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Khardaha Sub-Divisional / State General Hospital",
-      "city": "Khardaha",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7028,
-      "lng": 88.3443
-    },
-    {
-      "serviceName": "Kolkata Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kolkata Central Max Super Speciality Medical Centre",
-      "city": "Kolkata",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.5439,
-      "lng": 88.3279
-    },
-    {
-      "serviceName": "Howrah 108 / Emergency Critical Care Van",
-      "hospital": "New Howrah Aster Prime Multispeciality Hospital",
-      "city": "Howrah",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.5893,
-      "lng": 88.3006
-    },
-    {
-      "serviceName": "Barrackpore Neonatal & Oxygen Support Ambulance",
-      "hospital": "Barrackpore Care & Cure Maternity Nursing Home",
-      "city": "Barrackpore",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.8021,
-      "lng": 88.406
-    },
-    {
-      "serviceName": "Barasat 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Barasat Central City Heart & Neuro Super Speciality",
-      "city": "Barasat",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7247,
-      "lng": 88.4801
-    },
-    {
-      "serviceName": "Kalyani Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Kalyani Fortis Memorial & Trauma Institute",
-      "city": "Kalyani",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.9749,
-      "lng": 88.4017
-    },
-    {
-      "serviceName": "Durgapur 108 / Emergency Critical Care Van",
-      "hospital": "Durgapur Max Super Speciality Medical Centre",
-      "city": "Durgapur",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.517,
-      "lng": 87.2912
-    },
-    {
-      "serviceName": "Asansol Neonatal & Oxygen Support Ambulance",
-      "hospital": "Asansol Central Aster Prime Multispeciality Hospital",
-      "city": "Asansol",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.6378,
-      "lng": 86.9349
-    },
-    {
-      "serviceName": "Siliguri 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Siliguri Sunrise Mother & Child Care Hospital",
-      "city": "Siliguri",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.7409,
-      "lng": 88.3782
-    },
-    {
-      "serviceName": "Malda Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Malda City Heart & Neuro Super Speciality",
-      "city": "Malda",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.0053,
-      "lng": 88.1717
-    },
-    {
-      "serviceName": "Kharagpur 108 / Emergency Critical Care Van",
-      "hospital": "Kharagpur Central Fortis Memorial & Trauma Institute",
-      "city": "Kharagpur",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3353,
-      "lng": 87.224
-    },
-    {
-      "serviceName": "Burdwan Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Burdwan Medanta Critical Care & Research Centre",
-      "city": "Burdwan",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.208,
-      "lng": 87.8658
-    },
-    {
-      "serviceName": "Haldia 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Haldia Aster Prime Multispeciality Hospital",
-      "city": "Haldia",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.067,
-      "lng": 88.091
-    },
-    {
-      "serviceName": "Berhampore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Berhampore Central Sunrise Mother & Child Care Hospital",
-      "city": "Berhampore",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.119,
-      "lng": 88.2207
-    },
-    {
-      "serviceName": "Jalpaiguri 108 / Emergency Critical Care Van",
-      "hospital": "New Jalpaiguri Apollo Multispeciality Hospital",
-      "city": "Jalpaiguri",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.5114,
-      "lng": 88.7585
-    },
-    {
-      "serviceName": "Cooch Behar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Cooch Behar Fortis Memorial & Trauma Institute",
-      "city": "Cooch Behar",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.3656,
-      "lng": 89.4241
-    },
-    {
-      "serviceName": "Krishnanagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Krishnanagar Central Medanta Critical Care & Research Centre",
-      "city": "Krishnanagar",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.4013,
-      "lng": 88.4657
-    },
-    {
-      "serviceName": "Bankura Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Bankura LifeLine Ortho & Trauma Nursing Home",
-      "city": "Bankura",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2556,
-      "lng": 87.0799
-    },
-    {
-      "serviceName": "Purulia 108 / Emergency Critical Care Van",
-      "hospital": "Purulia Sunrise Mother & Child Care Hospital",
-      "city": "Purulia",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3637,
-      "lng": 86.3328
-    },
-    {
-      "serviceName": "Raiganj Neonatal & Oxygen Support Ambulance",
-      "hospital": "Raiganj Central Apollo Multispeciality Hospital",
-      "city": "Raiganj",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.6243,
-      "lng": 88.1412
-    },
-    {
-      "serviceName": "New Delhi 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New New Delhi Narayana Multispeciality & Cardiac Care",
-      "city": "New Delhi",
-      "state": "Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6008,
-      "lng": 77.2353
-    },
-    {
-      "serviceName": "Dwarka Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Dwarka Medanta Critical Care & Research Centre",
-      "city": "Dwarka",
-      "state": "Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6088,
-      "lng": 77.03
-    },
-    {
-      "serviceName": "Rohini 108 / Emergency Critical Care Van",
-      "hospital": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
-      "city": "Rohini",
-      "state": "Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6906,
-      "lng": 77.0713
-    },
-    {
-      "serviceName": "Saket Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Saket Municipal Health & Diagnostic Centre",
-      "city": "Saket",
-      "state": "Delhi",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.5091,
-      "lng": 77.2385
-    },
-    {
-      "serviceName": "Gurugram 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Gurugram Apollo Multispeciality Hospital",
-      "city": "Gurugram",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.4575,
-      "lng": 77.064
-    },
-    {
-      "serviceName": "Faridabad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Faridabad Central Narayana Multispeciality & Cardiac Care",
-      "city": "Faridabad",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.3871,
-      "lng": 77.2819
-    },
-    {
-      "serviceName": "Noida 108 / Emergency Critical Care Van",
-      "hospital": "New Noida District Civil & Referral Hospital",
-      "city": "Noida",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.5374,
-      "lng": 77.4087
-    },
-    {
-      "serviceName": "Ghaziabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
-      "city": "Ghaziabad",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6949,
-      "lng": 77.4332
-    },
-    {
-      "serviceName": "Mumbai 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Mumbai Municipal Health & Diagnostic Centre",
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0513,
-      "lng": 72.873
-    },
-    {
-      "serviceName": "Pune Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Pune Manipal Multispeciality Healthcare",
-      "city": "Pune",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.5134,
-      "lng": 73.833
-    },
-    {
-      "serviceName": "Nagpur 108 / Emergency Critical Care Van",
-      "hospital": "Nagpur Narayana Multispeciality & Cardiac Care",
-      "city": "Nagpur",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1794,
-      "lng": 79.118
-    },
-    {
-      "serviceName": "Nashik Neonatal & Oxygen Support Ambulance",
-      "hospital": "Nashik Central District Civil & Referral Hospital",
-      "city": "Nashik",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.999,
-      "lng": 73.7947
-    },
-    {
-      "serviceName": "Aurangabad 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Aurangabad Sub-Divisional / State General Hospital",
-      "city": "Aurangabad",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.8663,
-      "lng": 75.3798
-    },
-    {
-      "serviceName": "Solapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Solapur Municipal Health & Diagnostic Centre",
-      "city": "Solapur",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.6473,
-      "lng": 75.8947
-    },
-    {
-      "serviceName": "Kolhapur 108 / Emergency Critical Care Van",
-      "hospital": "Kolhapur Central Manipal Multispeciality Healthcare",
-      "city": "Kolhapur",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.7037,
-      "lng": 74.2799
-    },
-    {
-      "serviceName": "Amravati Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Amravati Care & Cure Maternity Nursing Home",
-      "city": "Amravati",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.9159,
-      "lng": 77.7876
-    },
-    {
-      "serviceName": "Thane 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Thane District Civil & Referral Hospital",
-      "city": "Thane",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.2347,
-      "lng": 72.9933
-    },
-    {
-      "serviceName": "Navi Mumbai Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Navi Mumbai Central Sub-Divisional / State General Hospital",
-      "city": "Navi Mumbai",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0314,
-      "lng": 73.0345
-    },
-    {
-      "serviceName": "Nanded 108 / Emergency Critical Care Van",
-      "hospital": "New Nanded Max Super Speciality Medical Centre",
-      "city": "Nanded",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.108,
-      "lng": 77.3351
-    },
-    {
-      "serviceName": "Jalgaon Neonatal & Oxygen Support Ambulance",
-      "hospital": "Jalgaon Manipal Multispeciality Healthcare",
-      "city": "Jalgaon",
-      "state": "Maharashtra",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.0332,
-      "lng": 75.599
-    },
-    {
-      "serviceName": "Bengaluru 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Bengaluru Central Care & Cure Maternity Nursing Home",
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.935,
-      "lng": 77.631
-    },
-    {
-      "serviceName": "Mysuru Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Mysuru City Heart & Neuro Super Speciality",
-      "city": "Mysuru",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.3297,
-      "lng": 76.6519
-    },
-    {
-      "serviceName": "Mangaluru 108 / Emergency Critical Care Van",
-      "hospital": "Mangaluru Sub-Divisional / State General Hospital",
-      "city": "Mangaluru",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.8903,
-      "lng": 74.8591
-    },
-    {
-      "serviceName": "Hubballi Neonatal & Oxygen Support Ambulance",
-      "hospital": "Hubballi Central Max Super Speciality Medical Centre",
-      "city": "Hubballi",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.3357,
-      "lng": 75.1333
-    },
-    {
-      "serviceName": "Belagavi 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Belagavi Aster Prime Multispeciality Hospital",
-      "city": "Belagavi",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.8291,
-      "lng": 74.5113
-    },
-    {
-      "serviceName": "Kalaburagi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kalaburagi Care & Cure Maternity Nursing Home",
-      "city": "Kalaburagi",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.3407,
-      "lng": 76.7985
-    },
-    {
-      "serviceName": "Davanagere 108 / Emergency Critical Care Van",
-      "hospital": "Davanagere Central City Heart & Neuro Super Speciality",
-      "city": "Davanagere",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.4818,
-      "lng": 75.8898
-    },
-    {
-      "serviceName": "Ballari Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Ballari Fortis Memorial & Trauma Institute",
-      "city": "Ballari",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.1766,
-      "lng": 76.9596
-    },
-    {
-      "serviceName": "Shivamogga 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Shivamogga Max Super Speciality Medical Centre",
-      "city": "Shivamogga",
-      "state": "Karnataka",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.9421,
-      "lng": 75.5986
-    },
-    {
-      "serviceName": "Chennai Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Chennai Central Aster Prime Multispeciality Hospital",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.0947,
-      "lng": 80.2912
-    },
-    {
-      "serviceName": "Coimbatore 108 / Emergency Critical Care Van",
-      "hospital": "New Coimbatore Sunrise Mother & Child Care Hospital",
-      "city": "Coimbatore",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.9996,
-      "lng": 76.9205
-    },
-    {
-      "serviceName": "Madurai Neonatal & Oxygen Support Ambulance",
-      "hospital": "Madurai City Heart & Neuro Super Speciality",
-      "city": "Madurai",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.9311,
-      "lng": 78.1226
-    },
-    {
-      "serviceName": "Tiruchirappalli 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
-      "city": "Tiruchirappalli",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.7839,
-      "lng": 78.7317
-    },
-    {
-      "serviceName": "Salem Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Salem Medanta Critical Care & Research Centre",
-      "city": "Salem",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.6873,
-      "lng": 78.1209
-    },
-    {
-      "serviceName": "Tirunelveli 108 / Emergency Critical Care Van",
-      "hospital": "Tirunelveli Aster Prime Multispeciality Hospital",
-      "city": "Tirunelveli",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.6746,
-      "lng": 77.7621
-    },
-    {
-      "serviceName": "Vellore Neonatal & Oxygen Support Ambulance",
-      "hospital": "Vellore Central Sunrise Mother & Child Care Hospital",
-      "city": "Vellore",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.8993,
-      "lng": 79.1716
-    },
-    {
-      "serviceName": "Erode 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Erode Apollo Multispeciality Hospital",
-      "city": "Erode",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.3405,
-      "lng": 77.7523
-    },
-    {
-      "serviceName": "Thanjavur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Thanjavur Fortis Memorial & Trauma Institute",
-      "city": "Thanjavur",
-      "state": "Tamil Nadu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.7688,
-      "lng": 79.1625
-    },
-    {
-      "serviceName": "Thiruvananthapuram 108 / Emergency Critical Care Van",
-      "hospital": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
-      "city": "Thiruvananthapuram",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.5426,
-      "lng": 76.9485
-    },
-    {
-      "serviceName": "Kochi Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Kochi LifeLine Ortho & Trauma Nursing Home",
-      "city": "Kochi",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.9501,
-      "lng": 76.2906
-    },
-    {
-      "serviceName": "Kozhikode 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kozhikode Sunrise Mother & Child Care Hospital",
-      "city": "Kozhikode",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.2794,
-      "lng": 75.7544
-    },
-    {
-      "serviceName": "Thrissur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Thrissur Central Apollo Multispeciality Hospital",
-      "city": "Thrissur",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.5288,
-      "lng": 76.1813
-    },
-    {
-      "serviceName": "Kollam 108 / Emergency Critical Care Van",
-      "hospital": "New Kollam Narayana Multispeciality & Cardiac Care",
-      "city": "Kollam",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.9317,
-      "lng": 76.6123
-    },
-    {
-      "serviceName": "Kannur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kannur Medanta Critical Care & Research Centre",
-      "city": "Kannur",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.8554,
-      "lng": 75.3492
-    },
-    {
-      "serviceName": "Alappuzha 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
-      "city": "Alappuzha",
-      "state": "Kerala",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.4823,
-      "lng": 76.3566
-    },
-    {
-      "serviceName": "Hyderabad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Hyderabad Municipal Health & Diagnostic Centre",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.3973,
-      "lng": 78.5021
-    },
-    {
-      "serviceName": "Warangal 108 / Emergency Critical Care Van",
-      "hospital": "Warangal Apollo Multispeciality Hospital",
-      "city": "Warangal",
-      "state": "Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.9384,
-      "lng": 79.5786
-    },
-    {
-      "serviceName": "Nizamabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
-      "city": "Nizamabad",
-      "state": "Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.6727,
-      "lng": 78.1257
-    },
-    {
-      "serviceName": "Karimnagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Karimnagar District Civil & Referral Hospital",
-      "city": "Karimnagar",
-      "state": "Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.4497,
-      "lng": 79.1641
-    },
-    {
-      "serviceName": "Khammam Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Khammam LifeLine Ortho & Trauma Nursing Home",
-      "city": "Khammam",
-      "state": "Telangana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.225,
-      "lng": 80.188
-    },
-    {
-      "serviceName": "Visakhapatnam 108 / Emergency Critical Care Van",
-      "hospital": "Visakhapatnam Municipal Health & Diagnostic Centre",
-      "city": "Visakhapatnam",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.6832,
-      "lng": 83.2576
-    },
-    {
-      "serviceName": "Vijayawada Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Vijayawada Manipal Multispeciality Healthcare",
-      "city": "Vijayawada",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.5224,
-      "lng": 80.681
-    },
-    {
-      "serviceName": "Guntur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Guntur Narayana Multispeciality & Cardiac Care",
-      "city": "Guntur",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.3327,
-      "lng": 80.4574
-    },
-    {
-      "serviceName": "Nellore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Nellore Central District Civil & Referral Hospital",
-      "city": "Nellore",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.4446,
-      "lng": 79.9888
-    },
-    {
-      "serviceName": "Kurnool 108 / Emergency Critical Care Van",
-      "hospital": "New Kurnool Sub-Divisional / State General Hospital",
-      "city": "Kurnool",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.8615,
-      "lng": 78.0063
-    },
-    {
-      "serviceName": "Tirupati Neonatal & Oxygen Support Ambulance",
-      "hospital": "Tirupati Municipal Health & Diagnostic Centre",
-      "city": "Tirupati",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.605,
-      "lng": 79.4221
-    },
-    {
-      "serviceName": "Rajahmundry 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Rajahmundry Central Manipal Multispeciality Healthcare",
-      "city": "Rajahmundry",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.0289,
-      "lng": 81.7993
-    },
-    {
-      "serviceName": "Anantapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Anantapur Care & Cure Maternity Nursing Home",
-      "city": "Anantapur",
-      "state": "Andhra Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.681,
-      "lng": 77.6325
-    },
-    {
-      "serviceName": "Ahmedabad 108 / Emergency Critical Care Van",
-      "hospital": "Ahmedabad District Civil & Referral Hospital",
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.0188,
-      "lng": 72.5725
-    },
-    {
-      "serviceName": "Surat Neonatal & Oxygen Support Ambulance",
-      "hospital": "Surat Central Sub-Divisional / State General Hospital",
-      "city": "Surat",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1348,
-      "lng": 72.8281
-    },
-    {
-      "serviceName": "Vadodara 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Vadodara Max Super Speciality Medical Centre",
-      "city": "Vadodara",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.2989,
-      "lng": 73.2065
-    },
-    {
-      "serviceName": "Rajkot Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Rajkot Manipal Multispeciality Healthcare",
-      "city": "Rajkot",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.2697,
-      "lng": 70.7961
-    },
-    {
-      "serviceName": "Bhavnagar 108 / Emergency Critical Care Van",
-      "hospital": "Bhavnagar Central Care & Cure Maternity Nursing Home",
-      "city": "Bhavnagar",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.804,
-      "lng": 72.1867
-    },
-    {
-      "serviceName": "Jamnagar Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Jamnagar City Heart & Neuro Super Speciality",
-      "city": "Jamnagar",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.4332,
-      "lng": 70.0504
-    },
-    {
-      "serviceName": "Junagadh 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Junagadh Sub-Divisional / State General Hospital",
-      "city": "Junagadh",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.5605,
-      "lng": 70.4696
-    },
-    {
-      "serviceName": "Bhuj Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Bhuj Central Max Super Speciality Medical Centre",
-      "city": "Bhuj",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2814,
-      "lng": 69.6575
-    },
-    {
-      "serviceName": "Gandhinagar 108 / Emergency Critical Care Van",
-      "hospital": "New Gandhinagar Aster Prime Multispeciality Hospital",
-      "city": "Gandhinagar",
-      "state": "Gujarat",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.182,
-      "lng": 72.674
-    },
-    {
-      "serviceName": "Jaipur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Jaipur Care & Cure Maternity Nursing Home",
-      "city": "Jaipur",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.9247,
-      "lng": 75.7751
-    },
-    {
-      "serviceName": "Jodhpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Jodhpur Central City Heart & Neuro Super Speciality",
-      "city": "Jodhpur",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.2303,
-      "lng": 72.9945
-    },
-    {
-      "serviceName": "Udaipur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Udaipur Fortis Memorial & Trauma Institute",
-      "city": "Udaipur",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.6059,
-      "lng": 73.7508
-    },
-    {
-      "serviceName": "Kota 108 / Emergency Critical Care Van",
-      "hospital": "Kota Max Super Speciality Medical Centre",
-      "city": "Kota",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.2313,
-      "lng": 75.8587
-    },
-    {
-      "serviceName": "Bikaner Neonatal & Oxygen Support Ambulance",
-      "hospital": "Bikaner Central Aster Prime Multispeciality Hospital",
-      "city": "Bikaner",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.0027,
-      "lng": 73.2996
-    },
-    {
-      "serviceName": "Ajmer 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Ajmer Sunrise Mother & Child Care Hospital",
-      "city": "Ajmer",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.4849,
-      "lng": 74.6579
-    },
-    {
-      "serviceName": "Alwar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Alwar City Heart & Neuro Super Speciality",
-      "city": "Alwar",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.5778,
-      "lng": 76.6281
-    },
-    {
-      "serviceName": "Bhilwara 108 / Emergency Critical Care Van",
-      "hospital": "Bhilwara Central Fortis Memorial & Trauma Institute",
-      "city": "Bhilwara",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.3172,
-      "lng": 74.5994
-    },
-    {
-      "serviceName": "Sikar Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Sikar Medanta Critical Care & Research Centre",
-      "city": "Sikar",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.6172,
-      "lng": 75.1561
-    },
-    {
-      "serviceName": "Sri Ganganagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Sri Ganganagar Aster Prime Multispeciality Hospital",
-      "city": "Sri Ganganagar",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.923,
-      "lng": 73.8694
-    },
-    {
-      "serviceName": "Jaisalmer Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
-      "city": "Jaisalmer",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8931,
-      "lng": 70.9374
-    },
-    {
-      "serviceName": "Barmer 108 / Emergency Critical Care Van",
-      "hospital": "New Barmer Apollo Multispeciality Hospital",
-      "city": "Barmer",
-      "state": "Rajasthan",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.7524,
-      "lng": 71.3798
-    },
-    {
-      "serviceName": "Bhopal Neonatal & Oxygen Support Ambulance",
-      "hospital": "Bhopal Fortis Memorial & Trauma Institute",
-      "city": "Bhopal",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2661,
-      "lng": 77.4344
-    },
-    {
-      "serviceName": "Indore 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Indore Central Medanta Critical Care & Research Centre",
-      "city": "Indore",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7037,
-      "lng": 75.8292
-    },
-    {
-      "serviceName": "Jabalpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
-      "city": "Jabalpur",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.1746,
-      "lng": 79.9684
-    },
-    {
-      "serviceName": "Gwalior 108 / Emergency Critical Care Van",
-      "hospital": "Gwalior Sunrise Mother & Child Care Hospital",
-      "city": "Gwalior",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.2487,
-      "lng": 78.2157
-    },
-    {
-      "serviceName": "Ujjain Neonatal & Oxygen Support Ambulance",
-      "hospital": "Ujjain Central Apollo Multispeciality Hospital",
-      "city": "Ujjain",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.1761,
-      "lng": 75.8263
-    },
-    {
-      "serviceName": "Sagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Sagar Narayana Multispeciality & Cardiac Care",
-      "city": "Sagar",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.8243,
-      "lng": 78.7311
-    },
-    {
-      "serviceName": "Rewa Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Rewa Medanta Critical Care & Research Centre",
-      "city": "Rewa",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.5263,
-      "lng": 81.3241
-    },
-    {
-      "serviceName": "Satna 108 / Emergency Critical Care Van",
-      "hospital": "Satna Central LifeLine Ortho & Trauma Nursing Home",
-      "city": "Satna",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.6284,
-      "lng": 80.8163
-    },
-    {
-      "serviceName": "Ratlam Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Ratlam Municipal Health & Diagnostic Centre",
-      "city": "Ratlam",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3647,
-      "lng": 75.0417
-    },
-    {
-      "serviceName": "Chhindwara 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Chhindwara Apollo Multispeciality Hospital",
-      "city": "Chhindwara",
-      "state": "Madhya Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.0598,
-      "lng": 78.9293
-    },
-    {
-      "serviceName": "Raipur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Raipur Central Narayana Multispeciality & Cardiac Care",
-      "city": "Raipur",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.2378,
-      "lng": 81.5959
-    },
-    {
-      "serviceName": "Bilaspur 108 / Emergency Critical Care Van",
-      "hospital": "Bilaspur Aster Prime Multispeciality Hospital",
-      "city": "Bilaspur",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.0471,
-      "lng": 82.1589
-    },
-    {
-      "serviceName": "Durg Neonatal & Oxygen Support Ambulance",
-      "hospital": "Durg Central Sunrise Mother & Child Care Hospital",
-      "city": "Durg",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1719,
-      "lng": 81.2988
-    },
-    {
-      "serviceName": "Korba 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Korba Sub-Divisional / State General Hospital",
-      "city": "Korba",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3894,
-      "lng": 82.7252
-    },
-    {
-      "serviceName": "Jagdalpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Jagdalpur Central Max Super Speciality Medical Centre",
-      "city": "Jagdalpur",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0795,
-      "lng": 82.0071
-    },
-    {
-      "serviceName": "Ambikapur 108 / Emergency Critical Care Van",
-      "hospital": "Ambikapur Narayana Multispeciality & Cardiac Care",
-      "city": "Ambikapur",
-      "state": "Chhattisgarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.1552,
-      "lng": 83.1607
-    },
-    {
-      "serviceName": "Bhubaneswar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Bhubaneswar Central District Civil & Referral Hospital",
-      "city": "Bhubaneswar",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.3159,
-      "lng": 85.8448
-    },
-    {
-      "serviceName": "Cuttack 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Cuttack Sunrise Mother & Child Care Hospital",
-      "city": "Cuttack",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.4788,
-      "lng": 85.8747
-    },
-    {
-      "serviceName": "Rourkela Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Rourkela Central Apollo Multispeciality Hospital",
-      "city": "Rourkela",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.2461,
-      "lng": 84.8362
-    },
-    {
-      "serviceName": "Brahmapur 108 / Emergency Critical Care Van",
-      "hospital": "Brahmapur Max Super Speciality Medical Centre",
-      "city": "Brahmapur",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.3269,
-      "lng": 84.7788
-    },
-    {
-      "serviceName": "Sambalpur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Sambalpur Central Aster Prime Multispeciality Hospital",
-      "city": "Sambalpur",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.4975,
-      "lng": 83.9785
-    },
-    {
-      "serviceName": "Balasore 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Balasore District Civil & Referral Hospital",
-      "city": "Balasore",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.5265,
-      "lng": 86.9032
-    },
-    {
-      "serviceName": "Puri Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Puri Central Sub-Divisional / State General Hospital",
-      "city": "Puri",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.8185,
-      "lng": 85.8089
-    },
-    {
-      "serviceName": "Koraput 108 / Emergency Critical Care Van",
-      "hospital": "Koraput Apollo Multispeciality Hospital",
-      "city": "Koraput",
-      "state": "Odisha",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.7944,
-      "lng": 82.7471
-    },
-    {
-      "serviceName": "Lucknow Neonatal & Oxygen Support Ambulance",
-      "hospital": "Lucknow Central Narayana Multispeciality & Cardiac Care",
-      "city": "Lucknow",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8303,
-      "lng": 80.9219
-    },
-    {
-      "serviceName": "Kanpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kanpur Aster Prime Multispeciality Hospital",
-      "city": "Kanpur",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.4555,
-      "lng": 80.3116
-    },
-    {
-      "serviceName": "Varanasi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Varanasi Central Sunrise Mother & Child Care Hospital",
-      "city": "Varanasi",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.3531,
-      "lng": 82.9609
-    },
-    {
-      "serviceName": "Agra 108 / Emergency Critical Care Van",
-      "hospital": "Agra Sub-Divisional / State General Hospital",
-      "city": "Agra",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.1959,
-      "lng": 78.005
-    },
-    {
-      "serviceName": "Prayagraj Neonatal & Oxygen Support Ambulance",
-      "hospital": "Prayagraj Central Max Super Speciality Medical Centre",
-      "city": "Prayagraj",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.407,
-      "lng": 81.85
-    },
-    {
-      "serviceName": "Meerut 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Meerut Narayana Multispeciality & Cardiac Care",
-      "city": "Meerut",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.0237,
-      "lng": 77.743
-    },
-    {
-      "serviceName": "Bareilly Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Bareilly Central District Civil & Referral Hospital",
-      "city": "Bareilly",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.3941,
-      "lng": 79.3963
-    },
-    {
-      "serviceName": "Aligarh 108 / Emergency Critical Care Van",
-      "hospital": "Aligarh Sunrise Mother & Child Care Hospital",
-      "city": "Aligarh",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.8904,
-      "lng": 78.1154
-    },
-    {
-      "serviceName": "Moradabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "Moradabad Central Apollo Multispeciality Hospital",
-      "city": "Moradabad",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.8552,
-      "lng": 78.734
-    },
-    {
-      "serviceName": "Gorakhpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Gorakhpur Max Super Speciality Medical Centre",
-      "city": "Gorakhpur",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.7505,
-      "lng": 83.3826
-    },
-    {
-      "serviceName": "Jhansi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Jhansi Central Aster Prime Multispeciality Hospital",
-      "city": "Jhansi",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.4474,
-      "lng": 78.529
-    },
-    {
-      "serviceName": "Mathura 108 / Emergency Critical Care Van",
-      "hospital": "Mathura District Civil & Referral Hospital",
-      "city": "Mathura",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.4533,
-      "lng": 77.6761
-    },
-    {
-      "serviceName": "Ayodhya Neonatal & Oxygen Support Ambulance",
-      "hospital": "Ayodhya Central Sub-Divisional / State General Hospital",
-      "city": "Ayodhya",
-      "state": "Uttar Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8304,
-      "lng": 82.1612
-    },
-    {
-      "serviceName": "Patna 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Patna Apollo Multispeciality Hospital",
-      "city": "Patna",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.5627,
-      "lng": 85.1053
-    },
-    {
-      "serviceName": "Gaya Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Gaya Central Narayana Multispeciality & Cardiac Care",
-      "city": "Gaya",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.7668,
-      "lng": 85.0023
-    },
-    {
-      "serviceName": "Bhagalpur 108 / Emergency Critical Care Van",
-      "hospital": "Bhagalpur Aster Prime Multispeciality Hospital",
-      "city": "Bhagalpur",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.2661,
-      "lng": 86.9505
-    },
-    {
-      "serviceName": "Muzaffarpur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
-      "city": "Muzaffarpur",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1261,
-      "lng": 85.4039
-    },
-    {
-      "serviceName": "Purnia 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Purnia Sub-Divisional / State General Hospital",
-      "city": "Purnia",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.7918,
-      "lng": 87.5031
-    },
-    {
-      "serviceName": "Darbhanga Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Darbhanga Central Max Super Speciality Medical Centre",
-      "city": "Darbhanga",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1466,
-      "lng": 85.882
-    },
-    {
-      "serviceName": "Arrah 108 / Emergency Critical Care Van",
-      "hospital": "Arrah Narayana Multispeciality & Cardiac Care",
-      "city": "Arrah",
-      "state": "Bihar",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.565,
-      "lng": 84.6765
-    },
-    {
-      "serviceName": "Ranchi Neonatal & Oxygen Support Ambulance",
-      "hospital": "Ranchi Central District Civil & Referral Hospital",
-      "city": "Ranchi",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3717,
-      "lng": 85.3212
-    },
-    {
-      "serviceName": "Jamshedpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Jamshedpur Sunrise Mother & Child Care Hospital",
-      "city": "Jamshedpur",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.8428,
-      "lng": 86.2408
-    },
-    {
-      "serviceName": "Dhanbad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Dhanbad Central Apollo Multispeciality Hospital",
-      "city": "Dhanbad",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.7741,
-      "lng": 86.4625
-    },
-    {
-      "serviceName": "Bokaro 108 / Emergency Critical Care Van",
-      "hospital": "Bokaro Max Super Speciality Medical Centre",
-      "city": "Bokaro",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.651,
-      "lng": 86.185
-    },
-    {
-      "serviceName": "Hazaribagh Neonatal & Oxygen Support Ambulance",
-      "hospital": "Hazaribagh Central Aster Prime Multispeciality Hospital",
-      "city": "Hazaribagh",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.9976,
-      "lng": 85.3263
-    },
-    {
-      "serviceName": "Deoghar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Deoghar District Civil & Referral Hospital",
-      "city": "Deoghar",
-      "state": "Jharkhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.5221,
-      "lng": 86.7018
-    },
-    {
-      "serviceName": "Chandigarh Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Chandigarh Central Sub-Divisional / State General Hospital",
-      "city": "Chandigarh",
-      "state": "Chandigarh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.7172,
-      "lng": 76.7845
-    },
-    {
-      "serviceName": "Ludhiana 108 / Emergency Critical Care Van",
-      "hospital": "Ludhiana Apollo Multispeciality Hospital",
-      "city": "Ludhiana",
-      "state": "Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.9152,
-      "lng": 75.8605
-    },
-    {
-      "serviceName": "Amritsar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Amritsar Central Narayana Multispeciality & Cardiac Care",
-      "city": "Amritsar",
-      "state": "Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.6572,
-      "lng": 74.8874
-    },
-    {
-      "serviceName": "Jalandhar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Jalandhar Aster Prime Multispeciality Hospital",
-      "city": "Jalandhar",
-      "state": "Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.3456,
-      "lng": 75.5639
-    },
-    {
-      "serviceName": "Patiala Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Patiala Central Sunrise Mother & Child Care Hospital",
-      "city": "Patiala",
-      "state": "Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3184,
-      "lng": 76.353
-    },
-    {
-      "serviceName": "Bathinda 108 / Emergency Critical Care Van",
-      "hospital": "Bathinda Sub-Divisional / State General Hospital",
-      "city": "Bathinda",
-      "state": "Punjab",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.2474,
-      "lng": 74.9372
-    },
-    {
-      "serviceName": "Ambala Neonatal & Oxygen Support Ambulance",
-      "hospital": "Ambala Central Max Super Speciality Medical Centre",
-      "city": "Ambala",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3889,
-      "lng": 76.7994
-    },
-    {
-      "serviceName": "Panipat 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Panipat Narayana Multispeciality & Cardiac Care",
-      "city": "Panipat",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.3692,
-      "lng": 76.9677
-    },
-    {
-      "serviceName": "Rohtak Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Rohtak Central District Civil & Referral Hospital",
-      "city": "Rohtak",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.8704,
-      "lng": 76.6135
-    },
-    {
-      "serviceName": "Hisar 108 / Emergency Critical Care Van",
-      "hospital": "Hisar Sunrise Mother & Child Care Hospital",
-      "city": "Hisar",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.171,
-      "lng": 75.7053
-    },
-    {
-      "serviceName": "Karnal Neonatal & Oxygen Support Ambulance",
-      "hospital": "Karnal Central Apollo Multispeciality Hospital",
-      "city": "Karnal",
-      "state": "Haryana",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.6523,
-      "lng": 76.9628
-    },
-    {
-      "serviceName": "Shimla 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Shimla Max Super Speciality Medical Centre",
-      "city": "Shimla",
-      "state": "Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.0901,
-      "lng": 77.1419
-    },
-    {
-      "serviceName": "Dharamshala Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Dharamshala Central Aster Prime Multispeciality Hospital",
-      "city": "Dharamshala",
-      "state": "Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 32.2146,
-      "lng": 76.3443
-    },
-    {
-      "serviceName": "Mandi 108 / Emergency Critical Care Van",
-      "hospital": "Mandi District Civil & Referral Hospital",
-      "city": "Mandi",
-      "state": "Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.5562,
-      "lng": 76.9127
-    },
-    {
-      "serviceName": "Solan Neonatal & Oxygen Support Ambulance",
-      "hospital": "Solan Central Sub-Divisional / State General Hospital",
-      "city": "Solan",
-      "state": "Himachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.9055,
-      "lng": 77.065
-    },
-    {
-      "serviceName": "Dehradun 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Dehradun Apollo Multispeciality Hospital",
-      "city": "Dehradun",
-      "state": "Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3208,
-      "lng": 78.04
-    },
-    {
-      "serviceName": "Haridwar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Haridwar Central Narayana Multispeciality & Cardiac Care",
-      "city": "Haridwar",
-      "state": "Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.9067,
-      "lng": 78.1573
-    },
-    {
-      "serviceName": "Haldwani 108 / Emergency Critical Care Van",
-      "hospital": "Haldwani Aster Prime Multispeciality Hospital",
-      "city": "Haldwani",
-      "state": "Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.2507,
-      "lng": 79.5513
-    },
-    {
-      "serviceName": "Rishikesh Neonatal & Oxygen Support Ambulance",
-      "hospital": "Rishikesh Central Sunrise Mother & Child Care Hospital",
-      "city": "Rishikesh",
-      "state": "Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.0605,
-      "lng": 78.2581
-    },
-    {
-      "serviceName": "Rudrapur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Rudrapur Sub-Divisional / State General Hospital",
-      "city": "Rudrapur",
-      "state": "Uttarakhand",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.9716,
-      "lng": 79.4135
-    },
-    {
-      "serviceName": "Srinagar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Srinagar Central Max Super Speciality Medical Centre",
-      "city": "Srinagar",
-      "state": "Jammu and Kashmir",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 34.0785,
-      "lng": 74.791
-    },
-    {
-      "serviceName": "Jammu 108 / Emergency Critical Care Van",
-      "hospital": "Jammu Narayana Multispeciality & Cardiac Care",
-      "city": "Jammu",
-      "state": "Jammu and Kashmir",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 32.7155,
-      "lng": 74.8925
-    },
-    {
-      "serviceName": "Anantnag Neonatal & Oxygen Support Ambulance",
-      "hospital": "Anantnag Central District Civil & Referral Hospital",
-      "city": "Anantnag",
-      "state": "Jammu and Kashmir",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 33.7404,
-      "lng": 75.1453
-    },
-    {
-      "serviceName": "Leh 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Leh Sunrise Mother & Child Care Hospital",
-      "city": "Leh",
-      "state": "Ladakh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 34.1131,
-      "lng": 77.5688
-    },
-    {
-      "serviceName": "Kargil Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kargil Central Apollo Multispeciality Hospital",
-      "city": "Kargil",
-      "state": "Ladakh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 34.5491,
-      "lng": 76.1293
-    },
-    {
-      "serviceName": "Guwahati 108 / Emergency Critical Care Van",
-      "hospital": "Guwahati Max Super Speciality Medical Centre",
-      "city": "Guwahati",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1285,
-      "lng": 91.7445
-    },
-    {
-      "serviceName": "Dibrugarh Neonatal & Oxygen Support Ambulance",
-      "hospital": "Dibrugarh Central Aster Prime Multispeciality Hospital",
-      "city": "Dibrugarh",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.4579,
-      "lng": 94.9492
-    },
-    {
-      "serviceName": "Silchar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Silchar District Civil & Referral Hospital",
-      "city": "Silchar",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.8521,
-      "lng": 92.7895
-    },
-    {
-      "serviceName": "Jorhat Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Jorhat Central Sub-Divisional / State General Hospital",
-      "city": "Jorhat",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.737,
-      "lng": 94.1861
-    },
-    {
-      "serviceName": "Tezpur 108 / Emergency Critical Care Van",
-      "hospital": "Tezpur Apollo Multispeciality Hospital",
-      "city": "Tezpur",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.6219,
-      "lng": 92.7977
-    },
-    {
-      "serviceName": "Nagaon Neonatal & Oxygen Support Ambulance",
-      "hospital": "Nagaon Central Narayana Multispeciality & Cardiac Care",
-      "city": "Nagaon",
-      "state": "Assam",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.3208,
-      "lng": 92.7054
-    },
-    {
-      "serviceName": "Shillong 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Shillong Aster Prime Multispeciality Hospital",
-      "city": "Shillong",
-      "state": "Meghalaya",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.6142,
-      "lng": 91.8701
-    },
-    {
-      "serviceName": "Tura Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Tura Central Sunrise Mother & Child Care Hospital",
-      "city": "Tura",
-      "state": "Meghalaya",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.5397,
-      "lng": 90.2263
-    },
-    {
-      "serviceName": "Agartala 108 / Emergency Critical Care Van",
-      "hospital": "Agartala Sub-Divisional / State General Hospital",
-      "city": "Agartala",
-      "state": "Tripura",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.8314,
-      "lng": 91.2975
-    },
-    {
-      "serviceName": "Udaipur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Udaipur Central Max Super Speciality Medical Centre",
-      "city": "Udaipur",
-      "state": "Tripura",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.546,
-      "lng": 91.5005
-    },
-    {
-      "serviceName": "Imphal 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Imphal Narayana Multispeciality & Cardiac Care",
-      "city": "Imphal",
-      "state": "Manipur",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.8129,
-      "lng": 93.9446
-    },
-    {
-      "serviceName": "Churachandpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Churachandpur Central District Civil & Referral Hospital",
-      "city": "Churachandpur",
-      "state": "Manipur",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.336,
-      "lng": 93.7172
-    },
-    {
-      "serviceName": "Aizawl 108 / Emergency Critical Care Van",
-      "hospital": "Aizawl Sunrise Mother & Child Care Hospital",
-      "city": "Aizawl",
-      "state": "Mizoram",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.69,
-      "lng": 92.7551
-    },
-    {
-      "serviceName": "Lunglei Neonatal & Oxygen Support Ambulance",
-      "hospital": "Lunglei Central Apollo Multispeciality Hospital",
-      "city": "Lunglei",
-      "state": "Mizoram",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.8967,
-      "lng": 92.7012
-    },
-    {
-      "serviceName": "Kohima 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kohima Max Super Speciality Medical Centre",
-      "city": "Kohima",
-      "state": "Nagaland",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.6883,
-      "lng": 94.0819
-    },
-    {
-      "serviceName": "Dimapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Dimapur Central Aster Prime Multispeciality Hospital",
-      "city": "Dimapur",
-      "state": "Nagaland",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.9478,
-      "lng": 93.7408
-    },
-    {
-      "serviceName": "Itanagar 108 / Emergency Critical Care Van",
-      "hospital": "Itanagar District Civil & Referral Hospital",
-      "city": "Itanagar",
-      "state": "Arunachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.1217,
-      "lng": 93.5997
-    },
-    {
-      "serviceName": "Pasighat Neonatal & Oxygen Support Ambulance",
-      "hospital": "Pasighat Central Sub-Divisional / State General Hospital",
-      "city": "Pasighat",
-      "state": "Arunachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.0439,
-      "lng": 95.3248
-    },
-    {
-      "serviceName": "Tawang 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Tawang Apollo Multispeciality Hospital",
-      "city": "Tawang",
-      "state": "Arunachal Pradesh",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.5925,
-      "lng": 91.8654
-    },
-    {
-      "serviceName": "Gangtok Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Gangtok Central Narayana Multispeciality & Cardiac Care",
-      "city": "Gangtok",
-      "state": "Sikkim",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.3227,
-      "lng": 88.6356
-    },
-    {
-      "serviceName": "Namchi 108 / Emergency Critical Care Van",
-      "hospital": "Namchi Aster Prime Multispeciality Hospital",
-      "city": "Namchi",
-      "state": "Sikkim",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.1391,
-      "lng": 88.4037
-    },
-    {
-      "serviceName": "Panaji Neonatal & Oxygen Support Ambulance",
-      "hospital": "Panaji Central Sunrise Mother & Child Care Hospital",
-      "city": "Panaji",
-      "state": "Goa",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.4745,
-      "lng": 73.8614
-    },
-    {
-      "serviceName": "Margao 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Margao Sub-Divisional / State General Hospital",
-      "city": "Margao",
-      "state": "Goa",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.3097,
-      "lng": 74.0046
-    },
-    {
-      "serviceName": "Puducherry Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Puducherry Central Max Super Speciality Medical Centre",
-      "city": "Puducherry",
-      "state": "Puducherry",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.929,
-      "lng": 79.831
-    },
-    {
-      "serviceName": "Port Blair 108 / Emergency Critical Care Van",
-      "hospital": "Port Blair Narayana Multispeciality & Cardiac Care",
-      "city": "Port Blair",
-      "state": "Andaman and Nicobar Islands",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.6113,
-      "lng": 92.6943
-    },
-    {
-      "serviceName": "Kavaratti Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kavaratti Central District Civil & Referral Hospital",
-      "city": "Kavaratti",
-      "state": "Lakshadweep",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.5247,
-      "lng": 72.5994
-    },
-    {
-      "serviceName": "Daman 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Daman Sunrise Mother & Child Care Hospital",
-      "city": "Daman",
-      "state": "Dadra and Nagar Haveli and Daman and Diu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.4253,
-      "lng": 72.8446
-    },
-    {
-      "serviceName": "Silvassa Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Silvassa Central Apollo Multispeciality Hospital",
-      "city": "Silvassa",
-      "state": "Dadra and Nagar Haveli and Daman and Diu",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.2779,
-      "lng": 73.0125
-    },
-    {
-      "serviceName": "Khardaha 108 / Emergency Critical Care Van",
-      "hospital": "Khardaha Municipal Health & Diagnostic Centre",
-      "city": "Khardaha",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7176,
-      "lng": 88.3715
-    },
-    {
-      "serviceName": "Kolkata Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Kolkata Manipal Multispeciality Healthcare",
-      "city": "Kolkata",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.5474,
-      "lng": 88.3751
-    },
-    {
-      "serviceName": "Howrah 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Howrah Narayana Multispeciality & Cardiac Care",
-      "city": "Howrah",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.5581,
-      "lng": 88.2727
-    },
-    {
-      "serviceName": "Barrackpore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Barrackpore Central District Civil & Referral Hospital",
-      "city": "Barrackpore",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7748,
-      "lng": 88.3794
-    },
-    {
-      "serviceName": "Barasat 108 / Emergency Critical Care Van",
-      "hospital": "New Barasat Sub-Divisional / State General Hospital",
-      "city": "Barasat",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7071,
-      "lng": 88.4952
-    },
-    {
-      "serviceName": "Kalyani Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kalyani Municipal Health & Diagnostic Centre",
-      "city": "Kalyani",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.9432,
-      "lng": 88.4643
-    },
-    {
-      "serviceName": "Durgapur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Durgapur Central Manipal Multispeciality Healthcare",
-      "city": "Durgapur",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.5065,
-      "lng": 87.3085
-    },
-    {
-      "serviceName": "Asansol Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Asansol Care & Cure Maternity Nursing Home",
-      "city": "Asansol",
-      "state": "West Bengal",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.7029,
-      "lng": 86.9546
     }
   ],
-  "bloodBanks": [
-    {
-      "name": "Khardaha Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Khardaha",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7086,
-      "lng": 88.3656,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kolkata Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Kolkata",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.5796,
-      "lng": 88.3517,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Howrah Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Howrah",
-      "state": "West Bengal",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.6052,
-      "lng": 88.2887,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Barrackpore Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Barrackpore",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7914,
-      "lng": 88.4218,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Barasat Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Barasat",
-      "state": "West Bengal",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.6916,
-      "lng": 88.4496,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kalyani Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Kalyani",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.9542,
-      "lng": 88.4039,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Durgapur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Durgapur",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.5359,
-      "lng": 87.3128,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Asansol Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Asansol",
-      "state": "West Bengal",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.6816,
-      "lng": 86.9584,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Siliguri Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Siliguri",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.702,
-      "lng": 88.4061,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Malda Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Malda",
-      "state": "West Bengal",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.0443,
-      "lng": 88.1756,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kharagpur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Kharagpur",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3504,
-      "lng": 87.2312,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Burdwan Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Burdwan",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2074,
-      "lng": 87.8889,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Haldia Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Haldia",
-      "state": "West Bengal",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.031,
-      "lng": 88.0585,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Berhampore Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Berhampore",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.1034,
-      "lng": 88.2268,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jalpaiguri Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Jalpaiguri",
-      "state": "West Bengal",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.5586,
-      "lng": 88.72,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Cooch Behar Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Cooch Behar",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.3379,
-      "lng": 89.4475,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Krishnanagar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Krishnanagar",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.4285,
-      "lng": 88.5012,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bankura Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Bankura",
-      "state": "West Bengal",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2365,
-      "lng": 87.1021,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Purulia Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Purulia",
-      "state": "West Bengal",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3156,
-      "lng": 86.3436,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Raiganj Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Raiganj",
-      "state": "West Bengal",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.616,
-      "lng": 88.1544,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "New Delhi Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "New Delhi",
-      "state": "Delhi",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6333,
-      "lng": 77.2303,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Dwarka Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Dwarka",
-      "state": "Delhi",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.593,
-      "lng": 77.0518,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rohini Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Rohini",
-      "state": "Delhi",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.7261,
-      "lng": 77.1284,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Saket Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Saket",
-      "state": "Delhi",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.5279,
-      "lng": 77.2271,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Gurugram Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Gurugram",
-      "state": "Haryana",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.4632,
-      "lng": 77.0658,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Faridabad Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Faridabad",
-      "state": "Haryana",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.4278,
-      "lng": 77.3301,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Noida Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Noida",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.5193,
-      "lng": 77.4309,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ghaziabad Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ghaziabad",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.6502,
-      "lng": 77.4828,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Mumbai Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0711,
-      "lng": 72.9172,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Pune Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Pune",
-      "state": "Maharashtra",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.4972,
-      "lng": 73.8757,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Nagpur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Nagpur",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1339,
-      "lng": 79.1051,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Nashik Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Nashik",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.9918,
-      "lng": 73.7991,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Aurangabad Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Aurangabad",
-      "state": "Maharashtra",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.9013,
-      "lng": 75.3677,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Solapur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Solapur",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.648,
-      "lng": 75.8889,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kolhapur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Kolhapur",
-      "state": "Maharashtra",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.6785,
-      "lng": 74.2816,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Amravati Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Amravati",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.9151,
-      "lng": 77.7337,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Thane Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Thane",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.2571,
-      "lng": 72.9924,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Navi Mumbai Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Navi Mumbai",
-      "state": "Maharashtra",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0038,
-      "lng": 73.0497,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Nanded Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Nanded",
-      "state": "Maharashtra",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.1718,
-      "lng": 77.3604,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jalgaon Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Jalgaon",
-      "state": "Maharashtra",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.9779,
-      "lng": 75.5919,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bengaluru Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.9433,
-      "lng": 77.5804,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Mysuru Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Mysuru",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.3167,
-      "lng": 76.6535,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Mangaluru Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Mangaluru",
-      "state": "Karnataka",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.8855,
-      "lng": 74.8666,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Hubballi Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Hubballi",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.3578,
-      "lng": 75.1202,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Belagavi Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Belagavi",
-      "state": "Karnataka",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.8733,
-      "lng": 74.5192,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kalaburagi Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Kalaburagi",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.3309,
-      "lng": 76.8166,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Davanagere Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Davanagere",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.4608,
-      "lng": 75.9208,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ballari Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ballari",
-      "state": "Karnataka",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.0996,
-      "lng": 76.9433,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Shivamogga Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Shivamogga",
-      "state": "Karnataka",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.9484,
-      "lng": 75.5648,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Chennai Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.0985,
-      "lng": 80.2987,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Coimbatore Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Coimbatore",
-      "state": "Tamil Nadu",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.0086,
-      "lng": 76.9933,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Madurai Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Madurai",
-      "state": "Tamil Nadu",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.9248,
-      "lng": 78.1056,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Tiruchirappalli Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Tiruchirappalli",
-      "state": "Tamil Nadu",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.7775,
-      "lng": 78.7109,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Salem Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Salem",
-      "state": "Tamil Nadu",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.6925,
-      "lng": 78.1691,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Tirunelveli Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Tirunelveli",
-      "state": "Tamil Nadu",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.7349,
-      "lng": 77.7204,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Vellore Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Vellore",
-      "state": "Tamil Nadu",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 12.9392,
-      "lng": 79.1293,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Erode Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Erode",
-      "state": "Tamil Nadu",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.3754,
-      "lng": 77.6898,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Thanjavur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Thanjavur",
-      "state": "Tamil Nadu",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.7471,
-      "lng": 79.1744,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Thiruvananthapuram Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Thiruvananthapuram",
-      "state": "Kerala",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.5638,
-      "lng": 76.9694,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kochi Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Kochi",
-      "state": "Kerala",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.9153,
-      "lng": 76.2973,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kozhikode Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Kozhikode",
-      "state": "Kerala",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.2263,
-      "lng": 75.7692,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Thrissur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Thrissur",
-      "state": "Kerala",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 10.5173,
-      "lng": 76.2467,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kollam Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Kollam",
-      "state": "Kerala",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 8.8573,
-      "lng": 76.6241,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kannur Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Kannur",
-      "state": "Kerala",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 11.8949,
-      "lng": 75.3647,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Alappuzha Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Alappuzha",
-      "state": "Kerala",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 9.5144,
-      "lng": 76.2989,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Hyderabad Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.3512,
-      "lng": 78.4942,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Warangal Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Warangal",
-      "state": "Telangana",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.9833,
-      "lng": 79.5548,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Nizamabad Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Nizamabad",
-      "state": "Telangana",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.66,
-      "lng": 78.0637,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Karimnagar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Karimnagar",
-      "state": "Telangana",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.4541,
-      "lng": 79.127,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Khammam Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Khammam",
-      "state": "Telangana",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.2379,
-      "lng": 80.1699,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Visakhapatnam Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Visakhapatnam",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.6551,
-      "lng": 83.2079,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Vijayawada Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Vijayawada",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.4772,
-      "lng": 80.6699,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Guntur Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Guntur",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 16.318,
-      "lng": 80.4507,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Nellore Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Nellore",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.445,
-      "lng": 79.9472,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kurnool Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Kurnool",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 15.8012,
-      "lng": 78.0254,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Tirupati Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Tirupati",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 13.639,
-      "lng": 79.3913,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rajahmundry Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Rajahmundry",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 17.0098,
-      "lng": 81.7994,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Anantapur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Anantapur",
-      "state": "Andhra Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 14.6488,
-      "lng": 77.5686,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ahmedabad Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.0297,
-      "lng": 72.5621,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Surat Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Surat",
-      "state": "Gujarat",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1554,
-      "lng": 72.8023,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Vadodara Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Vadodara",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3188,
-      "lng": 73.1611,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rajkot Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Rajkot",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3119,
-      "lng": 70.8108,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhavnagar Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bhavnagar",
-      "state": "Gujarat",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.7266,
-      "lng": 72.1797,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jamnagar Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Jamnagar",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.4471,
-      "lng": 70.0663,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Junagadh Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Junagadh",
-      "state": "Gujarat",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.542,
-      "lng": 70.4415,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhuj Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Bhuj",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2647,
-      "lng": 69.6904,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Gandhinagar Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Gandhinagar",
-      "state": "Gujarat",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2152,
-      "lng": 72.6059,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jaipur Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Jaipur",
-      "state": "Rajasthan",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.9234,
-      "lng": 75.753,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jodhpur Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Jodhpur",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.2779,
-      "lng": 73.059,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Udaipur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Udaipur",
-      "state": "Rajasthan",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.5763,
-      "lng": 73.7396,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kota Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Kota",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.203,
-      "lng": 75.8794,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bikaner Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Bikaner",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.0593,
-      "lng": 73.3335,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ajmer Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Ajmer",
-      "state": "Rajasthan",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.4569,
-      "lng": 74.601,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Alwar Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Alwar",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.5162,
-      "lng": 76.5994,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhilwara Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bhilwara",
-      "state": "Rajasthan",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.3412,
-      "lng": 74.6416,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Sikar Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Sikar",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.6308,
-      "lng": 75.1337,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Sri Ganganagar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Sri Ganganagar",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.8704,
-      "lng": 73.8801,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jaisalmer Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Jaisalmer",
-      "state": "Rajasthan",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8879,
-      "lng": 70.875,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Barmer Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Barmer",
-      "state": "Rajasthan",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.753,
-      "lng": 71.373,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhopal Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Bhopal",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.2628,
-      "lng": 77.4039,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Indore Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Indore",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7407,
-      "lng": 75.8697,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jabalpur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Jabalpur",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.1468,
-      "lng": 80.0023,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Gwalior Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Gwalior",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1829,
-      "lng": 78.1497,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ujjain Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ujjain",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.1458,
-      "lng": 75.7975,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Sagar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Sagar",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.8235,
-      "lng": 78.7571,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rewa Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Rewa",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.5058,
-      "lng": 81.3203,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Satna Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Satna",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.5614,
-      "lng": 80.8319,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ratlam Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ratlam",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3333,
-      "lng": 75.0593,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Chhindwara Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Chhindwara",
-      "state": "Madhya Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.0308,
-      "lng": 78.9084,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Raipur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Raipur",
-      "state": "Chhattisgarh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.27,
-      "lng": 81.599,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bilaspur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bilaspur",
-      "state": "Chhattisgarh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.0665,
-      "lng": 82.1352,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Durg Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Durg",
-      "state": "Chhattisgarh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.1555,
-      "lng": 81.3019,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Korba Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Korba",
-      "state": "Chhattisgarh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.3697,
-      "lng": 82.7498,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jagdalpur Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Jagdalpur",
-      "state": "Chhattisgarh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.0636,
-      "lng": 82.0087,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ambikapur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Ambikapur",
-      "state": "Chhattisgarh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.092,
-      "lng": 83.1721,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhubaneswar Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Bhubaneswar",
-      "state": "Odisha",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.3276,
-      "lng": 85.8384,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Cuttack Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Cuttack",
-      "state": "Odisha",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 20.4408,
-      "lng": 85.8837,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rourkela Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Rourkela",
-      "state": "Odisha",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.2891,
-      "lng": 84.8146,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Brahmapur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Brahmapur",
-      "state": "Odisha",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.3127,
-      "lng": 84.7847,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Sambalpur Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Sambalpur",
-      "state": "Odisha",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.4412,
-      "lng": 84.018,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Balasore Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Balasore",
-      "state": "Odisha",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 21.4976,
-      "lng": 86.9466,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Puri Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Puri",
-      "state": "Odisha",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 19.807,
-      "lng": 85.8169,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Koraput Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Koraput",
-      "state": "Odisha",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 18.8468,
-      "lng": 82.6979,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Lucknow Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Lucknow",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8524,
-      "lng": 80.9158,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Kanpur Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Kanpur",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.4821,
-      "lng": 80.3062,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Varanasi Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Varanasi",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.3561,
-      "lng": 83.0102,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Agra Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Agra",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.2069,
-      "lng": 78.0374,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Prayagraj Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Prayagraj",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.422,
-      "lng": 81.8505,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Meerut Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Meerut",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.974,
-      "lng": 77.6897,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bareilly Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Bareilly",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.3862,
-      "lng": 79.4098,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Aligarh Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Aligarh",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.9047,
-      "lng": 78.0875,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Moradabad Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Moradabad",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.8572,
-      "lng": 78.777,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Gorakhpur Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Gorakhpur",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.7326,
-      "lng": 83.4078,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jhansi Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Jhansi",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.427,
-      "lng": 78.5562,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Mathura Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Mathura",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 27.5226,
-      "lng": 77.7098,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ayodhya Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ayodhya",
-      "state": "Uttar Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.8129,
-      "lng": 82.1899,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Patna Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Patna",
-      "state": "Bihar",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.5624,
-      "lng": 85.14,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Gaya Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Gaya",
-      "state": "Bihar",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.785,
-      "lng": 85.0371,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bhagalpur Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bhagalpur",
-      "state": "Bihar",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.2594,
-      "lng": 86.9516,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Muzaffarpur Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Muzaffarpur",
-      "state": "Bihar",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1527,
-      "lng": 85.3663,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Purnia Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Purnia",
-      "state": "Bihar",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.8087,
-      "lng": 87.472,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Darbhanga Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Darbhanga",
-      "state": "Bihar",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 26.1607,
-      "lng": 85.8922,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Arrah Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Arrah",
-      "state": "Bihar",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 25.5797,
-      "lng": 84.6263,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ranchi Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ranchi",
-      "state": "Jharkhand",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.3091,
-      "lng": 85.3226,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jamshedpur Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Jamshedpur",
-      "state": "Jharkhand",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 22.7835,
-      "lng": 86.1838,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Dhanbad Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Dhanbad",
-      "state": "Jharkhand",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.8298,
-      "lng": 86.4218,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bokaro Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bokaro",
-      "state": "Jharkhand",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 23.6547,
-      "lng": 86.1329,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Hazaribagh Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Hazaribagh",
-      "state": "Jharkhand",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.028,
-      "lng": 85.3346,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Deoghar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Deoghar",
-      "state": "Jharkhand",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 24.4539,
-      "lng": 86.6633,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Chandigarh Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Chandigarh",
-      "state": "Chandigarh",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.7306,
-      "lng": 76.7719,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ludhiana Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Ludhiana",
-      "state": "Punjab",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.8897,
-      "lng": 75.8789,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Amritsar Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Amritsar",
-      "state": "Punjab",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.6187,
-      "lng": 74.8535,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Jalandhar Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Jalandhar",
-      "state": "Punjab",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.2932,
-      "lng": 75.6008,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Patiala Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Patiala",
-      "state": "Punjab",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3659,
-      "lng": 76.4027,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Bathinda Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Bathinda",
-      "state": "Punjab",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.1882,
-      "lng": 74.974,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Ambala Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Ambala",
-      "state": "Haryana",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3455,
-      "lng": 76.7566,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Panipat Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Panipat",
-      "state": "Haryana",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.3826,
-      "lng": 76.9274,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Rohtak Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Rohtak",
-      "state": "Haryana",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 28.8763,
-      "lng": 76.6459,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Hisar Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Hisar",
-      "state": "Haryana",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.1854,
-      "lng": 75.7501,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Karnal Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Karnal",
-      "state": "Haryana",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 29.7055,
-      "lng": 76.9705,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Shimla Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Shimla",
-      "state": "Himachal Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.073,
-      "lng": 77.1969,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Dharamshala Central Blood Bank & Component Centre",
-      "affiliation": "State Govt Blood Centre",
-      "city": "Dharamshala",
-      "state": "Himachal Pradesh",
-      "groups": [
-        "A+",
-        "A-",
-        "B+",
-        "O+",
-        "AB+"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 32.18,
-      "lng": 76.3498,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Mandi Central Blood Bank & Component Centre",
-      "affiliation": "Medical College Blood Bank",
-      "city": "Mandi",
-      "state": "Himachal Pradesh",
-      "groups": [
-        "B+",
-        "B-",
-        "O+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 31.5597,
-      "lng": 76.9441,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Solan Central Blood Bank & Component Centre",
-      "affiliation": "Charitable Trust Blood Bank",
-      "city": "Solan",
-      "state": "Himachal Pradesh",
-      "groups": [
-        "A+",
-        "B+",
-        "O+",
-        "O-",
-        "A-",
-        "B-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.9194,
-      "lng": 77.1317,
-      "availabilityMode": "STATIC"
-    },
-    {
-      "name": "Dehradun Central Blood Bank & Component Centre",
-      "affiliation": "Red Cross Society",
-      "city": "Dehradun",
-      "state": "Uttarakhand",
-      "groups": [
-        "O+",
-        "O-",
-        "A+",
-        "B+",
-        "AB+",
-        "AB-"
-      ],
-      "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "Not Found",
-      "website": "Not Found",
-      "lat": 30.3231,
-      "lng": 78.0129,
-      "availabilityMode": "STATIC"
-    }
-  ],
+  "bloodBanks": [],
   "medicines": [
     {
       "name": "Paracetamol 650 mg (Dolo-650 / Calpol)",
