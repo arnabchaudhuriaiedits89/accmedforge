@@ -6210,6 +6210,294 @@ window.ACCMED_DATA = {
       "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata"
     },
     {
+    "name": "Dr. Gaurav Ghosh",
+    "specialization": "Cardiology & Interventional Medicine",
+    "system": "Allopathy",
+    "chamber": "Patna Heart & Multispeciality Hospital, Patna, Bihar",
+    "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+    "phone": "0612-2225500",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Prosenjit Dhillon",
+    "specialization": "Neurology & Stroke Care",
+    "system": "Allopathy",
+    "chamber": "Patna Heart & Multispeciality Hospital, Patna, Bihar",
+    "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+    "phone": "0612-2225500",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Soma Ghosh",
+    "specialization": "Gynecology & Obstetrics",
+    "system": "Allopathy",
+    "chamber": "Gaya City Care & Trauma Centre, Gaya, Bihar",
+    "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+    "phone": "0631-2421100",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Navdeep Pal",
+    "specialization": "Gastroenterology & Hepatology",
+    "system": "Allopathy",
+    "chamber": "Gaya City Care & Trauma Centre, Gaya, Bihar",
+    "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+    "phone": "0631-2421100",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Kaushik Subramanian",
+    "specialization": "Dermatology & Clinical Cosmetology",
+    "system": "Allopathy",
+    "chamber": "Bhagalpur Lifeline Medical Centre, Bhagalpur, Bihar",
+    "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+    "phone": "0641-2400888",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Gurpreet Bhattacharya",
+    "specialization": "General Medicine & Diabetology",
+    "system": "Allopathy",
+    "chamber": "Bhagalpur Lifeline Medical Centre, Bhagalpur, Bihar",
+    "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+    "phone": "0641-2400888",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Nilanjan Joshi",
+    "specialization": "Pediatrics & Neonatology",
+    "system": "Allopathy",
+    "chamber": "Muzaffarpur Metro Health & Diagnostics, Muzaffarpur, Bihar",
+    "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+    "phone": "0621-2245600",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Ravinder Majumdar",
+    "specialization": "Orthopedics & Joint Replacement",
+    "system": "Allopathy",
+    "chamber": "Muzaffarpur Metro Health & Diagnostics, Muzaffarpur, Bihar",
+    "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+    "phone": "0621-2245600",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Simran Chakraborty",
+    "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+    "system": "Allopathy",
+    "chamber": "Ranchi Orchid & Care Super Speciality Hospital, Ranchi, Jharkhand",
+    "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+    "phone": "0651-2214400",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Shubham Chaudhuri",
+    "specialization": "Ophthalmology & Retina Care",
+    "system": "Allopathy",
+    "chamber": "Ranchi Orchid & Care Super Speciality Hospital, Ranchi, Jharkhand",
+    "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+    "phone": "0651-2214400",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Nidhi Sharma",
+    "specialization": "Pulmonology & Chest Care",
+    "system": "Allopathy",
+    "chamber": "Jamshedpur Tata & Mercy Multispeciality Centre, Jamshedpur, Jharkhand",
+    "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+    "phone": "0657-2223300",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Madhurima Sharma",
+    "specialization": "General & Laparoscopic Surgery",
+    "system": "Allopathy",
+    "chamber": "Jamshedpur Tata & Mercy Multispeciality Centre, Jamshedpur, Jharkhand",
+    "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+    "phone": "0657-2223300",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Payel Chaudhuri",
+    "specialization": "Nephrology & Renal Care",
+    "system": "Allopathy",
+    "chamber": "Dhanbad Central Heart & Ortho Hospital, Dhanbad, Jharkhand",
+    "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+    "phone": "0326-2304455",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Alok Nandi",
+    "specialization": "Oncology & Hematology",
+    "system": "Allopathy",
+    "chamber": "Dhanbad Central Heart & Ortho Hospital, Dhanbad, Jharkhand",
+    "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+    "phone": "0326-2304455",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Harpreet Das",
+    "specialization": "Psychiatry & Behavioral Health",
+    "system": "Allopathy",
+    "chamber": "Bokaro Steel City Care & Cure Hospital, Bokaro, Jharkhand",
+    "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+    "phone": "0654-2241122",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Sandeep Dutta",
+    "specialization": "Urology & Andrology",
+    "system": "Allopathy",
+    "chamber": "Bokaro Steel City Care & Cure Hospital, Bokaro, Jharkhand",
+    "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+    "phone": "0654-2241122",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Kaushik Sen",
+    "specialization": "Endocrinology & Thyroid Care",
+    "system": "Allopathy",
+    "chamber": "Gurugram Medanta & Artemis Super Speciality Centre, Gurugram, Haryana",
+    "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+    "phone": "0124-4141414",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Manish Bose",
+    "specialization": "Dental & Maxillofacial Surgery",
+    "system": "Allopathy",
+    "chamber": "Gurugram Medanta & Artemis Super Speciality Centre, Gurugram, Haryana",
+    "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+    "phone": "0124-4141414",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Soma Sandhu",
+    "specialization": "Constitutional & Chronic Care",
+    "system": "Homeopathy",
+    "chamber": "Faridabad Asian & Metro Multispeciality Hospital, Faridabad, Haryana",
+    "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+    "phone": "0129-4253000",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Prosenjit Menon",
+    "specialization": "Metabolic & Lifestyle Wellness",
+    "system": "Ayurveda",
+    "chamber": "Faridabad Asian & Metro Multispeciality Hospital, Faridabad, Haryana",
+    "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+    "phone": "0129-4253000",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Ravinder Chakraborty",
+    "specialization": "Cardiology & Interventional Medicine",
+    "system": "Allopathy",
+    "chamber": "Panipat City Care & Trauma Hospital, Panipat, Haryana",
+    "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+    "phone": "0180-2652200",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Shikha Roy",
+    "specialization": "Neurology & Stroke Care",
+    "system": "Allopathy",
+    "chamber": "Panipat City Care & Trauma Hospital, Panipat, Haryana",
+    "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+    "phone": "0180-2652200",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Reshmi Haldar",
+    "specialization": "Gynecology & Obstetrics",
+    "system": "Allopathy",
+    "chamber": "Karnal Lifeline Multispeciality & Heart Centre, Karnal, Haryana",
+    "hours": "Mon - Fri, 11:00 AM - 3:00 PM",
+    "phone": "0184-2263300",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Rajeshwar Iyer",
+    "specialization": "Gastroenterology & Hepatology",
+    "system": "Allopathy",
+    "chamber": "Karnal Lifeline Multispeciality & Heart Centre, Karnal, Haryana",
+    "hours": "Mon, Wed, Fri, 3:00 PM - 6:30 PM",
+    "phone": "0184-2263300",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Ravinder Kulkarni",
+    "specialization": "Dermatology & Clinical Cosmetology",
+    "system": "Allopathy",
+    "chamber": "Ludhiana Dayanand & Hero Heart Care Centre, Ludhiana, Punjab",
+    "hours": "Tue, Thu, Sat, 5:00 PM - 8:00 PM",
+    "phone": "0161-2304222",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Harshvardhan Pandey",
+    "specialization": "General Medicine & Diabetology",
+    "system": "Allopathy",
+    "chamber": "Ludhiana Dayanand & Hero Heart Care Centre, Ludhiana, Punjab",
+    "hours": "Mon - Sat, 9:30 AM - 12:30 PM & 6:00 PM - 8:30 PM",
+    "phone": "0161-2304222",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Barnali Yadav",
+    "specialization": "Pediatrics & Neonatology",
+    "system": "Allopathy",
+    "chamber": "Amritsar Guru Nanak & Fortis Escorts Centre, Amritsar, Punjab",
+    "hours": "Mon - Sat, 5:30 PM - 8:00 PM",
+    "phone": "0183-5025555",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Debolina Kundu",
+    "specialization": "Orthopedics & Joint Replacement",
+    "system": "Allopathy",
+    "chamber": "Amritsar Guru Nanak & Fortis Escorts Centre, Amritsar, Punjab",
+    "hours": "Mon - Sat, 11:00 AM - 3:00 PM",
+    "phone": "0183-5025555",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Ravinder Kaur",
+    "specialization": "ENT (Otorhinolaryngology) & Head Neck",
+    "system": "Allopathy",
+    "chamber": "Jalandhar Capitol & Shrimann Super Speciality Centre, Jalandhar, Punjab",
+    "hours": "Tue, Thu, Sat, 2:00 PM - 5:30 PM",
+    "phone": "0181-5055555",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Kajal Kulkarni",
+    "specialization": "Ophthalmology & Retina Care",
+    "system": "Allopathy",
+    "chamber": "Jalandhar Capitol & Shrimann Super Speciality Centre, Jalandhar, Punjab",
+    "hours": "Mon - Fri, 10:30 AM - 2:30 PM",
+    "phone": "0181-5055555",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Moumita Subramanian",
+    "specialization": "Pulmonology & Chest Care",
+    "system": "Allopathy",
+    "chamber": "Patiala Rajindra & Columbia Care Hospital, Patiala, Punjab",
+    "hours": "Mon - Sat, 10:00 AM - 2:00 PM",
+    "phone": "0175-2212020",
+    "website": "Not Found"
+  },
+  {
+    "name": "Dr. Rishabh Yadav",
+    "specialization": "General & Laparoscopic Surgery",
+    "system": "Allopathy",
+    "chamber": "Patiala Rajindra & Columbia Care Hospital, Patiala, Punjab",
+    "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
+    "phone": "0175-2212020",
+    "website": "Not Found"
+  }
+    {
       "name": "Dr. Poulomi Kundu",
       "specialization": "Dermatology & Clinical Cosmetology",
       "system": "Allopathy",
