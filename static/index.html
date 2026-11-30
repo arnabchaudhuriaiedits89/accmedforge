@@ -70,14 +70,20 @@
       box-shadow: 0 16px 32px -12px rgba(56, 189, 248, 0.16);
     }
 
-    /* Stethoscope Pulse Ring around Logo Video */
+    /* Subtle Pulse Ring around Favicon Badge Box */
     @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55); }
-      70% { box-shadow: 0 0 0 12px rgba(56, 189, 248, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.45); }
+      70% { box-shadow: 0 0 0 10px rgba(56, 189, 248, 0); }
       100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
     }
-    .logo-pulse {
-      animation: pulseRing 2.2s infinite;
+    .badge-pulse {
+      animation: pulseRing 2.4s infinite;
+    }
+
+    /* Video overlay blend on FORGE / Logo area */
+    .forge-video-overlay {
+      mix-blend-mode: screen;
+      border-radius: 10px;
     }
 
     /* Smooth Room Entry Animation */
@@ -113,35 +119,54 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Brand Video Logo + Chrome Logo + Title -->
+      <!-- Left: Favicon Box + Logo with Video Overlay over FORGE -->
       <div class="flex items-center gap-3.5">
-        <div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border-2 border-accent/60 bg-surface logo-pulse shrink-0">
-          <video
-            id="brandLogoVideo"
-            src="/static/logo-video.mp4"
-            class="w-full h-full object-cover"
-            autoplay
-            loop
-            muted
-            playsinline
-          ></video>
-          <button
-            id="audioToggleBtn"
-            onclick="toggleLogoAudio()"
-            title="Toggle Logo Audio (Restarts from 0:00)"
-            class="absolute bottom-1 right-1 bg-base/90 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1 transition"
-          >
-            <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
-          </button>
+        <!-- Box with Stethoscope + F Favicon -->
+        <div
+          onclick="navigateTo('home')"
+          title="ACC Med Forge Home"
+          class="cursor-pointer relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border-2 border-accent/60 bg-white badge-pulse shrink-0 flex items-center justify-center p-1"
+        >
+          <img
+            src="/static/favicon.png"
+            alt="ACC Med Forge Stethoscope F Icon"
+            class="w-full h-full object-contain"
+          />
         </div>
 
-        <div onclick="navigateTo('home')" class="cursor-pointer flex flex-col">
+        <!-- Logo + Video positioned over FORGE with Mute/Unmute -->
+        <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <img
-              src="/static/logo.png"
-              alt="ACC Med Forge Logo"
-              class="h-9 sm:h-11 w-auto max-w-[190px] sm:max-w-[230px] object-contain rounded-lg"
-            />
+            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-center">
+              <img
+                src="/static/logo.png"
+                alt="ACC Med Forge Logo"
+                class="h-9 sm:h-11 w-auto max-w-[200px] sm:max-w-[240px] object-contain rounded-lg"
+              />
+
+              <!-- Video sitting over the FORGE side without an extra box -->
+              <div class="relative ml-1.5 sm:ml-2 inline-flex items-center">
+                <video
+                  id="brandLogoVideo"
+                  src="/static/logo-video.mp4"
+                  class="h-8 sm:h-10 w-14 sm:w-16 object-cover forge-video-overlay opacity-90"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                ></video>
+                <button
+                  id="audioToggleBtn"
+                  type="button"
+                  onclick="event.stopPropagation(); toggleLogoAudio();"
+                  title="Toggle Logo Audio (Restarts from 0:00)"
+                  class="ml-1 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition"
+                >
+                  <i id="audioIcon" data-lucide="volume-x" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+
             <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
             </span>
