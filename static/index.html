@@ -59,9 +59,9 @@
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.24s ease;
     }
     .classy-panel:hover {
-      transform: translateY(-3px);
+      transform: translateY(-4px);
       border-color: #38BDF8;
-      box-shadow: 0 18px 36px -12px rgba(56, 189, 248, 0.18);
+      box-shadow: 0 18px 36px -12px rgba(56, 189, 248, 0.2);
     }
 
     /* Subtle Pulse Ring around Favicon Badge */
@@ -78,25 +78,26 @@
       mix-blend-mode: screen;
     }
 
-    /* Distinct Entry Animations Per View */
-    @keyframes homeFadeUp {
+    /* Distinct & Noticeable Entry Animations Per View */
+    @keyframes homeFloatUp {
       0% {
         opacity: 0;
-        transform: translateY(18px);
+        transform: translateY(28px) scale(0.98);
       }
       100% {
         opacity: 1;
-        transform: translateY(0);
+        transform: translateY(0) scale(1);
       }
     }
     .anim-home {
-      animation: homeFadeUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      animation: homeFloatUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    @keyframes directorySlideIn {
+    @keyframes directorySweepIn {
       0% {
         opacity: 0;
-        transform: translateX(22px) scale(0.99);
+        transform: translateX(46px) scale(0.985);
       }
       100% {
         opacity: 1;
@@ -104,13 +105,14 @@
       }
     }
     .anim-directory {
-      animation: directorySlideIn 0.36s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      animation: directorySweepIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    @keyframes detailZoomReveal {
+    @keyframes detailZoomSweep {
       0% {
         opacity: 0;
-        transform: scale(0.95) translateY(10px);
+        transform: scale(0.92) translateY(24px);
       }
       100% {
         opacity: 1;
@@ -118,13 +120,18 @@
       }
     }
     .anim-detail {
-      animation: detailZoomReveal 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      animation: detailZoomSweep 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    @keyframes modalPop {
+    @keyframes modalSpringPop {
       0% {
         opacity: 0;
-        transform: scale(0.92) translateY(8px);
+        transform: scale(0.86) translateY(16px);
+      }
+      70% {
+        opacity: 1;
+        transform: scale(1.02) translateY(-2px);
       }
       100% {
         opacity: 1;
@@ -132,7 +139,8 @@
       }
     }
     .anim-modal {
-      animation: modalPop 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      animation: modalSpringPop 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     /* Custom Scrollbar */
@@ -301,7 +309,7 @@
         </div>
       </div>
 
-      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID WITH CRISP INLINE ICONS -->
+      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID WITH STAGGERED FLOAT-UP ANIMATION -->
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
@@ -316,9 +324,9 @@
           <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Sections</span>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div id="homeSectionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Section 1: Hospitals & Nursing Homes -->
-          <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
+          <div onclick="openRoom('hospitals')" style="animation-delay: 60ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -338,7 +346,7 @@
           </div>
 
           <!-- Section 2: Doctors Directory -->
-          <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
+          <div onclick="openRoom('doctors')" style="animation-delay: 140ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -357,7 +365,7 @@
           </div>
 
           <!-- Section 3: 24x7 Ambulance Fleet -->
-          <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
+          <div onclick="openRoom('ambulances')" style="animation-delay: 220ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -379,7 +387,7 @@
           </div>
 
           <!-- Section 4: Blood Banks -->
-          <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
+          <div onclick="openRoom('blood')" style="animation-delay: 300ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -396,7 +404,7 @@
           </div>
 
           <!-- Section 5: Medicines Guide -->
-          <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
+          <div onclick="openRoom('medicines')" style="animation-delay: 380ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -414,7 +422,7 @@
           </div>
 
           <!-- Section 6: Interactive India Radar Map -->
-          <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
+          <div onclick="openRoom('map')" style="animation-delay: 460ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -556,6 +564,7 @@
       if (savedUser) {
         document.getElementById('loginBtnText').textContent = savedUser;
       }
+      replayHomeCards();
     });
 
     // Logo Audio Toggle (Restarts from 0:00 on Mute/Unmute as requested)
@@ -592,6 +601,13 @@
       el.classList.add(animClass);
     }
 
+    function replayHomeCards() {
+      document.querySelectorAll('.home-card').forEach((card, i) => {
+        card.style.animationDelay = `${i * 75}ms`;
+        replayAnimation(card, 'anim-home');
+      });
+    }
+
     // Breadcrumb Navigation with Distinct Section Animations
     function navigateTo(view, label = '') {
       currentView = view;
@@ -609,6 +625,7 @@
       if (view === 'home') {
         homeEl.classList.remove('hidden');
         replayAnimation(homeEl, 'anim-home');
+        replayHomeCards();
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
@@ -684,7 +701,7 @@
         );
         items.forEach((h, idx) => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type} • ${h.size}</span>
@@ -706,7 +723,7 @@
         );
         items.forEach((d, idx) => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system}</span>
@@ -729,7 +746,7 @@
         );
         items.forEach((a, idx) => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
                 <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName}</h3>
@@ -749,7 +766,7 @@
         items.forEach((b, idx) => {
           const badges = b.groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <h3 class="text-lg font-bold text-white">${b.name}</h3>
                 <p class="text-xs text-slate-300 mt-1">${b.affiliation} • ${b.city}, ${b.state}</p>
@@ -767,7 +784,7 @@
         );
         items.forEach((m, idx) => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 45, 270)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-3">
+            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-3">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier} Care</span>
