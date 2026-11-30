@@ -56,12 +56,12 @@
       background-color: #1E293B;
       border: 1px solid #334155;
       box-shadow: 0 12px 28px -12px rgba(2, 6, 23, 0.7);
-      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.24s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
     .classy-panel:hover {
-      transform: translateY(-4px);
+      transform: translateY(-3px);
       border-color: #38BDF8;
-      box-shadow: 0 18px 36px -12px rgba(56, 189, 248, 0.2);
+      box-shadow: 0 16px 32px -12px rgba(56, 189, 248, 0.16);
     }
 
     /* Subtle Pulse Ring around Favicon Badge */
@@ -78,6 +78,17 @@
       mix-blend-mode: screen;
     }
 
+    /* Direct Canvas Transition Overlay */
+    #entryAnimationCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 60;
+      display: none;
+    }
+
     /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
@@ -91,6 +102,9 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
+
+  <!-- CANVAS FOR DISTINCT VIEW ENTRY ANIMATIONS -->
+  <canvas id="entryAnimationCanvas"></canvas>
 
   <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
@@ -202,7 +216,7 @@
 
     <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
     <section id="view-home" class="space-y-8">
-      <div id="heroBannerBox" class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
+      <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
         <div class="max-w-3xl space-y-4">
           <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-semibold">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -259,9 +273,9 @@
           <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Sections</span>
         </div>
 
-        <div id="homeSectionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Section 1: Hospitals & Nursing Homes -->
-          <div onclick="openRoom('hospitals')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
+          <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -281,7 +295,7 @@
           </div>
 
           <!-- Section 2: Doctors Directory -->
-          <div onclick="openRoom('doctors')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
+          <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -300,7 +314,7 @@
           </div>
 
           <!-- Section 3: 24x7 Ambulance Fleet -->
-          <div onclick="openRoom('ambulances')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
+          <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -322,7 +336,7 @@
           </div>
 
           <!-- Section 4: Blood Banks -->
-          <div onclick="openRoom('blood')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
+          <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -339,7 +353,7 @@
           </div>
 
           <!-- Section 5: Medicines Guide -->
-          <div onclick="openRoom('medicines')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
+          <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -357,7 +371,7 @@
           </div>
 
           <!-- Section 6: Interactive India Radar Map -->
-          <div onclick="openRoom('map')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
+          <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -437,7 +451,7 @@
 
     <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
     <section id="view-bathroom" class="hidden">
-      <div id="bathroomDetailCard" class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+      <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
           ← Back to Directory
         </button>
@@ -459,7 +473,7 @@
 
   <!-- QUICK LOGIN MODAL -->
   <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div id="loginModalCard" class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl">
+    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl">
       <div class="flex items-center justify-between">
         <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
         <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white text-lg font-bold px-2">✕</button>
@@ -493,53 +507,89 @@
     let currentView = 'home';
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
+    let canvasRafId = null;
 
-    // Web Animations API Helpers (Guaranteed to run cleanly)
-    function runFloatUp(el, delay = 0, distance = 36, duration = 620) {
-      if (!el || !el.animate) return;
-      el.animate([
-        { opacity: 0, transform: `translateY(${distance}px) scale(0.97)` },
-        { opacity: 1, transform: 'translateY(0px) scale(1)' }
-      ], {
-        duration,
-        delay,
-        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
-        fill: 'both'
-      });
-    }
+    // Distinct Canvas Entry Animations per View/Action
+    function playEntryCanvasAnimation(mode = 'home') {
+      const canvas = document.getElementById('entryAnimationCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      canvas.style.display = 'block';
 
-    function runSlideLeft(el, delay = 0, distance = 60, duration = 560) {
-      if (!el || !el.animate) return;
-      el.animate([
-        { opacity: 0, transform: `translateX(${distance}px) scale(0.98)` },
-        { opacity: 1, transform: 'translateX(0px) scale(1)' }
-      ], {
-        duration,
-        delay,
-        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
-        fill: 'both'
-      });
-    }
+      if (canvasRafId) {
+        cancelAnimationFrame(canvasRafId);
+        canvasRafId = null;
+      }
 
-    function runZoomPop(el, delay = 0, duration = 520) {
-      if (!el || !el.animate) return;
-      el.animate([
-        { opacity: 0, transform: 'scale(0.88) translateY(22px)' },
-        { opacity: 1, transform: 'scale(1.02) translateY(-2px)', offset: 0.72 },
-        { opacity: 1, transform: 'scale(1) translateY(0px)' }
-      ], {
-        duration,
-        delay,
-        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
-        fill: 'both'
-      });
-    }
+      const startTime = performance.now();
+      const duration = 560;
 
-    function animateHomeView() {
-      runFloatUp(document.getElementById('heroBannerBox'), 0, 32, 600);
-      document.querySelectorAll('.home-card').forEach((card, idx) => {
-        runFloatUp(card, 90 + idx * 85, 42, 620);
-      });
+      function frame(now) {
+        const rawT = (now - startTime) / duration;
+        const t = Math.min(Math.max(rawT, 0), 1);
+        const ease = 1 - Math.pow(1 - t, 3);
+        const alpha = (1 - t) * 0.42;
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        if (mode === 'home') {
+          // 1. Rising Wave / Bars from bottom
+          const waveY = canvas.height - ease * canvas.height * 0.65;
+          const grad = ctx.createLinearGradient(0, waveY, 0, canvas.height);
+          grad.addColorStop(0, `rgba(56, 189, 248, ${alpha})`);
+          grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.moveTo(0, canvas.height);
+          for (let x = 0; x <= canvas.width; x += 24) {
+            const y = waveY + Math.sin(x * 0.015 + t * 6) * 26 * (1 - t * 0.5);
+            ctx.lineTo(x, y);
+          }
+          ctx.lineTo(canvas.width, canvas.height);
+          ctx.closePath();
+          ctx.fill();
+        } else if (mode === 'rooms') {
+          // 2. Right-to-Left Sweep Beam
+          const sweepX = canvas.width * (1 - ease) - 180;
+          const grad = ctx.createLinearGradient(sweepX, 0, sweepX + 260, 0);
+          grad.addColorStop(0, 'rgba(16, 185, 129, 0)');
+          grad.addColorStop(0.5, `rgba(56, 189, 248, ${alpha})`);
+          grad.addColorStop(1, 'rgba(16, 185, 129, 0)');
+          ctx.fillStyle = grad;
+          ctx.fillRect(Math.max(sweepX, 0), 0, 260, canvas.height);
+        } else if (mode === 'bathroom') {
+          // 3. Center Expanding Ring
+          const cx = canvas.width / 2;
+          const cy = canvas.height / 2;
+          const maxR = Math.hypot(cx, cy) * 0.75;
+          ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - t) * 0.65})`;
+          ctx.lineWidth = 10 * (1 - t) + 2;
+          ctx.beginPath();
+          ctx.arc(cx, cy, 30 + ease * maxR, 0, Math.PI * 2);
+          ctx.stroke();
+        } else if (mode === 'modal') {
+          // 4. Double Pulse Ring
+          const cx = canvas.width / 2;
+          const cy = canvas.height / 2;
+          ctx.strokeStyle = `rgba(52, 211, 153, ${(1 - t) * 0.6})`;
+          ctx.lineWidth = 6 * (1 - t) + 1.5;
+          ctx.beginPath();
+          ctx.arc(cx, cy, 20 + ease * 240, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        if (rawT < 1) {
+          canvasRafId = requestAnimationFrame(frame);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          canvas.style.display = 'none';
+          canvasRafId = null;
+        }
+      }
+
+      canvasRafId = requestAnimationFrame(frame);
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -547,7 +597,15 @@
       if (savedUser) {
         document.getElementById('loginBtnText').textContent = savedUser;
       }
-      animateHomeView();
+      playEntryCanvasAnimation('home');
+    });
+
+    window.addEventListener('resize', () => {
+      const canvas = document.getElementById('entryAnimationCanvas');
+      if (canvas && canvas.style.display !== 'none') {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
     });
 
     // Logo Audio Toggle (Restarts from 0:00 on Mute/Unmute as requested)
@@ -578,38 +636,34 @@
       }
     }
 
-    // Breadcrumb Navigation with Distinct Animations Per View
+    // Breadcrumb Navigation
     function navigateTo(view, label = '') {
       currentView = view;
-      const homeEl = document.getElementById('view-home');
-      const roomsEl = document.getElementById('view-rooms');
-      const bathEl = document.getElementById('view-bathroom');
-
-      homeEl.classList.add('hidden');
-      roomsEl.classList.add('hidden');
-      bathEl.classList.add('hidden');
+      document.getElementById('view-home').classList.add('hidden');
+      document.getElementById('view-rooms').classList.add('hidden');
+      document.getElementById('view-bathroom').classList.add('hidden');
 
       const crumbRoomWrap = document.getElementById('crumbRoomWrap');
       const crumbBathWrap = document.getElementById('crumbBathWrap');
 
       if (view === 'home') {
-        homeEl.classList.remove('hidden');
-        animateHomeView();
+        document.getElementById('view-home').classList.remove('hidden');
+        playEntryCanvasAnimation('home');
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'rooms') {
-        roomsEl.classList.remove('hidden');
-        runSlideLeft(roomsEl, 0, 56, 540);
+        document.getElementById('view-rooms').classList.remove('hidden');
+        playEntryCanvasAnimation('rooms');
         crumbRoomWrap.classList.remove('hidden');
         crumbRoomWrap.classList.add('flex');
         document.getElementById('crumbRoomBtn').textContent = capitalize(currentRoom);
         crumbBathWrap.classList.add('hidden');
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'bathroom') {
-        bathEl.classList.remove('hidden');
-        runZoomPop(document.getElementById('bathroomDetailCard'), 0, 520);
+        document.getElementById('view-bathroom').classList.remove('hidden');
+        playEntryCanvasAnimation('bathroom');
         crumbRoomWrap.classList.remove('hidden');
         crumbRoomWrap.classList.add('flex');
         crumbBathWrap.classList.remove('hidden');
@@ -638,7 +692,6 @@
         grid.classList.add('hidden');
         filterBar.classList.add('hidden');
         mapWrap.classList.remove('hidden');
-        runZoomPop(mapWrap, 60, 560);
         setTimeout(initIndiaRadarMap, 120);
       } else {
         mapWrap.classList.add('hidden');
@@ -656,12 +709,6 @@
       }
     }
 
-    function animateResultCards() {
-      document.querySelectorAll('#roomContentGrid > .result-card').forEach((card, idx) => {
-        runFloatUp(card, Math.min(idx * 75, 450), 34, 520);
-      });
-    }
-
     function renderActiveRoom() {
       const data = window.ACCMED_DATA || {};
       const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
@@ -676,7 +723,7 @@
         );
         items.forEach(h => {
           grid.innerHTML += `
-            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type} • ${h.size}</span>
@@ -698,7 +745,7 @@
         );
         items.forEach(d => {
           grid.innerHTML += `
-            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system}</span>
@@ -721,7 +768,7 @@
         );
         items.forEach(a => {
           grid.innerHTML += `
-            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
                 <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName}</h3>
@@ -741,7 +788,7 @@
         items.forEach(b => {
           const badges = b.groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
           grid.innerHTML += `
-            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <h3 class="text-lg font-bold text-white">${b.name}</h3>
                 <p class="text-xs text-slate-300 mt-1">${b.affiliation} • ${b.city}, ${b.state}</p>
@@ -759,7 +806,7 @@
         );
         items.forEach(m => {
           grid.innerHTML += `
-            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier} Care</span>
@@ -775,8 +822,6 @@
 
       if (grid.innerHTML === '') {
         grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
-      } else {
-        animateResultCards();
       }
     }
 
@@ -839,9 +884,8 @@
 
     // Quick Login Modal Controls
     function openLoginModal() {
-      const modal = document.getElementById('loginModal');
-      modal.classList.remove('hidden');
-      runZoomPop(document.getElementById('loginModalCard'), 0, 420);
+      document.getElementById('loginModal').classList.remove('hidden');
+      playEntryCanvasAnimation('modal');
     }
     function closeLoginModal() {
       document.getElementById('loginModal').classList.add('hidden');
