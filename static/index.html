@@ -78,71 +78,6 @@
       mix-blend-mode: screen;
     }
 
-    /* Distinct & Noticeable Entry Animations Per View */
-    @keyframes homeFloatUp {
-      0% {
-        opacity: 0;
-        transform: translateY(28px) scale(0.98);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-      }
-    }
-    .anim-home {
-      opacity: 0;
-      animation: homeFloatUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes directorySweepIn {
-      0% {
-        opacity: 0;
-        transform: translateX(46px) scale(0.985);
-      }
-      100% {
-        opacity: 1;
-        transform: translateX(0) scale(1);
-      }
-    }
-    .anim-directory {
-      opacity: 0;
-      animation: directorySweepIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes detailZoomSweep {
-      0% {
-        opacity: 0;
-        transform: scale(0.92) translateY(24px);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
-    }
-    .anim-detail {
-      opacity: 0;
-      animation: detailZoomSweep 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes modalSpringPop {
-      0% {
-        opacity: 0;
-        transform: scale(0.86) translateY(16px);
-      }
-      70% {
-        opacity: 1;
-        transform: scale(1.02) translateY(-2px);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
-    }
-    .anim-modal {
-      opacity: 0;
-      animation: modalSpringPop 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
     /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
@@ -266,8 +201,8 @@
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
 
     <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
-    <section id="view-home" class="anim-home space-y-8">
-      <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
+    <section id="view-home" class="space-y-8">
+      <div id="heroBannerBox" class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
         <div class="max-w-3xl space-y-4">
           <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-semibold">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -309,7 +244,7 @@
         </div>
       </div>
 
-      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID WITH STAGGERED FLOAT-UP ANIMATION -->
+      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID -->
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
@@ -326,7 +261,7 @@
 
         <div id="homeSectionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Section 1: Hospitals & Nursing Homes -->
-          <div onclick="openRoom('hospitals')" style="animation-delay: 60ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
+          <div onclick="openRoom('hospitals')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -346,7 +281,7 @@
           </div>
 
           <!-- Section 2: Doctors Directory -->
-          <div onclick="openRoom('doctors')" style="animation-delay: 140ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
+          <div onclick="openRoom('doctors')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -365,7 +300,7 @@
           </div>
 
           <!-- Section 3: 24x7 Ambulance Fleet -->
-          <div onclick="openRoom('ambulances')" style="animation-delay: 220ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
+          <div onclick="openRoom('ambulances')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -387,7 +322,7 @@
           </div>
 
           <!-- Section 4: Blood Banks -->
-          <div onclick="openRoom('blood')" style="animation-delay: 300ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
+          <div onclick="openRoom('blood')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -404,7 +339,7 @@
           </div>
 
           <!-- Section 5: Medicines Guide -->
-          <div onclick="openRoom('medicines')" style="animation-delay: 380ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
+          <div onclick="openRoom('medicines')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -422,7 +357,7 @@
           </div>
 
           <!-- Section 6: Interactive India Radar Map -->
-          <div onclick="openRoom('map')" style="animation-delay: 460ms" class="home-card group cursor-pointer classy-panel anim-home rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
+          <div onclick="openRoom('map')" class="home-card group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -444,8 +379,8 @@
       </div>
     </section>
 
-    <!-- VIEW 2: DIRECTORY WORKSPACE (SLIDE-IN ANIMATION) -->
-    <section id="view-rooms" class="hidden anim-directory space-y-6">
+    <!-- VIEW 2: DIRECTORY WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
+    <section id="view-rooms" class="hidden space-y-6">
       <div class="flex flex-wrap items-center gap-2 bg-surface p-2.5 rounded-2xl border border-slate-700">
         <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
         <button onclick="openRoom('doctors')" data-tab="doctors" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Doctors</button>
@@ -500,9 +435,9 @@
       </div>
     </section>
 
-    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW (ZOOM REVEAL ANIMATION) -->
-    <section id="view-bathroom" class="hidden anim-detail">
-      <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
+    <section id="view-bathroom" class="hidden">
+      <div id="bathroomDetailCard" class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
           ← Back to Directory
         </button>
@@ -522,9 +457,9 @@
     </div>
   </footer>
 
-  <!-- QUICK LOGIN MODAL (MODAL POP ANIMATION) -->
+  <!-- QUICK LOGIN MODAL -->
   <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl anim-modal">
+    <div id="loginModalCard" class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl">
       <div class="flex items-center justify-between">
         <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
         <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white text-lg font-bold px-2">✕</button>
@@ -559,12 +494,60 @@
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
 
+    // Web Animations API Helpers (Guaranteed to run cleanly)
+    function runFloatUp(el, delay = 0, distance = 36, duration = 620) {
+      if (!el || !el.animate) return;
+      el.animate([
+        { opacity: 0, transform: `translateY(${distance}px) scale(0.97)` },
+        { opacity: 1, transform: 'translateY(0px) scale(1)' }
+      ], {
+        duration,
+        delay,
+        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
+        fill: 'both'
+      });
+    }
+
+    function runSlideLeft(el, delay = 0, distance = 60, duration = 560) {
+      if (!el || !el.animate) return;
+      el.animate([
+        { opacity: 0, transform: `translateX(${distance}px) scale(0.98)` },
+        { opacity: 1, transform: 'translateX(0px) scale(1)' }
+      ], {
+        duration,
+        delay,
+        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
+        fill: 'both'
+      });
+    }
+
+    function runZoomPop(el, delay = 0, duration = 520) {
+      if (!el || !el.animate) return;
+      el.animate([
+        { opacity: 0, transform: 'scale(0.88) translateY(22px)' },
+        { opacity: 1, transform: 'scale(1.02) translateY(-2px)', offset: 0.72 },
+        { opacity: 1, transform: 'scale(1) translateY(0px)' }
+      ], {
+        duration,
+        delay,
+        easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
+        fill: 'both'
+      });
+    }
+
+    function animateHomeView() {
+      runFloatUp(document.getElementById('heroBannerBox'), 0, 32, 600);
+      document.querySelectorAll('.home-card').forEach((card, idx) => {
+        runFloatUp(card, 90 + idx * 85, 42, 620);
+      });
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       const savedUser = localStorage.getItem('accmed_user');
       if (savedUser) {
         document.getElementById('loginBtnText').textContent = savedUser;
       }
-      replayHomeCards();
+      animateHomeView();
     });
 
     // Logo Audio Toggle (Restarts from 0:00 on Mute/Unmute as requested)
@@ -595,20 +578,7 @@
       }
     }
 
-    function replayAnimation(el, animClass) {
-      el.classList.remove(animClass);
-      void el.offsetWidth;
-      el.classList.add(animClass);
-    }
-
-    function replayHomeCards() {
-      document.querySelectorAll('.home-card').forEach((card, i) => {
-        card.style.animationDelay = `${i * 75}ms`;
-        replayAnimation(card, 'anim-home');
-      });
-    }
-
-    // Breadcrumb Navigation with Distinct Section Animations
+    // Breadcrumb Navigation with Distinct Animations Per View
     function navigateTo(view, label = '') {
       currentView = view;
       const homeEl = document.getElementById('view-home');
@@ -624,15 +594,14 @@
 
       if (view === 'home') {
         homeEl.classList.remove('hidden');
-        replayAnimation(homeEl, 'anim-home');
-        replayHomeCards();
+        animateHomeView();
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'rooms') {
         roomsEl.classList.remove('hidden');
-        replayAnimation(roomsEl, 'anim-directory');
+        runSlideLeft(roomsEl, 0, 56, 540);
         crumbRoomWrap.classList.remove('hidden');
         crumbRoomWrap.classList.add('flex');
         document.getElementById('crumbRoomBtn').textContent = capitalize(currentRoom);
@@ -640,7 +609,7 @@
         crumbBathWrap.classList.remove('flex');
       } else if (view === 'bathroom') {
         bathEl.classList.remove('hidden');
-        replayAnimation(bathEl, 'anim-detail');
+        runZoomPop(document.getElementById('bathroomDetailCard'), 0, 520);
         crumbRoomWrap.classList.remove('hidden');
         crumbRoomWrap.classList.add('flex');
         crumbBathWrap.classList.remove('hidden');
@@ -669,7 +638,7 @@
         grid.classList.add('hidden');
         filterBar.classList.add('hidden');
         mapWrap.classList.remove('hidden');
-        replayAnimation(mapWrap, 'anim-detail');
+        runZoomPop(mapWrap, 60, 560);
         setTimeout(initIndiaRadarMap, 120);
       } else {
         mapWrap.classList.add('hidden');
@@ -687,6 +656,12 @@
       }
     }
 
+    function animateResultCards() {
+      document.querySelectorAll('#roomContentGrid > .result-card').forEach((card, idx) => {
+        runFloatUp(card, Math.min(idx * 75, 450), 34, 520);
+      });
+    }
+
     function renderActiveRoom() {
       const data = window.ACCMED_DATA || {};
       const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
@@ -699,9 +674,9 @@
           (stateVal === 'ALL' || h.state === stateVal) &&
           (h.name.toLowerCase().includes(query) || h.city.toLowerCase().includes(query) || h.type.toLowerCase().includes(query))
         );
-        items.forEach((h, idx) => {
+        items.forEach(h => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type} • ${h.size}</span>
@@ -721,9 +696,9 @@
         const items = (data.doctors || []).filter(d =>
           d.name.toLowerCase().includes(query) || d.specialization.toLowerCase().includes(query) || d.chamber.toLowerCase().includes(query)
         );
-        items.forEach((d, idx) => {
+        items.forEach(d => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2.5">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system}</span>
@@ -744,9 +719,9 @@
           (stateVal === 'ALL' || a.state === stateVal) &&
           (a.serviceName.toLowerCase().includes(query) || a.city.toLowerCase().includes(query) || a.hospital.toLowerCase().includes(query))
         );
-        items.forEach((a, idx) => {
+        items.forEach(a => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
                 <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName}</h3>
@@ -763,10 +738,10 @@
           (stateVal === 'ALL' || b.state === stateVal) &&
           (b.name.toLowerCase().includes(query) || b.city.toLowerCase().includes(query) || b.groups.join(' ').toLowerCase().includes(query))
         );
-        items.forEach((b, idx) => {
+        items.forEach(b => {
           const badges = b.groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
               <div>
                 <h3 class="text-lg font-bold text-white">${b.name}</h3>
                 <p class="text-xs text-slate-300 mt-1">${b.affiliation} • ${b.city}, ${b.state}</p>
@@ -782,9 +757,9 @@
         const items = (data.medicines || []).filter(m =>
           m.name.toLowerCase().includes(query) || m.category.toLowerCase().includes(query) || m.usage.toLowerCase().includes(query)
         );
-        items.forEach((m, idx) => {
+        items.forEach(m => {
           grid.innerHTML += `
-            <div style="animation-delay: ${Math.min(idx * 70, 350)}ms" class="classy-panel anim-home rounded-3xl p-5 flex flex-col justify-between space-y-3">
+            <div class="result-card classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier} Care</span>
@@ -800,6 +775,8 @@
 
       if (grid.innerHTML === '') {
         grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
+      } else {
+        animateResultCards();
       }
     }
 
@@ -864,8 +841,7 @@
     function openLoginModal() {
       const modal = document.getElementById('loginModal');
       modal.classList.remove('hidden');
-      const card = modal.querySelector('.anim-modal');
-      if (card) replayAnimation(card, 'anim-modal');
+      runZoomPop(document.getElementById('loginModalCard'), 0, 420);
     }
     function closeLoginModal() {
       document.getElementById('loginModal').classList.add('hidden');
