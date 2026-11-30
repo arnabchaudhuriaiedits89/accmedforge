@@ -649,21 +649,26 @@
         }
       } else if (type === 'hospital-cross') {
         ctx.fillStyle = theme.color;
-        ctx.fillRect(-10, -30, 20, 60);
-        ctx.fillRect(-30, -10, 60, 20);
+        ctx.fillRect(-8, -26, 16, 52);
+        ctx.fillRect(-26, -8, 52, 16);
       } else if (type === 'stethoscope-badge') {
         ctx.strokeStyle = theme.color;
-        ctx.lineWidth = 6;
+        ctx.lineWidth = 5;
         ctx.lineCap = 'round';
         ctx.beginPath();
-        ctx.arc(0, -6, 22, 0, Math.PI, false);
-        ctx.lineTo(-22, -24);
-        ctx.moveTo(22, -14);
-        ctx.lineTo(22, -24);
+        ctx.arc(0, -10, 18, 0, Math.PI, false);
+        ctx.lineTo(-18, -24);
+        ctx.moveTo(18, -10);
+        ctx.lineTo(18, -24);
         ctx.stroke();
 
         ctx.beginPath();
-        ctx.arc(0, 16, 9, 0, Math.PI * 2);
+        ctx.moveTo(0, 8);
+        ctx.lineTo(0, 20);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(0, 26, 7, 0, Math.PI * 2);
         ctx.stroke();
       } else if (type === 'ambulance-van') {
         const driveOffset = (t - 0.5) * 18;
@@ -760,6 +765,7 @@
       const ctx = canvas.getContext('2d');
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
+      canvas.style.zIndex = '70';
       canvas.style.display = 'block';
 
       if (canvasRafId) {
