@@ -10,8 +10,9 @@ window.ACCMED_DATA = {
       "website": "https://www.apollohospitals.com/hospitals/apollo-hospitals-embypass-kolkata",
       "beds": 750,
       "bedOccupancy": "750 Beds (Static Capacity)",
-      "lat": "Not Found",
-      "lng": "Not Found"
+      "lat": 22.5726,
+      "lng": 88.4009,
+      "category": "Hospital"
     },
     {
       "name": "Fortis Hospital Anandapur, Kolkata",
@@ -23,8 +24,9 @@ window.ACCMED_DATA = {
       "website": "https://www.fortishealthcare.com/specialities/hospital/mental-health-and-behavioural-sciences-63/fortis-hospital-anandapur-kolkata",
       "beds": 320,
       "bedOccupancy": "320+ Operational Beds (Static Capacity)",
-      "lat": "Not Found",
-      "lng": "Not Found"
+      "lat": 22.5174,
+      "lng": 88.3976,
+      "category": "Hospital"
     },
     {
       "name": "Manipal Hospitals Salt Lake, Kolkata",
@@ -36,8 +38,9 @@ window.ACCMED_DATA = {
       "website": "https://www.manipalhospitals.com/saltlake/about-us/",
       "beds": "Not Found",
       "bedOccupancy": "Not Found (Static Capacity Unverified)",
-      "lat": "Not Found",
-      "lng": "Not Found"
+      "lat": 22.5781,
+      "lng": 88.4076,
+      "category": "Hospital"
     },
     {
       "name": "Peerless Hospital & B.K. Roy Research Foundation",
@@ -49,8 +52,9 @@ window.ACCMED_DATA = {
       "website": "https://www.peerlessone.in/hospitals",
       "beds": 666,
       "bedOccupancy": "666 Beds (Static Capacity)",
-      "lat": "Not Found",
-      "lng": "Not Found"
+      "lat": 22.4956,
+      "lng": 88.3937,
+      "category": "Hospital"
     },
     {
       "name": "Peerless Hospital Barasat",
@@ -63,7 +67,8 @@ window.ACCMED_DATA = {
       "beds": 100,
       "bedOccupancy": "100 Beds (Static Capacity)",
       "lat": 22.7204,
-      "lng": 88.4812
+      "lng": 88.4812,
+      "category": "Hospital"
     },
     {
       "name": "Apollo Hospitals Narendrapur / Kolkata Network (Nearest Multi-Speciality)",
@@ -76,7 +81,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 22.7394,
-      "lng": 88.4098
+      "lng": 88.4098,
+      "category": "Hospital"
     },
     {
       "name": "Kolkata Fortis Memorial & Trauma Institute",
@@ -89,7 +95,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 22.5807,
-      "lng": 88.3218
+      "lng": 88.3218,
+      "category": "Hospital"
     },
     {
       "name": "Kolkata Central Max Super Speciality Medical Centre",
@@ -102,7 +109,8 @@ window.ACCMED_DATA = {
       "beds": 435,
       "bedOccupancy": "435 Beds (Static Capacity)",
       "lat": 22.5473,
-      "lng": 88.3644
+      "lng": 88.3644,
+      "category": "Hospital"
     },
     {
       "name": "New Kolkata Manipal Multispeciality Healthcare",
@@ -115,7 +123,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 22.5781,
-      "lng": 88.3833
+      "lng": 88.3833,
+      "category": "Hospital"
     },
     {
       "name": "Howrah Narayana Multispeciality & Cardiac Care",
@@ -128,7 +137,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 22.5998,
-      "lng": 88.2384
+      "lng": 88.2384,
+      "category": "Hospital"
     },
     {
       "name": "Howrah Central Medanta Critical Care & Research Centre",
@@ -141,7 +151,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 22.5758,
-      "lng": 88.2968
+      "lng": 88.2968,
+      "category": "Hospital"
     },
     {
       "name": "New Howrah Aster Prime Multispeciality Hospital",
@@ -154,7 +165,8 @@ window.ACCMED_DATA = {
       "beds": 250,
       "bedOccupancy": "250 Beds (Static Capacity)",
       "lat": 22.6233,
-      "lng": 88.2814
+      "lng": 88.2814,
+      "category": "Hospital"
     },
     {
       "name": "Barrackpore Care & Cure Maternity Nursing Home",
@@ -167,7 +179,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 22.7474,
-      "lng": 88.3627
+      "lng": 88.3627,
+      "category": "Hospital"
     },
     {
       "name": "New Barrackpore LifeLine Ortho & Trauma Nursing Home",
@@ -180,7 +193,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 22.7547,
-      "lng": 88.3743
+      "lng": 88.3743,
+      "category": "Hospital"
     },
     {
       "name": "Barasat Sunrise Mother & Child Care Hospital",
@@ -193,7 +207,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 22.7524,
-      "lng": 88.4996
+      "lng": 88.4996,
+      "category": "Hospital"
     },
     {
       "name": "Barasat Central City Heart & Neuro Super Speciality",
@@ -206,7 +221,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 22.691,
-      "lng": 88.5169
+      "lng": 88.5169,
+      "category": "Hospital"
     },
     {
       "name": "Kalyani Central Apollo Multispeciality Hospital",
@@ -219,7 +235,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 22.9935,
-      "lng": 88.3936
+      "lng": 88.3936,
+      "category": "Hospital"
     },
     {
       "name": "New Kalyani Fortis Memorial & Trauma Institute",
@@ -232,7 +249,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 22.9997,
-      "lng": 88.4782
+      "lng": 88.4782,
+      "category": "Hospital"
     },
     {
       "name": "Durgapur Central Manipal Multispeciality Healthcare",
@@ -245,7 +263,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 23.5162,
-      "lng": 87.342
+      "lng": 87.342,
+      "category": "Hospital"
     },
     {
       "name": "New Durgapur Narayana Multispeciality & Cardiac Care",
@@ -258,7 +277,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 23.5087,
-      "lng": 87.2858
+      "lng": 87.2858,
+      "category": "Hospital"
     },
     {
       "name": "Asansol Medanta Critical Care & Research Centre",
@@ -271,7 +291,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 23.6921,
-      "lng": 86.9689
+      "lng": 86.9689,
+      "category": "Hospital"
     },
     {
       "name": "New Asansol Care & Cure Maternity Nursing Home",
@@ -284,7 +305,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 23.6509,
-      "lng": 86.949
+      "lng": 86.949,
+      "category": "Hospital"
     },
     {
       "name": "Siliguri Central LifeLine Ortho & Trauma Nursing Home",
@@ -297,7 +319,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 26.7019,
-      "lng": 88.3795
+      "lng": 88.3795,
+      "category": "Hospital"
     },
     {
       "name": "New Siliguri Sunrise Mother & Child Care Hospital",
@@ -310,7 +333,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 26.7519,
-      "lng": 88.3709
+      "lng": 88.3709,
+      "category": "Hospital"
     },
     {
       "name": "Malda City Heart & Neuro Super Speciality",
@@ -323,7 +347,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 25.0383,
-      "lng": 88.1322
+      "lng": 88.1322,
+      "category": "Hospital"
     },
     {
       "name": "Kharagpur Apollo Multispeciality Hospital",
@@ -336,7 +361,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 22.3366,
-      "lng": 87.2693
+      "lng": 87.2693,
+      "category": "Hospital"
     },
     {
       "name": "Kharagpur Central Fortis Memorial & Trauma Institute",
@@ -349,7 +375,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.3139,
-      "lng": 87.1996
+      "lng": 87.1996,
+      "category": "Hospital"
     },
     {
       "name": "Burdwan Manipal Multispeciality Healthcare",
@@ -362,7 +389,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 23.226,
-      "lng": 87.869
+      "lng": 87.869,
+      "category": "Hospital"
     },
     {
       "name": "Burdwan Central Narayana Multispeciality & Cardiac Care",
@@ -375,7 +403,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 23.2071,
-      "lng": 87.9063
+      "lng": 87.9063,
+      "category": "Hospital"
     },
     {
       "name": "New Burdwan Medanta Critical Care & Research Centre",
@@ -388,7 +417,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 23.2318,
-      "lng": 87.8845
+      "lng": 87.8845,
+      "category": "Hospital"
     },
     {
       "name": "Haldia Central Care & Cure Maternity Nursing Home",
@@ -401,7 +431,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 22.0829,
-      "lng": 88.0785
+      "lng": 88.0785,
+      "category": "Hospital"
     },
     {
       "name": "Berhampore LifeLine Ortho & Trauma Nursing Home",
@@ -414,7 +445,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 24.0822,
-      "lng": 88.256
+      "lng": 88.256,
+      "category": "Hospital"
     },
     {
       "name": "Berhampore Central Sunrise Mother & Child Care Hospital",
@@ -427,7 +459,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 24.0606,
-      "lng": 88.2711
+      "lng": 88.2711,
+      "category": "Hospital"
     },
     {
       "name": "New Berhampore City Heart & Neuro Super Speciality",
@@ -440,7 +473,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 24.1392,
-      "lng": 88.2738
+      "lng": 88.2738,
+      "category": "Hospital"
     },
     {
       "name": "New Jalpaiguri Apollo Multispeciality Hospital",
@@ -453,7 +487,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 26.5553,
-      "lng": 88.6983
+      "lng": 88.6983,
+      "category": "Hospital"
     },
     {
       "name": "Cooch Behar Fortis Memorial & Trauma Institute",
@@ -466,7 +501,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 26.3688,
-      "lng": 89.4489
+      "lng": 89.4489,
+      "category": "Hospital"
     },
     {
       "name": "New Cooch Behar Manipal Multispeciality Healthcare",
@@ -479,7 +515,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 26.3459,
-      "lng": 89.4211
+      "lng": 89.4211,
+      "category": "Hospital"
     },
     {
       "name": "Krishnanagar Narayana Multispeciality & Cardiac Care",
@@ -492,7 +529,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 23.4249,
-      "lng": 88.5056
+      "lng": 88.5056,
+      "category": "Hospital"
     },
     {
       "name": "Krishnanagar Central Medanta Critical Care & Research Centre",
@@ -505,7 +543,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 23.4393,
-      "lng": 88.5398
+      "lng": 88.5398,
+      "category": "Hospital"
     },
     {
       "name": "Bankura Care & Cure Maternity Nursing Home",
@@ -518,7 +557,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 23.219,
-      "lng": 87.1221
+      "lng": 87.1221,
+      "category": "Hospital"
     },
     {
       "name": "New Bankura LifeLine Ortho & Trauma Nursing Home",
@@ -531,7 +571,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 23.2374,
-      "lng": 87.0405
+      "lng": 87.0405,
+      "category": "Hospital"
     },
     {
       "name": "Purulia Sunrise Mother & Child Care Hospital",
@@ -544,7 +585,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 23.3309,
-      "lng": 86.3228
+      "lng": 86.3228,
+      "category": "Hospital"
     },
     {
       "name": "Purulia Central City Heart & Neuro Super Speciality",
@@ -557,7 +599,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 23.3351,
-      "lng": 86.3279
+      "lng": 86.3279,
+      "category": "Hospital"
     },
     {
       "name": "Raiganj Central Apollo Multispeciality Hospital",
@@ -570,7 +613,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 25.6715,
-      "lng": 88.1549
+      "lng": 88.1549,
+      "category": "Hospital"
     },
     {
       "name": "New Raiganj Fortis Memorial & Trauma Institute",
@@ -583,7 +627,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 25.606,
-      "lng": 88.115
+      "lng": 88.115,
+      "category": "Hospital"
     },
     {
       "name": "New Delhi Central Manipal Multispeciality Healthcare",
@@ -596,7 +641,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 28.6095,
-      "lng": 77.1863
+      "lng": 77.1863,
+      "category": "Hospital"
     },
     {
       "name": "New New Delhi Narayana Multispeciality & Cardiac Care",
@@ -609,7 +655,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 28.5993,
-      "lng": 77.2169
+      "lng": 77.2169,
+      "category": "Hospital"
     },
     {
       "name": "Dwarka Medanta Critical Care & Research Centre",
@@ -622,7 +669,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 28.6001,
-      "lng": 77.0016
+      "lng": 77.0016,
+      "category": "Hospital"
     },
     {
       "name": "New Dwarka Care & Cure Maternity Nursing Home",
@@ -635,7 +683,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 28.5499,
-      "lng": 77.0307
+      "lng": 77.0307,
+      "category": "Hospital"
     },
     {
       "name": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
@@ -648,7 +697,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 28.7076,
-      "lng": 77.1226
+      "lng": 77.1226,
+      "category": "Hospital"
     },
     {
       "name": "New Rohini Sunrise Mother & Child Care Hospital",
@@ -661,7 +711,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 28.7105,
-      "lng": 77.1
+      "lng": 77.1,
+      "category": "Hospital"
     },
     {
       "name": "Saket City Heart & Neuro Super Speciality",
@@ -674,7 +725,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 28.5221,
-      "lng": 77.1982
+      "lng": 77.1982,
+      "category": "Hospital"
     },
     {
       "name": "Gurugram Apollo Multispeciality Hospital",
@@ -687,7 +739,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 28.4751,
-      "lng": 77.0702
+      "lng": 77.0702,
+      "category": "Hospital"
     },
     {
       "name": "Gurugram Central Fortis Memorial & Trauma Institute",
@@ -700,7 +753,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 28.42,
-      "lng": 77.0471
+      "lng": 77.0471,
+      "category": "Hospital"
     },
     {
       "name": "Faridabad Manipal Multispeciality Healthcare",
@@ -713,7 +767,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 28.4122,
-      "lng": 77.2854
+      "lng": 77.2854,
+      "category": "Hospital"
     },
     {
       "name": "Faridabad Central Narayana Multispeciality & Cardiac Care",
@@ -726,7 +781,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 28.389,
-      "lng": 77.2953
+      "lng": 77.2953,
+      "category": "Hospital"
     },
     {
       "name": "New Faridabad Medanta Critical Care & Research Centre",
@@ -739,7 +795,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 28.3707,
-      "lng": 77.3455
+      "lng": 77.3455,
+      "category": "Hospital"
     },
     {
       "name": "Noida Central Care & Cure Maternity Nursing Home",
@@ -752,7 +809,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 28.5657,
-      "lng": 77.4332
+      "lng": 77.4332,
+      "category": "Hospital"
     },
     {
       "name": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
@@ -765,7 +823,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 28.6679,
-      "lng": 77.428
+      "lng": 77.428,
+      "category": "Hospital"
     },
     {
       "name": "Ghaziabad Central Sunrise Mother & Child Care Hospital",
@@ -778,7 +837,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 28.7054,
-      "lng": 77.4236
+      "lng": 77.4236,
+      "category": "Hospital"
     },
     {
       "name": "New Ghaziabad City Heart & Neuro Super Speciality",
@@ -791,7 +851,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 28.7129,
-      "lng": 77.4327
+      "lng": 77.4327,
+      "category": "Hospital"
     },
     {
       "name": "New Mumbai Apollo Multispeciality Hospital",
@@ -804,7 +865,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 19.0906,
-      "lng": 72.8765
+      "lng": 72.8765,
+      "category": "Hospital"
     },
     {
       "name": "Pune Fortis Memorial & Trauma Institute",
@@ -817,7 +879,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 18.5021,
-      "lng": 73.8989
+      "lng": 73.8989,
+      "category": "Hospital"
     },
     {
       "name": "New Pune Manipal Multispeciality Healthcare",
@@ -830,7 +893,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 18.4805,
-      "lng": 73.8643
+      "lng": 73.8643,
+      "category": "Hospital"
     },
     {
       "name": "Nagpur Narayana Multispeciality & Cardiac Care",
@@ -843,7 +907,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 21.1835,
-      "lng": 79.091
+      "lng": 79.091,
+      "category": "Hospital"
     },
     {
       "name": "Nagpur Central Medanta Critical Care & Research Centre",
@@ -856,7 +921,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 21.1873,
-      "lng": 79.0504
+      "lng": 79.0504,
+      "category": "Hospital"
     },
     {
       "name": "Nashik Care & Cure Maternity Nursing Home",
@@ -869,7 +935,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 19.9737,
-      "lng": 73.7556
+      "lng": 73.7556,
+      "category": "Hospital"
     },
     {
       "name": "New Nashik LifeLine Ortho & Trauma Nursing Home",
@@ -882,7 +949,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 20.0082,
-      "lng": 73.7825
+      "lng": 73.7825,
+      "category": "Hospital"
     },
     {
       "name": "Aurangabad Sunrise Mother & Child Care Hospital",
@@ -895,7 +963,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 19.8821,
-      "lng": 75.3268
+      "lng": 75.3268,
+      "category": "Hospital"
     },
     {
       "name": "Aurangabad Central City Heart & Neuro Super Speciality",
@@ -908,7 +977,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 19.8496,
-      "lng": 75.3628
+      "lng": 75.3628,
+      "category": "Hospital"
     },
     {
       "name": "Solapur Central Apollo Multispeciality Hospital",
@@ -921,7 +991,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 17.6991,
-      "lng": 75.8622
+      "lng": 75.8622,
+      "category": "Hospital"
     },
     {
       "name": "New Solapur Fortis Memorial & Trauma Institute",
@@ -934,7 +1005,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 17.7048,
-      "lng": 75.951
+      "lng": 75.951,
+      "category": "Hospital"
     },
     {
       "name": "Kolhapur Central Manipal Multispeciality Healthcare",
@@ -947,7 +1019,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 16.744,
-      "lng": 74.2776
+      "lng": 74.2776,
+      "category": "Hospital"
     },
     {
       "name": "New Kolhapur Narayana Multispeciality & Cardiac Care",
@@ -960,7 +1033,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 16.682,
-      "lng": 74.2239
+      "lng": 74.2239,
+      "category": "Hospital"
     },
     {
       "name": "Amravati Medanta Critical Care & Research Centre",
@@ -973,7 +1047,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 20.962,
-      "lng": 77.7706
+      "lng": 77.7706,
+      "category": "Hospital"
     },
     {
       "name": "New Amravati Care & Cure Maternity Nursing Home",
@@ -986,7 +1061,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 20.8877,
-      "lng": 77.7808
+      "lng": 77.7808,
+      "category": "Hospital"
     },
     {
       "name": "Thane Central LifeLine Ortho & Trauma Nursing Home",
@@ -999,7 +1075,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 19.1854,
-      "lng": 72.9435
+      "lng": 72.9435,
+      "category": "Hospital"
     },
     {
       "name": "New Thane Sunrise Mother & Child Care Hospital",
@@ -1012,7 +1089,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 19.2401,
-      "lng": 72.9471
+      "lng": 72.9471,
+      "category": "Hospital"
     },
     {
       "name": "Navi Mumbai City Heart & Neuro Super Speciality",
@@ -1025,7 +1103,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 19.0424,
-      "lng": 73.0493
+      "lng": 73.0493,
+      "category": "Hospital"
     },
     {
       "name": "Nanded Apollo Multispeciality Hospital",
@@ -1038,7 +1117,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 19.0979,
-      "lng": 77.3331
+      "lng": 77.3331,
+      "category": "Hospital"
     },
     {
       "name": "Nanded Central Fortis Memorial & Trauma Institute",
@@ -1051,7 +1131,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 19.1182,
-      "lng": 77.2763
+      "lng": 77.2763,
+      "category": "Hospital"
     },
     {
       "name": "Jalgaon Manipal Multispeciality Healthcare",
@@ -1064,7 +1145,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 21.0294,
-      "lng": 75.5673
+      "lng": 75.5673,
+      "category": "Hospital"
     },
     {
       "name": "Jalgaon Central Narayana Multispeciality & Cardiac Care",
@@ -1077,7 +1159,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 21.0132,
-      "lng": 75.5277
+      "lng": 75.5277,
+      "category": "Hospital"
     },
     {
       "name": "New Jalgaon Medanta Critical Care & Research Centre",
@@ -1090,7 +1173,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 21.0422,
-      "lng": 75.599
+      "lng": 75.599,
+      "category": "Hospital"
     },
     {
       "name": "Bengaluru Aster Prime Multispeciality Hospital",
@@ -1103,7 +1187,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 12.9298,
-      "lng": 77.5828
+      "lng": 77.5828,
+      "category": "Hospital"
     },
     {
       "name": "Bengaluru Central Care & Cure Maternity Nursing Home",
@@ -1116,7 +1201,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 12.9399,
-      "lng": 77.5611
+      "lng": 77.5611,
+      "category": "Hospital"
     },
     {
       "name": "Mysuru LifeLine Ortho & Trauma Nursing Home",
@@ -1129,7 +1215,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 12.2544,
-      "lng": 76.6266
+      "lng": 76.6266,
+      "category": "Hospital"
     },
     {
       "name": "Mysuru Central Sunrise Mother & Child Care Hospital",
@@ -1142,7 +1229,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 12.2733,
-      "lng": 76.6037
+      "lng": 76.6037,
+      "category": "Hospital"
     },
     {
       "name": "New Mysuru City Heart & Neuro Super Speciality",
@@ -1155,7 +1243,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 12.3012,
-      "lng": 76.6731
+      "lng": 76.6731,
+      "category": "Hospital"
     },
     {
       "name": "New Mangaluru Apollo Multispeciality Hospital",
@@ -1168,7 +1257,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 12.885,
-      "lng": 74.8481
+      "lng": 74.8481,
+      "category": "Hospital"
     },
     {
       "name": "Hubballi Fortis Memorial & Trauma Institute",
@@ -1181,7 +1271,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 15.386,
-      "lng": 75.1089
+      "lng": 75.1089,
+      "category": "Hospital"
     },
     {
       "name": "New Hubballi Manipal Multispeciality Healthcare",
@@ -1194,7 +1285,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 15.3927,
-      "lng": 75.103
+      "lng": 75.103,
+      "category": "Hospital"
     },
     {
       "name": "Belagavi Narayana Multispeciality & Cardiac Care",
@@ -1207,7 +1299,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 15.8678,
-      "lng": 74.4871
+      "lng": 74.4871,
+      "category": "Hospital"
     },
     {
       "name": "Belagavi Central Medanta Critical Care & Research Centre",
@@ -1220,7 +1313,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 15.882,
-      "lng": 74.4727
+      "lng": 74.4727,
+      "category": "Hospital"
     },
     {
       "name": "Kalaburagi Care & Cure Maternity Nursing Home",
@@ -1233,7 +1327,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 17.3563,
-      "lng": 76.8098
+      "lng": 76.8098,
+      "category": "Hospital"
     },
     {
       "name": "New Kalaburagi LifeLine Ortho & Trauma Nursing Home",
@@ -1246,7 +1341,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 17.3625,
-      "lng": 76.8763
+      "lng": 76.8763,
+      "category": "Hospital"
     },
     {
       "name": "Davanagere Sunrise Mother & Child Care Hospital",
@@ -1259,7 +1355,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 14.451,
-      "lng": 75.9226
+      "lng": 75.9226,
+      "category": "Hospital"
     },
     {
       "name": "Davanagere Central City Heart & Neuro Super Speciality",
@@ -1272,7 +1369,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 14.5077,
-      "lng": 75.9251
+      "lng": 75.9251,
+      "category": "Hospital"
     },
     {
       "name": "Ballari Central Apollo Multispeciality Hospital",
@@ -1285,7 +1383,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 15.0978,
-      "lng": 76.9301
+      "lng": 76.9301,
+      "category": "Hospital"
     },
     {
       "name": "New Ballari Fortis Memorial & Trauma Institute",
@@ -1298,7 +1397,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 15.16,
-      "lng": 76.9046
+      "lng": 76.9046,
+      "category": "Hospital"
     },
     {
       "name": "Shivamogga Central Manipal Multispeciality Healthcare",
@@ -1311,7 +1411,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 13.9368,
-      "lng": 75.546
+      "lng": 75.546,
+      "category": "Hospital"
     },
     {
       "name": "New Shivamogga Narayana Multispeciality & Cardiac Care",
@@ -1324,7 +1425,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 13.9241,
-      "lng": 75.5699
+      "lng": 75.5699,
+      "category": "Hospital"
     },
     {
       "name": "Chennai Medanta Critical Care & Research Centre",
@@ -1337,7 +1439,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 13.0862,
-      "lng": 80.2904
+      "lng": 80.2904,
+      "category": "Hospital"
     },
     {
       "name": "New Chennai Care & Cure Maternity Nursing Home",
@@ -1350,7 +1453,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 13.044,
-      "lng": 80.2855
+      "lng": 80.2855,
+      "category": "Hospital"
     },
     {
       "name": "Coimbatore Central LifeLine Ortho & Trauma Nursing Home",
@@ -1363,7 +1467,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 11.0366,
-      "lng": 76.9378
+      "lng": 76.9378,
+      "category": "Hospital"
     },
     {
       "name": "New Coimbatore Sunrise Mother & Child Care Hospital",
@@ -1376,7 +1481,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 11.0318,
-      "lng": 76.9402
+      "lng": 76.9402,
+      "category": "Hospital"
     },
     {
       "name": "Madurai City Heart & Neuro Super Speciality",
@@ -1389,7 +1495,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 9.9068,
-      "lng": 78.0863
+      "lng": 78.0863,
+      "category": "Hospital"
     },
     {
       "name": "Tiruchirappalli Apollo Multispeciality Hospital",
@@ -1402,7 +1509,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 10.782,
-      "lng": 78.7347
+      "lng": 78.7347,
+      "category": "Hospital"
     },
     {
       "name": "Salem Manipal Multispeciality Healthcare",
@@ -1415,7 +1523,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 11.6591,
-      "lng": 78.1202
+      "lng": 78.1202,
+      "category": "Hospital"
     },
     {
       "name": "Salem Central Narayana Multispeciality & Cardiac Care",
@@ -1428,7 +1537,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 11.6907,
-      "lng": 78.1874
+      "lng": 78.1874,
+      "category": "Hospital"
     },
     {
       "name": "New Salem Medanta Critical Care & Research Centre",
@@ -1441,7 +1551,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 11.6346,
-      "lng": 78.1086
+      "lng": 78.1086,
+      "category": "Hospital"
     },
     {
       "name": "Tirunelveli Central Care & Cure Maternity Nursing Home",
@@ -1454,7 +1565,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 8.7426,
-      "lng": 77.7793
+      "lng": 77.7793,
+      "category": "Hospital"
     },
     {
       "name": "Vellore LifeLine Ortho & Trauma Nursing Home",
@@ -1467,7 +1579,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 12.8737,
-      "lng": 79.1095
+      "lng": 79.1095,
+      "category": "Hospital"
     },
     {
       "name": "Vellore Central Sunrise Mother & Child Care Hospital",
@@ -1480,7 +1593,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 12.9265,
-      "lng": 79.1567
+      "lng": 79.1567,
+      "category": "Hospital"
     },
     {
       "name": "New Vellore City Heart & Neuro Super Speciality",
@@ -1493,7 +1607,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 12.9088,
-      "lng": 79.1442
+      "lng": 79.1442,
+      "category": "Hospital"
     },
     {
       "name": "New Erode Apollo Multispeciality Hospital",
@@ -1506,7 +1621,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 11.3763,
-      "lng": 77.7496
+      "lng": 77.7496,
+      "category": "Hospital"
     },
     {
       "name": "Thanjavur Fortis Memorial & Trauma Institute",
@@ -1519,7 +1635,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 10.7516,
-      "lng": 79.1311
+      "lng": 79.1311,
+      "category": "Hospital"
     },
     {
       "name": "New Thanjavur Manipal Multispeciality Healthcare",
@@ -1532,7 +1649,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 10.7465,
-      "lng": 79.1152
+      "lng": 79.1152,
+      "category": "Hospital"
     },
     {
       "name": "Thiruvananthapuram Narayana Multispeciality & Cardiac Care",
@@ -1545,7 +1663,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 8.49,
-      "lng": 76.9036
+      "lng": 76.9036,
+      "category": "Hospital"
     },
     {
       "name": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
@@ -1558,7 +1677,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 8.5392,
-      "lng": 76.9805
+      "lng": 76.9805,
+      "category": "Hospital"
     },
     {
       "name": "Kochi Care & Cure Maternity Nursing Home",
@@ -1571,7 +1691,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 9.9413,
-      "lng": 76.287
+      "lng": 76.287,
+      "category": "Hospital"
     },
     {
       "name": "New Kochi LifeLine Ortho & Trauma Nursing Home",
@@ -1584,7 +1705,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 9.9669,
-      "lng": 76.2892
+      "lng": 76.2892,
+      "category": "Hospital"
     },
     {
       "name": "Kozhikode Sunrise Mother & Child Care Hospital",
@@ -1597,7 +1719,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 11.2543,
-      "lng": 75.8031
+      "lng": 75.8031,
+      "category": "Hospital"
     },
     {
       "name": "Kozhikode Central City Heart & Neuro Super Speciality",
@@ -1610,7 +1733,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 11.2712,
-      "lng": 75.8043
+      "lng": 75.8043,
+      "category": "Hospital"
     },
     {
       "name": "Thrissur Central Apollo Multispeciality Hospital",
@@ -1623,7 +1747,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 10.5128,
-      "lng": 76.2498
+      "lng": 76.2498,
+      "category": "Hospital"
     },
     {
       "name": "New Thrissur Fortis Memorial & Trauma Institute",
@@ -1636,7 +1761,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 10.4951,
-      "lng": 76.1902
+      "lng": 76.1902,
+      "category": "Hospital"
     },
     {
       "name": "Kollam Central Manipal Multispeciality Healthcare",
@@ -1649,7 +1775,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 8.8849,
-      "lng": 76.6179
+      "lng": 76.6179,
+      "category": "Hospital"
     },
     {
       "name": "New Kollam Narayana Multispeciality & Cardiac Care",
@@ -1662,7 +1789,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 8.8538,
-      "lng": 76.6441
+      "lng": 76.6441,
+      "category": "Hospital"
     },
     {
       "name": "Kannur Medanta Critical Care & Research Centre",
@@ -1675,7 +1803,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 11.9109,
-      "lng": 75.378
+      "lng": 75.378,
+      "category": "Hospital"
     },
     {
       "name": "New Kannur Care & Cure Maternity Nursing Home",
@@ -1688,7 +1817,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 11.8637,
-      "lng": 75.3259
+      "lng": 75.3259,
+      "category": "Hospital"
     },
     {
       "name": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
@@ -1701,7 +1831,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 9.5389,
-      "lng": 76.3315
+      "lng": 76.3315,
+      "category": "Hospital"
     },
     {
       "name": "New Alappuzha Sunrise Mother & Child Care Hospital",
@@ -1714,7 +1845,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 9.5192,
-      "lng": 76.3658
+      "lng": 76.3658,
+      "category": "Hospital"
     },
     {
       "name": "Hyderabad City Heart & Neuro Super Speciality",
@@ -1727,7 +1859,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 17.3598,
-      "lng": 78.4614
+      "lng": 78.4614,
+      "category": "Hospital"
     },
     {
       "name": "Warangal Apollo Multispeciality Hospital",
@@ -1740,7 +1873,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 17.9995,
-      "lng": 79.6319
+      "lng": 79.6319,
+      "category": "Hospital"
     },
     {
       "name": "Warangal Central Fortis Memorial & Trauma Institute",
@@ -1753,7 +1887,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 17.972,
-      "lng": 79.6307
+      "lng": 79.6307,
+      "category": "Hospital"
     },
     {
       "name": "Nizamabad Manipal Multispeciality Healthcare",
@@ -1766,7 +1901,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 18.6661,
-      "lng": 78.1271
+      "lng": 78.1271,
+      "category": "Hospital"
     },
     {
       "name": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
@@ -1779,7 +1915,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 18.632,
-      "lng": 78.0832
+      "lng": 78.0832,
+      "category": "Hospital"
     },
     {
       "name": "New Nizamabad Medanta Critical Care & Research Centre",
@@ -1792,7 +1929,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 18.6684,
-      "lng": 78.0795
+      "lng": 78.0795,
+      "category": "Hospital"
     },
     {
       "name": "Karimnagar Central Care & Cure Maternity Nursing Home",
@@ -1805,7 +1943,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 18.4315,
-      "lng": 79.1589
+      "lng": 79.1589,
+      "category": "Hospital"
     },
     {
       "name": "Khammam LifeLine Ortho & Trauma Nursing Home",
@@ -1818,7 +1957,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 17.2338,
-      "lng": 80.1649
+      "lng": 80.1649,
+      "category": "Hospital"
     },
     {
       "name": "Khammam Central Sunrise Mother & Child Care Hospital",
@@ -1831,7 +1971,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 17.2885,
-      "lng": 80.11
+      "lng": 80.11,
+      "category": "Hospital"
     },
     {
       "name": "New Khammam City Heart & Neuro Super Speciality",
@@ -1844,7 +1985,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 17.2878,
-      "lng": 80.1243
+      "lng": 80.1243,
+      "category": "Hospital"
     },
     {
       "name": "New Visakhapatnam Apollo Multispeciality Hospital",
@@ -1857,7 +1999,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 17.6837,
-      "lng": 83.1966
+      "lng": 83.1966,
+      "category": "Hospital"
     },
     {
       "name": "Vijayawada Fortis Memorial & Trauma Institute",
@@ -1870,7 +2013,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 16.4763,
-      "lng": 80.6577
+      "lng": 80.6577,
+      "category": "Hospital"
     },
     {
       "name": "New Vijayawada Manipal Multispeciality Healthcare",
@@ -1883,7 +2027,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 16.548,
-      "lng": 80.6127
+      "lng": 80.6127,
+      "category": "Hospital"
     },
     {
       "name": "Guntur Narayana Multispeciality & Cardiac Care",
@@ -1896,7 +2041,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 16.3453,
-      "lng": 80.4433
+      "lng": 80.4433,
+      "category": "Hospital"
     },
     {
       "name": "Guntur Central Medanta Critical Care & Research Centre",
@@ -1909,7 +2055,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 16.3479,
-      "lng": 80.4272
+      "lng": 80.4272,
+      "category": "Hospital"
     },
     {
       "name": "Nellore Care & Cure Maternity Nursing Home",
@@ -1922,7 +2069,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 14.4541,
-      "lng": 79.9507
+      "lng": 79.9507,
+      "category": "Hospital"
     },
     {
       "name": "New Nellore LifeLine Ortho & Trauma Nursing Home",
@@ -1935,7 +2083,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 14.4085,
-      "lng": 80.03
+      "lng": 80.03,
+      "category": "Hospital"
     },
     {
       "name": "Kurnool Sunrise Mother & Child Care Hospital",
@@ -1948,7 +2097,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 15.7868,
-      "lng": 78.0402
+      "lng": 78.0402,
+      "category": "Hospital"
     },
     {
       "name": "Kurnool Central City Heart & Neuro Super Speciality",
@@ -1961,7 +2111,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 15.8165,
-      "lng": 78.0378
+      "lng": 78.0378,
+      "category": "Hospital"
     },
     {
       "name": "Tirupati Central Apollo Multispeciality Hospital",
@@ -1974,7 +2125,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 13.664,
-      "lng": 79.4156
+      "lng": 79.4156,
+      "category": "Hospital"
     },
     {
       "name": "New Tirupati Fortis Memorial & Trauma Institute",
@@ -1987,7 +2139,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 13.623,
-      "lng": 79.4402
+      "lng": 79.4402,
+      "category": "Hospital"
     },
     {
       "name": "Rajahmundry Central Manipal Multispeciality Healthcare",
@@ -2000,7 +2153,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 17.0252,
-      "lng": 81.8008
+      "lng": 81.8008,
+      "category": "Hospital"
     },
     {
       "name": "New Rajahmundry Narayana Multispeciality & Cardiac Care",
@@ -2013,7 +2167,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 17.0213,
-      "lng": 81.7832
+      "lng": 81.7832,
+      "category": "Hospital"
     },
     {
       "name": "New Anantapur Care & Cure Maternity Nursing Home",
@@ -2026,7 +2181,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 14.6882,
-      "lng": 77.6157
+      "lng": 77.6157,
+      "category": "Hospital"
     },
     {
       "name": "Ahmedabad Central LifeLine Ortho & Trauma Nursing Home",
@@ -2039,7 +2195,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 23.0214,
-      "lng": 72.5583
+      "lng": 72.5583,
+      "category": "Hospital"
     },
     {
       "name": "New Ahmedabad Sunrise Mother & Child Care Hospital",
@@ -2052,7 +2209,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 23.0081,
-      "lng": 72.6056
+      "lng": 72.6056,
+      "category": "Hospital"
     },
     {
       "name": "Surat City Heart & Neuro Super Speciality",
@@ -2065,7 +2223,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 21.2044,
-      "lng": 72.8361
+      "lng": 72.8361,
+      "category": "Hospital"
     },
     {
       "name": "Vadodara Apollo Multispeciality Hospital",
@@ -2078,7 +2237,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 22.3244,
-      "lng": 73.1943
+      "lng": 73.1943,
+      "category": "Hospital"
     },
     {
       "name": "Vadodara Central Fortis Memorial & Trauma Institute",
@@ -2091,7 +2251,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.3025,
-      "lng": 73.1378
+      "lng": 73.1378,
+      "category": "Hospital"
     },
     {
       "name": "Rajkot Manipal Multispeciality Healthcare",
@@ -2104,7 +2265,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 22.3187,
-      "lng": 70.7904
+      "lng": 70.7904,
+      "category": "Hospital"
     },
     {
       "name": "Rajkot Central Narayana Multispeciality & Cardiac Care",
@@ -2117,7 +2279,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 22.3067,
-      "lng": 70.7955
+      "lng": 70.7955,
+      "category": "Hospital"
     },
     {
       "name": "New Rajkot Medanta Critical Care & Research Centre",
@@ -2130,7 +2293,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 22.3084,
-      "lng": 70.7889
+      "lng": 70.7889,
+      "category": "Hospital"
     },
     {
       "name": "Bhavnagar Central Care & Cure Maternity Nursing Home",
@@ -2143,7 +2307,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 21.7844,
-      "lng": 72.1353
+      "lng": 72.1353,
+      "category": "Hospital"
     },
     {
       "name": "Jamnagar LifeLine Ortho & Trauma Nursing Home",
@@ -2156,7 +2321,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 22.4429,
-      "lng": 70.0792
+      "lng": 70.0792,
+      "category": "Hospital"
     },
     {
       "name": "Jamnagar Central Sunrise Mother & Child Care Hospital",
@@ -2169,7 +2335,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 22.4909,
-      "lng": 70.1006
+      "lng": 70.1006,
+      "category": "Hospital"
     },
     {
       "name": "New Jamnagar City Heart & Neuro Super Speciality",
@@ -2182,7 +2349,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 22.4794,
-      "lng": 70.1009
+      "lng": 70.1009,
+      "category": "Hospital"
     },
     {
       "name": "New Junagadh Apollo Multispeciality Hospital",
@@ -2195,7 +2363,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 21.5019,
-      "lng": 70.5006
+      "lng": 70.5006,
+      "category": "Hospital"
     },
     {
       "name": "Bhuj Fortis Memorial & Trauma Institute",
@@ -2208,7 +2377,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.2233,
-      "lng": 69.7069
+      "lng": 69.7069,
+      "category": "Hospital"
     },
     {
       "name": "New Bhuj Manipal Multispeciality Healthcare",
@@ -2221,7 +2391,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 23.1981,
-      "lng": 69.6475
+      "lng": 69.6475,
+      "category": "Hospital"
     },
     {
       "name": "Gandhinagar Narayana Multispeciality & Cardiac Care",
@@ -2234,7 +2405,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 23.2102,
-      "lng": 72.6085
+      "lng": 72.6085,
+      "category": "Hospital"
     },
     {
       "name": "Gandhinagar Central Medanta Critical Care & Research Centre",
@@ -2247,7 +2419,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 23.1933,
-      "lng": 72.6695
+      "lng": 72.6695,
+      "category": "Hospital"
     },
     {
       "name": "Jaipur Care & Cure Maternity Nursing Home",
@@ -2260,7 +2433,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 26.9193,
-      "lng": 75.8041
+      "lng": 75.8041,
+      "category": "Hospital"
     },
     {
       "name": "New Jaipur LifeLine Ortho & Trauma Nursing Home",
@@ -2273,7 +2447,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 26.8751,
-      "lng": 75.7646
+      "lng": 75.7646,
+      "category": "Hospital"
     },
     {
       "name": "Jodhpur Sunrise Mother & Child Care Hospital",
@@ -2286,7 +2461,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 26.2627,
-      "lng": 73.0339
+      "lng": 73.0339,
+      "category": "Hospital"
     },
     {
       "name": "Jodhpur Central City Heart & Neuro Super Speciality",
@@ -2299,7 +2475,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 26.2496,
-      "lng": 73.0491
+      "lng": 73.0491,
+      "category": "Hospital"
     },
     {
       "name": "Udaipur Central Apollo Multispeciality Hospital",
@@ -2312,7 +2489,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 24.5963,
-      "lng": 73.7224
+      "lng": 73.7224,
+      "category": "Hospital"
     },
     {
       "name": "New Udaipur Fortis Memorial & Trauma Institute",
@@ -2325,7 +2503,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 24.5493,
-      "lng": 73.7361
+      "lng": 73.7361,
+      "category": "Hospital"
     },
     {
       "name": "Kota Central Manipal Multispeciality Healthcare",
@@ -2338,7 +2517,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 25.1904,
-      "lng": 75.8695
+      "lng": 75.8695,
+      "category": "Hospital"
     },
     {
       "name": "New Kota Narayana Multispeciality & Cardiac Care",
@@ -2351,7 +2531,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 25.169,
-      "lng": 75.8603
+      "lng": 75.8603,
+      "category": "Hospital"
     },
     {
       "name": "Bikaner Medanta Critical Care & Research Centre",
@@ -2364,7 +2545,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 28.0202,
-      "lng": 73.2698
+      "lng": 73.2698,
+      "category": "Hospital"
     },
     {
       "name": "New Bikaner Care & Cure Maternity Nursing Home",
@@ -2377,7 +2559,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 27.9843,
-      "lng": 73.2879
+      "lng": 73.2879,
+      "category": "Hospital"
     },
     {
       "name": "Ajmer Central LifeLine Ortho & Trauma Nursing Home",
@@ -2390,7 +2573,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 26.4773,
-      "lng": 74.6127
+      "lng": 74.6127,
+      "category": "Hospital"
     },
     {
       "name": "New Ajmer Sunrise Mother & Child Care Hospital",
@@ -2403,7 +2587,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 26.4539,
-      "lng": 74.6532
+      "lng": 74.6532,
+      "category": "Hospital"
     },
     {
       "name": "Alwar City Heart & Neuro Super Speciality",
@@ -2416,7 +2601,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 27.5319,
-      "lng": 76.6024
+      "lng": 76.6024,
+      "category": "Hospital"
     },
     {
       "name": "Bhilwara Apollo Multispeciality Hospital",
@@ -2429,7 +2615,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 25.3069,
-      "lng": 74.6483
+      "lng": 74.6483,
+      "category": "Hospital"
     },
     {
       "name": "Bhilwara Central Fortis Memorial & Trauma Institute",
@@ -2442,7 +2629,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 25.3319,
-      "lng": 74.6108
+      "lng": 74.6108,
+      "category": "Hospital"
     },
     {
       "name": "Sikar Manipal Multispeciality Healthcare",
@@ -2455,7 +2643,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 27.6444,
-      "lng": 75.1609
+      "lng": 75.1609,
+      "category": "Hospital"
     },
     {
       "name": "Sikar Central Narayana Multispeciality & Cardiac Care",
@@ -2468,7 +2657,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 27.5869,
-      "lng": 75.103
+      "lng": 75.103,
+      "category": "Hospital"
     },
     {
       "name": "New Sikar Medanta Critical Care & Research Centre",
@@ -2481,7 +2671,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 27.6396,
-      "lng": 75.1466
+      "lng": 75.1466,
+      "category": "Hospital"
     },
     {
       "name": "Sri Ganganagar Central Care & Cure Maternity Nursing Home",
@@ -2494,7 +2685,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 29.8831,
-      "lng": 73.8358
+      "lng": 73.8358,
+      "category": "Hospital"
     },
     {
       "name": "Jaisalmer LifeLine Ortho & Trauma Nursing Home",
@@ -2507,7 +2699,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 26.9531,
-      "lng": 70.8796
+      "lng": 70.8796,
+      "category": "Hospital"
     },
     {
       "name": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
@@ -2520,7 +2713,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 26.9099,
-      "lng": 70.9366
+      "lng": 70.9366,
+      "category": "Hospital"
     },
     {
       "name": "New Jaisalmer City Heart & Neuro Super Speciality",
@@ -2533,7 +2727,8 @@ window.ACCMED_DATA = {
       "beds": 220,
       "bedOccupancy": "220 Beds (Static Capacity)",
       "lat": 26.913,
-      "lng": 70.9001
+      "lng": 70.9001,
+      "category": "Hospital"
     },
     {
       "name": "New Barmer Apollo Multispeciality Hospital",
@@ -2546,7 +2741,8 @@ window.ACCMED_DATA = {
       "beds": 480,
       "bedOccupancy": "480 Beds (Static Capacity)",
       "lat": 25.7922,
-      "lng": 71.4249
+      "lng": 71.4249,
+      "category": "Hospital"
     },
     {
       "name": "Bhopal Fortis Memorial & Trauma Institute",
@@ -2559,7 +2755,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.2182,
-      "lng": 77.3755
+      "lng": 77.3755,
+      "category": "Hospital"
     },
     {
       "name": "New Bhopal Manipal Multispeciality Healthcare",
@@ -2572,7 +2769,8 @@ window.ACCMED_DATA = {
       "beds": 370,
       "bedOccupancy": "370 Beds (Static Capacity)",
       "lat": 23.2927,
-      "lng": 77.4418
+      "lng": 77.4418,
+      "category": "Hospital"
     },
     {
       "name": "Indore Narayana Multispeciality & Cardiac Care",
@@ -2585,7 +2783,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 22.7338,
-      "lng": 75.8615
+      "lng": 75.8615,
+      "category": "Hospital"
     },
     {
       "name": "Indore Central Medanta Critical Care & Research Centre",
@@ -2598,7 +2797,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 22.6795,
-      "lng": 75.8594
+      "lng": 75.8594,
+      "category": "Hospital"
     },
     {
       "name": "Jabalpur Care & Cure Maternity Nursing Home",
@@ -2611,7 +2811,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 23.1411,
-      "lng": 79.9654
+      "lng": 79.9654,
+      "category": "Hospital"
     },
     {
       "name": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
@@ -2624,7 +2825,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 23.1801,
-      "lng": 79.944
+      "lng": 79.944,
+      "category": "Hospital"
     },
     {
       "name": "Gwalior Sunrise Mother & Child Care Hospital",
@@ -2637,7 +2839,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 26.2281,
-      "lng": 78.1593
+      "lng": 78.1593,
+      "category": "Hospital"
     },
     {
       "name": "Gwalior Central City Heart & Neuro Super Speciality",
@@ -2650,7 +2853,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 26.2013,
-      "lng": 78.139
+      "lng": 78.139,
+      "category": "Hospital"
     },
     {
       "name": "Ujjain Central Apollo Multispeciality Hospital",
@@ -2663,7 +2867,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 23.2064,
-      "lng": 75.7884
+      "lng": 75.7884,
+      "category": "Hospital"
     },
     {
       "name": "New Ujjain Fortis Memorial & Trauma Institute",
@@ -2676,7 +2881,8 @@ window.ACCMED_DATA = {
       "beds": 410,
       "bedOccupancy": "410 Beds (Static Capacity)",
       "lat": 23.1578,
-      "lng": 75.807
+      "lng": 75.807,
+      "category": "Hospital"
     },
     {
       "name": "Sagar Central Manipal Multispeciality Healthcare",
@@ -2689,7 +2895,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 23.8349,
-      "lng": 78.7058
+      "lng": 78.7058,
+      "category": "Hospital"
     },
     {
       "name": "New Sagar Narayana Multispeciality & Cardiac Care",
@@ -2702,7 +2909,8 @@ window.ACCMED_DATA = {
       "beds": 390,
       "bedOccupancy": "390 Beds (Static Capacity)",
       "lat": 23.8768,
-      "lng": 78.7385
+      "lng": 78.7385,
+      "category": "Hospital"
     },
     {
       "name": "Rewa Medanta Critical Care & Research Centre",
@@ -2715,7 +2923,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 24.5035,
-      "lng": 81.265
+      "lng": 81.265,
+      "category": "Hospital"
     },
     {
       "name": "New Rewa Care & Cure Maternity Nursing Home",
@@ -2728,7 +2937,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 24.5621,
-      "lng": 81.2827
+      "lng": 81.2827,
+      "category": "Hospital"
     },
     {
       "name": "Satna Central LifeLine Ortho & Trauma Nursing Home",
@@ -2741,7 +2951,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 24.6077,
-      "lng": 80.8466
+      "lng": 80.8466,
+      "category": "Hospital"
     },
     {
       "name": "New Satna Sunrise Mother & Child Care Hospital",
@@ -2754,7 +2965,8 @@ window.ACCMED_DATA = {
       "beds": 140,
       "bedOccupancy": "140 Beds (Static Capacity)",
       "lat": 24.5689,
-      "lng": 80.8357
+      "lng": 80.8357,
+      "category": "Hospital"
     },
     {
       "name": "Ratlam City Heart & Neuro Super Speciality",
@@ -2767,7 +2979,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 23.3164,
-      "lng": 75.0604
+      "lng": 75.0604,
+      "category": "Hospital"
     },
     {
       "name": "Chhindwara Apollo Multispeciality Hospital",
@@ -2780,7 +2993,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 22.0334,
-      "lng": 78.963
+      "lng": 78.963,
+      "category": "Hospital"
     },
     {
       "name": "Chhindwara Central Fortis Memorial & Trauma Institute",
@@ -2793,7 +3007,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 22.041,
-      "lng": 78.9358
+      "lng": 78.9358,
+      "category": "Hospital"
     },
     {
       "name": "Raipur Manipal Multispeciality Healthcare",
@@ -2806,7 +3021,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 21.2777,
-      "lng": 81.6433
+      "lng": 81.6433,
+      "category": "Hospital"
     },
     {
       "name": "Raipur Central Narayana Multispeciality & Cardiac Care",
@@ -2819,7 +3035,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 21.251,
-      "lng": 81.5879
+      "lng": 81.5879,
+      "category": "Hospital"
     },
     {
       "name": "New Raipur Medanta Critical Care & Research Centre",
@@ -2832,7 +3049,8 @@ window.ACCMED_DATA = {
       "beds": 530,
       "bedOccupancy": "530 Beds (Static Capacity)",
       "lat": 21.2933,
-      "lng": 81.6145
+      "lng": 81.6145,
+      "category": "Hospital"
     },
     {
       "name": "Bilaspur Central Care & Cure Maternity Nursing Home",
@@ -2845,7 +3063,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 22.1166,
-      "lng": 82.0973
+      "lng": 82.0973,
+      "category": "Hospital"
     },
     {
       "name": "Durg LifeLine Ortho & Trauma Nursing Home",
@@ -2858,7 +3077,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 21.1823,
-      "lng": 81.2988
+      "lng": 81.2988,
+      "category": "Hospital"
     },
     {
       "name": "Durg Central Sunrise Mother & Child Care Hospital",
@@ -2871,7 +3091,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 21.1521,
-      "lng": 81.3102
+      "lng": 81.3102,
+      "category": "Hospital"
     },
     {
       "name": "Jagdalpur Fortis Memorial & Trauma Institute",
@@ -2884,7 +3105,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 19.1071,
-      "lng": 81.9979
+      "lng": 81.9979,
+      "category": "Hospital"
     },
     {
       "name": "Ambikapur Narayana Multispeciality & Cardiac Care",
@@ -2897,7 +3119,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 23.1521,
-      "lng": 83.1577
+      "lng": 83.1577,
+      "category": "Hospital"
     },
     {
       "name": "Ambikapur Central Medanta Critical Care & Research Centre",
@@ -2910,7 +3133,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 23.0947,
-      "lng": 83.2161
+      "lng": 83.2161,
+      "category": "Hospital"
     },
     {
       "name": "Bhubaneswar Care & Cure Maternity Nursing Home",
@@ -2923,7 +3147,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 20.3409,
-      "lng": 85.8467
+      "lng": 85.8467,
+      "category": "Hospital"
     },
     {
       "name": "Cuttack Sunrise Mother & Child Care Hospital",
@@ -2936,7 +3161,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 20.496,
-      "lng": 85.8779
+      "lng": 85.8779,
+      "category": "Hospital"
     },
     {
       "name": "Cuttack Central City Heart & Neuro Super Speciality",
@@ -2949,7 +3175,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 20.4445,
-      "lng": 85.8406
+      "lng": 85.8406,
+      "category": "Hospital"
     },
     {
       "name": "Rourkela Central Apollo Multispeciality Hospital",
@@ -2962,7 +3189,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 22.2542,
-      "lng": 84.8306
+      "lng": 84.8306,
+      "category": "Hospital"
     },
     {
       "name": "Brahmapur Central Manipal Multispeciality Healthcare",
@@ -2975,7 +3203,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 19.2858,
-      "lng": 84.804
+      "lng": 84.804,
+      "category": "Hospital"
     },
     {
       "name": "Sambalpur Medanta Critical Care & Research Centre",
@@ -2988,7 +3217,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 21.4777,
-      "lng": 83.9579
+      "lng": 83.9579,
+      "category": "Hospital"
     },
     {
       "name": "Balasore Central LifeLine Ortho & Trauma Nursing Home",
@@ -3001,7 +3231,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 21.5293,
-      "lng": 86.9104
+      "lng": 86.9104,
+      "category": "Hospital"
     },
     {
       "name": "Puri City Heart & Neuro Super Speciality",
@@ -3014,7 +3245,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 19.8295,
-      "lng": 85.8004
+      "lng": 85.8004,
+      "category": "Hospital"
     },
     {
       "name": "Koraput Apollo Multispeciality Hospital",
@@ -3027,7 +3259,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 18.826,
-      "lng": 82.7055
+      "lng": 82.7055,
+      "category": "Hospital"
     },
     {
       "name": "Koraput Central Fortis Memorial & Trauma Institute",
@@ -3040,7 +3273,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 18.8096,
-      "lng": 82.6945
+      "lng": 82.6945,
+      "category": "Hospital"
     },
     {
       "name": "Lucknow Manipal Multispeciality Healthcare",
@@ -3053,7 +3287,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 26.8785,
-      "lng": 80.9108
+      "lng": 80.9108,
+      "category": "Hospital"
     },
     {
       "name": "Lucknow Central Narayana Multispeciality & Cardiac Care",
@@ -3066,7 +3301,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 26.8532,
-      "lng": 80.9529
+      "lng": 80.9529,
+      "category": "Hospital"
     },
     {
       "name": "Kanpur Central Care & Cure Maternity Nursing Home",
@@ -3079,7 +3315,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 26.4405,
-      "lng": 80.2876
+      "lng": 80.2876,
+      "category": "Hospital"
     },
     {
       "name": "Varanasi LifeLine Ortho & Trauma Nursing Home",
@@ -3092,7 +3329,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 25.3343,
-      "lng": 82.9959
+      "lng": 82.9959,
+      "category": "Hospital"
     },
     {
       "name": "Varanasi Central Sunrise Mother & Child Care Hospital",
@@ -3105,7 +3343,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 25.3546,
-      "lng": 82.996
+      "lng": 82.996,
+      "category": "Hospital"
     },
     {
       "name": "Prayagraj Fortis Memorial & Trauma Institute",
@@ -3118,7 +3357,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 25.4481,
-      "lng": 81.8572
+      "lng": 81.8572,
+      "category": "Hospital"
     },
     {
       "name": "Meerut Narayana Multispeciality & Cardiac Care",
@@ -3131,7 +3371,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 29.015,
-      "lng": 77.7179
+      "lng": 77.7179,
+      "category": "Hospital"
     },
     {
       "name": "Meerut Central Medanta Critical Care & Research Centre",
@@ -3144,7 +3385,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 28.996,
-      "lng": 77.6649
+      "lng": 77.6649,
+      "category": "Hospital"
     },
     {
       "name": "Bareilly Care & Cure Maternity Nursing Home",
@@ -3157,7 +3399,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 28.3617,
-      "lng": 79.4376
+      "lng": 79.4376,
+      "category": "Hospital"
     },
     {
       "name": "Aligarh Sunrise Mother & Child Care Hospital",
@@ -3170,7 +3413,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 27.9197,
-      "lng": 78.0588
+      "lng": 78.0588,
+      "category": "Hospital"
     },
     {
       "name": "Aligarh Central City Heart & Neuro Super Speciality",
@@ -3183,7 +3427,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 27.9232,
-      "lng": 78.1219
+      "lng": 78.1219,
+      "category": "Hospital"
     },
     {
       "name": "Moradabad Central Apollo Multispeciality Hospital",
@@ -3196,7 +3441,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 28.8084,
-      "lng": 78.8106
+      "lng": 78.8106,
+      "category": "Hospital"
     },
     {
       "name": "Gorakhpur Central Manipal Multispeciality Healthcare",
@@ -3209,7 +3455,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 26.7939,
-      "lng": 83.4006
+      "lng": 83.4006,
+      "category": "Hospital"
     },
     {
       "name": "Jhansi Medanta Critical Care & Research Centre",
@@ -3222,7 +3469,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 25.4901,
-      "lng": 78.5362
+      "lng": 78.5362,
+      "category": "Hospital"
     },
     {
       "name": "Mathura Central LifeLine Ortho & Trauma Nursing Home",
@@ -3235,7 +3483,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 27.4555,
-      "lng": 77.6642
+      "lng": 77.6642,
+      "category": "Hospital"
     },
     {
       "name": "Ayodhya City Heart & Neuro Super Speciality",
@@ -3248,7 +3497,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 26.7955,
-      "lng": 82.1957
+      "lng": 82.1957,
+      "category": "Hospital"
     },
     {
       "name": "Patna Apollo Multispeciality Hospital",
@@ -3261,7 +3511,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 25.6231,
-      "lng": 85.1772
+      "lng": 85.1772,
+      "category": "Hospital"
     },
     {
       "name": "Patna Central Fortis Memorial & Trauma Institute",
@@ -3274,7 +3525,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 25.6098,
-      "lng": 85.135
+      "lng": 85.135,
+      "category": "Hospital"
     },
     {
       "name": "Gaya Manipal Multispeciality Healthcare",
@@ -3287,7 +3539,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 24.826,
-      "lng": 85.0057
+      "lng": 85.0057,
+      "category": "Hospital"
     },
     {
       "name": "Gaya Central Narayana Multispeciality & Cardiac Care",
@@ -3300,7 +3553,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 24.8013,
-      "lng": 85.0135
+      "lng": 85.0135,
+      "category": "Hospital"
     },
     {
       "name": "Bhagalpur Central Care & Cure Maternity Nursing Home",
@@ -3313,7 +3567,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 25.2559,
-      "lng": 86.9497
+      "lng": 86.9497,
+      "category": "Hospital"
     },
     {
       "name": "Muzaffarpur LifeLine Ortho & Trauma Nursing Home",
@@ -3326,7 +3581,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 26.1611,
-      "lng": 85.3471
+      "lng": 85.3471,
+      "category": "Hospital"
     },
     {
       "name": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
@@ -3339,7 +3595,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 26.0864,
-      "lng": 85.3408
+      "lng": 85.3408,
+      "category": "Hospital"
     },
     {
       "name": "Darbhanga Fortis Memorial & Trauma Institute",
@@ -3352,7 +3609,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 26.1469,
-      "lng": 85.9136
+      "lng": 85.9136,
+      "category": "Hospital"
     },
     {
       "name": "Arrah Narayana Multispeciality & Cardiac Care",
@@ -3365,7 +3623,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 25.5531,
-      "lng": 84.652
+      "lng": 84.652,
+      "category": "Hospital"
     },
     {
       "name": "Arrah Central Medanta Critical Care & Research Centre",
@@ -3378,7 +3637,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 25.5343,
-      "lng": 84.6774
+      "lng": 84.6774,
+      "category": "Hospital"
     },
     {
       "name": "Ranchi Care & Cure Maternity Nursing Home",
@@ -3391,7 +3651,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 23.339,
-      "lng": 85.3501
+      "lng": 85.3501,
+      "category": "Hospital"
     },
     {
       "name": "Jamshedpur Sunrise Mother & Child Care Hospital",
@@ -3404,7 +3665,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 22.8086,
-      "lng": 86.2459
+      "lng": 86.2459,
+      "category": "Hospital"
     },
     {
       "name": "Jamshedpur Central City Heart & Neuro Super Speciality",
@@ -3417,7 +3679,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 22.765,
-      "lng": 86.1827
+      "lng": 86.1827,
+      "category": "Hospital"
     },
     {
       "name": "Dhanbad Central Apollo Multispeciality Hospital",
@@ -3430,7 +3693,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 23.8103,
-      "lng": 86.4432
+      "lng": 86.4432,
+      "category": "Hospital"
     },
     {
       "name": "Bokaro Central Manipal Multispeciality Healthcare",
@@ -3443,7 +3707,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 23.6462,
-      "lng": 86.1174
+      "lng": 86.1174,
+      "category": "Hospital"
     },
     {
       "name": "Hazaribagh Medanta Critical Care & Research Centre",
@@ -3456,7 +3721,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 23.966,
-      "lng": 85.3934
+      "lng": 85.3934,
+      "category": "Hospital"
     },
     {
       "name": "Deoghar Central LifeLine Ortho & Trauma Nursing Home",
@@ -3469,7 +3735,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 24.5212,
-      "lng": 86.6501
+      "lng": 86.6501,
+      "category": "Hospital"
     },
     {
       "name": "Chandigarh City Heart & Neuro Super Speciality",
@@ -3482,7 +3749,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 30.7769,
-      "lng": 76.8233
+      "lng": 76.8233,
+      "category": "Hospital"
     },
     {
       "name": "Ludhiana Apollo Multispeciality Hospital",
@@ -3495,7 +3763,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 30.934,
-      "lng": 75.8242
+      "lng": 75.8242,
+      "category": "Hospital"
     },
     {
       "name": "Ludhiana Central Fortis Memorial & Trauma Institute",
@@ -3508,7 +3777,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 30.9271,
-      "lng": 75.8337
+      "lng": 75.8337,
+      "category": "Hospital"
     },
     {
       "name": "Amritsar Manipal Multispeciality Healthcare",
@@ -3521,7 +3791,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 31.5904,
-      "lng": 74.8512
+      "lng": 74.8512,
+      "category": "Hospital"
     },
     {
       "name": "Amritsar Central Narayana Multispeciality & Cardiac Care",
@@ -3534,7 +3805,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 31.6558,
-      "lng": 74.8746
+      "lng": 74.8746,
+      "category": "Hospital"
     },
     {
       "name": "Jalandhar Central Care & Cure Maternity Nursing Home",
@@ -3547,7 +3819,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 31.3272,
-      "lng": 75.541
+      "lng": 75.541,
+      "category": "Hospital"
     },
     {
       "name": "Patiala LifeLine Ortho & Trauma Nursing Home",
@@ -3560,7 +3833,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 30.3147,
-      "lng": 76.3973
+      "lng": 76.3973,
+      "category": "Hospital"
     },
     {
       "name": "Patiala Central Sunrise Mother & Child Care Hospital",
@@ -3573,7 +3847,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 30.3653,
-      "lng": 76.4199
+      "lng": 76.4199,
+      "category": "Hospital"
     },
     {
       "name": "Ambala Fortis Memorial & Trauma Institute",
@@ -3586,7 +3861,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 30.3716,
-      "lng": 76.7414
+      "lng": 76.7414,
+      "category": "Hospital"
     },
     {
       "name": "Panipat Narayana Multispeciality & Cardiac Care",
@@ -3599,7 +3875,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 29.3749,
-      "lng": 76.9319
+      "lng": 76.9319,
+      "category": "Hospital"
     },
     {
       "name": "Panipat Central Medanta Critical Care & Research Centre",
@@ -3612,7 +3889,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 29.3707,
-      "lng": 76.9755
+      "lng": 76.9755,
+      "category": "Hospital"
     },
     {
       "name": "Rohtak Care & Cure Maternity Nursing Home",
@@ -3625,7 +3903,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 28.9146,
-      "lng": 76.5959
+      "lng": 76.5959,
+      "category": "Hospital"
     },
     {
       "name": "Hisar Sunrise Mother & Child Care Hospital",
@@ -3638,7 +3917,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 29.1429,
-      "lng": 75.7481
+      "lng": 75.7481,
+      "category": "Hospital"
     },
     {
       "name": "Hisar Central City Heart & Neuro Super Speciality",
@@ -3651,7 +3931,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 29.181,
-      "lng": 75.7353
+      "lng": 75.7353,
+      "category": "Hospital"
     },
     {
       "name": "Karnal Central Apollo Multispeciality Hospital",
@@ -3664,7 +3945,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 29.6813,
-      "lng": 76.9661
+      "lng": 76.9661,
+      "category": "Hospital"
     },
     {
       "name": "Shimla Central Manipal Multispeciality Healthcare",
@@ -3677,7 +3959,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 31.0684,
-      "lng": 77.1668
+      "lng": 77.1668,
+      "category": "Hospital"
     },
     {
       "name": "Dharamshala Medanta Critical Care & Research Centre",
@@ -3690,7 +3973,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 32.1969,
-      "lng": 76.3642
+      "lng": 76.3642,
+      "category": "Hospital"
     },
     {
       "name": "Mandi Central LifeLine Ortho & Trauma Nursing Home",
@@ -3703,7 +3987,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 31.6107,
-      "lng": 76.9463
+      "lng": 76.9463,
+      "category": "Hospital"
     },
     {
       "name": "Solan City Heart & Neuro Super Speciality",
@@ -3716,7 +4001,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 30.8649,
-      "lng": 77.1378
+      "lng": 77.1378,
+      "category": "Hospital"
     },
     {
       "name": "Dehradun Apollo Multispeciality Hospital",
@@ -3729,7 +4015,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 30.3501,
-      "lng": 78.0719
+      "lng": 78.0719,
+      "category": "Hospital"
     },
     {
       "name": "Dehradun Central Fortis Memorial & Trauma Institute",
@@ -3742,7 +4029,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 30.3496,
-      "lng": 78.0521
+      "lng": 78.0521,
+      "category": "Hospital"
     },
     {
       "name": "Haridwar Manipal Multispeciality Healthcare",
@@ -3755,7 +4043,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 29.9547,
-      "lng": 78.1508
+      "lng": 78.1508,
+      "category": "Hospital"
     },
     {
       "name": "Haridwar Central Narayana Multispeciality & Cardiac Care",
@@ -3768,7 +4057,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 29.9464,
-      "lng": 78.1331
+      "lng": 78.1331,
+      "category": "Hospital"
     },
     {
       "name": "Haldwani Central Care & Cure Maternity Nursing Home",
@@ -3781,7 +4071,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 29.2234,
-      "lng": 79.4783
+      "lng": 79.4783,
+      "category": "Hospital"
     },
     {
       "name": "Rishikesh LifeLine Ortho & Trauma Nursing Home",
@@ -3794,7 +4085,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 30.0936,
-      "lng": 78.2952
+      "lng": 78.2952,
+      "category": "Hospital"
     },
     {
       "name": "Rishikesh Central Sunrise Mother & Child Care Hospital",
@@ -3807,7 +4099,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 30.0924,
-      "lng": 78.2917
+      "lng": 78.2917,
+      "category": "Hospital"
     },
     {
       "name": "Srinagar Fortis Memorial & Trauma Institute",
@@ -3820,7 +4113,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 34.0628,
-      "lng": 74.7685
+      "lng": 74.7685,
+      "category": "Hospital"
     },
     {
       "name": "Jammu Narayana Multispeciality & Cardiac Care",
@@ -3833,7 +4127,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 32.6821,
-      "lng": 74.8903
+      "lng": 74.8903,
+      "category": "Hospital"
     },
     {
       "name": "Jammu Central Medanta Critical Care & Research Centre",
@@ -3846,7 +4141,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 32.7408,
-      "lng": 74.8183
+      "lng": 74.8183,
+      "category": "Hospital"
     },
     {
       "name": "Anantnag Care & Cure Maternity Nursing Home",
@@ -3859,7 +4155,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 33.7431,
-      "lng": 75.1065
+      "lng": 75.1065,
+      "category": "Hospital"
     },
     {
       "name": "Leh Sunrise Mother & Child Care Hospital",
@@ -3872,7 +4169,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 34.1383,
-      "lng": 77.5654
+      "lng": 77.5654,
+      "category": "Hospital"
     },
     {
       "name": "Leh Central City Heart & Neuro Super Speciality",
@@ -3885,7 +4183,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 34.1368,
-      "lng": 77.6168
+      "lng": 77.6168,
+      "category": "Hospital"
     },
     {
       "name": "Kargil Central Apollo Multispeciality Hospital",
@@ -3898,7 +4197,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 34.5768,
-      "lng": 76.0944
+      "lng": 76.0944,
+      "category": "Hospital"
     },
     {
       "name": "Guwahati Central Manipal Multispeciality Healthcare",
@@ -3911,7 +4211,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 26.1541,
-      "lng": 91.7285
+      "lng": 91.7285,
+      "category": "Hospital"
     },
     {
       "name": "Dibrugarh Medanta Critical Care & Research Centre",
@@ -3924,7 +4225,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 27.4957,
-      "lng": 94.8772
+      "lng": 94.8772,
+      "category": "Hospital"
     },
     {
       "name": "Silchar Central LifeLine Ortho & Trauma Nursing Home",
@@ -3937,7 +4239,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 24.8081,
-      "lng": 92.8225
+      "lng": 92.8225,
+      "category": "Hospital"
     },
     {
       "name": "Jorhat City Heart & Neuro Super Speciality",
@@ -3950,7 +4253,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 26.7066,
-      "lng": 94.1858
+      "lng": 94.1858,
+      "category": "Hospital"
     },
     {
       "name": "Tezpur Apollo Multispeciality Hospital",
@@ -3963,7 +4267,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 26.6373,
-      "lng": 92.7483
+      "lng": 92.7483,
+      "category": "Hospital"
     },
     {
       "name": "Tezpur Central Fortis Memorial & Trauma Institute",
@@ -3976,7 +4281,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 26.6466,
-      "lng": 92.7592
+      "lng": 92.7592,
+      "category": "Hospital"
     },
     {
       "name": "Nagaon Manipal Multispeciality Healthcare",
@@ -3989,7 +4295,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 26.3647,
-      "lng": 92.684
+      "lng": 92.684,
+      "category": "Hospital"
     },
     {
       "name": "Nagaon Central Narayana Multispeciality & Cardiac Care",
@@ -4002,7 +4309,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 26.3615,
-      "lng": 92.6709
+      "lng": 92.6709,
+      "category": "Hospital"
     },
     {
       "name": "Shillong Central Care & Cure Maternity Nursing Home",
@@ -4015,7 +4323,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 25.5752,
-      "lng": 91.8553
+      "lng": 91.8553,
+      "category": "Hospital"
     },
     {
       "name": "Tura LifeLine Ortho & Trauma Nursing Home",
@@ -4028,7 +4337,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 25.521,
-      "lng": 90.2092
+      "lng": 90.2092,
+      "category": "Hospital"
     },
     {
       "name": "Tura Central Sunrise Mother & Child Care Hospital",
@@ -4041,7 +4351,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 25.5268,
-      "lng": 90.1837
+      "lng": 90.1837,
+      "category": "Hospital"
     },
     {
       "name": "Udaipur Fortis Memorial & Trauma Institute",
@@ -4054,7 +4365,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 23.5711,
-      "lng": 91.4462
+      "lng": 91.4462,
+      "category": "Hospital"
     },
     {
       "name": "Imphal Narayana Multispeciality & Cardiac Care",
@@ -4067,7 +4379,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 24.8192,
-      "lng": 93.9274
+      "lng": 93.9274,
+      "category": "Hospital"
     },
     {
       "name": "Imphal Central Medanta Critical Care & Research Centre",
@@ -4080,7 +4393,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 24.8391,
-      "lng": 93.9117
+      "lng": 93.9117,
+      "category": "Hospital"
     },
     {
       "name": "Churachandpur Care & Cure Maternity Nursing Home",
@@ -4093,7 +4407,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 24.3034,
-      "lng": 93.6842
+      "lng": 93.6842,
+      "category": "Hospital"
     },
     {
       "name": "Aizawl Sunrise Mother & Child Care Hospital",
@@ -4106,7 +4421,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 23.7135,
-      "lng": 92.7381
+      "lng": 92.7381,
+      "category": "Hospital"
     },
     {
       "name": "Aizawl Central City Heart & Neuro Super Speciality",
@@ -4119,7 +4435,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 23.7402,
-      "lng": 92.6859
+      "lng": 92.6859,
+      "category": "Hospital"
     },
     {
       "name": "Lunglei Central Apollo Multispeciality Hospital",
@@ -4132,7 +4449,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 22.8544,
-      "lng": 92.7577
+      "lng": 92.7577,
+      "category": "Hospital"
     },
     {
       "name": "Kohima Central Manipal Multispeciality Healthcare",
@@ -4145,7 +4463,8 @@ window.ACCMED_DATA = {
       "beds": 355,
       "bedOccupancy": "355 Beds (Static Capacity)",
       "lat": 25.6719,
-      "lng": 94.1143
+      "lng": 94.1143,
+      "category": "Hospital"
     },
     {
       "name": "Dimapur Medanta Critical Care & Research Centre",
@@ -4158,7 +4477,8 @@ window.ACCMED_DATA = {
       "beds": 500,
       "bedOccupancy": "500 Beds (Static Capacity)",
       "lat": 25.9045,
-      "lng": 93.7648
+      "lng": 93.7648,
+      "category": "Hospital"
     },
     {
       "name": "Itanagar Central LifeLine Ortho & Trauma Nursing Home",
@@ -4171,7 +4491,8 @@ window.ACCMED_DATA = {
       "beds": 95,
       "bedOccupancy": "95 Beds (Static Capacity)",
       "lat": 27.079,
-      "lng": 93.6025
+      "lng": 93.6025,
+      "category": "Hospital"
     },
     {
       "name": "Pasighat City Heart & Neuro Super Speciality",
@@ -4184,7 +4505,8 @@ window.ACCMED_DATA = {
       "beds": 190,
       "bedOccupancy": "190 Beds (Static Capacity)",
       "lat": 28.0455,
-      "lng": 95.3036
+      "lng": 95.3036,
+      "category": "Hospital"
     },
     {
       "name": "Tawang Apollo Multispeciality Hospital",
@@ -4197,7 +4519,8 @@ window.ACCMED_DATA = {
       "beds": 450,
       "bedOccupancy": "450 Beds (Static Capacity)",
       "lat": 27.5818,
-      "lng": 91.8195
+      "lng": 91.8195,
+      "category": "Hospital"
     },
     {
       "name": "Tawang Central Fortis Memorial & Trauma Institute",
@@ -4210,7 +4533,8 @@ window.ACCMED_DATA = {
       "beds": 395,
       "bedOccupancy": "395 Beds (Static Capacity)",
       "lat": 27.5669,
-      "lng": 91.8724
+      "lng": 91.8724,
+      "category": "Hospital"
     },
     {
       "name": "Gangtok Manipal Multispeciality Healthcare",
@@ -4223,7 +4547,8 @@ window.ACCMED_DATA = {
       "beds": 340,
       "bedOccupancy": "340 Beds (Static Capacity)",
       "lat": 27.2945,
-      "lng": 88.6223
+      "lng": 88.6223,
+      "category": "Hospital"
     },
     {
       "name": "Gangtok Central Narayana Multispeciality & Cardiac Care",
@@ -4236,7 +4561,8 @@ window.ACCMED_DATA = {
       "beds": 375,
       "bedOccupancy": "375 Beds (Static Capacity)",
       "lat": 27.328,
-      "lng": 88.6187
+      "lng": 88.6187,
+      "category": "Hospital"
     },
     {
       "name": "Namchi Central Care & Cure Maternity Nursing Home",
@@ -4249,7 +4575,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 27.1949,
-      "lng": 88.3776
+      "lng": 88.3776,
+      "category": "Hospital"
     },
     {
       "name": "Panaji LifeLine Ortho & Trauma Nursing Home",
@@ -4262,7 +4589,8 @@ window.ACCMED_DATA = {
       "beds": 80,
       "bedOccupancy": "80 Beds (Static Capacity)",
       "lat": 15.5004,
-      "lng": 73.8279
+      "lng": 73.8279,
+      "category": "Hospital"
     },
     {
       "name": "Panaji Central Sunrise Mother & Child Care Hospital",
@@ -4275,7 +4603,8 @@ window.ACCMED_DATA = {
       "beds": 125,
       "bedOccupancy": "125 Beds (Static Capacity)",
       "lat": 15.4864,
-      "lng": 73.8558
+      "lng": 73.8558,
+      "category": "Hospital"
     },
     {
       "name": "Puducherry Fortis Memorial & Trauma Institute",
@@ -4288,7 +4617,8 @@ window.ACCMED_DATA = {
       "beds": 380,
       "bedOccupancy": "380 Beds (Static Capacity)",
       "lat": 11.936,
-      "lng": 79.8028
+      "lng": 79.8028,
+      "category": "Hospital"
     },
     {
       "name": "Port Blair Narayana Multispeciality & Cardiac Care",
@@ -4301,7 +4631,8 @@ window.ACCMED_DATA = {
       "beds": 360,
       "bedOccupancy": "360 Beds (Static Capacity)",
       "lat": 11.6039,
-      "lng": 92.7183
+      "lng": 92.7183,
+      "category": "Hospital"
     },
     {
       "name": "Port Blair Central Medanta Critical Care & Research Centre",
@@ -4314,7 +4645,8 @@ window.ACCMED_DATA = {
       "beds": 515,
       "bedOccupancy": "515 Beds (Static Capacity)",
       "lat": 11.6395,
-      "lng": 92.6862
+      "lng": 92.6862,
+      "category": "Hospital"
     },
     {
       "name": "Kavaratti Care & Cure Maternity Nursing Home",
@@ -4327,7 +4659,8 @@ window.ACCMED_DATA = {
       "beds": 65,
       "bedOccupancy": "65 Beds (Static Capacity)",
       "lat": 10.5726,
-      "lng": 72.5967
+      "lng": 72.5967,
+      "category": "Hospital"
     },
     {
       "name": "Daman Sunrise Mother & Child Care Hospital",
@@ -4340,7 +4673,8 @@ window.ACCMED_DATA = {
       "beds": 110,
       "bedOccupancy": "110 Beds (Static Capacity)",
       "lat": 20.4175,
-      "lng": 72.8469
+      "lng": 72.8469,
+      "category": "Hospital"
     },
     {
       "name": "Daman Central City Heart & Neuro Super Speciality",
@@ -4353,7 +4687,8 @@ window.ACCMED_DATA = {
       "beds": 205,
       "bedOccupancy": "205 Beds (Static Capacity)",
       "lat": 20.4066,
-      "lng": 72.8013
+      "lng": 72.8013,
+      "category": "Hospital"
     },
     {
       "name": "Silvassa Central Apollo Multispeciality Hospital",
@@ -4366,7 +4701,8 @@ window.ACCMED_DATA = {
       "beds": 465,
       "bedOccupancy": "465 Beds (Static Capacity)",
       "lat": 20.2595,
-      "lng": 73.0223
+      "lng": 73.0223,
+      "category": "Hospital"
     }
   ],
   "doctors": [
@@ -4407,7 +4743,8 @@ window.ACCMED_DATA = {
       "phone": "105711",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.5174,
-      "lng": 88.3976
+      "lng": 88.3976,
+      "category": "Ambulance"
     },
     {
       "serviceName": "St. John Ambulance Association (HQ), Kolkata",
@@ -4417,7 +4754,8 @@ window.ACCMED_DATA = {
       "phone": "033-22484775",
       "website": "https://www.stjohnindia.org",
       "lat": 22.5411,
-      "lng": 88.3514
+      "lng": 88.3514,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Relief Medical Ambulance Services, Kolkata",
@@ -4427,7 +4765,8 @@ window.ACCMED_DATA = {
       "phone": "033-24754169",
       "website": "https://wbhealth.gov.in",
       "lat": 22.5186,
-      "lng": 88.3478
+      "lng": 88.3478,
+      "category": "Ambulance"
     },
     {
       "serviceName": "LifeCare Medical Ambulance Services, Kolkata",
@@ -4437,7 +4776,8 @@ window.ACCMED_DATA = {
       "phone": "033-24754628",
       "website": "https://wbhealth.gov.in",
       "lat": 22.5215,
-      "lng": 88.3522
+      "lng": 88.3522,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Dhanwantry Ambulance Service, Kolkata",
@@ -4447,7 +4787,8 @@ window.ACCMED_DATA = {
       "phone": "033-24495594",
       "website": "https://wbhealth.gov.in",
       "lat": 22.5024,
-      "lng": 88.3489
+      "lng": 88.3489,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Peerless Hospital 24x7 Ambulance Desk, Kolkata",
@@ -4457,7 +4798,8 @@ window.ACCMED_DATA = {
       "phone": "033-40111222",
       "website": "https://www.peerlessone.in",
       "lat": 22.4956,
-      "lng": 88.3937
+      "lng": 88.3937,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Medica Superspecialty Emergency Ambulance, Kolkata",
@@ -4467,7 +4809,8 @@ window.ACCMED_DATA = {
       "phone": "033-66520000",
       "website": "https://www.medicahospitals.in",
       "lat": 22.4926,
-      "lng": 88.3958
+      "lng": 88.3958,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Manipal Hospitals Salt Lake Emergency Desk, Kolkata",
@@ -4477,7 +4820,8 @@ window.ACCMED_DATA = {
       "phone": "033-22221111",
       "website": "https://www.manipalhospitals.com",
       "lat": 22.5781,
-      "lng": 88.4076
+      "lng": 88.4076,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Howrah District Hospital Emergency & Ambulance Desk",
@@ -4487,7 +4831,8 @@ window.ACCMED_DATA = {
       "phone": "033-26411227",
       "website": "https://wbhealth.gov.in",
       "lat": 22.5958,
-      "lng": 88.2636
+      "lng": 88.2636,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Barrackpore Sub-Divisional Hospital Emergency Desk",
@@ -4497,7 +4842,8 @@ window.ACCMED_DATA = {
       "phone": "033-25921212",
       "website": "https://wbhealth.gov.in",
       "lat": 22.7474,
-      "lng": 88.3627
+      "lng": 88.3627,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Barasat District Hospital Emergency Desk",
@@ -4507,7 +4853,8 @@ window.ACCMED_DATA = {
       "phone": "033-25840347",
       "website": "https://wbhealth.gov.in",
       "lat": 22.7204,
-      "lng": 88.4812
+      "lng": 88.4812,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Kalyani Gandhi Memorial Hospital Emergency Desk",
@@ -4517,7 +4864,8 @@ window.ACCMED_DATA = {
       "phone": "033-25898433",
       "website": "https://wbhealth.gov.in",
       "lat": 22.9751,
-      "lng": 88.4345
+      "lng": 88.4345,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Durgapur Sub-Divisional Hospital Emergency Desk",
@@ -4527,7 +4875,8 @@ window.ACCMED_DATA = {
       "phone": "0343-2533951",
       "website": "https://wbhealth.gov.in",
       "lat": 23.5204,
-      "lng": 87.3119
+      "lng": 87.3119,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Asansol District Hospital Emergency Desk",
@@ -4537,7 +4886,8 @@ window.ACCMED_DATA = {
       "phone": "0341-2214601",
       "website": "https://wbhealth.gov.in",
       "lat": 23.6739,
-      "lng": 86.9524
+      "lng": 86.9524,
+      "category": "Ambulance"
     },
     {
       "serviceName": "North Bengal Medical College Emergency Desk, Siliguri",
@@ -4547,7 +4897,8 @@ window.ACCMED_DATA = {
       "phone": "0353-2585174",
       "website": "https://wbhealth.gov.in",
       "lat": 26.7271,
-      "lng": 88.3953
+      "lng": 88.3953,
+      "category": "Ambulance"
     },
     {
       "serviceName": "AIIMS New Delhi Main & Emergency Control",
@@ -4557,7 +4908,8 @@ window.ACCMED_DATA = {
       "phone": "011-26588500",
       "website": "https://www.aiims.edu",
       "lat": 28.5672,
-      "lng": 77.21
+      "lng": 77.21,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Fortis Escorts Heart Institute Emergency Desk",
@@ -4567,7 +4919,8 @@ window.ACCMED_DATA = {
       "phone": "011-47135000",
       "website": "https://www.fortishealthcare.com",
       "lat": 28.5616,
-      "lng": 77.2786
+      "lng": 77.2786,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Sir Ganga Ram Hospital Emergency & Ambulance",
@@ -4577,7 +4930,8 @@ window.ACCMED_DATA = {
       "phone": "011-25750000",
       "website": "https://sgrh.com",
       "lat": 28.6412,
-      "lng": 77.1904
+      "lng": 77.1904,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Max Super Speciality Hospital Saket Emergency",
@@ -4587,7 +4941,8 @@ window.ACCMED_DATA = {
       "phone": "011-26515050",
       "website": "https://www.maxhealthcare.in",
       "lat": 28.5276,
-      "lng": 77.2116
+      "lng": 77.2116,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Medanta The Medicity Emergency & Ambulance, Gurugram",
@@ -4597,7 +4952,8 @@ window.ACCMED_DATA = {
       "phone": "0124-4141414",
       "website": "https://www.medanta.org",
       "lat": 28.4395,
-      "lng": 77.0419
+      "lng": 77.0419,
+      "category": "Ambulance"
     },
     {
       "serviceName": "St. John Ambulance Maharashtra HQ, Mumbai",
@@ -4607,7 +4963,8 @@ window.ACCMED_DATA = {
       "phone": "022-22662028",
       "website": "https://www.stjohnindia.org",
       "lat": 18.9322,
-      "lng": 72.8322
+      "lng": 72.8322,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Lilavati Hospital Emergency & Ambulance, Mumbai",
@@ -4617,7 +4974,8 @@ window.ACCMED_DATA = {
       "phone": "022-26751000",
       "website": "https://www.lilavatihospital.com",
       "lat": 19.0509,
-      "lng": 72.8286
+      "lng": 72.8286,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Kokilaben Dhirubhai Ambani Hospital Emergency, Mumbai",
@@ -4627,7 +4985,8 @@ window.ACCMED_DATA = {
       "phone": "022-30999999",
       "website": "https://www.kokilabenhospital.com",
       "lat": 19.1311,
-      "lng": 72.8266
+      "lng": 72.8266,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Ruby Hall Clinic Emergency & Ambulance, Pune",
@@ -4637,7 +4996,8 @@ window.ACCMED_DATA = {
       "phone": "020-26163391",
       "website": "https://rubyhall.com",
       "lat": 18.5335,
-      "lng": 73.8794
+      "lng": 73.8794,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Wockhardt Hospitals Emergency Desk, Nagpur",
@@ -4647,7 +5007,8 @@ window.ACCMED_DATA = {
       "phone": "0712-6624444",
       "website": "https://www.wockhardthospitals.com",
       "lat": 21.1539,
-      "lng": 79.0691
+      "lng": 79.0691,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Manipal Hospital Old Airport Rd Emergency, Bengaluru",
@@ -4657,7 +5018,8 @@ window.ACCMED_DATA = {
       "phone": "080-25024444",
       "website": "https://www.manipalhospitals.com",
       "lat": 12.9585,
-      "lng": 77.6484
+      "lng": 77.6484,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Narayana Health City Emergency & Ambulance, Bengaluru",
@@ -4667,7 +5029,8 @@ window.ACCMED_DATA = {
       "phone": "080-71222222",
       "website": "https://www.narayanahealth.org",
       "lat": 12.8065,
-      "lng": 77.6939
+      "lng": 77.6939,
+      "category": "Ambulance"
     },
     {
       "serviceName": "K.R. Hospital & Mysore Medical Emergency Desk",
@@ -4677,7 +5040,8 @@ window.ACCMED_DATA = {
       "phone": "0821-2421652",
       "website": "https://karunadu.karnataka.gov.in",
       "lat": 12.3137,
-      "lng": 76.6476
+      "lng": 76.6476,
+      "category": "Ambulance"
     },
     {
       "serviceName": "KMC Hospital Attavar Emergency Desk, Mangaluru",
@@ -4687,7 +5051,8 @@ window.ACCMED_DATA = {
       "phone": "0824-2444590",
       "website": "https://manipal.edu",
       "lat": 12.8669,
-      "lng": 74.843
+      "lng": 74.843,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Apollo Hospitals Greams Rd Emergency Desk, Chennai",
@@ -4697,7 +5062,8 @@ window.ACCMED_DATA = {
       "phone": "044-28290200",
       "website": "https://www.apollohospitals.com",
       "lat": 13.063,
-      "lng": 80.2518
+      "lng": 80.2518,
+      "category": "Ambulance"
     },
     {
       "serviceName": "MIOT International Emergency & Ambulance, Chennai",
@@ -4707,7 +5073,8 @@ window.ACCMED_DATA = {
       "phone": "044-22492250",
       "website": "https://www.miotinternational.com",
       "lat": 13.0235,
-      "lng": 80.1842
+      "lng": 80.1842,
+      "category": "Ambulance"
     },
     {
       "serviceName": "PSG Hospitals Emergency & Ambulance, Coimbatore",
@@ -4717,7 +5084,8 @@ window.ACCMED_DATA = {
       "phone": "0422-2570170",
       "website": "https://www.psghospitals.com",
       "lat": 11.0189,
-      "lng": 77.0085
+      "lng": 77.0085,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Meenakshi Mission Hospital Emergency, Madurai",
@@ -4727,7 +5095,8 @@ window.ACCMED_DATA = {
       "phone": "0452-2588741",
       "website": "https://www.mmhrc.in",
       "lat": 9.9565,
-      "lng": 78.1538
+      "lng": 78.1538,
+      "category": "Ambulance"
     },
     {
       "serviceName": "CMC Vellore Emergency & Casualty Desk",
@@ -4737,7 +5106,8 @@ window.ACCMED_DATA = {
       "phone": "0416-2222102",
       "website": "https://www.cmch-vellore.edu",
       "lat": 12.9248,
-      "lng": 79.1353
+      "lng": 79.1353,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Amrita Hospital Emergency & Ambulance, Kochi",
@@ -4747,7 +5117,8 @@ window.ACCMED_DATA = {
       "phone": "0484-2851234",
       "website": "https://www.amritahospitals.org",
       "lat": 10.0339,
-      "lng": 76.2918
+      "lng": 76.2918,
+      "category": "Ambulance"
     },
     {
       "serviceName": "KIMS Health Emergency & Ambulance, Thiruvananthapuram",
@@ -4757,7 +5128,8 @@ window.ACCMED_DATA = {
       "phone": "0471-2941400",
       "website": "https://www.kimshealth.org",
       "lat": 8.5165,
-      "lng": 76.9122
+      "lng": 76.9122,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Baby Memorial Hospital Emergency, Kozhikode",
@@ -4767,7 +5139,8 @@ window.ACCMED_DATA = {
       "phone": "0495-2723272",
       "website": "https://www.bmh.edu.in",
       "lat": 11.2649,
-      "lng": 75.7867
+      "lng": 75.7867,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Yashoda Hospitals Emergency & Ambulance, Hyderabad",
@@ -4777,7 +5150,8 @@ window.ACCMED_DATA = {
       "phone": "040-45674567",
       "website": "https://www.yashodahospitals.com",
       "lat": 17.4399,
-      "lng": 78.4983
+      "lng": 78.4983,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Care Hospitals Banjara Hills Emergency, Hyderabad",
@@ -4787,7 +5161,8 @@ window.ACCMED_DATA = {
       "phone": "040-61656565",
       "website": "https://www.carehospitals.com",
       "lat": 17.4126,
-      "lng": 78.4482
+      "lng": 78.4482,
+      "category": "Ambulance"
     },
     {
       "serviceName": "SevenHills Hospital Emergency Desk, Visakhapatnam",
@@ -4797,7 +5172,8 @@ window.ACCMED_DATA = {
       "phone": "0891-6677777",
       "website": "https://www.sevenhillshospital.com",
       "lat": 17.7382,
-      "lng": 83.3156
+      "lng": 83.3156,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Ramesh Hospitals Emergency & Ambulance, Vijayawada",
@@ -4807,7 +5183,8 @@ window.ACCMED_DATA = {
       "phone": "0866-2495000",
       "website": "https://www.rameshospitals.com",
       "lat": 16.5175,
-      "lng": 80.6256
+      "lng": 80.6256,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Zydus Hospitals Emergency & Ambulance, Ahmedabad",
@@ -4817,7 +5194,8 @@ window.ACCMED_DATA = {
       "phone": "079-66190200",
       "website": "https://zydushospitals.com",
       "lat": 23.0637,
-      "lng": 72.5023
+      "lng": 72.5023,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Kiran Multi Super Speciality Emergency, Surat",
@@ -4827,7 +5205,8 @@ window.ACCMED_DATA = {
       "phone": "0261-7161111",
       "website": "https://www.kiranmedicalcollege.com",
       "lat": 21.2248,
-      "lng": 72.8902
+      "lng": 72.8902,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Fortis Escorts Hospital Emergency, Jaipur",
@@ -4837,7 +5216,8 @@ window.ACCMED_DATA = {
       "phone": "0141-2547000",
       "website": "https://www.fortishealthcare.com",
       "lat": 26.8548,
-      "lng": 75.8058
+      "lng": 75.8058,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Medanta Hospital Lucknow Emergency & Ambulance",
@@ -4847,7 +5227,8 @@ window.ACCMED_DATA = {
       "phone": "0522-4505050",
       "website": "https://www.medanta.org",
       "lat": 26.8351,
-      "lng": 81.0085
+      "lng": 81.0085,
+      "category": "Ambulance"
     },
     {
       "serviceName": "KIMS Hospital Emergency & Ambulance, Bhubaneswar",
@@ -4857,7 +5238,8 @@ window.ACCMED_DATA = {
       "phone": "0674-2304400",
       "website": "https://kims.kiit.ac.in",
       "lat": 20.3547,
-      "lng": 85.8195
+      "lng": 85.8195,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Paras HMRI Hospital Emergency Desk, Patna",
@@ -4867,7 +5249,8 @@ window.ACCMED_DATA = {
       "phone": "0612-7107777",
       "website": "https://www.parashospitals.com",
       "lat": 25.5998,
-      "lng": 85.0934
+      "lng": 85.0934,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Rajendra Institute of Medical Sciences Emergency, Ranchi",
@@ -4877,7 +5260,8 @@ window.ACCMED_DATA = {
       "phone": "0651-2541538",
       "website": "https://www.rimsranchi.org",
       "lat": 23.3687,
-      "lng": 85.3446
+      "lng": 85.3446,
+      "category": "Ambulance"
     },
     {
       "serviceName": "Narayana Superspeciality Hospital Emergency, Guwahati",
@@ -4887,7 +5271,8 @@ window.ACCMED_DATA = {
       "phone": "0361-7122222",
       "website": "https://www.narayanahealth.org",
       "lat": 26.1972,
-      "lng": 91.6894
+      "lng": 91.6894,
+      "category": "Ambulance"
     },
     {
       "serviceName": "PGIMER Chandigarh Emergency & Trauma Desk",
@@ -4897,7 +5282,8 @@ window.ACCMED_DATA = {
       "phone": "0172-2747585",
       "website": "https://pgimer.edu.in",
       "lat": 30.7649,
-      "lng": 76.7751
+      "lng": 76.7751,
+      "category": "Ambulance"
     }
   ],
   "bloodBanks": [
@@ -4919,7 +5305,10 @@ window.ACCMED_DATA = {
         "AB+",
         "AB-"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.5782,
+      "lng": 88.3695,
+      "category": "Blood Bank"
     },
     {
       "name": "Medical College & Hospital Blood Bank, Kolkata",
@@ -4939,7 +5328,10 @@ window.ACCMED_DATA = {
         "AB+",
         "AB-"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.5592,
+      "lng": 88.3751,
+      "category": "Blood Bank"
     },
     {
       "name": "SSKM Hospital Blood Bank, Kolkata",
@@ -4956,7 +5348,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.5961,
+      "lng": 88.3471,
+      "category": "Blood Bank"
     },
     {
       "name": "R.G. Kar Medical College and Hospital Blood Bank, Kolkata",
@@ -4972,7 +5367,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.5502,
+      "lng": 88.3415,
+      "category": "Blood Bank"
     },
     {
       "name": "Bhoruka Blood Bank, Kolkata",
@@ -4988,7 +5386,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.5793,
+      "lng": 88.3695,
+      "category": "Blood Bank"
     },
     {
       "name": "Howrah District Hospital Blood Bank",
@@ -5005,7 +5406,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.6014,
+      "lng": 88.2692,
+      "category": "Blood Bank"
     },
     {
       "name": "Barasat District Hospital Blood Bank",
@@ -5022,7 +5426,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.726,
+      "lng": 88.4868,
+      "category": "Blood Bank"
     },
     {
       "name": "Barrackpore (Dr. B.N. Bose) S.D. Hospital Blood Bank",
@@ -5038,7 +5445,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.753,
+      "lng": 88.3683,
+      "category": "Blood Bank"
     },
     {
       "name": "Gandhi Memorial Hospital Blood Bank, Kalyani",
@@ -5055,7 +5465,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 22.9807,
+      "lng": 88.4401,
+      "category": "Blood Bank"
     },
     {
       "name": "Siliguri Terrai Lions Blood Bank",
@@ -5071,7 +5484,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 26.7327,
+      "lng": 88.4009,
+      "category": "Blood Bank"
     },
     {
       "name": "Rotary Blood Bank, Siliguri",
@@ -5087,7 +5503,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 26.7137,
+      "lng": 88.4065,
+      "category": "Blood Bank"
     },
     {
       "name": "AIIMS Blood Bank, New Delhi",
@@ -5107,7 +5526,10 @@ window.ACCMED_DATA = {
         "AB+",
         "AB-"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6195,
+      "lng": 77.2146,
+      "category": "Blood Bank"
     },
     {
       "name": "Indian Red Cross Society Blood Centre, New Delhi",
@@ -5127,7 +5549,10 @@ window.ACCMED_DATA = {
         "AB+",
         "AB-"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6005,
+      "lng": 77.2202,
+      "category": "Blood Bank"
     },
     {
       "name": "Lions Blood Bank, New Delhi",
@@ -5143,7 +5568,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6374,
+      "lng": 77.1922,
+      "category": "Blood Bank"
     },
     {
       "name": "Rotary Blood Bank, New Delhi",
@@ -5159,7 +5587,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.5915,
+      "lng": 77.1866,
+      "category": "Blood Bank"
     },
     {
       "name": "White Cross Blood Bank, New Delhi",
@@ -5175,7 +5606,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6206,
+      "lng": 77.2146,
+      "category": "Blood Bank"
     },
     {
       "name": "Pitampura Blood Bank, Delhi",
@@ -5191,7 +5625,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.5982,
+      "lng": 77.2202,
+      "category": "Blood Bank"
     },
     {
       "name": "Sir Ganga Ram Hospital Blood Bank, New Delhi",
@@ -5207,7 +5644,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6307,
+      "lng": 77.1922,
+      "category": "Blood Bank"
     },
     {
       "name": "Lal Bahadur Shastri Hospital Blood Bank, Delhi",
@@ -5223,7 +5663,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.587,
+      "lng": 77.1866,
+      "category": "Blood Bank"
     },
     {
       "name": "Dharamshila Cancer Foundation Blood Bank, Delhi",
@@ -5239,7 +5682,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.6217,
+      "lng": 77.2146,
+      "category": "Blood Bank"
     },
     {
       "name": "Ashirwad Blood Bank (Dadar), Mumbai",
@@ -5255,7 +5701,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0816,
+      "lng": 72.8833,
+      "category": "Blood Bank"
     },
     {
       "name": "St. George Blood Bank (Byculla), Mumbai",
@@ -5271,7 +5720,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0626,
+      "lng": 72.8889,
+      "category": "Blood Bank"
     },
     {
       "name": "Sir J.J. Hospital Blood Bank, Mumbai",
@@ -5288,7 +5740,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0995,
+      "lng": 72.8609,
+      "category": "Blood Bank"
     },
     {
       "name": "G.T. Hospital Blood Bank, Mumbai",
@@ -5304,7 +5759,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0536,
+      "lng": 72.8553,
+      "category": "Blood Bank"
     },
     {
       "name": "Navjivan Blood Bank (Borivali), Mumbai",
@@ -5320,7 +5778,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0827,
+      "lng": 72.8833,
+      "category": "Blood Bank"
     },
     {
       "name": "Indian Red Cross Society Blood Bank, Mumbai",
@@ -5337,7 +5798,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0603,
+      "lng": 72.8889,
+      "category": "Blood Bank"
     },
     {
       "name": "Kokilaben Dhirubhai Ambani Hospital Blood Bank, Mumbai",
@@ -5354,7 +5818,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0928,
+      "lng": 72.8609,
+      "category": "Blood Bank"
     },
     {
       "name": "Tata Memorial Hospital Blood Bank, Mumbai",
@@ -5371,7 +5838,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 19.0491,
+      "lng": 72.8553,
+      "category": "Blood Bank"
     },
     {
       "name": "Lions Blood Bank, Bengaluru",
@@ -5387,7 +5857,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9772,
+      "lng": 77.6002,
+      "category": "Blood Bank"
     },
     {
       "name": "Naveen Blood Bank, Bengaluru",
@@ -5403,7 +5876,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9582,
+      "lng": 77.6058,
+      "category": "Blood Bank"
     },
     {
       "name": "Navarang Blood Bank, Bengaluru",
@@ -5419,7 +5895,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9951,
+      "lng": 77.5778,
+      "category": "Blood Bank"
     },
     {
       "name": "Unique Blood Bank, Bengaluru",
@@ -5435,7 +5914,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9492,
+      "lng": 77.5722,
+      "category": "Blood Bank"
     },
     {
       "name": "Grace Blood Bank, Bengaluru",
@@ -5451,7 +5933,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9783,
+      "lng": 77.6002,
+      "category": "Blood Bank"
     },
     {
       "name": "BKF Voluntary Blood Bank, Bengaluru",
@@ -5467,7 +5952,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 12.9559,
+      "lng": 77.6058,
+      "category": "Blood Bank"
     },
     {
       "name": "Indian Red Cross Society Blood Bank, Chennai",
@@ -5484,7 +5972,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 13.0883,
+      "lng": 80.2763,
+      "category": "Blood Bank"
     },
     {
       "name": "Janseva Blood Services, Chennai",
@@ -5500,7 +5991,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 13.0693,
+      "lng": 80.2819,
+      "category": "Blood Bank"
     },
     {
       "name": "Jeevan Blood Bank, Chennai",
@@ -5516,7 +6010,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 13.1062,
+      "lng": 80.2539,
+      "category": "Blood Bank"
     },
     {
       "name": "Lions Blood Bank, Chennai",
@@ -5532,7 +6029,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 13.0603,
+      "lng": 80.2483,
+      "category": "Blood Bank"
     },
     {
       "name": "Rotary Blood Bank Vijaya Hospital, Chennai",
@@ -5548,7 +6048,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 13.0894,
+      "lng": 80.2763,
+      "category": "Blood Bank"
     },
     {
       "name": "Surat Raktdan Kendra, Surat",
@@ -5564,7 +6067,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 21.1758,
+      "lng": 72.8367,
+      "category": "Blood Bank"
     },
     {
       "name": "Lok Samarpan Raktdan Kendra, Surat",
@@ -5580,7 +6086,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 21.1568,
+      "lng": 72.8423,
+      "category": "Blood Bank"
     },
     {
       "name": "Mahavir Cardiac Blood Bank, Surat",
@@ -5596,7 +6105,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 21.1937,
+      "lng": 72.8143,
+      "category": "Blood Bank"
     },
     {
       "name": "IGIMS Blood Bank, Patna",
@@ -5612,7 +6124,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 25.5997,
+      "lng": 85.1432,
+      "category": "Blood Bank"
     },
     {
       "name": "Kurji Holy Family Blood Bank, Patna",
@@ -5628,7 +6143,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 25.5807,
+      "lng": 85.1488,
+      "category": "Blood Bank"
     },
     {
       "name": "Life Line Blood Bank, Patna",
@@ -5644,7 +6162,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 25.6176,
+      "lng": 85.1208,
+      "category": "Blood Bank"
     },
     {
       "name": "Patliputra Blood Bank, Patna",
@@ -5660,7 +6181,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 25.5717,
+      "lng": 85.1152,
+      "category": "Blood Bank"
     },
     {
       "name": "General Hospital Blood Bank, Ambala",
@@ -5676,7 +6200,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 30.3838,
+      "lng": 76.7823,
+      "category": "Blood Bank"
     },
     {
       "name": "Sanjeevani Blood Bank, Ambala",
@@ -5692,7 +6219,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 30.3648,
+      "lng": 76.7879,
+      "category": "Blood Bank"
     },
     {
       "name": "Faridabad General Hospital Blood Bank",
@@ -5708,7 +6238,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.4145,
+      "lng": 77.3234,
+      "category": "Blood Bank"
     },
     {
       "name": "Gurugram General Hospital Blood Bank",
@@ -5724,7 +6257,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 28.4651,
+      "lng": 77.0322,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Hyderabad",
@@ -5741,7 +6277,10 @@ window.ACCMED_DATA = {
         "O-",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 17.3906,
+      "lng": 78.4923,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Karimnagar",
@@ -5757,7 +6296,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 18.4442,
+      "lng": 79.1344,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Nalgonda",
@@ -5773,7 +6315,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 17.0631,
+      "lng": 79.274,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Nizamabad",
@@ -5789,7 +6334,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 18.6781,
+      "lng": 78.0997,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Warangal",
@@ -5805,7 +6353,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 17.9745,
+      "lng": 79.5997,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Blood Centre, Anantapur",
@@ -5821,7 +6372,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 14.6875,
+      "lng": 77.6062,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Red Cross Blood Bank, Guntur",
@@ -5837,7 +6391,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 16.3123,
+      "lng": 80.4421,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Blood Centre, Kadapa",
@@ -5853,7 +6410,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 14.4729,
+      "lng": 78.8298,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Blood Bank, Kurnool",
@@ -5869,7 +6429,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 15.8337,
+      "lng": 78.0429,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Blood Bank, Vijayawada",
@@ -5885,7 +6448,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 16.5118,
+      "lng": 80.6536,
+      "category": "Blood Bank"
     },
     {
       "name": "IRCS Blood Bank, Visakhapatnam",
@@ -5901,7 +6467,10 @@ window.ACCMED_DATA = {
         "O+",
         "AB+"
       ],
-      "status": "Available"
+      "status": "Available",
+      "lat": 17.6924,
+      "lng": 83.2241,
+      "category": "Blood Bank"
     }
   ],
   "medicines": [
@@ -6780,5 +7349,6171 @@ window.ACCMED_DATA = {
       "usage": "Childhood skin hives and allergic rhinitis.",
       "note": "Measure accurately with dosing syringe."
     }
-  ]
+  ],
+  "mapMarkers": [
+    {
+      "id": "hosp-1",
+      "category": "Hospital",
+      "name": "Apollo Multispeciality Hospitals, EM Bypass, Kolkata",
+      "type": "Multispeciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "58, Canal Circular Rd, Kadapara, Phoolbagan, Kankurgachi, Kolkata, West Bengal 700054",
+      "phone": "08062972764",
+      "beds": 750,
+      "lat": 22.5726,
+      "lng": 88.4009
+    },
+    {
+      "id": "hosp-2",
+      "category": "Hospital",
+      "name": "Fortis Hospital Anandapur, Kolkata",
+      "type": "Multispeciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "730, Eastern Metropolitan Bypass, Anandapur, Kolkata, West Bengal 700107",
+      "phone": "033-66284444",
+      "beds": 320,
+      "lat": 22.5174,
+      "lng": 88.3976
+    },
+    {
+      "id": "hosp-3",
+      "category": "Hospital",
+      "name": "Manipal Hospitals Salt Lake, Kolkata",
+      "type": "Multispeciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "IB-193, Broadway Rd, IB Block, Sector III, Bidhannagar, Kolkata, West Bengal 700106",
+      "phone": "033-22221111",
+      "beds": "Not Found",
+      "lat": 22.5781,
+      "lng": 88.4076
+    },
+    {
+      "id": "hosp-4",
+      "category": "Hospital",
+      "name": "Peerless Hospital & B.K. Roy Research Foundation",
+      "type": "Multispeciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "360, Panchasayar, Kolkata, West Bengal 700094",
+      "phone": "+91-33-40111222",
+      "beds": 666,
+      "lat": 22.4956,
+      "lng": 88.3937
+    },
+    {
+      "id": "hosp-5",
+      "category": "Hospital",
+      "name": "Peerless Hospital Barasat",
+      "type": "Multispeciality Hospital",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "address": "Barasat, North 24 Parganas, West Bengal",
+      "phone": "Not Found",
+      "beds": 100,
+      "lat": 22.7204,
+      "lng": 88.4812
+    },
+    {
+      "id": "hosp-6",
+      "category": "Hospital",
+      "name": "Apollo Hospitals Narendrapur / Kolkata Network (Nearest Multi-Speciality)",
+      "type": "Multispeciality Hospital",
+      "city": "Khardaha",
+      "state": "West Bengal",
+      "address": "Khardaha, West Bengal",
+      "phone": "033-44202122",
+      "beds": 480,
+      "lat": 22.7394,
+      "lng": 88.4098
+    },
+    {
+      "id": "hosp-7",
+      "category": "Hospital",
+      "name": "Kolkata Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "Kolkata, West Bengal",
+      "phone": "+91-9822809729",
+      "beds": 380,
+      "lat": 22.5807,
+      "lng": 88.3218
+    },
+    {
+      "id": "hosp-8",
+      "category": "Hospital",
+      "name": "Kolkata Central Max Super Speciality Medical Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "Kolkata, West Bengal",
+      "phone": "+91-9268880303",
+      "beds": 435,
+      "lat": 22.5473,
+      "lng": 88.3644
+    },
+    {
+      "id": "hosp-9",
+      "category": "Hospital",
+      "name": "New Kolkata Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "Kolkata, West Bengal",
+      "phone": "+91-9827922735",
+      "beds": 370,
+      "lat": 22.5781,
+      "lng": 88.3833
+    },
+    {
+      "id": "hosp-10",
+      "category": "Hospital",
+      "name": "Howrah Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "address": "Howrah, West Bengal",
+      "phone": "+91-9826990632",
+      "beds": 360,
+      "lat": 22.5998,
+      "lng": 88.2384
+    },
+    {
+      "id": "hosp-11",
+      "category": "Hospital",
+      "name": "Howrah Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "address": "Howrah, West Bengal",
+      "phone": "+91-9828420770",
+      "beds": 515,
+      "lat": 22.5758,
+      "lng": 88.2968
+    },
+    {
+      "id": "hosp-12",
+      "category": "Hospital",
+      "name": "New Howrah Aster Prime Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "address": "Howrah, West Bengal",
+      "phone": "+91-484-6699903",
+      "beds": 250,
+      "lat": 22.6233,
+      "lng": 88.2814
+    },
+    {
+      "id": "hosp-13",
+      "category": "Hospital",
+      "name": "Barrackpore Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "address": "Barrackpore, West Bengal",
+      "phone": "+91-9828475923",
+      "beds": 65,
+      "lat": 22.7474,
+      "lng": 88.3627
+    },
+    {
+      "id": "hosp-14",
+      "category": "Hospital",
+      "name": "New Barrackpore LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "address": "Barrackpore, West Bengal",
+      "phone": "+91-9824306070",
+      "beds": 110,
+      "lat": 22.7547,
+      "lng": 88.3743
+    },
+    {
+      "id": "hosp-15",
+      "category": "Hospital",
+      "name": "Barasat Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "address": "Barasat, West Bengal",
+      "phone": "+91-9826593235",
+      "beds": 110,
+      "lat": 22.7524,
+      "lng": 88.4996
+    },
+    {
+      "id": "hosp-16",
+      "category": "Hospital",
+      "name": "Barasat Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "address": "Barasat, West Bengal",
+      "phone": "+91-9822763970",
+      "beds": 205,
+      "lat": 22.691,
+      "lng": 88.5169
+    },
+    {
+      "id": "hosp-17",
+      "category": "Hospital",
+      "name": "Kalyani Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "address": "Kalyani, West Bengal",
+      "phone": "+91-9824038453",
+      "beds": 465,
+      "lat": 22.9935,
+      "lng": 88.3936
+    },
+    {
+      "id": "hosp-18",
+      "category": "Hospital",
+      "name": "New Kalyani Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "address": "Kalyani, West Bengal",
+      "phone": "+91-9829309548",
+      "beds": 410,
+      "lat": 22.9997,
+      "lng": 88.4782
+    },
+    {
+      "id": "hosp-19",
+      "category": "Hospital",
+      "name": "Durgapur Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "address": "Durgapur, West Bengal",
+      "phone": "+91-9823514902",
+      "beds": 355,
+      "lat": 23.5162,
+      "lng": 87.342
+    },
+    {
+      "id": "hosp-20",
+      "category": "Hospital",
+      "name": "New Durgapur Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "address": "Durgapur, West Bengal",
+      "phone": "+91-9824397952",
+      "beds": 390,
+      "lat": 23.5087,
+      "lng": 87.2858
+    },
+    {
+      "id": "hosp-21",
+      "category": "Hospital",
+      "name": "Asansol Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Asansol",
+      "state": "West Bengal",
+      "address": "Asansol, West Bengal",
+      "phone": "+91-9822765266",
+      "beds": 500,
+      "lat": 23.6921,
+      "lng": 86.9689
+    },
+    {
+      "id": "hosp-22",
+      "category": "Hospital",
+      "name": "New Asansol Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Asansol",
+      "state": "West Bengal",
+      "address": "Asansol, West Bengal",
+      "phone": "+91-9824446623",
+      "beds": 95,
+      "lat": 23.6509,
+      "lng": 86.949
+    },
+    {
+      "id": "hosp-23",
+      "category": "Hospital",
+      "name": "Siliguri Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "+91-9828643056",
+      "beds": 95,
+      "lat": 26.7019,
+      "lng": 88.3795
+    },
+    {
+      "id": "hosp-24",
+      "category": "Hospital",
+      "name": "New Siliguri Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "+91-9822475170",
+      "beds": 140,
+      "lat": 26.7519,
+      "lng": 88.3709
+    },
+    {
+      "id": "hosp-25",
+      "category": "Hospital",
+      "name": "Malda City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Malda",
+      "state": "West Bengal",
+      "address": "Malda, West Bengal",
+      "phone": "+91-9822769043",
+      "beds": 190,
+      "lat": 25.0383,
+      "lng": 88.1322
+    },
+    {
+      "id": "hosp-26",
+      "category": "Hospital",
+      "name": "Kharagpur Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "address": "Kharagpur, West Bengal",
+      "phone": "+91-9826086698",
+      "beds": 450,
+      "lat": 22.3366,
+      "lng": 87.2693
+    },
+    {
+      "id": "hosp-27",
+      "category": "Hospital",
+      "name": "Kharagpur Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Kharagpur",
+      "state": "West Bengal",
+      "address": "Kharagpur, West Bengal",
+      "phone": "+91-9828494909",
+      "beds": 395,
+      "lat": 22.3139,
+      "lng": 87.1996
+    },
+    {
+      "id": "hosp-28",
+      "category": "Hospital",
+      "name": "Burdwan Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Burdwan",
+      "state": "West Bengal",
+      "address": "Burdwan, West Bengal",
+      "phone": "+91-9825297973",
+      "beds": 340,
+      "lat": 23.226,
+      "lng": 87.869
+    },
+    {
+      "id": "hosp-29",
+      "category": "Hospital",
+      "name": "Burdwan Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Burdwan",
+      "state": "West Bengal",
+      "address": "Burdwan, West Bengal",
+      "phone": "+91-9826543462",
+      "beds": 375,
+      "lat": 23.2071,
+      "lng": 87.9063
+    },
+    {
+      "id": "hosp-30",
+      "category": "Hospital",
+      "name": "New Burdwan Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Burdwan",
+      "state": "West Bengal",
+      "address": "Burdwan, West Bengal",
+      "phone": "+91-9829500619",
+      "beds": 530,
+      "lat": 23.2318,
+      "lng": 87.8845
+    },
+    {
+      "id": "hosp-31",
+      "category": "Hospital",
+      "name": "Haldia Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Haldia",
+      "state": "West Bengal",
+      "address": "Haldia, West Bengal",
+      "phone": "+91-9825520665",
+      "beds": 80,
+      "lat": 22.0829,
+      "lng": 88.0785
+    },
+    {
+      "id": "hosp-32",
+      "category": "Hospital",
+      "name": "Berhampore LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Berhampore",
+      "state": "West Bengal",
+      "address": "Berhampore, West Bengal",
+      "phone": "+91-9830214524",
+      "beds": 80,
+      "lat": 24.0822,
+      "lng": 88.256
+    },
+    {
+      "id": "hosp-33",
+      "category": "Hospital",
+      "name": "Berhampore Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Berhampore",
+      "state": "West Bengal",
+      "address": "Berhampore, West Bengal",
+      "phone": "+91-9828035361",
+      "beds": 125,
+      "lat": 24.0606,
+      "lng": 88.2711
+    },
+    {
+      "id": "hosp-34",
+      "category": "Hospital",
+      "name": "New Berhampore City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Berhampore",
+      "state": "West Bengal",
+      "address": "Berhampore, West Bengal",
+      "phone": "+91-9828772152",
+      "beds": 220,
+      "lat": 24.1392,
+      "lng": 88.2738
+    },
+    {
+      "id": "hosp-35",
+      "category": "Hospital",
+      "name": "New Jalpaiguri Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Jalpaiguri",
+      "state": "West Bengal",
+      "address": "Jalpaiguri, West Bengal",
+      "phone": "+91-9826547656",
+      "beds": 480,
+      "lat": 26.5553,
+      "lng": 88.6983
+    },
+    {
+      "id": "hosp-36",
+      "category": "Hospital",
+      "name": "Cooch Behar Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Cooch Behar",
+      "state": "West Bengal",
+      "address": "Cooch Behar, West Bengal",
+      "phone": "+91-9823248993",
+      "beds": 380,
+      "lat": 26.3688,
+      "lng": 89.4489
+    },
+    {
+      "id": "hosp-37",
+      "category": "Hospital",
+      "name": "New Cooch Behar Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Cooch Behar",
+      "state": "West Bengal",
+      "address": "Cooch Behar, West Bengal",
+      "phone": "+91-9825508809",
+      "beds": 370,
+      "lat": 26.3459,
+      "lng": 89.4211
+    },
+    {
+      "id": "hosp-38",
+      "category": "Hospital",
+      "name": "Krishnanagar Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Krishnanagar",
+      "state": "West Bengal",
+      "address": "Krishnanagar, West Bengal",
+      "phone": "+91-9828911704",
+      "beds": 360,
+      "lat": 23.4249,
+      "lng": 88.5056
+    },
+    {
+      "id": "hosp-39",
+      "category": "Hospital",
+      "name": "Krishnanagar Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Krishnanagar",
+      "state": "West Bengal",
+      "address": "Krishnanagar, West Bengal",
+      "phone": "+91-9827412342",
+      "beds": 515,
+      "lat": 23.4393,
+      "lng": 88.5398
+    },
+    {
+      "id": "hosp-40",
+      "category": "Hospital",
+      "name": "Bankura Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bankura",
+      "state": "West Bengal",
+      "address": "Bankura, West Bengal",
+      "phone": "+91-9829171586",
+      "beds": 65,
+      "lat": 23.219,
+      "lng": 87.1221
+    },
+    {
+      "id": "hosp-41",
+      "category": "Hospital",
+      "name": "New Bankura LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bankura",
+      "state": "West Bengal",
+      "address": "Bankura, West Bengal",
+      "phone": "+91-9828559392",
+      "beds": 110,
+      "lat": 23.2374,
+      "lng": 87.0405
+    },
+    {
+      "id": "hosp-42",
+      "category": "Hospital",
+      "name": "Purulia Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Purulia",
+      "state": "West Bengal",
+      "address": "Purulia, West Bengal",
+      "phone": "+91-9828808019",
+      "beds": 110,
+      "lat": 23.3309,
+      "lng": 86.3228
+    },
+    {
+      "id": "hosp-43",
+      "category": "Hospital",
+      "name": "Purulia Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Purulia",
+      "state": "West Bengal",
+      "address": "Purulia, West Bengal",
+      "phone": "+91-9827969936",
+      "beds": 205,
+      "lat": 23.3351,
+      "lng": 86.3279
+    },
+    {
+      "id": "hosp-44",
+      "category": "Hospital",
+      "name": "Raiganj Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Raiganj",
+      "state": "West Bengal",
+      "address": "Raiganj, West Bengal",
+      "phone": "+91-9828246331",
+      "beds": 465,
+      "lat": 25.6715,
+      "lng": 88.1549
+    },
+    {
+      "id": "hosp-45",
+      "category": "Hospital",
+      "name": "New Raiganj Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Raiganj",
+      "state": "West Bengal",
+      "address": "Raiganj, West Bengal",
+      "phone": "+91-9828101739",
+      "beds": 410,
+      "lat": 25.606,
+      "lng": 88.115
+    },
+    {
+      "id": "hosp-46",
+      "category": "Hospital",
+      "name": "New Delhi Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "+91-9823020147",
+      "beds": 355,
+      "lat": 28.6095,
+      "lng": 77.1863
+    },
+    {
+      "id": "hosp-47",
+      "category": "Hospital",
+      "name": "New New Delhi Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "+91-9824421320",
+      "beds": 390,
+      "lat": 28.5993,
+      "lng": 77.2169
+    },
+    {
+      "id": "hosp-48",
+      "category": "Hospital",
+      "name": "Dwarka Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Dwarka",
+      "state": "Delhi",
+      "address": "Dwarka, Delhi",
+      "phone": "+91-9828436697",
+      "beds": 500,
+      "lat": 28.6001,
+      "lng": 77.0016
+    },
+    {
+      "id": "hosp-49",
+      "category": "Hospital",
+      "name": "New Dwarka Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Dwarka",
+      "state": "Delhi",
+      "address": "Dwarka, Delhi",
+      "phone": "+91-9826827789",
+      "beds": 95,
+      "lat": 28.5499,
+      "lng": 77.0307
+    },
+    {
+      "id": "hosp-50",
+      "category": "Hospital",
+      "name": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Rohini",
+      "state": "Delhi",
+      "address": "Rohini, Delhi",
+      "phone": "+91-9829932538",
+      "beds": 95,
+      "lat": 28.7076,
+      "lng": 77.1226
+    },
+    {
+      "id": "hosp-51",
+      "category": "Hospital",
+      "name": "New Rohini Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Rohini",
+      "state": "Delhi",
+      "address": "Rohini, Delhi",
+      "phone": "+91-9829120356",
+      "beds": 140,
+      "lat": 28.7105,
+      "lng": 77.1
+    },
+    {
+      "id": "hosp-52",
+      "category": "Hospital",
+      "name": "Saket City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Saket",
+      "state": "Delhi",
+      "address": "Saket, Delhi",
+      "phone": "+91-9823337673",
+      "beds": 190,
+      "lat": 28.5221,
+      "lng": 77.1982
+    },
+    {
+      "id": "hosp-53",
+      "category": "Hospital",
+      "name": "Gurugram Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "address": "Gurugram, Haryana",
+      "phone": "+91-9823395756",
+      "beds": 450,
+      "lat": 28.4751,
+      "lng": 77.0702
+    },
+    {
+      "id": "hosp-54",
+      "category": "Hospital",
+      "name": "Gurugram Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "address": "Gurugram, Haryana",
+      "phone": "+91-9829293943",
+      "beds": 395,
+      "lat": 28.42,
+      "lng": 77.0471
+    },
+    {
+      "id": "hosp-55",
+      "category": "Hospital",
+      "name": "Faridabad Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "address": "Faridabad, Haryana",
+      "phone": "+91-9824133134",
+      "beds": 340,
+      "lat": 28.4122,
+      "lng": 77.2854
+    },
+    {
+      "id": "hosp-56",
+      "category": "Hospital",
+      "name": "Faridabad Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "address": "Faridabad, Haryana",
+      "phone": "+91-9830346757",
+      "beds": 375,
+      "lat": 28.389,
+      "lng": 77.2953
+    },
+    {
+      "id": "hosp-57",
+      "category": "Hospital",
+      "name": "New Faridabad Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "address": "Faridabad, Haryana",
+      "phone": "+91-9829790133",
+      "beds": 530,
+      "lat": 28.3707,
+      "lng": 77.3455
+    },
+    {
+      "id": "hosp-58",
+      "category": "Hospital",
+      "name": "Noida Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "address": "Noida, Uttar Pradesh",
+      "phone": "+91-9830396530",
+      "beds": 80,
+      "lat": 28.5657,
+      "lng": 77.4332
+    },
+    {
+      "id": "hosp-59",
+      "category": "Hospital",
+      "name": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "address": "Ghaziabad, Uttar Pradesh",
+      "phone": "+91-9826005608",
+      "beds": 80,
+      "lat": 28.6679,
+      "lng": 77.428
+    },
+    {
+      "id": "hosp-60",
+      "category": "Hospital",
+      "name": "Ghaziabad Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "address": "Ghaziabad, Uttar Pradesh",
+      "phone": "+91-9822667438",
+      "beds": 125,
+      "lat": 28.7054,
+      "lng": 77.4236
+    },
+    {
+      "id": "hosp-61",
+      "category": "Hospital",
+      "name": "New Ghaziabad City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "address": "Ghaziabad, Uttar Pradesh",
+      "phone": "+91-9829234537",
+      "beds": 220,
+      "lat": 28.7129,
+      "lng": 77.4327
+    },
+    {
+      "id": "hosp-62",
+      "category": "Hospital",
+      "name": "New Mumbai Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Mumbai, Maharashtra",
+      "phone": "+91-9824274012",
+      "beds": 480,
+      "lat": 19.0906,
+      "lng": 72.8765
+    },
+    {
+      "id": "hosp-63",
+      "category": "Hospital",
+      "name": "Pune Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "address": "Pune, Maharashtra",
+      "phone": "+91-9827547469",
+      "beds": 380,
+      "lat": 18.5021,
+      "lng": 73.8989
+    },
+    {
+      "id": "hosp-64",
+      "category": "Hospital",
+      "name": "New Pune Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "address": "Pune, Maharashtra",
+      "phone": "+91-9826923005",
+      "beds": 370,
+      "lat": 18.4805,
+      "lng": 73.8643
+    },
+    {
+      "id": "hosp-65",
+      "category": "Hospital",
+      "name": "Nagpur Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "address": "Nagpur, Maharashtra",
+      "phone": "+91-9823189850",
+      "beds": 360,
+      "lat": 21.1835,
+      "lng": 79.091
+    },
+    {
+      "id": "hosp-66",
+      "category": "Hospital",
+      "name": "Nagpur Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "address": "Nagpur, Maharashtra",
+      "phone": "+91-9824279441",
+      "beds": 515,
+      "lat": 21.1873,
+      "lng": 79.0504
+    },
+    {
+      "id": "hosp-67",
+      "category": "Hospital",
+      "name": "Nashik Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "address": "Nashik, Maharashtra",
+      "phone": "+91-9830204738",
+      "beds": 65,
+      "lat": 19.9737,
+      "lng": 73.7556
+    },
+    {
+      "id": "hosp-68",
+      "category": "Hospital",
+      "name": "New Nashik LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "address": "Nashik, Maharashtra",
+      "phone": "+91-9827648503",
+      "beds": 110,
+      "lat": 20.0082,
+      "lng": 73.7825
+    },
+    {
+      "id": "hosp-69",
+      "category": "Hospital",
+      "name": "Aurangabad Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "address": "Aurangabad, Maharashtra",
+      "phone": "+91-9824947685",
+      "beds": 110,
+      "lat": 19.8821,
+      "lng": 75.3268
+    },
+    {
+      "id": "hosp-70",
+      "category": "Hospital",
+      "name": "Aurangabad Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "address": "Aurangabad, Maharashtra",
+      "phone": "+91-9824770385",
+      "beds": 205,
+      "lat": 19.8496,
+      "lng": 75.3628
+    },
+    {
+      "id": "hosp-71",
+      "category": "Hospital",
+      "name": "Solapur Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "address": "Solapur, Maharashtra",
+      "phone": "+91-9828002561",
+      "beds": 465,
+      "lat": 17.6991,
+      "lng": 75.8622
+    },
+    {
+      "id": "hosp-72",
+      "category": "Hospital",
+      "name": "New Solapur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "address": "Solapur, Maharashtra",
+      "phone": "+91-9823414374",
+      "beds": 410,
+      "lat": 17.7048,
+      "lng": 75.951
+    },
+    {
+      "id": "hosp-73",
+      "category": "Hospital",
+      "name": "Kolhapur Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "address": "Kolhapur, Maharashtra",
+      "phone": "+91-9830191510",
+      "beds": 355,
+      "lat": 16.744,
+      "lng": 74.2776
+    },
+    {
+      "id": "hosp-74",
+      "category": "Hospital",
+      "name": "New Kolhapur Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "address": "Kolhapur, Maharashtra",
+      "phone": "+91-9826499334",
+      "beds": 390,
+      "lat": 16.682,
+      "lng": 74.2239
+    },
+    {
+      "id": "hosp-75",
+      "category": "Hospital",
+      "name": "Amravati Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "address": "Amravati, Maharashtra",
+      "phone": "+91-9827962619",
+      "beds": 500,
+      "lat": 20.962,
+      "lng": 77.7706
+    },
+    {
+      "id": "hosp-76",
+      "category": "Hospital",
+      "name": "New Amravati Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "address": "Amravati, Maharashtra",
+      "phone": "+91-9825358703",
+      "beds": 95,
+      "lat": 20.8877,
+      "lng": 77.7808
+    },
+    {
+      "id": "hosp-77",
+      "category": "Hospital",
+      "name": "Thane Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "address": "Thane, Maharashtra",
+      "phone": "+91-9823761053",
+      "beds": 95,
+      "lat": 19.1854,
+      "lng": 72.9435
+    },
+    {
+      "id": "hosp-78",
+      "category": "Hospital",
+      "name": "New Thane Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "address": "Thane, Maharashtra",
+      "phone": "+91-9825234632",
+      "beds": 140,
+      "lat": 19.2401,
+      "lng": 72.9471
+    },
+    {
+      "id": "hosp-79",
+      "category": "Hospital",
+      "name": "Navi Mumbai City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "address": "Navi Mumbai, Maharashtra",
+      "phone": "+91-9824586907",
+      "beds": 190,
+      "lat": 19.0424,
+      "lng": 73.0493
+    },
+    {
+      "id": "hosp-80",
+      "category": "Hospital",
+      "name": "Nanded Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "address": "Nanded, Maharashtra",
+      "phone": "+91-9829859842",
+      "beds": 450,
+      "lat": 19.0979,
+      "lng": 77.3331
+    },
+    {
+      "id": "hosp-81",
+      "category": "Hospital",
+      "name": "Nanded Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "address": "Nanded, Maharashtra",
+      "phone": "+91-9829379301",
+      "beds": 395,
+      "lat": 19.1182,
+      "lng": 77.2763
+    },
+    {
+      "id": "hosp-82",
+      "category": "Hospital",
+      "name": "Jalgaon Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "address": "Jalgaon, Maharashtra",
+      "phone": "+91-9826514220",
+      "beds": 340,
+      "lat": 21.0294,
+      "lng": 75.5673
+    },
+    {
+      "id": "hosp-83",
+      "category": "Hospital",
+      "name": "Jalgaon Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "address": "Jalgaon, Maharashtra",
+      "phone": "+91-9830862103",
+      "beds": 375,
+      "lat": 21.0132,
+      "lng": 75.5277
+    },
+    {
+      "id": "hosp-84",
+      "category": "Hospital",
+      "name": "New Jalgaon Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "address": "Jalgaon, Maharashtra",
+      "phone": "+91-9827519104",
+      "beds": 530,
+      "lat": 21.0422,
+      "lng": 75.599
+    },
+    {
+      "id": "hosp-85",
+      "category": "Hospital",
+      "name": "Bengaluru Aster Prime Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-4647-4647",
+      "beds": 220,
+      "lat": 12.9298,
+      "lng": 77.5828
+    },
+    {
+      "id": "hosp-86",
+      "category": "Hospital",
+      "name": "Bengaluru Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "+91-9825544057",
+      "beds": 80,
+      "lat": 12.9399,
+      "lng": 77.5611
+    },
+    {
+      "id": "hosp-87",
+      "category": "Hospital",
+      "name": "Mysuru LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": "Mysuru, Karnataka",
+      "phone": "+91-9828695627",
+      "beds": 80,
+      "lat": 12.2544,
+      "lng": 76.6266
+    },
+    {
+      "id": "hosp-88",
+      "category": "Hospital",
+      "name": "Mysuru Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": "Mysuru, Karnataka",
+      "phone": "+91-9829526045",
+      "beds": 125,
+      "lat": 12.2733,
+      "lng": 76.6037
+    },
+    {
+      "id": "hosp-89",
+      "category": "Hospital",
+      "name": "New Mysuru City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "address": "Mysuru, Karnataka",
+      "phone": "+91-9828196361",
+      "beds": 220,
+      "lat": 12.3012,
+      "lng": 76.6731
+    },
+    {
+      "id": "hosp-90",
+      "category": "Hospital",
+      "name": "New Mangaluru Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "address": "Mangaluru, Karnataka",
+      "phone": "+91-9824518218",
+      "beds": 480,
+      "lat": 12.885,
+      "lng": 74.8481
+    },
+    {
+      "id": "hosp-91",
+      "category": "Hospital",
+      "name": "Hubballi Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "address": "Hubballi, Karnataka",
+      "phone": "+91-9830829800",
+      "beds": 380,
+      "lat": 15.386,
+      "lng": 75.1089
+    },
+    {
+      "id": "hosp-92",
+      "category": "Hospital",
+      "name": "New Hubballi Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "address": "Hubballi, Karnataka",
+      "phone": "+91-9829642365",
+      "beds": 370,
+      "lat": 15.3927,
+      "lng": 75.103
+    },
+    {
+      "id": "hosp-93",
+      "category": "Hospital",
+      "name": "Belagavi Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Belagavi",
+      "state": "Karnataka",
+      "address": "Belagavi, Karnataka",
+      "phone": "+91-9823370153",
+      "beds": 360,
+      "lat": 15.8678,
+      "lng": 74.4871
+    },
+    {
+      "id": "hosp-94",
+      "category": "Hospital",
+      "name": "Belagavi Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Belagavi",
+      "state": "Karnataka",
+      "address": "Belagavi, Karnataka",
+      "phone": "+91-9829903251",
+      "beds": 515,
+      "lat": 15.882,
+      "lng": 74.4727
+    },
+    {
+      "id": "hosp-95",
+      "category": "Hospital",
+      "name": "Kalaburagi Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kalaburagi",
+      "state": "Karnataka",
+      "address": "Kalaburagi, Karnataka",
+      "phone": "+91-9823267576",
+      "beds": 65,
+      "lat": 17.3563,
+      "lng": 76.8098
+    },
+    {
+      "id": "hosp-96",
+      "category": "Hospital",
+      "name": "New Kalaburagi LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kalaburagi",
+      "state": "Karnataka",
+      "address": "Kalaburagi, Karnataka",
+      "phone": "+91-9825426373",
+      "beds": 110,
+      "lat": 17.3625,
+      "lng": 76.8763
+    },
+    {
+      "id": "hosp-97",
+      "category": "Hospital",
+      "name": "Davanagere Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Davanagere",
+      "state": "Karnataka",
+      "address": "Davanagere, Karnataka",
+      "phone": "+91-9828793033",
+      "beds": 110,
+      "lat": 14.451,
+      "lng": 75.9226
+    },
+    {
+      "id": "hosp-98",
+      "category": "Hospital",
+      "name": "Davanagere Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Davanagere",
+      "state": "Karnataka",
+      "address": "Davanagere, Karnataka",
+      "phone": "+91-9830979633",
+      "beds": 205,
+      "lat": 14.5077,
+      "lng": 75.9251
+    },
+    {
+      "id": "hosp-99",
+      "category": "Hospital",
+      "name": "Ballari Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Ballari",
+      "state": "Karnataka",
+      "address": "Ballari, Karnataka",
+      "phone": "+91-9826024331",
+      "beds": 465,
+      "lat": 15.0978,
+      "lng": 76.9301
+    },
+    {
+      "id": "hosp-100",
+      "category": "Hospital",
+      "name": "New Ballari Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Ballari",
+      "state": "Karnataka",
+      "address": "Ballari, Karnataka",
+      "phone": "+91-9828217665",
+      "beds": 410,
+      "lat": 15.16,
+      "lng": 76.9046
+    },
+    {
+      "id": "hosp-101",
+      "category": "Hospital",
+      "name": "Shivamogga Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Shivamogga",
+      "state": "Karnataka",
+      "address": "Shivamogga, Karnataka",
+      "phone": "+91-9829093976",
+      "beds": 355,
+      "lat": 13.9368,
+      "lng": 75.546
+    },
+    {
+      "id": "hosp-102",
+      "category": "Hospital",
+      "name": "New Shivamogga Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Shivamogga",
+      "state": "Karnataka",
+      "address": "Shivamogga, Karnataka",
+      "phone": "+91-9829921677",
+      "beds": 390,
+      "lat": 13.9241,
+      "lng": 75.5699
+    },
+    {
+      "id": "hosp-103",
+      "category": "Hospital",
+      "name": "Chennai Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "+91-9829388021",
+      "beds": 500,
+      "lat": 13.0862,
+      "lng": 80.2904
+    },
+    {
+      "id": "hosp-104",
+      "category": "Hospital",
+      "name": "New Chennai Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "+91-9825949849",
+      "beds": 95,
+      "lat": 13.044,
+      "lng": 80.2855
+    },
+    {
+      "id": "hosp-105",
+      "category": "Hospital",
+      "name": "Coimbatore Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "address": "Coimbatore, Tamil Nadu",
+      "phone": "+91-9825790236",
+      "beds": 95,
+      "lat": 11.0366,
+      "lng": 76.9378
+    },
+    {
+      "id": "hosp-106",
+      "category": "Hospital",
+      "name": "New Coimbatore Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "address": "Coimbatore, Tamil Nadu",
+      "phone": "+91-9829052296",
+      "beds": 140,
+      "lat": 11.0318,
+      "lng": 76.9402
+    },
+    {
+      "id": "hosp-107",
+      "category": "Hospital",
+      "name": "Madurai City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "address": "Madurai, Tamil Nadu",
+      "phone": "+91-9826738566",
+      "beds": 190,
+      "lat": 9.9068,
+      "lng": 78.0863
+    },
+    {
+      "id": "hosp-108",
+      "category": "Hospital",
+      "name": "Tiruchirappalli Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "address": "Tiruchirappalli, Tamil Nadu",
+      "phone": "+91-9825784451",
+      "beds": 450,
+      "lat": 10.782,
+      "lng": 78.7347
+    },
+    {
+      "id": "hosp-109",
+      "category": "Hospital",
+      "name": "Salem Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "address": "Salem, Tamil Nadu",
+      "phone": "+91-9827228494",
+      "beds": 340,
+      "lat": 11.6591,
+      "lng": 78.1202
+    },
+    {
+      "id": "hosp-110",
+      "category": "Hospital",
+      "name": "Salem Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "address": "Salem, Tamil Nadu",
+      "phone": "+91-9829440732",
+      "beds": 375,
+      "lat": 11.6907,
+      "lng": 78.1874
+    },
+    {
+      "id": "hosp-111",
+      "category": "Hospital",
+      "name": "New Salem Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "address": "Salem, Tamil Nadu",
+      "phone": "+91-9827598883",
+      "beds": 530,
+      "lat": 11.6346,
+      "lng": 78.1086
+    },
+    {
+      "id": "hosp-112",
+      "category": "Hospital",
+      "name": "Tirunelveli Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "address": "Tirunelveli, Tamil Nadu",
+      "phone": "+91-9828934616",
+      "beds": 80,
+      "lat": 8.7426,
+      "lng": 77.7793
+    },
+    {
+      "id": "hosp-113",
+      "category": "Hospital",
+      "name": "Vellore LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "address": "Vellore, Tamil Nadu",
+      "phone": "+91-9827292367",
+      "beds": 80,
+      "lat": 12.8737,
+      "lng": 79.1095
+    },
+    {
+      "id": "hosp-114",
+      "category": "Hospital",
+      "name": "Vellore Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "address": "Vellore, Tamil Nadu",
+      "phone": "+91-9827134861",
+      "beds": 125,
+      "lat": 12.9265,
+      "lng": 79.1567
+    },
+    {
+      "id": "hosp-115",
+      "category": "Hospital",
+      "name": "New Vellore City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "address": "Vellore, Tamil Nadu",
+      "phone": "+91-9824953513",
+      "beds": 220,
+      "lat": 12.9088,
+      "lng": 79.1442
+    },
+    {
+      "id": "hosp-116",
+      "category": "Hospital",
+      "name": "New Erode Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Erode",
+      "state": "Tamil Nadu",
+      "address": "Erode, Tamil Nadu",
+      "phone": "+91-9830774050",
+      "beds": 480,
+      "lat": 11.3763,
+      "lng": 77.7496
+    },
+    {
+      "id": "hosp-117",
+      "category": "Hospital",
+      "name": "Thanjavur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Thanjavur",
+      "state": "Tamil Nadu",
+      "address": "Thanjavur, Tamil Nadu",
+      "phone": "+91-9824829593",
+      "beds": 380,
+      "lat": 10.7516,
+      "lng": 79.1311
+    },
+    {
+      "id": "hosp-118",
+      "category": "Hospital",
+      "name": "New Thanjavur Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Thanjavur",
+      "state": "Tamil Nadu",
+      "address": "Thanjavur, Tamil Nadu",
+      "phone": "+91-9830486348",
+      "beds": 370,
+      "lat": 10.7465,
+      "lng": 79.1152
+    },
+    {
+      "id": "hosp-119",
+      "category": "Hospital",
+      "name": "Thiruvananthapuram Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "address": "Thiruvananthapuram, Kerala",
+      "phone": "+91-9827275615",
+      "beds": 360,
+      "lat": 8.49,
+      "lng": 76.9036
+    },
+    {
+      "id": "hosp-120",
+      "category": "Hospital",
+      "name": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "address": "Thiruvananthapuram, Kerala",
+      "phone": "+91-9828380841",
+      "beds": 515,
+      "lat": 8.5392,
+      "lng": 76.9805
+    },
+    {
+      "id": "hosp-121",
+      "category": "Hospital",
+      "name": "Kochi Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": "Kochi, Kerala",
+      "phone": "+91-7026234386",
+      "beds": 65,
+      "lat": 9.9413,
+      "lng": 76.287
+    },
+    {
+      "id": "hosp-122",
+      "category": "Hospital",
+      "name": "New Kochi LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kochi",
+      "state": "Kerala",
+      "address": "Kochi, Kerala",
+      "phone": "+91-7025981857",
+      "beds": 110,
+      "lat": 9.9669,
+      "lng": 76.2892
+    },
+    {
+      "id": "hosp-123",
+      "category": "Hospital",
+      "name": "Kozhikode Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "address": "Kozhikode, Kerala",
+      "phone": "+91-7129045280",
+      "beds": 110,
+      "lat": 11.2543,
+      "lng": 75.8031
+    },
+    {
+      "id": "hosp-124",
+      "category": "Hospital",
+      "name": "Kozhikode Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "address": "Kozhikode, Kerala",
+      "phone": "+91-7126372979",
+      "beds": 205,
+      "lat": 11.2712,
+      "lng": 75.8043
+    },
+    {
+      "id": "hosp-125",
+      "category": "Hospital",
+      "name": "Thrissur Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "address": "Thrissur, Kerala",
+      "phone": "+91-7222675934",
+      "beds": 465,
+      "lat": 10.5128,
+      "lng": 76.2498
+    },
+    {
+      "id": "hosp-126",
+      "category": "Hospital",
+      "name": "New Thrissur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "address": "Thrissur, Kerala",
+      "phone": "+91-7227821272",
+      "beds": 410,
+      "lat": 10.4951,
+      "lng": 76.1902
+    },
+    {
+      "id": "hosp-127",
+      "category": "Hospital",
+      "name": "Kollam Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Kollam",
+      "state": "Kerala",
+      "address": "Kollam, Kerala",
+      "phone": "+91-7325487767",
+      "beds": 355,
+      "lat": 8.8849,
+      "lng": 76.6179
+    },
+    {
+      "id": "hosp-128",
+      "category": "Hospital",
+      "name": "New Kollam Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Kollam",
+      "state": "Kerala",
+      "address": "Kollam, Kerala",
+      "phone": "+91-7325267168",
+      "beds": 390,
+      "lat": 8.8538,
+      "lng": 76.6441
+    },
+    {
+      "id": "hosp-129",
+      "category": "Hospital",
+      "name": "Kannur Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Kannur",
+      "state": "Kerala",
+      "address": "Kannur, Kerala",
+      "phone": "+91-7427834469",
+      "beds": 500,
+      "lat": 11.9109,
+      "lng": 75.378
+    },
+    {
+      "id": "hosp-130",
+      "category": "Hospital",
+      "name": "New Kannur Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kannur",
+      "state": "Kerala",
+      "address": "Kannur, Kerala",
+      "phone": "+91-7424950766",
+      "beds": 95,
+      "lat": 11.8637,
+      "lng": 75.3259
+    },
+    {
+      "id": "hosp-131",
+      "category": "Hospital",
+      "name": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Alappuzha",
+      "state": "Kerala",
+      "address": "Alappuzha, Kerala",
+      "phone": "+91-7528270615",
+      "beds": 95,
+      "lat": 9.5389,
+      "lng": 76.3315
+    },
+    {
+      "id": "hosp-132",
+      "category": "Hospital",
+      "name": "New Alappuzha Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Alappuzha",
+      "state": "Kerala",
+      "address": "Alappuzha, Kerala",
+      "phone": "+91-7529531387",
+      "beds": 140,
+      "lat": 9.5192,
+      "lng": 76.3658
+    },
+    {
+      "id": "hosp-133",
+      "category": "Hospital",
+      "name": "Hyderabad City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "address": "Hyderabad, Telangana",
+      "phone": "+91-7625656057",
+      "beds": 190,
+      "lat": 17.3598,
+      "lng": 78.4614
+    },
+    {
+      "id": "hosp-134",
+      "category": "Hospital",
+      "name": "Warangal Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Warangal",
+      "state": "Telangana",
+      "address": "Warangal, Telangana",
+      "phone": "+91-7727219869",
+      "beds": 450,
+      "lat": 17.9995,
+      "lng": 79.6319
+    },
+    {
+      "id": "hosp-135",
+      "category": "Hospital",
+      "name": "Warangal Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Warangal",
+      "state": "Telangana",
+      "address": "Warangal, Telangana",
+      "phone": "+91-7726965156",
+      "beds": 395,
+      "lat": 17.972,
+      "lng": 79.6307
+    },
+    {
+      "id": "hosp-136",
+      "category": "Hospital",
+      "name": "Nizamabad Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Nizamabad",
+      "state": "Telangana",
+      "address": "Nizamabad, Telangana",
+      "phone": "+91-7823524453",
+      "beds": 340,
+      "lat": 18.6661,
+      "lng": 78.1271
+    },
+    {
+      "id": "hosp-137",
+      "category": "Hospital",
+      "name": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Nizamabad",
+      "state": "Telangana",
+      "address": "Nizamabad, Telangana",
+      "phone": "+91-7823775535",
+      "beds": 375,
+      "lat": 18.632,
+      "lng": 78.0832
+    },
+    {
+      "id": "hosp-138",
+      "category": "Hospital",
+      "name": "New Nizamabad Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Nizamabad",
+      "state": "Telangana",
+      "address": "Nizamabad, Telangana",
+      "phone": "+91-7829378955",
+      "beds": 530,
+      "lat": 18.6684,
+      "lng": 78.0795
+    },
+    {
+      "id": "hosp-139",
+      "category": "Hospital",
+      "name": "Karimnagar Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Karimnagar",
+      "state": "Telangana",
+      "address": "Karimnagar, Telangana",
+      "phone": "+91-7925945219",
+      "beds": 80,
+      "lat": 18.4315,
+      "lng": 79.1589
+    },
+    {
+      "id": "hosp-140",
+      "category": "Hospital",
+      "name": "Khammam LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Khammam",
+      "state": "Telangana",
+      "address": "Khammam, Telangana",
+      "phone": "+91-8028553457",
+      "beds": 80,
+      "lat": 17.2338,
+      "lng": 80.1649
+    },
+    {
+      "id": "hosp-141",
+      "category": "Hospital",
+      "name": "Khammam Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Khammam",
+      "state": "Telangana",
+      "address": "Khammam, Telangana",
+      "phone": "+91-8022260298",
+      "beds": 125,
+      "lat": 17.2885,
+      "lng": 80.11
+    },
+    {
+      "id": "hosp-142",
+      "category": "Hospital",
+      "name": "New Khammam City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Khammam",
+      "state": "Telangana",
+      "address": "Khammam, Telangana",
+      "phone": "+91-8022170959",
+      "beds": 220,
+      "lat": 17.2878,
+      "lng": 80.1243
+    },
+    {
+      "id": "hosp-143",
+      "category": "Hospital",
+      "name": "New Visakhapatnam Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "address": "Visakhapatnam, Andhra Pradesh",
+      "phone": "+91-8125094517",
+      "beds": 480,
+      "lat": 17.6837,
+      "lng": 83.1966
+    },
+    {
+      "id": "hosp-144",
+      "category": "Hospital",
+      "name": "Vijayawada Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "address": "Vijayawada, Andhra Pradesh",
+      "phone": "+91-8228274055",
+      "beds": 380,
+      "lat": 16.4763,
+      "lng": 80.6577
+    },
+    {
+      "id": "hosp-145",
+      "category": "Hospital",
+      "name": "New Vijayawada Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "address": "Vijayawada, Andhra Pradesh",
+      "phone": "+91-8222215406",
+      "beds": 370,
+      "lat": 16.548,
+      "lng": 80.6127
+    },
+    {
+      "id": "hosp-146",
+      "category": "Hospital",
+      "name": "Guntur Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "address": "Guntur, Andhra Pradesh",
+      "phone": "+91-8329617075",
+      "beds": 360,
+      "lat": 16.3453,
+      "lng": 80.4433
+    },
+    {
+      "id": "hosp-147",
+      "category": "Hospital",
+      "name": "Guntur Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "address": "Guntur, Andhra Pradesh",
+      "phone": "+91-8327997978",
+      "beds": 515,
+      "lat": 16.3479,
+      "lng": 80.4272
+    },
+    {
+      "id": "hosp-148",
+      "category": "Hospital",
+      "name": "Nellore Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Nellore",
+      "state": "Andhra Pradesh",
+      "address": "Nellore, Andhra Pradesh",
+      "phone": "+91-8428480039",
+      "beds": 65,
+      "lat": 14.4541,
+      "lng": 79.9507
+    },
+    {
+      "id": "hosp-149",
+      "category": "Hospital",
+      "name": "New Nellore LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Nellore",
+      "state": "Andhra Pradesh",
+      "address": "Nellore, Andhra Pradesh",
+      "phone": "+91-8428565221",
+      "beds": 110,
+      "lat": 14.4085,
+      "lng": 80.03
+    },
+    {
+      "id": "hosp-150",
+      "category": "Hospital",
+      "name": "Kurnool Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "address": "Kurnool, Andhra Pradesh",
+      "phone": "+91-8527549243",
+      "beds": 110,
+      "lat": 15.7868,
+      "lng": 78.0402
+    },
+    {
+      "id": "hosp-151",
+      "category": "Hospital",
+      "name": "Kurnool Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "address": "Kurnool, Andhra Pradesh",
+      "phone": "+91-8524862454",
+      "beds": 205,
+      "lat": 15.8165,
+      "lng": 78.0378
+    },
+    {
+      "id": "hosp-152",
+      "category": "Hospital",
+      "name": "Tirupati Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "address": "Tirupati, Andhra Pradesh",
+      "phone": "+91-9825073076",
+      "beds": 465,
+      "lat": 13.664,
+      "lng": 79.4156
+    },
+    {
+      "id": "hosp-153",
+      "category": "Hospital",
+      "name": "New Tirupati Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "address": "Tirupati, Andhra Pradesh",
+      "phone": "+91-9829254045",
+      "beds": 410,
+      "lat": 13.623,
+      "lng": 79.4402
+    },
+    {
+      "id": "hosp-154",
+      "category": "Hospital",
+      "name": "Rajahmundry Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Rajahmundry",
+      "state": "Andhra Pradesh",
+      "address": "Rajahmundry, Andhra Pradesh",
+      "phone": "+91-9830740214",
+      "beds": 355,
+      "lat": 17.0252,
+      "lng": 81.8008
+    },
+    {
+      "id": "hosp-155",
+      "category": "Hospital",
+      "name": "New Rajahmundry Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Rajahmundry",
+      "state": "Andhra Pradesh",
+      "address": "Rajahmundry, Andhra Pradesh",
+      "phone": "+91-9830966057",
+      "beds": 390,
+      "lat": 17.0213,
+      "lng": 81.7832
+    },
+    {
+      "id": "hosp-156",
+      "category": "Hospital",
+      "name": "New Anantapur Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "address": "Anantapur, Andhra Pradesh",
+      "phone": "+91-9826667026",
+      "beds": 95,
+      "lat": 14.6882,
+      "lng": 77.6157
+    },
+    {
+      "id": "hosp-157",
+      "category": "Hospital",
+      "name": "Ahmedabad Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": "Ahmedabad, Gujarat",
+      "phone": "+91-9826028182",
+      "beds": 95,
+      "lat": 23.0214,
+      "lng": 72.5583
+    },
+    {
+      "id": "hosp-158",
+      "category": "Hospital",
+      "name": "New Ahmedabad Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "address": "Ahmedabad, Gujarat",
+      "phone": "+91-9829750839",
+      "beds": 140,
+      "lat": 23.0081,
+      "lng": 72.6056
+    },
+    {
+      "id": "hosp-159",
+      "category": "Hospital",
+      "name": "Surat City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Surat, Gujarat",
+      "phone": "+91-9828210586",
+      "beds": 190,
+      "lat": 21.2044,
+      "lng": 72.8361
+    },
+    {
+      "id": "hosp-160",
+      "category": "Hospital",
+      "name": "Vadodara Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "address": "Vadodara, Gujarat",
+      "phone": "+91-9828017867",
+      "beds": 450,
+      "lat": 22.3244,
+      "lng": 73.1943
+    },
+    {
+      "id": "hosp-161",
+      "category": "Hospital",
+      "name": "Vadodara Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "address": "Vadodara, Gujarat",
+      "phone": "+91-9826376705",
+      "beds": 395,
+      "lat": 22.3025,
+      "lng": 73.1378
+    },
+    {
+      "id": "hosp-162",
+      "category": "Hospital",
+      "name": "Rajkot Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "address": "Rajkot, Gujarat",
+      "phone": "+91-9828567184",
+      "beds": 340,
+      "lat": 22.3187,
+      "lng": 70.7904
+    },
+    {
+      "id": "hosp-163",
+      "category": "Hospital",
+      "name": "Rajkot Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "address": "Rajkot, Gujarat",
+      "phone": "+91-9830189595",
+      "beds": 375,
+      "lat": 22.3067,
+      "lng": 70.7955
+    },
+    {
+      "id": "hosp-164",
+      "category": "Hospital",
+      "name": "New Rajkot Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "address": "Rajkot, Gujarat",
+      "phone": "+91-9827746446",
+      "beds": 530,
+      "lat": 22.3084,
+      "lng": 70.7889
+    },
+    {
+      "id": "hosp-165",
+      "category": "Hospital",
+      "name": "Bhavnagar Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "address": "Bhavnagar, Gujarat",
+      "phone": "+91-9830187731",
+      "beds": 80,
+      "lat": 21.7844,
+      "lng": 72.1353
+    },
+    {
+      "id": "hosp-166",
+      "category": "Hospital",
+      "name": "Jamnagar LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jamnagar",
+      "state": "Gujarat",
+      "address": "Jamnagar, Gujarat",
+      "phone": "+91-9826291277",
+      "beds": 80,
+      "lat": 22.4429,
+      "lng": 70.0792
+    },
+    {
+      "id": "hosp-167",
+      "category": "Hospital",
+      "name": "Jamnagar Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Jamnagar",
+      "state": "Gujarat",
+      "address": "Jamnagar, Gujarat",
+      "phone": "+91-9828380723",
+      "beds": 125,
+      "lat": 22.4909,
+      "lng": 70.1006
+    },
+    {
+      "id": "hosp-168",
+      "category": "Hospital",
+      "name": "New Jamnagar City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Jamnagar",
+      "state": "Gujarat",
+      "address": "Jamnagar, Gujarat",
+      "phone": "+91-9830972261",
+      "beds": 220,
+      "lat": 22.4794,
+      "lng": 70.1009
+    },
+    {
+      "id": "hosp-169",
+      "category": "Hospital",
+      "name": "New Junagadh Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Junagadh",
+      "state": "Gujarat",
+      "address": "Junagadh, Gujarat",
+      "phone": "+91-9828653337",
+      "beds": 480,
+      "lat": 21.5019,
+      "lng": 70.5006
+    },
+    {
+      "id": "hosp-170",
+      "category": "Hospital",
+      "name": "Bhuj Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Bhuj",
+      "state": "Gujarat",
+      "address": "Bhuj, Gujarat",
+      "phone": "+91-9829370183",
+      "beds": 380,
+      "lat": 23.2233,
+      "lng": 69.7069
+    },
+    {
+      "id": "hosp-171",
+      "category": "Hospital",
+      "name": "New Bhuj Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Bhuj",
+      "state": "Gujarat",
+      "address": "Bhuj, Gujarat",
+      "phone": "+91-9828050928",
+      "beds": 370,
+      "lat": 23.1981,
+      "lng": 69.6475
+    },
+    {
+      "id": "hosp-172",
+      "category": "Hospital",
+      "name": "Gandhinagar Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "address": "Gandhinagar, Gujarat",
+      "phone": "+91-9824474081",
+      "beds": 360,
+      "lat": 23.2102,
+      "lng": 72.6085
+    },
+    {
+      "id": "hosp-173",
+      "category": "Hospital",
+      "name": "Gandhinagar Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "address": "Gandhinagar, Gujarat",
+      "phone": "+91-9825008053",
+      "beds": 515,
+      "lat": 23.1933,
+      "lng": 72.6695
+    },
+    {
+      "id": "hosp-174",
+      "category": "Hospital",
+      "name": "Jaipur Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "address": "Jaipur, Rajasthan",
+      "phone": "+91-9825339637",
+      "beds": 65,
+      "lat": 26.9193,
+      "lng": 75.8041
+    },
+    {
+      "id": "hosp-175",
+      "category": "Hospital",
+      "name": "New Jaipur LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "address": "Jaipur, Rajasthan",
+      "phone": "+91-9828764152",
+      "beds": 110,
+      "lat": 26.8751,
+      "lng": 75.7646
+    },
+    {
+      "id": "hosp-176",
+      "category": "Hospital",
+      "name": "Jodhpur Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "address": "Jodhpur, Rajasthan",
+      "phone": "+91-9830723830",
+      "beds": 110,
+      "lat": 26.2627,
+      "lng": 73.0339
+    },
+    {
+      "id": "hosp-177",
+      "category": "Hospital",
+      "name": "Jodhpur Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "address": "Jodhpur, Rajasthan",
+      "phone": "+91-9827289377",
+      "beds": 205,
+      "lat": 26.2496,
+      "lng": 73.0491
+    },
+    {
+      "id": "hosp-178",
+      "category": "Hospital",
+      "name": "Udaipur Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "address": "Udaipur, Rajasthan",
+      "phone": "+91-9830330611",
+      "beds": 465,
+      "lat": 24.5963,
+      "lng": 73.7224
+    },
+    {
+      "id": "hosp-179",
+      "category": "Hospital",
+      "name": "New Udaipur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "address": "Udaipur, Rajasthan",
+      "phone": "+91-9829377411",
+      "beds": 410,
+      "lat": 24.5493,
+      "lng": 73.7361
+    },
+    {
+      "id": "hosp-180",
+      "category": "Hospital",
+      "name": "Kota Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "address": "Kota, Rajasthan",
+      "phone": "+91-9825459139",
+      "beds": 355,
+      "lat": 25.1904,
+      "lng": 75.8695
+    },
+    {
+      "id": "hosp-181",
+      "category": "Hospital",
+      "name": "New Kota Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "address": "Kota, Rajasthan",
+      "phone": "+91-9829135217",
+      "beds": 390,
+      "lat": 25.169,
+      "lng": 75.8603
+    },
+    {
+      "id": "hosp-182",
+      "category": "Hospital",
+      "name": "Bikaner Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "address": "Bikaner, Rajasthan",
+      "phone": "+91-9826578685",
+      "beds": 500,
+      "lat": 28.0202,
+      "lng": 73.2698
+    },
+    {
+      "id": "hosp-183",
+      "category": "Hospital",
+      "name": "New Bikaner Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "address": "Bikaner, Rajasthan",
+      "phone": "+91-9826396970",
+      "beds": 95,
+      "lat": 27.9843,
+      "lng": 73.2879
+    },
+    {
+      "id": "hosp-184",
+      "category": "Hospital",
+      "name": "Ajmer Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "address": "Ajmer, Rajasthan",
+      "phone": "+91-9825156376",
+      "beds": 95,
+      "lat": 26.4773,
+      "lng": 74.6127
+    },
+    {
+      "id": "hosp-185",
+      "category": "Hospital",
+      "name": "New Ajmer Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "address": "Ajmer, Rajasthan",
+      "phone": "+91-9831821789",
+      "beds": 140,
+      "lat": 26.4539,
+      "lng": 74.6532
+    },
+    {
+      "id": "hosp-186",
+      "category": "Hospital",
+      "name": "Alwar City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Alwar",
+      "state": "Rajasthan",
+      "address": "Alwar, Rajasthan",
+      "phone": "+91-9824709681",
+      "beds": 190,
+      "lat": 27.5319,
+      "lng": 76.6024
+    },
+    {
+      "id": "hosp-187",
+      "category": "Hospital",
+      "name": "Bhilwara Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "address": "Bhilwara, Rajasthan",
+      "phone": "+91-9830102949",
+      "beds": 450,
+      "lat": 25.3069,
+      "lng": 74.6483
+    },
+    {
+      "id": "hosp-188",
+      "category": "Hospital",
+      "name": "Bhilwara Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "address": "Bhilwara, Rajasthan",
+      "phone": "+91-9828770770",
+      "beds": 395,
+      "lat": 25.3319,
+      "lng": 74.6108
+    },
+    {
+      "id": "hosp-189",
+      "category": "Hospital",
+      "name": "Sikar Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Sikar",
+      "state": "Rajasthan",
+      "address": "Sikar, Rajasthan",
+      "phone": "+91-9829321232",
+      "beds": 340,
+      "lat": 27.6444,
+      "lng": 75.1609
+    },
+    {
+      "id": "hosp-190",
+      "category": "Hospital",
+      "name": "Sikar Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Sikar",
+      "state": "Rajasthan",
+      "address": "Sikar, Rajasthan",
+      "phone": "+91-9829921258",
+      "beds": 375,
+      "lat": 27.5869,
+      "lng": 75.103
+    },
+    {
+      "id": "hosp-191",
+      "category": "Hospital",
+      "name": "New Sikar Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Sikar",
+      "state": "Rajasthan",
+      "address": "Sikar, Rajasthan",
+      "phone": "+91-9832248526",
+      "beds": 530,
+      "lat": 27.6396,
+      "lng": 75.1466
+    },
+    {
+      "id": "hosp-192",
+      "category": "Hospital",
+      "name": "Sri Ganganagar Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Sri Ganganagar",
+      "state": "Rajasthan",
+      "address": "Sri Ganganagar, Rajasthan",
+      "phone": "+91-9830632633",
+      "beds": 80,
+      "lat": 29.8831,
+      "lng": 73.8358
+    },
+    {
+      "id": "hosp-193",
+      "category": "Hospital",
+      "name": "Jaisalmer LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "address": "Jaisalmer, Rajasthan",
+      "phone": "+91-9829214529",
+      "beds": 80,
+      "lat": 26.9531,
+      "lng": 70.8796
+    },
+    {
+      "id": "hosp-194",
+      "category": "Hospital",
+      "name": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "address": "Jaisalmer, Rajasthan",
+      "phone": "+91-9825077744",
+      "beds": 125,
+      "lat": 26.9099,
+      "lng": 70.9366
+    },
+    {
+      "id": "hosp-195",
+      "category": "Hospital",
+      "name": "New Jaisalmer City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "address": "Jaisalmer, Rajasthan",
+      "phone": "+91-9827013498",
+      "beds": 220,
+      "lat": 26.913,
+      "lng": 70.9001
+    },
+    {
+      "id": "hosp-196",
+      "category": "Hospital",
+      "name": "New Barmer Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Barmer",
+      "state": "Rajasthan",
+      "address": "Barmer, Rajasthan",
+      "phone": "+91-9828958568",
+      "beds": 480,
+      "lat": 25.7922,
+      "lng": 71.4249
+    },
+    {
+      "id": "hosp-197",
+      "category": "Hospital",
+      "name": "Bhopal Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "address": "Bhopal, Madhya Pradesh",
+      "phone": "+91-9826469218",
+      "beds": 380,
+      "lat": 23.2182,
+      "lng": 77.3755
+    },
+    {
+      "id": "hosp-198",
+      "category": "Hospital",
+      "name": "New Bhopal Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "address": "Bhopal, Madhya Pradesh",
+      "phone": "+91-9824377436",
+      "beds": 370,
+      "lat": 23.2927,
+      "lng": 77.4418
+    },
+    {
+      "id": "hosp-199",
+      "category": "Hospital",
+      "name": "Indore Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": "Indore, Madhya Pradesh",
+      "phone": "+91-9827842271",
+      "beds": 360,
+      "lat": 22.7338,
+      "lng": 75.8615
+    },
+    {
+      "id": "hosp-200",
+      "category": "Hospital",
+      "name": "Indore Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "address": "Indore, Madhya Pradesh",
+      "phone": "+91-9829606650",
+      "beds": 515,
+      "lat": 22.6795,
+      "lng": 75.8594
+    },
+    {
+      "id": "hosp-201",
+      "category": "Hospital",
+      "name": "Jabalpur Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "address": "Jabalpur, Madhya Pradesh",
+      "phone": "+91-9825498475",
+      "beds": 65,
+      "lat": 23.1411,
+      "lng": 79.9654
+    },
+    {
+      "id": "hosp-202",
+      "category": "Hospital",
+      "name": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "address": "Jabalpur, Madhya Pradesh",
+      "phone": "+91-9829700304",
+      "beds": 110,
+      "lat": 23.1801,
+      "lng": 79.944
+    },
+    {
+      "id": "hosp-203",
+      "category": "Hospital",
+      "name": "Gwalior Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "address": "Gwalior, Madhya Pradesh",
+      "phone": "+91-9825751786",
+      "beds": 110,
+      "lat": 26.2281,
+      "lng": 78.1593
+    },
+    {
+      "id": "hosp-204",
+      "category": "Hospital",
+      "name": "Gwalior Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "address": "Gwalior, Madhya Pradesh",
+      "phone": "+91-9827853606",
+      "beds": 205,
+      "lat": 26.2013,
+      "lng": 78.139
+    },
+    {
+      "id": "hosp-205",
+      "category": "Hospital",
+      "name": "Ujjain Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Ujjain",
+      "state": "Madhya Pradesh",
+      "address": "Ujjain, Madhya Pradesh",
+      "phone": "+91-9830466194",
+      "beds": 465,
+      "lat": 23.2064,
+      "lng": 75.7884
+    },
+    {
+      "id": "hosp-206",
+      "category": "Hospital",
+      "name": "New Ujjain Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Ujjain",
+      "state": "Madhya Pradesh",
+      "address": "Ujjain, Madhya Pradesh",
+      "phone": "+91-9827948194",
+      "beds": 410,
+      "lat": 23.1578,
+      "lng": 75.807
+    },
+    {
+      "id": "hosp-207",
+      "category": "Hospital",
+      "name": "Sagar Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Sagar",
+      "state": "Madhya Pradesh",
+      "address": "Sagar, Madhya Pradesh",
+      "phone": "+91-9826077602",
+      "beds": 355,
+      "lat": 23.8349,
+      "lng": 78.7058
+    },
+    {
+      "id": "hosp-208",
+      "category": "Hospital",
+      "name": "New Sagar Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Sagar",
+      "state": "Madhya Pradesh",
+      "address": "Sagar, Madhya Pradesh",
+      "phone": "+91-9831862889",
+      "beds": 390,
+      "lat": 23.8768,
+      "lng": 78.7385
+    },
+    {
+      "id": "hosp-209",
+      "category": "Hospital",
+      "name": "Rewa Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Rewa",
+      "state": "Madhya Pradesh",
+      "address": "Rewa, Madhya Pradesh",
+      "phone": "+91-9830976153",
+      "beds": 500,
+      "lat": 24.5035,
+      "lng": 81.265
+    },
+    {
+      "id": "hosp-210",
+      "category": "Hospital",
+      "name": "New Rewa Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Rewa",
+      "state": "Madhya Pradesh",
+      "address": "Rewa, Madhya Pradesh",
+      "phone": "+91-9824531841",
+      "beds": 95,
+      "lat": 24.5621,
+      "lng": 81.2827
+    },
+    {
+      "id": "hosp-211",
+      "category": "Hospital",
+      "name": "Satna Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Satna",
+      "state": "Madhya Pradesh",
+      "address": "Satna, Madhya Pradesh",
+      "phone": "+91-9831784492",
+      "beds": 95,
+      "lat": 24.6077,
+      "lng": 80.8466
+    },
+    {
+      "id": "hosp-212",
+      "category": "Hospital",
+      "name": "New Satna Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Satna",
+      "state": "Madhya Pradesh",
+      "address": "Satna, Madhya Pradesh",
+      "phone": "+91-9827429189",
+      "beds": 140,
+      "lat": 24.5689,
+      "lng": 80.8357
+    },
+    {
+      "id": "hosp-213",
+      "category": "Hospital",
+      "name": "Ratlam City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Ratlam",
+      "state": "Madhya Pradesh",
+      "address": "Ratlam, Madhya Pradesh",
+      "phone": "+91-9827706266",
+      "beds": 190,
+      "lat": 23.3164,
+      "lng": 75.0604
+    },
+    {
+      "id": "hosp-214",
+      "category": "Hospital",
+      "name": "Chhindwara Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Chhindwara",
+      "state": "Madhya Pradesh",
+      "address": "Chhindwara, Madhya Pradesh",
+      "phone": "+91-9824931896",
+      "beds": 450,
+      "lat": 22.0334,
+      "lng": 78.963
+    },
+    {
+      "id": "hosp-215",
+      "category": "Hospital",
+      "name": "Chhindwara Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Chhindwara",
+      "state": "Madhya Pradesh",
+      "address": "Chhindwara, Madhya Pradesh",
+      "phone": "+91-9832236082",
+      "beds": 395,
+      "lat": 22.041,
+      "lng": 78.9358
+    },
+    {
+      "id": "hosp-216",
+      "category": "Hospital",
+      "name": "Raipur Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "address": "Raipur, Chhattisgarh",
+      "phone": "+91-9825865464",
+      "beds": 340,
+      "lat": 21.2777,
+      "lng": 81.6433
+    },
+    {
+      "id": "hosp-217",
+      "category": "Hospital",
+      "name": "Raipur Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "address": "Raipur, Chhattisgarh",
+      "phone": "+91-9828810955",
+      "beds": 375,
+      "lat": 21.251,
+      "lng": 81.5879
+    },
+    {
+      "id": "hosp-218",
+      "category": "Hospital",
+      "name": "New Raipur Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "address": "Raipur, Chhattisgarh",
+      "phone": "+91-9825447270",
+      "beds": 530,
+      "lat": 21.2933,
+      "lng": 81.6145
+    },
+    {
+      "id": "hosp-219",
+      "category": "Hospital",
+      "name": "Bilaspur Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "address": "Bilaspur, Chhattisgarh",
+      "phone": "+91-9825830452",
+      "beds": 80,
+      "lat": 22.1166,
+      "lng": 82.0973
+    },
+    {
+      "id": "hosp-220",
+      "category": "Hospital",
+      "name": "Durg LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Durg",
+      "state": "Chhattisgarh",
+      "address": "Durg, Chhattisgarh",
+      "phone": "+91-9825923983",
+      "beds": 80,
+      "lat": 21.1823,
+      "lng": 81.2988
+    },
+    {
+      "id": "hosp-221",
+      "category": "Hospital",
+      "name": "Durg Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Durg",
+      "state": "Chhattisgarh",
+      "address": "Durg, Chhattisgarh",
+      "phone": "+91-9826860199",
+      "beds": 125,
+      "lat": 21.1521,
+      "lng": 81.3102
+    },
+    {
+      "id": "hosp-222",
+      "category": "Hospital",
+      "name": "Jagdalpur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Jagdalpur",
+      "state": "Chhattisgarh",
+      "address": "Jagdalpur, Chhattisgarh",
+      "phone": "+91-9827317130",
+      "beds": 380,
+      "lat": 19.1071,
+      "lng": 81.9979
+    },
+    {
+      "id": "hosp-223",
+      "category": "Hospital",
+      "name": "Ambikapur Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Ambikapur",
+      "state": "Chhattisgarh",
+      "address": "Ambikapur, Chhattisgarh",
+      "phone": "+91-9825250576",
+      "beds": 360,
+      "lat": 23.1521,
+      "lng": 83.1577
+    },
+    {
+      "id": "hosp-224",
+      "category": "Hospital",
+      "name": "Ambikapur Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Ambikapur",
+      "state": "Chhattisgarh",
+      "address": "Ambikapur, Chhattisgarh",
+      "phone": "+91-9827095250",
+      "beds": 515,
+      "lat": 23.0947,
+      "lng": 83.2161
+    },
+    {
+      "id": "hosp-225",
+      "category": "Hospital",
+      "name": "Bhubaneswar Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "address": "Bhubaneswar, Odisha",
+      "phone": "+91-9828332876",
+      "beds": 65,
+      "lat": 20.3409,
+      "lng": 85.8467
+    },
+    {
+      "id": "hosp-226",
+      "category": "Hospital",
+      "name": "Cuttack Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "address": "Cuttack, Odisha",
+      "phone": "+91-9830530001",
+      "beds": 110,
+      "lat": 20.496,
+      "lng": 85.8779
+    },
+    {
+      "id": "hosp-227",
+      "category": "Hospital",
+      "name": "Cuttack Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "address": "Cuttack, Odisha",
+      "phone": "+91-9827437268",
+      "beds": 205,
+      "lat": 20.4445,
+      "lng": 85.8406
+    },
+    {
+      "id": "hosp-228",
+      "category": "Hospital",
+      "name": "Rourkela Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Rourkela",
+      "state": "Odisha",
+      "address": "Rourkela, Odisha",
+      "phone": "+91-9828188595",
+      "beds": 465,
+      "lat": 22.2542,
+      "lng": 84.8306
+    },
+    {
+      "id": "hosp-229",
+      "category": "Hospital",
+      "name": "Brahmapur Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Brahmapur",
+      "state": "Odisha",
+      "address": "Brahmapur, Odisha",
+      "phone": "+91-9827956907",
+      "beds": 355,
+      "lat": 19.2858,
+      "lng": 84.804
+    },
+    {
+      "id": "hosp-230",
+      "category": "Hospital",
+      "name": "Sambalpur Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Sambalpur",
+      "state": "Odisha",
+      "address": "Sambalpur, Odisha",
+      "phone": "+91-9832413176",
+      "beds": 500,
+      "lat": 21.4777,
+      "lng": 83.9579
+    },
+    {
+      "id": "hosp-231",
+      "category": "Hospital",
+      "name": "Balasore Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Balasore",
+      "state": "Odisha",
+      "address": "Balasore, Odisha",
+      "phone": "+91-9827192398",
+      "beds": 95,
+      "lat": 21.5293,
+      "lng": 86.9104
+    },
+    {
+      "id": "hosp-232",
+      "category": "Hospital",
+      "name": "Puri City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Puri",
+      "state": "Odisha",
+      "address": "Puri, Odisha",
+      "phone": "+91-9828492985",
+      "beds": 190,
+      "lat": 19.8295,
+      "lng": 85.8004
+    },
+    {
+      "id": "hosp-233",
+      "category": "Hospital",
+      "name": "Koraput Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Koraput",
+      "state": "Odisha",
+      "address": "Koraput, Odisha",
+      "phone": "+91-9826901301",
+      "beds": 450,
+      "lat": 18.826,
+      "lng": 82.7055
+    },
+    {
+      "id": "hosp-234",
+      "category": "Hospital",
+      "name": "Koraput Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Koraput",
+      "state": "Odisha",
+      "address": "Koraput, Odisha",
+      "phone": "+91-9828038285",
+      "beds": 395,
+      "lat": 18.8096,
+      "lng": 82.6945
+    },
+    {
+      "id": "hosp-235",
+      "category": "Hospital",
+      "name": "Lucknow Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": "Lucknow, Uttar Pradesh",
+      "phone": "+91-9828018279",
+      "beds": 340,
+      "lat": 26.8785,
+      "lng": 80.9108
+    },
+    {
+      "id": "hosp-236",
+      "category": "Hospital",
+      "name": "Lucknow Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "address": "Lucknow, Uttar Pradesh",
+      "phone": "+91-9830693061",
+      "beds": 375,
+      "lat": 26.8532,
+      "lng": 80.9529
+    },
+    {
+      "id": "hosp-237",
+      "category": "Hospital",
+      "name": "Kanpur Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "address": "Kanpur, Uttar Pradesh",
+      "phone": "+91-9832099632",
+      "beds": 80,
+      "lat": 26.4405,
+      "lng": 80.2876
+    },
+    {
+      "id": "hosp-238",
+      "category": "Hospital",
+      "name": "Varanasi LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "address": "Varanasi, Uttar Pradesh",
+      "phone": "+91-9825262252",
+      "beds": 80,
+      "lat": 25.3343,
+      "lng": 82.9959
+    },
+    {
+      "id": "hosp-239",
+      "category": "Hospital",
+      "name": "Varanasi Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "address": "Varanasi, Uttar Pradesh",
+      "phone": "+91-9831845118",
+      "beds": 125,
+      "lat": 25.3546,
+      "lng": 82.996
+    },
+    {
+      "id": "hosp-240",
+      "category": "Hospital",
+      "name": "Prayagraj Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "address": "Prayagraj, Uttar Pradesh",
+      "phone": "+91-9830568016",
+      "beds": 380,
+      "lat": 25.4481,
+      "lng": 81.8572
+    },
+    {
+      "id": "hosp-241",
+      "category": "Hospital",
+      "name": "Meerut Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "address": "Meerut, Uttar Pradesh",
+      "phone": "+91-9832476653",
+      "beds": 360,
+      "lat": 29.015,
+      "lng": 77.7179
+    },
+    {
+      "id": "hosp-242",
+      "category": "Hospital",
+      "name": "Meerut Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "address": "Meerut, Uttar Pradesh",
+      "phone": "+91-9831521617",
+      "beds": 515,
+      "lat": 28.996,
+      "lng": 77.6649
+    },
+    {
+      "id": "hosp-243",
+      "category": "Hospital",
+      "name": "Bareilly Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bareilly",
+      "state": "Uttar Pradesh",
+      "address": "Bareilly, Uttar Pradesh",
+      "phone": "+91-9831057671",
+      "beds": 65,
+      "lat": 28.3617,
+      "lng": 79.4376
+    },
+    {
+      "id": "hosp-244",
+      "category": "Hospital",
+      "name": "Aligarh Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "address": "Aligarh, Uttar Pradesh",
+      "phone": "+91-9826038666",
+      "beds": 110,
+      "lat": 27.9197,
+      "lng": 78.0588
+    },
+    {
+      "id": "hosp-245",
+      "category": "Hospital",
+      "name": "Aligarh Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "address": "Aligarh, Uttar Pradesh",
+      "phone": "+91-9828006984",
+      "beds": 205,
+      "lat": 27.9232,
+      "lng": 78.1219
+    },
+    {
+      "id": "hosp-246",
+      "category": "Hospital",
+      "name": "Moradabad Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Moradabad",
+      "state": "Uttar Pradesh",
+      "address": "Moradabad, Uttar Pradesh",
+      "phone": "+91-9832874208",
+      "beds": 465,
+      "lat": 28.8084,
+      "lng": 78.8106
+    },
+    {
+      "id": "hosp-247",
+      "category": "Hospital",
+      "name": "Gorakhpur Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "address": "Gorakhpur, Uttar Pradesh",
+      "phone": "+91-9828898273",
+      "beds": 355,
+      "lat": 26.7939,
+      "lng": 83.4006
+    },
+    {
+      "id": "hosp-248",
+      "category": "Hospital",
+      "name": "Jhansi Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Jhansi",
+      "state": "Uttar Pradesh",
+      "address": "Jhansi, Uttar Pradesh",
+      "phone": "+91-9826870137",
+      "beds": 500,
+      "lat": 25.4901,
+      "lng": 78.5362
+    },
+    {
+      "id": "hosp-249",
+      "category": "Hospital",
+      "name": "Mathura Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Mathura",
+      "state": "Uttar Pradesh",
+      "address": "Mathura, Uttar Pradesh",
+      "phone": "+91-7024218439",
+      "beds": 95,
+      "lat": 27.4555,
+      "lng": 77.6642
+    },
+    {
+      "id": "hosp-250",
+      "category": "Hospital",
+      "name": "Ayodhya City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Ayodhya",
+      "state": "Uttar Pradesh",
+      "address": "Ayodhya, Uttar Pradesh",
+      "phone": "+91-7127644093",
+      "beds": 190,
+      "lat": 26.7955,
+      "lng": 82.1957
+    },
+    {
+      "id": "hosp-251",
+      "category": "Hospital",
+      "name": "Patna Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "+91-7222908872",
+      "beds": 450,
+      "lat": 25.6231,
+      "lng": 85.1772
+    },
+    {
+      "id": "hosp-252",
+      "category": "Hospital",
+      "name": "Patna Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "+91-7227197135",
+      "beds": 395,
+      "lat": 25.6098,
+      "lng": 85.135
+    },
+    {
+      "id": "hosp-253",
+      "category": "Hospital",
+      "name": "Gaya Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Gaya",
+      "state": "Bihar",
+      "address": "Gaya, Bihar",
+      "phone": "+91-7329677723",
+      "beds": 340,
+      "lat": 24.826,
+      "lng": 85.0057
+    },
+    {
+      "id": "hosp-254",
+      "category": "Hospital",
+      "name": "Gaya Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Gaya",
+      "state": "Bihar",
+      "address": "Gaya, Bihar",
+      "phone": "+91-7327330154",
+      "beds": 375,
+      "lat": 24.8013,
+      "lng": 85.0135
+    },
+    {
+      "id": "hosp-255",
+      "category": "Hospital",
+      "name": "Bhagalpur Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "address": "Bhagalpur, Bihar",
+      "phone": "+91-7422380396",
+      "beds": 80,
+      "lat": 25.2559,
+      "lng": 86.9497
+    },
+    {
+      "id": "hosp-256",
+      "category": "Hospital",
+      "name": "Muzaffarpur LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "address": "Muzaffarpur, Bihar",
+      "phone": "+91-7526132434",
+      "beds": 80,
+      "lat": 26.1611,
+      "lng": 85.3471
+    },
+    {
+      "id": "hosp-257",
+      "category": "Hospital",
+      "name": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "address": "Muzaffarpur, Bihar",
+      "phone": "+91-7526509267",
+      "beds": 125,
+      "lat": 26.0864,
+      "lng": 85.3408
+    },
+    {
+      "id": "hosp-258",
+      "category": "Hospital",
+      "name": "Darbhanga Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Darbhanga",
+      "state": "Bihar",
+      "address": "Darbhanga, Bihar",
+      "phone": "+91-7723296232",
+      "beds": 380,
+      "lat": 26.1469,
+      "lng": 85.9136
+    },
+    {
+      "id": "hosp-259",
+      "category": "Hospital",
+      "name": "Arrah Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Arrah",
+      "state": "Bihar",
+      "address": "Arrah, Bihar",
+      "phone": "+91-7829981941",
+      "beds": 360,
+      "lat": 25.5531,
+      "lng": 84.652
+    },
+    {
+      "id": "hosp-260",
+      "category": "Hospital",
+      "name": "Arrah Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Arrah",
+      "state": "Bihar",
+      "address": "Arrah, Bihar",
+      "phone": "+91-7823822590",
+      "beds": 515,
+      "lat": 25.5343,
+      "lng": 84.6774
+    },
+    {
+      "id": "hosp-261",
+      "category": "Hospital",
+      "name": "Ranchi Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "address": "Ranchi, Jharkhand",
+      "phone": "+91-7929176036",
+      "beds": 65,
+      "lat": 23.339,
+      "lng": 85.3501
+    },
+    {
+      "id": "hosp-262",
+      "category": "Hospital",
+      "name": "Jamshedpur Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "address": "Jamshedpur, Jharkhand",
+      "phone": "+91-8025008774",
+      "beds": 110,
+      "lat": 22.8086,
+      "lng": 86.2459
+    },
+    {
+      "id": "hosp-263",
+      "category": "Hospital",
+      "name": "Jamshedpur Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "address": "Jamshedpur, Jharkhand",
+      "phone": "+91-8023024749",
+      "beds": 205,
+      "lat": 22.765,
+      "lng": 86.1827
+    },
+    {
+      "id": "hosp-264",
+      "category": "Hospital",
+      "name": "Dhanbad Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "address": "Dhanbad, Jharkhand",
+      "phone": "+91-8127009223",
+      "beds": 465,
+      "lat": 23.8103,
+      "lng": 86.4432
+    },
+    {
+      "id": "hosp-265",
+      "category": "Hospital",
+      "name": "Bokaro Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Bokaro",
+      "state": "Jharkhand",
+      "address": "Bokaro, Jharkhand",
+      "phone": "+91-8226736023",
+      "beds": 355,
+      "lat": 23.6462,
+      "lng": 86.1174
+    },
+    {
+      "id": "hosp-266",
+      "category": "Hospital",
+      "name": "Hazaribagh Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Hazaribagh",
+      "state": "Jharkhand",
+      "address": "Hazaribagh, Jharkhand",
+      "phone": "+91-8326649031",
+      "beds": 500,
+      "lat": 23.966,
+      "lng": 85.3934
+    },
+    {
+      "id": "hosp-267",
+      "category": "Hospital",
+      "name": "Deoghar Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Deoghar",
+      "state": "Jharkhand",
+      "address": "Deoghar, Jharkhand",
+      "phone": "+91-8429200832",
+      "beds": 95,
+      "lat": 24.5212,
+      "lng": 86.6501
+    },
+    {
+      "id": "hosp-268",
+      "category": "Hospital",
+      "name": "Chandigarh City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "address": "Chandigarh, Chandigarh",
+      "phone": "+91-8526531655",
+      "beds": 190,
+      "lat": 30.7769,
+      "lng": 76.8233
+    },
+    {
+      "id": "hosp-269",
+      "category": "Hospital",
+      "name": "Ludhiana Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "address": "Ludhiana, Punjab",
+      "phone": "+91-9828251944",
+      "beds": 450,
+      "lat": 30.934,
+      "lng": 75.8242
+    },
+    {
+      "id": "hosp-270",
+      "category": "Hospital",
+      "name": "Ludhiana Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "address": "Ludhiana, Punjab",
+      "phone": "+91-9827970700",
+      "beds": 395,
+      "lat": 30.9271,
+      "lng": 75.8337
+    },
+    {
+      "id": "hosp-271",
+      "category": "Hospital",
+      "name": "Amritsar Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "address": "Amritsar, Punjab",
+      "phone": "+91-9826325955",
+      "beds": 340,
+      "lat": 31.5904,
+      "lng": 74.8512
+    },
+    {
+      "id": "hosp-272",
+      "category": "Hospital",
+      "name": "Amritsar Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "address": "Amritsar, Punjab",
+      "phone": "+91-9831525640",
+      "beds": 375,
+      "lat": 31.6558,
+      "lng": 74.8746
+    },
+    {
+      "id": "hosp-273",
+      "category": "Hospital",
+      "name": "Jalandhar Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "address": "Jalandhar, Punjab",
+      "phone": "+91-9829512890",
+      "beds": 80,
+      "lat": 31.3272,
+      "lng": 75.541
+    },
+    {
+      "id": "hosp-274",
+      "category": "Hospital",
+      "name": "Patiala LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Patiala",
+      "state": "Punjab",
+      "address": "Patiala, Punjab",
+      "phone": "+91-9831394860",
+      "beds": 80,
+      "lat": 30.3147,
+      "lng": 76.3973
+    },
+    {
+      "id": "hosp-275",
+      "category": "Hospital",
+      "name": "Patiala Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Patiala",
+      "state": "Punjab",
+      "address": "Patiala, Punjab",
+      "phone": "+91-9829676472",
+      "beds": 125,
+      "lat": 30.3653,
+      "lng": 76.4199
+    },
+    {
+      "id": "hosp-276",
+      "category": "Hospital",
+      "name": "Ambala Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Ambala",
+      "state": "Haryana",
+      "address": "Ambala, Haryana",
+      "phone": "+91-9831302035",
+      "beds": 380,
+      "lat": 30.3716,
+      "lng": 76.7414
+    },
+    {
+      "id": "hosp-277",
+      "category": "Hospital",
+      "name": "Panipat Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Panipat",
+      "state": "Haryana",
+      "address": "Panipat, Haryana",
+      "phone": "+91-9826400389",
+      "beds": 360,
+      "lat": 29.3749,
+      "lng": 76.9319
+    },
+    {
+      "id": "hosp-278",
+      "category": "Hospital",
+      "name": "Panipat Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Panipat",
+      "state": "Haryana",
+      "address": "Panipat, Haryana",
+      "phone": "+91-9829949684",
+      "beds": 515,
+      "lat": 29.3707,
+      "lng": 76.9755
+    },
+    {
+      "id": "hosp-279",
+      "category": "Hospital",
+      "name": "Rohtak Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "address": "Rohtak, Haryana",
+      "phone": "+91-9830368942",
+      "beds": 65,
+      "lat": 28.9146,
+      "lng": 76.5959
+    },
+    {
+      "id": "hosp-280",
+      "category": "Hospital",
+      "name": "Hisar Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Hisar",
+      "state": "Haryana",
+      "address": "Hisar, Haryana",
+      "phone": "+91-9826333268",
+      "beds": 110,
+      "lat": 29.1429,
+      "lng": 75.7481
+    },
+    {
+      "id": "hosp-281",
+      "category": "Hospital",
+      "name": "Hisar Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Hisar",
+      "state": "Haryana",
+      "address": "Hisar, Haryana",
+      "phone": "+91-9831831939",
+      "beds": 205,
+      "lat": 29.181,
+      "lng": 75.7353
+    },
+    {
+      "id": "hosp-282",
+      "category": "Hospital",
+      "name": "Karnal Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Karnal",
+      "state": "Haryana",
+      "address": "Karnal, Haryana",
+      "phone": "+91-9828240415",
+      "beds": 465,
+      "lat": 29.6813,
+      "lng": 76.9661
+    },
+    {
+      "id": "hosp-283",
+      "category": "Hospital",
+      "name": "Shimla Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "address": "Shimla, Himachal Pradesh",
+      "phone": "+91-9830992418",
+      "beds": 355,
+      "lat": 31.0684,
+      "lng": 77.1668
+    },
+    {
+      "id": "hosp-284",
+      "category": "Hospital",
+      "name": "Dharamshala Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "address": "Dharamshala, Himachal Pradesh",
+      "phone": "+91-9831182480",
+      "beds": 500,
+      "lat": 32.1969,
+      "lng": 76.3642
+    },
+    {
+      "id": "hosp-285",
+      "category": "Hospital",
+      "name": "Mandi Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Mandi",
+      "state": "Himachal Pradesh",
+      "address": "Mandi, Himachal Pradesh",
+      "phone": "+91-9830111941",
+      "beds": 95,
+      "lat": 31.6107,
+      "lng": 76.9463
+    },
+    {
+      "id": "hosp-286",
+      "category": "Hospital",
+      "name": "Solan City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Solan",
+      "state": "Himachal Pradesh",
+      "address": "Solan, Himachal Pradesh",
+      "phone": "+91-9830164425",
+      "beds": 190,
+      "lat": 30.8649,
+      "lng": 77.1378
+    },
+    {
+      "id": "hosp-287",
+      "category": "Hospital",
+      "name": "Dehradun Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "address": "Dehradun, Uttarakhand",
+      "phone": "+91-9829016373",
+      "beds": 450,
+      "lat": 30.3501,
+      "lng": 78.0719
+    },
+    {
+      "id": "hosp-288",
+      "category": "Hospital",
+      "name": "Dehradun Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "address": "Dehradun, Uttarakhand",
+      "phone": "+91-9827889251",
+      "beds": 395,
+      "lat": 30.3496,
+      "lng": 78.0521
+    },
+    {
+      "id": "hosp-289",
+      "category": "Hospital",
+      "name": "Haridwar Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "address": "Haridwar, Uttarakhand",
+      "phone": "+91-9830332291",
+      "beds": 340,
+      "lat": 29.9547,
+      "lng": 78.1508
+    },
+    {
+      "id": "hosp-290",
+      "category": "Hospital",
+      "name": "Haridwar Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "address": "Haridwar, Uttarakhand",
+      "phone": "+91-9829537176",
+      "beds": 375,
+      "lat": 29.9464,
+      "lng": 78.1331
+    },
+    {
+      "id": "hosp-291",
+      "category": "Hospital",
+      "name": "Haldwani Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Haldwani",
+      "state": "Uttarakhand",
+      "address": "Haldwani, Uttarakhand",
+      "phone": "+91-9827844916",
+      "beds": 80,
+      "lat": 29.2234,
+      "lng": 79.4783
+    },
+    {
+      "id": "hosp-292",
+      "category": "Hospital",
+      "name": "Rishikesh LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "address": "Rishikesh, Uttarakhand",
+      "phone": "+91-9832605711",
+      "beds": 80,
+      "lat": 30.0936,
+      "lng": 78.2952
+    },
+    {
+      "id": "hosp-293",
+      "category": "Hospital",
+      "name": "Rishikesh Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "address": "Rishikesh, Uttarakhand",
+      "phone": "+91-9830739352",
+      "beds": 125,
+      "lat": 30.0924,
+      "lng": 78.2917
+    },
+    {
+      "id": "hosp-294",
+      "category": "Hospital",
+      "name": "Srinagar Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "address": "Srinagar, Jammu and Kashmir",
+      "phone": "+91-9831442376",
+      "beds": 380,
+      "lat": 34.0628,
+      "lng": 74.7685
+    },
+    {
+      "id": "hosp-295",
+      "category": "Hospital",
+      "name": "Jammu Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "address": "Jammu, Jammu and Kashmir",
+      "phone": "+91-9830314195",
+      "beds": 360,
+      "lat": 32.6821,
+      "lng": 74.8903
+    },
+    {
+      "id": "hosp-296",
+      "category": "Hospital",
+      "name": "Jammu Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "address": "Jammu, Jammu and Kashmir",
+      "phone": "+91-9831787167",
+      "beds": 515,
+      "lat": 32.7408,
+      "lng": 74.8183
+    },
+    {
+      "id": "hosp-297",
+      "category": "Hospital",
+      "name": "Anantnag Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Anantnag",
+      "state": "Jammu and Kashmir",
+      "address": "Anantnag, Jammu and Kashmir",
+      "phone": "+91-9831838227",
+      "beds": 65,
+      "lat": 33.7431,
+      "lng": 75.1065
+    },
+    {
+      "id": "hosp-298",
+      "category": "Hospital",
+      "name": "Leh Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Leh",
+      "state": "Ladakh",
+      "address": "Leh, Ladakh",
+      "phone": "+91-9831648411",
+      "beds": 110,
+      "lat": 34.1383,
+      "lng": 77.5654
+    },
+    {
+      "id": "hosp-299",
+      "category": "Hospital",
+      "name": "Leh Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Leh",
+      "state": "Ladakh",
+      "address": "Leh, Ladakh",
+      "phone": "+91-9830604632",
+      "beds": 205,
+      "lat": 34.1368,
+      "lng": 77.6168
+    },
+    {
+      "id": "hosp-300",
+      "category": "Hospital",
+      "name": "Kargil Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Kargil",
+      "state": "Ladakh",
+      "address": "Kargil, Ladakh",
+      "phone": "+91-9826303338",
+      "beds": 465,
+      "lat": 34.5768,
+      "lng": 76.0944
+    },
+    {
+      "id": "hosp-301",
+      "category": "Hospital",
+      "name": "Guwahati Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Guwahati",
+      "state": "Assam",
+      "address": "Guwahati, Assam",
+      "phone": "+91-9827443144",
+      "beds": 355,
+      "lat": 26.1541,
+      "lng": 91.7285
+    },
+    {
+      "id": "hosp-302",
+      "category": "Hospital",
+      "name": "Dibrugarh Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Dibrugarh",
+      "state": "Assam",
+      "address": "Dibrugarh, Assam",
+      "phone": "+91-9829249116",
+      "beds": 500,
+      "lat": 27.4957,
+      "lng": 94.8772
+    },
+    {
+      "id": "hosp-303",
+      "category": "Hospital",
+      "name": "Silchar Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Silchar",
+      "state": "Assam",
+      "address": "Silchar, Assam",
+      "phone": "+91-9826126041",
+      "beds": 95,
+      "lat": 24.8081,
+      "lng": 92.8225
+    },
+    {
+      "id": "hosp-304",
+      "category": "Hospital",
+      "name": "Jorhat City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Jorhat",
+      "state": "Assam",
+      "address": "Jorhat, Assam",
+      "phone": "+91-9827446375",
+      "beds": 190,
+      "lat": 26.7066,
+      "lng": 94.1858
+    },
+    {
+      "id": "hosp-305",
+      "category": "Hospital",
+      "name": "Tezpur Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Tezpur",
+      "state": "Assam",
+      "address": "Tezpur, Assam",
+      "phone": "+91-9831956662",
+      "beds": 450,
+      "lat": 26.6373,
+      "lng": 92.7483
+    },
+    {
+      "id": "hosp-306",
+      "category": "Hospital",
+      "name": "Tezpur Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Tezpur",
+      "state": "Assam",
+      "address": "Tezpur, Assam",
+      "phone": "+91-9830165797",
+      "beds": 395,
+      "lat": 26.6466,
+      "lng": 92.7592
+    },
+    {
+      "id": "hosp-307",
+      "category": "Hospital",
+      "name": "Nagaon Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Nagaon",
+      "state": "Assam",
+      "address": "Nagaon, Assam",
+      "phone": "+91-9832696773",
+      "beds": 340,
+      "lat": 26.3647,
+      "lng": 92.684
+    },
+    {
+      "id": "hosp-308",
+      "category": "Hospital",
+      "name": "Nagaon Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Nagaon",
+      "state": "Assam",
+      "address": "Nagaon, Assam",
+      "phone": "+91-9829044885",
+      "beds": 375,
+      "lat": 26.3615,
+      "lng": 92.6709
+    },
+    {
+      "id": "hosp-309",
+      "category": "Hospital",
+      "name": "Shillong Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "address": "Shillong, Meghalaya",
+      "phone": "+91-9828355991",
+      "beds": 80,
+      "lat": 25.5752,
+      "lng": 91.8553
+    },
+    {
+      "id": "hosp-310",
+      "category": "Hospital",
+      "name": "Tura LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Tura",
+      "state": "Meghalaya",
+      "address": "Tura, Meghalaya",
+      "phone": "+91-9831689476",
+      "beds": 80,
+      "lat": 25.521,
+      "lng": 90.2092
+    },
+    {
+      "id": "hosp-311",
+      "category": "Hospital",
+      "name": "Tura Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Tura",
+      "state": "Meghalaya",
+      "address": "Tura, Meghalaya",
+      "phone": "+91-9829143344",
+      "beds": 125,
+      "lat": 25.5268,
+      "lng": 90.1837
+    },
+    {
+      "id": "hosp-312",
+      "category": "Hospital",
+      "name": "Udaipur Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Udaipur",
+      "state": "Tripura",
+      "address": "Udaipur, Tripura",
+      "phone": "+91-9832853492",
+      "beds": 380,
+      "lat": 23.5711,
+      "lng": 91.4462
+    },
+    {
+      "id": "hosp-313",
+      "category": "Hospital",
+      "name": "Imphal Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Imphal",
+      "state": "Manipur",
+      "address": "Imphal, Manipur",
+      "phone": "+91-9828388053",
+      "beds": 360,
+      "lat": 24.8192,
+      "lng": 93.9274
+    },
+    {
+      "id": "hosp-314",
+      "category": "Hospital",
+      "name": "Imphal Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Imphal",
+      "state": "Manipur",
+      "address": "Imphal, Manipur",
+      "phone": "+91-9832328915",
+      "beds": 515,
+      "lat": 24.8391,
+      "lng": 93.9117
+    },
+    {
+      "id": "hosp-315",
+      "category": "Hospital",
+      "name": "Churachandpur Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Churachandpur",
+      "state": "Manipur",
+      "address": "Churachandpur, Manipur",
+      "phone": "+91-9826757644",
+      "beds": 65,
+      "lat": 24.3034,
+      "lng": 93.6842
+    },
+    {
+      "id": "hosp-316",
+      "category": "Hospital",
+      "name": "Aizawl Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "address": "Aizawl, Mizoram",
+      "phone": "+91-9832686796",
+      "beds": 110,
+      "lat": 23.7135,
+      "lng": 92.7381
+    },
+    {
+      "id": "hosp-317",
+      "category": "Hospital",
+      "name": "Aizawl Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "address": "Aizawl, Mizoram",
+      "phone": "+91-9826687263",
+      "beds": 205,
+      "lat": 23.7402,
+      "lng": 92.6859
+    },
+    {
+      "id": "hosp-318",
+      "category": "Hospital",
+      "name": "Lunglei Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Lunglei",
+      "state": "Mizoram",
+      "address": "Lunglei, Mizoram",
+      "phone": "+91-9826472824",
+      "beds": 465,
+      "lat": 22.8544,
+      "lng": 92.7577
+    },
+    {
+      "id": "hosp-319",
+      "category": "Hospital",
+      "name": "Kohima Central Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "address": "Kohima, Nagaland",
+      "phone": "+91-9830717483",
+      "beds": 355,
+      "lat": 25.6719,
+      "lng": 94.1143
+    },
+    {
+      "id": "hosp-320",
+      "category": "Hospital",
+      "name": "Dimapur Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Dimapur",
+      "state": "Nagaland",
+      "address": "Dimapur, Nagaland",
+      "phone": "+91-9830599772",
+      "beds": 500,
+      "lat": 25.9045,
+      "lng": 93.7648
+    },
+    {
+      "id": "hosp-321",
+      "category": "Hospital",
+      "name": "Itanagar Central LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "address": "Itanagar, Arunachal Pradesh",
+      "phone": "+91-9831184671",
+      "beds": 95,
+      "lat": 27.079,
+      "lng": 93.6025
+    },
+    {
+      "id": "hosp-322",
+      "category": "Hospital",
+      "name": "Pasighat City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Pasighat",
+      "state": "Arunachal Pradesh",
+      "address": "Pasighat, Arunachal Pradesh",
+      "phone": "+91-9826367353",
+      "beds": 190,
+      "lat": 28.0455,
+      "lng": 95.3036
+    },
+    {
+      "id": "hosp-323",
+      "category": "Hospital",
+      "name": "Tawang Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Tawang",
+      "state": "Arunachal Pradesh",
+      "address": "Tawang, Arunachal Pradesh",
+      "phone": "+91-9832888763",
+      "beds": 450,
+      "lat": 27.5818,
+      "lng": 91.8195
+    },
+    {
+      "id": "hosp-324",
+      "category": "Hospital",
+      "name": "Tawang Central Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Tawang",
+      "state": "Arunachal Pradesh",
+      "address": "Tawang, Arunachal Pradesh",
+      "phone": "+91-9833094625",
+      "beds": 395,
+      "lat": 27.5669,
+      "lng": 91.8724
+    },
+    {
+      "id": "hosp-325",
+      "category": "Hospital",
+      "name": "Gangtok Manipal Multispeciality Healthcare",
+      "type": "Multispeciality Hospital",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "address": "Gangtok, Sikkim",
+      "phone": "+91-9829153096",
+      "beds": 340,
+      "lat": 27.2945,
+      "lng": 88.6223
+    },
+    {
+      "id": "hosp-326",
+      "category": "Hospital",
+      "name": "Gangtok Central Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "address": "Gangtok, Sikkim",
+      "phone": "+91-9832577992",
+      "beds": 375,
+      "lat": 27.328,
+      "lng": 88.6187
+    },
+    {
+      "id": "hosp-327",
+      "category": "Hospital",
+      "name": "Namchi Central Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Namchi",
+      "state": "Sikkim",
+      "address": "Namchi, Sikkim",
+      "phone": "+91-9828648742",
+      "beds": 80,
+      "lat": 27.1949,
+      "lng": 88.3776
+    },
+    {
+      "id": "hosp-328",
+      "category": "Hospital",
+      "name": "Panaji LifeLine Ortho & Trauma Nursing Home",
+      "type": "Nursing Home",
+      "city": "Panaji",
+      "state": "Goa",
+      "address": "Panaji, Goa",
+      "phone": "+91-9826478534",
+      "beds": 80,
+      "lat": 15.5004,
+      "lng": 73.8279
+    },
+    {
+      "id": "hosp-329",
+      "category": "Hospital",
+      "name": "Panaji Central Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Panaji",
+      "state": "Goa",
+      "address": "Panaji, Goa",
+      "phone": "+91-9832991847",
+      "beds": 125,
+      "lat": 15.4864,
+      "lng": 73.8558
+    },
+    {
+      "id": "hosp-330",
+      "category": "Hospital",
+      "name": "Puducherry Fortis Memorial & Trauma Institute",
+      "type": "Super Speciality Hospital",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "address": "Puducherry, Puducherry",
+      "phone": "+91-9830376304",
+      "beds": 380,
+      "lat": 11.936,
+      "lng": 79.8028
+    },
+    {
+      "id": "hosp-331",
+      "category": "Hospital",
+      "name": "Port Blair Narayana Multispeciality & Cardiac Care",
+      "type": "Cardiac & Multispeciality",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "address": "Port Blair, Andaman and Nicobar Islands",
+      "phone": "+91-9828845443",
+      "beds": 360,
+      "lat": 11.6039,
+      "lng": 92.7183
+    },
+    {
+      "id": "hosp-332",
+      "category": "Hospital",
+      "name": "Port Blair Central Medanta Critical Care & Research Centre",
+      "type": "Super Speciality Hospital",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "address": "Port Blair, Andaman and Nicobar Islands",
+      "phone": "+91-9831307193",
+      "beds": 515,
+      "lat": 11.6395,
+      "lng": 92.6862
+    },
+    {
+      "id": "hosp-333",
+      "category": "Hospital",
+      "name": "Kavaratti Care & Cure Maternity Nursing Home",
+      "type": "Nursing Home",
+      "city": "Kavaratti",
+      "state": "Lakshadweep",
+      "address": "Kavaratti, Lakshadweep",
+      "phone": "+91-9826815625",
+      "beds": 65,
+      "lat": 10.5726,
+      "lng": 72.5967
+    },
+    {
+      "id": "hosp-334",
+      "category": "Hospital",
+      "name": "Daman Sunrise Mother & Child Care Hospital",
+      "type": "Specialty Hospital",
+      "city": "Daman",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "address": "Daman, Dadra and Nagar Haveli and Daman and Diu",
+      "phone": "+91-9833641643",
+      "beds": 110,
+      "lat": 20.4175,
+      "lng": 72.8469
+    },
+    {
+      "id": "hosp-335",
+      "category": "Hospital",
+      "name": "Daman Central City Heart & Neuro Super Speciality",
+      "type": "Super Speciality Hospital",
+      "city": "Daman",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "address": "Daman, Dadra and Nagar Haveli and Daman and Diu",
+      "phone": "+91-9826730297",
+      "beds": 205,
+      "lat": 20.4066,
+      "lng": 72.8013
+    },
+    {
+      "id": "hosp-336",
+      "category": "Hospital",
+      "name": "Silvassa Central Apollo Multispeciality Hospital",
+      "type": "Multispeciality Hospital",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "address": "Silvassa, Dadra and Nagar Haveli and Daman and Diu",
+      "phone": "+91-9831616839",
+      "beds": 465,
+      "lat": 20.2595,
+      "lng": 73.0223
+    },
+    {
+      "id": "amb-337",
+      "category": "Ambulance",
+      "name": "Fortis Hospital Anandapur Emergency Ambulance",
+      "hospital": "Fortis Hospital Anandapur, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "105711",
+      "website": "https://www.fortishealthcare.com",
+      "lat": 22.5174,
+      "lng": 88.3976
+    },
+    {
+      "id": "amb-338",
+      "category": "Ambulance",
+      "name": "St. John Ambulance Association (HQ), Kolkata",
+      "hospital": "St. John Ambulance Association, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-22484775",
+      "website": "https://www.stjohnindia.org",
+      "lat": 22.5411,
+      "lng": 88.3514
+    },
+    {
+      "id": "amb-339",
+      "category": "Ambulance",
+      "name": "Relief Medical Ambulance Services, Kolkata",
+      "hospital": "Relief Medical Services, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24754169",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5186,
+      "lng": 88.3478
+    },
+    {
+      "id": "amb-340",
+      "category": "Ambulance",
+      "name": "LifeCare Medical Ambulance Services, Kolkata",
+      "hospital": "LifeCare Medical Services, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24754628",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5215,
+      "lng": 88.3522
+    },
+    {
+      "id": "amb-341",
+      "category": "Ambulance",
+      "name": "Dhanwantry Ambulance Service, Kolkata",
+      "hospital": "Dhanwantry Ambulance, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24495594",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5024,
+      "lng": 88.3489
+    },
+    {
+      "id": "amb-342",
+      "category": "Ambulance",
+      "name": "Peerless Hospital 24x7 Ambulance Desk, Kolkata",
+      "hospital": "Peerless Hospital & B.K. Roy Research Foundation",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-40111222",
+      "website": "https://www.peerlessone.in",
+      "lat": 22.4956,
+      "lng": 88.3937
+    },
+    {
+      "id": "amb-343",
+      "category": "Ambulance",
+      "name": "Medica Superspecialty Emergency Ambulance, Kolkata",
+      "hospital": "Medica Superspecialty Hospital, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-66520000",
+      "website": "https://www.medicahospitals.in",
+      "lat": 22.4926,
+      "lng": 88.3958
+    },
+    {
+      "id": "amb-344",
+      "category": "Ambulance",
+      "name": "Manipal Hospitals Salt Lake Emergency Desk, Kolkata",
+      "hospital": "Manipal Hospitals Salt Lake, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com",
+      "lat": 22.5781,
+      "lng": 88.4076
+    },
+    {
+      "id": "amb-345",
+      "category": "Ambulance",
+      "name": "Howrah District Hospital Emergency & Ambulance Desk",
+      "hospital": "Howrah District Hospital",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "phone": "033-26411227",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5958,
+      "lng": 88.2636
+    },
+    {
+      "id": "amb-346",
+      "category": "Ambulance",
+      "name": "Barrackpore Sub-Divisional Hospital Emergency Desk",
+      "hospital": "Barrackpore Hospital, North 24 Parganas",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "phone": "033-25921212",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.7474,
+      "lng": 88.3627
+    },
+    {
+      "id": "amb-347",
+      "category": "Ambulance",
+      "name": "Barasat District Hospital Emergency Desk",
+      "hospital": "Barasat Government Medical College & Hospital",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "phone": "033-25840347",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.7204,
+      "lng": 88.4812
+    },
+    {
+      "id": "amb-348",
+      "category": "Ambulance",
+      "name": "Kalyani Gandhi Memorial Hospital Emergency Desk",
+      "hospital": "College of Medicine & JNM Hospital, Kalyani",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "phone": "033-25898433",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.9751,
+      "lng": 88.4345
+    },
+    {
+      "id": "amb-349",
+      "category": "Ambulance",
+      "name": "Durgapur Sub-Divisional Hospital Emergency Desk",
+      "hospital": "Durgapur Sub-Divisional Hospital",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "phone": "0343-2533951",
+      "website": "https://wbhealth.gov.in",
+      "lat": 23.5204,
+      "lng": 87.3119
+    },
+    {
+      "id": "amb-350",
+      "category": "Ambulance",
+      "name": "Asansol District Hospital Emergency Desk",
+      "hospital": "Asansol District Hospital",
+      "city": "Asansol",
+      "state": "West Bengal",
+      "phone": "0341-2214601",
+      "website": "https://wbhealth.gov.in",
+      "lat": 23.6739,
+      "lng": 86.9524
+    },
+    {
+      "id": "amb-351",
+      "category": "Ambulance",
+      "name": "North Bengal Medical College Emergency Desk, Siliguri",
+      "hospital": "North Bengal Medical College & Hospital",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "phone": "0353-2585174",
+      "website": "https://wbhealth.gov.in",
+      "lat": 26.7271,
+      "lng": 88.3953
+    },
+    {
+      "id": "amb-352",
+      "category": "Ambulance",
+      "name": "AIIMS New Delhi Main & Emergency Control",
+      "hospital": "All India Institute of Medical Sciences, New Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-26588500",
+      "website": "https://www.aiims.edu",
+      "lat": 28.5672,
+      "lng": 77.21
+    },
+    {
+      "id": "amb-353",
+      "category": "Ambulance",
+      "name": "Fortis Escorts Heart Institute Emergency Desk",
+      "hospital": "Fortis Escorts Heart Institute, Okhla",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-47135000",
+      "website": "https://www.fortishealthcare.com",
+      "lat": 28.5616,
+      "lng": 77.2786
+    },
+    {
+      "id": "amb-354",
+      "category": "Ambulance",
+      "name": "Sir Ganga Ram Hospital Emergency & Ambulance",
+      "hospital": "Sir Ganga Ram Hospital, Rajinder Nagar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-25750000",
+      "website": "https://sgrh.com",
+      "lat": 28.6412,
+      "lng": 77.1904
+    },
+    {
+      "id": "amb-355",
+      "category": "Ambulance",
+      "name": "Max Super Speciality Hospital Saket Emergency",
+      "hospital": "Max Super Speciality Hospital, Saket",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-26515050",
+      "website": "https://www.maxhealthcare.in",
+      "lat": 28.5276,
+      "lng": 77.2116
+    },
+    {
+      "id": "amb-356",
+      "category": "Ambulance",
+      "name": "Medanta The Medicity Emergency & Ambulance, Gurugram",
+      "hospital": "Medanta - The Medicity",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "phone": "0124-4141414",
+      "website": "https://www.medanta.org",
+      "lat": 28.4395,
+      "lng": 77.0419
+    },
+    {
+      "id": "amb-357",
+      "category": "Ambulance",
+      "name": "St. John Ambulance Maharashtra HQ, Mumbai",
+      "hospital": "St. John Ambulance Association, Mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-22662028",
+      "website": "https://www.stjohnindia.org",
+      "lat": 18.9322,
+      "lng": 72.8322
+    },
+    {
+      "id": "amb-358",
+      "category": "Ambulance",
+      "name": "Lilavati Hospital Emergency & Ambulance, Mumbai",
+      "hospital": "Lilavati Hospital & Research Centre, Bandra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-26751000",
+      "website": "https://www.lilavatihospital.com",
+      "lat": 19.0509,
+      "lng": 72.8286
+    },
+    {
+      "id": "amb-359",
+      "category": "Ambulance",
+      "name": "Kokilaben Dhirubhai Ambani Hospital Emergency, Mumbai",
+      "hospital": "Kokilaben Hospital, Andheri West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-30999999",
+      "website": "https://www.kokilabenhospital.com",
+      "lat": 19.1311,
+      "lng": 72.8266
+    },
+    {
+      "id": "amb-360",
+      "category": "Ambulance",
+      "name": "Ruby Hall Clinic Emergency & Ambulance, Pune",
+      "hospital": "Ruby Hall Clinic, Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "phone": "020-26163391",
+      "website": "https://rubyhall.com",
+      "lat": 18.5335,
+      "lng": 73.8794
+    },
+    {
+      "id": "amb-361",
+      "category": "Ambulance",
+      "name": "Wockhardt Hospitals Emergency Desk, Nagpur",
+      "hospital": "Wockhardt Super Speciality Hospital, Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "phone": "0712-6624444",
+      "website": "https://www.wockhardthospitals.com",
+      "lat": 21.1539,
+      "lng": 79.0691
+    },
+    {
+      "id": "amb-362",
+      "category": "Ambulance",
+      "name": "Manipal Hospital Old Airport Rd Emergency, Bengaluru",
+      "hospital": "Manipal Hospitals, Bengaluru",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com",
+      "lat": 12.9585,
+      "lng": 77.6484
+    },
+    {
+      "id": "amb-363",
+      "category": "Ambulance",
+      "name": "Narayana Health City Emergency & Ambulance, Bengaluru",
+      "hospital": "Narayana Institute of Cardiac Sciences, Bommasandra",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "phone": "080-71222222",
+      "website": "https://www.narayanahealth.org",
+      "lat": 12.8065,
+      "lng": 77.6939
+    },
+    {
+      "id": "amb-364",
+      "category": "Ambulance",
+      "name": "K.R. Hospital & Mysore Medical Emergency Desk",
+      "hospital": "Krishnarajendra Hospital, Mysuru",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "phone": "0821-2421652",
+      "website": "https://karunadu.karnataka.gov.in",
+      "lat": 12.3137,
+      "lng": 76.6476
+    },
+    {
+      "id": "amb-365",
+      "category": "Ambulance",
+      "name": "KMC Hospital Attavar Emergency Desk, Mangaluru",
+      "hospital": "Kasturba Medical College Hospital, Mangaluru",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "phone": "0824-2444590",
+      "website": "https://manipal.edu",
+      "lat": 12.8669,
+      "lng": 74.843
+    },
+    {
+      "id": "amb-366",
+      "category": "Ambulance",
+      "name": "Apollo Hospitals Greams Rd Emergency Desk, Chennai",
+      "hospital": "Apollo Hospitals, Greams Lane",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "phone": "044-28290200",
+      "website": "https://www.apollohospitals.com",
+      "lat": 13.063,
+      "lng": 80.2518
+    },
+    {
+      "id": "amb-367",
+      "category": "Ambulance",
+      "name": "MIOT International Emergency & Ambulance, Chennai",
+      "hospital": "MIOT International, Manapakkam",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "phone": "044-22492250",
+      "website": "https://www.miotinternational.com",
+      "lat": 13.0235,
+      "lng": 80.1842
+    },
+    {
+      "id": "amb-368",
+      "category": "Ambulance",
+      "name": "PSG Hospitals Emergency & Ambulance, Coimbatore",
+      "hospital": "PSG Institute of Medical Sciences & Research",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "phone": "0422-2570170",
+      "website": "https://www.psghospitals.com",
+      "lat": 11.0189,
+      "lng": 77.0085
+    },
+    {
+      "id": "amb-369",
+      "category": "Ambulance",
+      "name": "Meenakshi Mission Hospital Emergency, Madurai",
+      "hospital": "Meenakshi Mission Hospital & Research Centre",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "phone": "0452-2588741",
+      "website": "https://www.mmhrc.in",
+      "lat": 9.9565,
+      "lng": 78.1538
+    },
+    {
+      "id": "amb-370",
+      "category": "Ambulance",
+      "name": "CMC Vellore Emergency & Casualty Desk",
+      "hospital": "Christian Medical College, Vellore",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "phone": "0416-2222102",
+      "website": "https://www.cmch-vellore.edu",
+      "lat": 12.9248,
+      "lng": 79.1353
+    },
+    {
+      "id": "amb-371",
+      "category": "Ambulance",
+      "name": "Amrita Hospital Emergency & Ambulance, Kochi",
+      "hospital": "Amrita Institute of Medical Sciences, Kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "phone": "0484-2851234",
+      "website": "https://www.amritahospitals.org",
+      "lat": 10.0339,
+      "lng": 76.2918
+    },
+    {
+      "id": "amb-372",
+      "category": "Ambulance",
+      "name": "KIMS Health Emergency & Ambulance, Thiruvananthapuram",
+      "hospital": "KIMS Health, Anayara",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "phone": "0471-2941400",
+      "website": "https://www.kimshealth.org",
+      "lat": 8.5165,
+      "lng": 76.9122
+    },
+    {
+      "id": "amb-373",
+      "category": "Ambulance",
+      "name": "Baby Memorial Hospital Emergency, Kozhikode",
+      "hospital": "Baby Memorial Hospital, Kozhikode",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "phone": "0495-2723272",
+      "website": "https://www.bmh.edu.in",
+      "lat": 11.2649,
+      "lng": 75.7867
+    },
+    {
+      "id": "amb-374",
+      "category": "Ambulance",
+      "name": "Yashoda Hospitals Emergency & Ambulance, Hyderabad",
+      "hospital": "Yashoda Hospitals, Secunderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "phone": "040-45674567",
+      "website": "https://www.yashodahospitals.com",
+      "lat": 17.4399,
+      "lng": 78.4983
+    },
+    {
+      "id": "amb-375",
+      "category": "Ambulance",
+      "name": "Care Hospitals Banjara Hills Emergency, Hyderabad",
+      "hospital": "CARE Hospitals, Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "phone": "040-61656565",
+      "website": "https://www.carehospitals.com",
+      "lat": 17.4126,
+      "lng": 78.4482
+    },
+    {
+      "id": "amb-376",
+      "category": "Ambulance",
+      "name": "SevenHills Hospital Emergency Desk, Visakhapatnam",
+      "hospital": "SevenHills Hospital, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "phone": "0891-6677777",
+      "website": "https://www.sevenhillshospital.com",
+      "lat": 17.7382,
+      "lng": 83.3156
+    },
+    {
+      "id": "amb-377",
+      "category": "Ambulance",
+      "name": "Ramesh Hospitals Emergency & Ambulance, Vijayawada",
+      "hospital": "Ramesh Hospitals, Vijayawada",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "phone": "0866-2495000",
+      "website": "https://www.rameshospitals.com",
+      "lat": 16.5175,
+      "lng": 80.6256
+    },
+    {
+      "id": "amb-378",
+      "category": "Ambulance",
+      "name": "Zydus Hospitals Emergency & Ambulance, Ahmedabad",
+      "hospital": "Zydus Hospitals, SG Highway",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "phone": "079-66190200",
+      "website": "https://zydushospitals.com",
+      "lat": 23.0637,
+      "lng": 72.5023
+    },
+    {
+      "id": "amb-379",
+      "category": "Ambulance",
+      "name": "Kiran Multi Super Speciality Emergency, Surat",
+      "hospital": "Kiran Multi Super Speciality Hospital, Surat",
+      "city": "Surat",
+      "state": "Gujarat",
+      "phone": "0261-7161111",
+      "website": "https://www.kiranmedicalcollege.com",
+      "lat": 21.2248,
+      "lng": 72.8902
+    },
+    {
+      "id": "amb-380",
+      "category": "Ambulance",
+      "name": "Fortis Escorts Hospital Emergency, Jaipur",
+      "hospital": "Fortis Escorts Hospital, Malviya Nagar",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "phone": "0141-2547000",
+      "website": "https://www.fortishealthcare.com",
+      "lat": 26.8548,
+      "lng": 75.8058
+    },
+    {
+      "id": "amb-381",
+      "category": "Ambulance",
+      "name": "Medanta Hospital Lucknow Emergency & Ambulance",
+      "hospital": "Medanta Super Speciality Hospital, Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "phone": "0522-4505050",
+      "website": "https://www.medanta.org",
+      "lat": 26.8351,
+      "lng": 81.0085
+    },
+    {
+      "id": "amb-382",
+      "category": "Ambulance",
+      "name": "KIMS Hospital Emergency & Ambulance, Bhubaneswar",
+      "hospital": "Kalinga Institute of Medical Sciences, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "phone": "0674-2304400",
+      "website": "https://kims.kiit.ac.in",
+      "lat": 20.3547,
+      "lng": 85.8195
+    },
+    {
+      "id": "amb-383",
+      "category": "Ambulance",
+      "name": "Paras HMRI Hospital Emergency Desk, Patna",
+      "hospital": "Paras HMRI Hospital, Bailey Rd",
+      "city": "Patna",
+      "state": "Bihar",
+      "phone": "0612-7107777",
+      "website": "https://www.parashospitals.com",
+      "lat": 25.5998,
+      "lng": 85.0934
+    },
+    {
+      "id": "amb-384",
+      "category": "Ambulance",
+      "name": "Rajendra Institute of Medical Sciences Emergency, Ranchi",
+      "hospital": "RIMS, Ranchi",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "phone": "0651-2541538",
+      "website": "https://www.rimsranchi.org",
+      "lat": 23.3687,
+      "lng": 85.3446
+    },
+    {
+      "id": "amb-385",
+      "category": "Ambulance",
+      "name": "Narayana Superspeciality Hospital Emergency, Guwahati",
+      "hospital": "Narayana Superspeciality Hospital, Amingaon",
+      "city": "Guwahati",
+      "state": "Assam",
+      "phone": "0361-7122222",
+      "website": "https://www.narayanahealth.org",
+      "lat": 26.1972,
+      "lng": 91.6894
+    },
+    {
+      "id": "amb-386",
+      "category": "Ambulance",
+      "name": "PGIMER Chandigarh Emergency & Trauma Desk",
+      "hospital": "Postgraduate Institute of Medical Education & Research",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "phone": "0172-2747585",
+      "website": "https://pgimer.edu.in",
+      "lat": 30.7649,
+      "lng": 76.7751
+    },
+    {
+      "id": "bb-387",
+      "category": "Blood Bank",
+      "name": "Central Blood Bank (IBTM & IH), Manicktala",
+      "type": "State Govt Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "205, Vivekananda Rd, Manicktala, Kolkata, West Bengal 700006",
+      "phone": "033-23510619",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available",
+      "lat": 22.5782,
+      "lng": 88.3695
+    },
+    {
+      "id": "bb-388",
+      "category": "Blood Bank",
+      "name": "Medical College & Hospital Blood Bank, Kolkata",
+      "type": "Medical College Blood Bank",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "88, College St, College Square, Kolkata, West Bengal 700073",
+      "phone": "033-22551538",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available",
+      "lat": 22.5592,
+      "lng": 88.3751
+    },
+    {
+      "id": "bb-389",
+      "category": "Blood Bank",
+      "name": "SSKM Hospital Blood Bank, Kolkata",
+      "type": "State Govt Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "244, A.J.C. Bose Rd, Kolkata, West Bengal 700020",
+      "phone": "033-22234147",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.5961,
+      "lng": 88.3471
+    },
+    {
+      "id": "bb-390",
+      "category": "Blood Bank",
+      "name": "R.G. Kar Medical College and Hospital Blood Bank, Kolkata",
+      "type": "Medical College Blood Bank",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "1, Khudiram Bose Sarani, Belgachia Rd, Kolkata, West Bengal 700004",
+      "phone": "033-25331277",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.5502,
+      "lng": 88.3415
+    },
+    {
+      "id": "bb-391",
+      "category": "Blood Bank",
+      "name": "Bhoruka Blood Bank, Kolkata",
+      "type": "Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "Kolkata, West Bengal",
+      "phone": "033-2456850",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.5793,
+      "lng": 88.3695
+    },
+    {
+      "id": "bb-392",
+      "category": "Blood Bank",
+      "name": "Howrah District Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "address": "10, 11 Biplabi Haren Ghosh Sarani, Kadamtala, Howrah, West Bengal 711101",
+      "phone": "033-26418818",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.6014,
+      "lng": 88.2692
+    },
+    {
+      "id": "bb-393",
+      "category": "Blood Bank",
+      "name": "Barasat District Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "address": "P.O. Barasat, North 24 Parganas, West Bengal 700124",
+      "phone": "033-25840347",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.726,
+      "lng": 88.4868
+    },
+    {
+      "id": "bb-394",
+      "category": "Blood Bank",
+      "name": "Barrackpore (Dr. B.N. Bose) S.D. Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "address": "Talpukur, Barrackpore, North 24 Parganas, West Bengal 700120",
+      "phone": "033-25923676",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.753,
+      "lng": 88.3683
+    },
+    {
+      "id": "bb-395",
+      "category": "Blood Bank",
+      "name": "Gandhi Memorial Hospital Blood Bank, Kalyani",
+      "type": "State Govt Blood Centre",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "address": "Alipore Rd, Kalyani, Nadia, West Bengal 741251",
+      "phone": "033-25898443",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 22.9807,
+      "lng": 88.4401
+    },
+    {
+      "id": "bb-396",
+      "category": "Blood Bank",
+      "name": "Siliguri Terrai Lions Blood Bank",
+      "type": "Blood Centre",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "0353-2548925",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 26.7327,
+      "lng": 88.4009
+    },
+    {
+      "id": "bb-397",
+      "category": "Blood Bank",
+      "name": "Rotary Blood Bank, Siliguri",
+      "type": "Blood Centre",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "0353-2513240",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 26.7137,
+      "lng": 88.4065
+    },
+    {
+      "id": "bb-398",
+      "category": "Blood Bank",
+      "name": "AIIMS Blood Bank, New Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Ansari Nagar, New Delhi",
+      "phone": "011-26594405",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available",
+      "lat": 28.6195,
+      "lng": 77.2146
+    },
+    {
+      "id": "bb-399",
+      "category": "Blood Bank",
+      "name": "Indian Red Cross Society Blood Centre, New Delhi",
+      "type": "Red Cross Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "1, Red Cross Road, New Delhi - 110001",
+      "phone": "011-23716441",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available",
+      "lat": 28.6005,
+      "lng": 77.2202
+    },
+    {
+      "id": "bb-400",
+      "category": "Blood Bank",
+      "name": "Lions Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-42258494",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.6374,
+      "lng": 77.1922
+    },
+    {
+      "id": "bb-401",
+      "category": "Blood Bank",
+      "name": "Rotary Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-29054066",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.5915,
+      "lng": 77.1866
+    },
+    {
+      "id": "bb-402",
+      "category": "Blood Bank",
+      "name": "White Cross Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-26831063",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.6206,
+      "lng": 77.2146
+    },
+    {
+      "id": "bb-403",
+      "category": "Blood Bank",
+      "name": "Pitampura Blood Bank, Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Pitampura, Delhi",
+      "phone": "011-27011212",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.5982,
+      "lng": 77.2202
+    },
+    {
+      "id": "bb-404",
+      "category": "Blood Bank",
+      "name": "Sir Ganga Ram Hospital Blood Bank, New Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Rajinder Nagar, New Delhi",
+      "phone": "011-42251800",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.6307,
+      "lng": 77.1922
+    },
+    {
+      "id": "bb-405",
+      "category": "Blood Bank",
+      "name": "Lal Bahadur Shastri Hospital Blood Bank, Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Delhi",
+      "phone": "011-22786688",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.587,
+      "lng": 77.1866
+    },
+    {
+      "id": "bb-406",
+      "category": "Blood Bank",
+      "name": "Dharamshila Cancer Foundation Blood Bank, Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Delhi",
+      "phone": "011-43066424",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.6217,
+      "lng": 77.2146
+    },
+    {
+      "id": "bb-407",
+      "category": "Blood Bank",
+      "name": "Ashirwad Blood Bank (Dadar), Mumbai",
+      "type": "Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Dadar, Mumbai, Maharashtra",
+      "phone": "022-24154826",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0816,
+      "lng": 72.8833
+    },
+    {
+      "id": "bb-408",
+      "category": "Blood Bank",
+      "name": "St. George Blood Bank (Byculla), Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Byculla, Mumbai, Maharashtra",
+      "phone": "022-22620344",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0626,
+      "lng": 72.8889
+    },
+    {
+      "id": "bb-409",
+      "category": "Blood Bank",
+      "name": "Sir J.J. Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Mumbai, Maharashtra",
+      "phone": "022-23739400",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0995,
+      "lng": 72.8609
+    },
+    {
+      "id": "bb-410",
+      "category": "Blood Bank",
+      "name": "G.T. Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "L.T. Marg, Mumbai, Maharashtra",
+      "phone": "022-22621464",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0536,
+      "lng": 72.8553
+    },
+    {
+      "id": "bb-411",
+      "category": "Blood Bank",
+      "name": "Navjivan Blood Bank (Borivali), Mumbai",
+      "type": "Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Borivali, Mumbai, Maharashtra",
+      "phone": "022-28935133",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0827,
+      "lng": 72.8833
+    },
+    {
+      "id": "bb-412",
+      "category": "Blood Bank",
+      "name": "Indian Red Cross Society Blood Bank, Mumbai",
+      "type": "Red Cross Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Shaheed Bhagat Singh Marg, Mumbai, Maharashtra",
+      "phone": "022-22663195",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0603,
+      "lng": 72.8889
+    },
+    {
+      "id": "bb-413",
+      "category": "Blood Bank",
+      "name": "Kokilaben Dhirubhai Ambani Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Andheri, Mumbai, Maharashtra",
+      "phone": "022-30900900",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0928,
+      "lng": 72.8609
+    },
+    {
+      "id": "bb-414",
+      "category": "Blood Bank",
+      "name": "Tata Memorial Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Parel, Mumbai, Maharashtra",
+      "phone": "022-24127096",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 19.0491,
+      "lng": 72.8553
+    },
+    {
+      "id": "bb-415",
+      "category": "Blood Bank",
+      "name": "Lions Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-22266807",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9772,
+      "lng": 77.6002
+    },
+    {
+      "id": "bb-416",
+      "category": "Blood Bank",
+      "name": "Naveen Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26341907",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9582,
+      "lng": 77.6058
+    },
+    {
+      "id": "bb-417",
+      "category": "Blood Bank",
+      "name": "Navarang Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-23521233",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9951,
+      "lng": 77.5778
+    },
+    {
+      "id": "bb-418",
+      "category": "Blood Bank",
+      "name": "Unique Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26700685",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9492,
+      "lng": 77.5722
+    },
+    {
+      "id": "bb-419",
+      "category": "Blood Bank",
+      "name": "Grace Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-23336608",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9783,
+      "lng": 77.6002
+    },
+    {
+      "id": "bb-420",
+      "category": "Blood Bank",
+      "name": "BKF Voluntary Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26392697",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 12.9559,
+      "lng": 77.6058
+    },
+    {
+      "id": "bb-421",
+      "category": "Blood Bank",
+      "name": "Indian Red Cross Society Blood Bank, Chennai",
+      "type": "Red Cross Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Egmore, Chennai, Tamil Nadu",
+      "phone": "044-28554548",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 13.0883,
+      "lng": 80.2763
+    },
+    {
+      "id": "bb-422",
+      "category": "Blood Bank",
+      "name": "Janseva Blood Services, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-24835401",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 13.0693,
+      "lng": 80.2819
+    },
+    {
+      "id": "bb-423",
+      "category": "Blood Bank",
+      "name": "Jeevan Blood Bank, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-28220494",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 13.1062,
+      "lng": 80.2539
+    },
+    {
+      "id": "bb-424",
+      "category": "Blood Bank",
+      "name": "Lions Blood Bank, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-28414949",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 13.0603,
+      "lng": 80.2483
+    },
+    {
+      "id": "bb-425",
+      "category": "Blood Bank",
+      "name": "Rotary Blood Bank Vijaya Hospital, Chennai",
+      "type": "Hospital Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-24881392",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 13.0894,
+      "lng": 80.2763
+    },
+    {
+      "id": "bb-426",
+      "category": "Blood Bank",
+      "name": "Surat Raktdan Kendra, Surat",
+      "type": "Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Surat, Gujarat",
+      "phone": "0261-2424594",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 21.1758,
+      "lng": 72.8367
+    },
+    {
+      "id": "bb-427",
+      "category": "Blood Bank",
+      "name": "Lok Samarpan Raktdan Kendra, Surat",
+      "type": "Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Surat, Gujarat",
+      "phone": "0261-2547575",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 21.1568,
+      "lng": 72.8423
+    },
+    {
+      "id": "bb-428",
+      "category": "Blood Bank",
+      "name": "Mahavir Cardiac Blood Bank, Surat",
+      "type": "Hospital Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "RTO, Surat, Gujarat",
+      "phone": "0261-2471770",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 21.1937,
+      "lng": 72.8143
+    },
+    {
+      "id": "bb-429",
+      "category": "Blood Bank",
+      "name": "IGIMS Blood Bank, Patna",
+      "type": "Hospital Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2297099",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 25.5997,
+      "lng": 85.1432
+    },
+    {
+      "id": "bb-430",
+      "category": "Blood Bank",
+      "name": "Kurji Holy Family Blood Bank, Patna",
+      "type": "Hospital Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2262540",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 25.5807,
+      "lng": 85.1488
+    },
+    {
+      "id": "bb-431",
+      "category": "Blood Bank",
+      "name": "Life Line Blood Bank, Patna",
+      "type": "Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2303025",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 25.6176,
+      "lng": 85.1208
+    },
+    {
+      "id": "bb-432",
+      "category": "Blood Bank",
+      "name": "Patliputra Blood Bank, Patna",
+      "type": "Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2300840",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 25.5717,
+      "lng": 85.1152
+    },
+    {
+      "id": "bb-433",
+      "category": "Blood Bank",
+      "name": "General Hospital Blood Bank, Ambala",
+      "type": "Hospital Blood Centre",
+      "city": "Ambala",
+      "state": "Haryana",
+      "address": "Ambala City, Haryana",
+      "phone": "0171-2552908",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 30.3838,
+      "lng": 76.7823
+    },
+    {
+      "id": "bb-434",
+      "category": "Blood Bank",
+      "name": "Sanjeevani Blood Bank, Ambala",
+      "type": "Blood Centre",
+      "city": "Ambala",
+      "state": "Haryana",
+      "address": "Ambala, Haryana",
+      "phone": "0171-2626557",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 30.3648,
+      "lng": 76.7879
+    },
+    {
+      "id": "bb-435",
+      "category": "Blood Bank",
+      "name": "Faridabad General Hospital Blood Bank",
+      "type": "Hospital Blood Centre",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "address": "Faridabad, Haryana",
+      "phone": "0129-2411881",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.4145,
+      "lng": 77.3234
+    },
+    {
+      "id": "bb-436",
+      "category": "Blood Bank",
+      "name": "Gurugram General Hospital Blood Bank",
+      "type": "Hospital Blood Centre",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "address": "Gurugram, Haryana",
+      "phone": "0124-2321121",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 28.4651,
+      "lng": 77.0322
+    },
+    {
+      "id": "bb-437",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Hyderabad",
+      "type": "Red Cross Blood Centre",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "address": "Vidya Nagar, Hyderabad - 500044, Telangana",
+      "phone": "040-27633087",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 17.3906,
+      "lng": 78.4923
+    },
+    {
+      "id": "bb-438",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Karimnagar",
+      "type": "Red Cross Blood Centre",
+      "city": "Karimnagar",
+      "state": "Telangana",
+      "address": "Osmanpura, Karimnagar, Telangana",
+      "phone": "9849518963",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 18.4442,
+      "lng": 79.1344
+    },
+    {
+      "id": "bb-439",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Nalgonda",
+      "type": "Red Cross Blood Centre",
+      "city": "Nalgonda",
+      "state": "Telangana",
+      "address": "Near RTC Bus Stand, Nalgonda - 508001, Telangana",
+      "phone": "08682-245790",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 17.0631,
+      "lng": 79.274
+    },
+    {
+      "id": "bb-440",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Nizamabad",
+      "type": "Red Cross Blood Centre",
+      "city": "Nizamabad",
+      "state": "Telangana",
+      "address": "Khaleelwadi, Nizamabad, Telangana",
+      "phone": "08462-222002",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 18.6781,
+      "lng": 78.0997
+    },
+    {
+      "id": "bb-441",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Warangal",
+      "type": "Red Cross Blood Centre",
+      "city": "Warangal",
+      "state": "Telangana",
+      "address": "Subedari, Hanamkonda, Warangal, Telangana",
+      "phone": "0870-2456765",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 17.9745,
+      "lng": 79.5997
+    },
+    {
+      "id": "bb-442",
+      "category": "Blood Bank",
+      "name": "IRCS Blood Centre, Anantapur",
+      "type": "Red Cross Blood Centre",
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "address": "Govt. G.G. Hospital Compound, Anantapur - 515005, Andhra Pradesh",
+      "phone": "08554-246344",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 14.6875,
+      "lng": 77.6062
+    },
+    {
+      "id": "bb-443",
+      "category": "Blood Bank",
+      "name": "IRCS Red Cross Blood Bank, Guntur",
+      "type": "Red Cross Blood Centre",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "address": "Zillaparishath Compound, Guntur, Andhra Pradesh",
+      "phone": "9505540341",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 16.3123,
+      "lng": 80.4421
+    },
+    {
+      "id": "bb-444",
+      "category": "Blood Bank",
+      "name": "IRCS Blood Centre, Kadapa",
+      "type": "Red Cross Blood Centre",
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "address": "Trunk Road, Kadapa - 516001, Andhra Pradesh",
+      "phone": "08562-272829",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 14.4729,
+      "lng": 78.8298
+    },
+    {
+      "id": "bb-445",
+      "category": "Blood Bank",
+      "name": "IRCS Blood Bank, Kurnool",
+      "type": "Red Cross Blood Centre",
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "address": "DM & HO Compound, Kurnool - 518002, Andhra Pradesh",
+      "phone": "08518-255347",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 15.8337,
+      "lng": 78.0429
+    },
+    {
+      "id": "bb-446",
+      "category": "Blood Bank",
+      "name": "IRCS Blood Bank, Vijayawada",
+      "type": "Red Cross Blood Centre",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "address": "Gandhi Nagar, Vijayawada - 520003, Andhra Pradesh",
+      "phone": "8977008540",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 16.5118,
+      "lng": 80.6536
+    },
+    {
+      "id": "bb-447",
+      "category": "Blood Bank",
+      "name": "IRCS Blood Bank, Visakhapatnam",
+      "type": "Red Cross Blood Centre",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "address": "Maharanipet, Visakhapatnam - 530002, Andhra Pradesh",
+      "phone": "8331018934",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available",
+      "lat": 17.6924,
+      "lng": 83.2241
+    }
+  ],
+  "mapMeta": {
+    "totalMarkers": 447,
+    "hospitalsCount": 336,
+    "ambulancesCount": 50,
+    "bloodBanksCount": 61,
+    "defaultCenter": [
+      22.5726,
+      88.3639
+    ],
+    "defaultZoom": 6
+  }
 };
