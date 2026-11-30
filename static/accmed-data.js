@@ -6496,7 +6496,7 @@ window.ACCMED_DATA = {
     "hours": "Tue, Thu, Sat, 4:00 PM - 7:00 PM",
     "phone": "0175-2212020",
     "website": "Not Found"
-  }
+  },
     {
       "name": "Dr. Poulomi Kundu",
       "specialization": "Dermatology & Clinical Cosmetology",
