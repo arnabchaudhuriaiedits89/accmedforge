@@ -923,6 +923,8 @@
       }
     }
 
+    let renderRoomTimerId = null;
+
     function openRoom(roomName) {
       currentRoom = roomName;
       navigateTo('rooms');
@@ -939,6 +941,11 @@
       const grid = document.getElementById('roomContentGrid');
       const filterBar = document.getElementById('roomFilterBar');
 
+      if (renderRoomTimerId) {
+        clearTimeout(renderRoomTimerId);
+        renderRoomTimerId = null;
+      }
+
       if (roomName === 'map') {
         grid.classList.add('hidden');
         filterBar.classList.add('hidden');
@@ -948,7 +955,16 @@
         mapWrap.classList.add('hidden');
         grid.classList.remove('hidden');
         filterBar.classList.remove('hidden');
-        renderActiveRoom();
+        const delayMs = (roomName === 'hospitals' || roomName === 'doctors') ? 420 : 0;
+        if (delayMs > 0) {
+          grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-10 text-slate-300 text-sm">Loading directory...</div>`;
+          renderRoomTimerId = setTimeout(() => {
+            renderRoomTimerId = null;
+            renderActiveRoom();
+          }, delayMs);
+        } else {
+          renderActiveRoom();
+        }
       }
     }
 
