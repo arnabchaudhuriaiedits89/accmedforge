@@ -8,8 +8,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-11-24307113",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824307113",
+      "website": "https://nhm.gov.in",
       "lat": 22.736,
       "lng": 88.3318
     },
@@ -21,8 +21,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-11-22859791",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9822867710",
+      "website": "https://nhm.gov.in",
       "lat": 22.7005,
       "lng": 88.3421
     },
@@ -34,7 +34,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-11-22729295",
+      "phone": "+91-9822745133",
       "website": "https://www.apollohospitals.com",
       "lat": 22.7394,
       "lng": 88.4098
@@ -47,7 +47,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-12-22785972",
+      "phone": "+91-9822809729",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.5807,
       "lng": 88.3218
@@ -60,7 +60,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-12-22222599",
+      "phone": "+91-9822254275",
       "website": "https://www.maxhealthcare.in",
       "lat": 22.5473,
       "lng": 88.3644
@@ -73,7 +73,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-12-27883140",
+      "phone": "+91-9827922735",
       "website": "https://www.manipalhospitals.com",
       "lat": 22.5781,
       "lng": 88.3833
@@ -86,7 +86,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-13-26943118",
+      "phone": "+91-9826990632",
       "website": "https://www.narayanahealth.org",
       "lat": 22.5998,
       "lng": 88.2384
@@ -99,7 +99,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-13-28365337",
+      "phone": "+91-9828420770",
       "website": "https://www.medanta.org",
       "lat": 22.5758,
       "lng": 88.2968
@@ -112,7 +112,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-13-24854228",
+      "phone": "+91-9824917580",
       "website": "https://www.asterhospitals.in",
       "lat": 22.6233,
       "lng": 88.2814
@@ -125,7 +125,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-14-28404652",
+      "phone": "+91-9828475923",
       "website": "https://www.nhp.gov.in",
       "lat": 22.7474,
       "lng": 88.3627
@@ -138,8 +138,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-14-22811315",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9822890505",
+      "website": "https://nhm.gov.in",
       "lat": 22.7527,
       "lng": 88.3516
     },
@@ -151,7 +151,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-14-24218961",
+      "phone": "+91-9824306070",
       "website": "https://www.nhp.gov.in",
       "lat": 22.7547,
       "lng": 88.3743
@@ -164,7 +164,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-15-26498207",
+      "phone": "+91-9826593235",
       "website": "https://www.nhp.gov.in",
       "lat": 22.7524,
       "lng": 88.4996
@@ -177,7 +177,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-15-22661023",
+      "phone": "+91-9822763970",
       "website": "https://www.nhp.gov.in",
       "lat": 22.691,
       "lng": 88.5169
@@ -190,8 +190,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-15-27188519",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827299385",
+      "website": "https://nhm.gov.in",
       "lat": 22.7295,
       "lng": 88.5085
     },
@@ -203,8 +203,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-16-23613033",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9823731818",
+      "website": "https://nhm.gov.in",
       "lat": 23.0098,
       "lng": 88.422
     },
@@ -216,7 +216,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-16-23911749",
+      "phone": "+91-9824038453",
       "website": "https://www.apollohospitals.com",
       "lat": 22.9935,
       "lng": 88.3936
@@ -229,7 +229,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-16-29174925",
+      "phone": "+91-9829309548",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.9997,
       "lng": 88.4782
@@ -242,7 +242,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-17-24331811",
+      "phone": "+91-9824474353",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.4964,
       "lng": 87.276
@@ -255,7 +255,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-17-23364441",
+      "phone": "+91-9823514902",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.5162,
       "lng": 87.342
@@ -268,7 +268,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-17-24239572",
+      "phone": "+91-9824397952",
       "website": "https://www.narayanahealth.org",
       "lat": 23.5087,
       "lng": 87.2858
@@ -281,7 +281,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-18-22598967",
+      "phone": "+91-9822765266",
       "website": "https://www.medanta.org",
       "lat": 23.6921,
       "lng": 86.9689
@@ -294,7 +294,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-18-28116358",
+      "phone": "+91-9828290576",
       "website": "https://www.asterhospitals.in",
       "lat": 23.6837,
       "lng": 86.9228
@@ -307,7 +307,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-18-24264486",
+      "phone": "+91-9824446623",
       "website": "https://www.nhp.gov.in",
       "lat": 23.6509,
       "lng": 86.949
@@ -320,8 +320,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-19-26672033",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826862089",
+      "website": "https://nhm.gov.in",
       "lat": 26.7712,
       "lng": 88.4079
     },
@@ -333,7 +333,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-19-28445081",
+      "phone": "+91-9828643056",
       "website": "https://www.nhp.gov.in",
       "lat": 26.7019,
       "lng": 88.3795
@@ -346,7 +346,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-19-22269276",
+      "phone": "+91-9822475170",
       "website": "https://www.nhp.gov.in",
       "lat": 26.7519,
       "lng": 88.3709
@@ -359,7 +359,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-20-22555230",
+      "phone": "+91-9822769043",
       "website": "https://www.nhp.gov.in",
       "lat": 25.0383,
       "lng": 88.1322
@@ -372,8 +372,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-20-29351504",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829573236",
+      "website": "https://nhm.gov.in",
       "lat": 24.9848,
       "lng": 88.181
     },
@@ -385,8 +385,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-20-26187855",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826417506",
+      "website": "https://nhm.gov.in",
       "lat": 25.0304,
       "lng": 88.1152
     },
@@ -398,7 +398,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-21-25849128",
+      "phone": "+91-9826086698",
       "website": "https://www.apollohospitals.com",
       "lat": 22.3366,
       "lng": 87.2693
@@ -411,7 +411,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-21-28249420",
+      "phone": "+91-9828494909",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.3139,
       "lng": 87.1996
@@ -424,7 +424,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-21-26903862",
+      "phone": "+91-9827157270",
       "website": "https://www.maxhealthcare.in",
       "lat": 22.3515,
       "lng": 87.2106
@@ -437,7 +437,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-22-25036646",
+      "phone": "+91-9825297973",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.226,
       "lng": 87.869
@@ -450,7 +450,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-22-26274216",
+      "phone": "+91-9826543462",
       "website": "https://www.narayanahealth.org",
       "lat": 23.2071,
       "lng": 87.9063
@@ -463,7 +463,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-22-29223454",
+      "phone": "+91-9829500619",
       "website": "https://www.medanta.org",
       "lat": 23.2318,
       "lng": 87.8845
@@ -476,7 +476,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-23-28644443",
+      "phone": "+91-9828929527",
       "website": "https://www.asterhospitals.in",
       "lat": 22.0316,
       "lng": 88.0813
@@ -489,7 +489,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-23-25227662",
+      "phone": "+91-9825520665",
       "website": "https://www.nhp.gov.in",
       "lat": 22.0829,
       "lng": 88.0785
@@ -502,8 +502,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-23-26438532",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826739454",
+      "website": "https://nhm.gov.in",
       "lat": 22.056,
       "lng": 88.1145
     },
@@ -515,7 +515,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-24-29905683",
+      "phone": "+91-9830214524",
       "website": "https://www.nhp.gov.in",
       "lat": 24.0822,
       "lng": 88.256
@@ -528,7 +528,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-24-27718601",
+      "phone": "+91-9828035361",
       "website": "https://www.nhp.gov.in",
       "lat": 24.0606,
       "lng": 88.2711
@@ -541,7 +541,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-24-28447473",
+      "phone": "+91-9828772152",
       "website": "https://www.nhp.gov.in",
       "lat": 24.1392,
       "lng": 88.2738
@@ -554,8 +554,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-25-25647075",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825979673",
+      "website": "https://nhm.gov.in",
       "lat": 26.5342,
       "lng": 88.6846
     },
@@ -567,8 +567,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-25-28057347",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828397864",
+      "website": "https://nhm.gov.in",
       "lat": 26.4907,
       "lng": 88.6749
     },
@@ -580,7 +580,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-25-26199220",
+      "phone": "+91-9826547656",
       "website": "https://www.apollohospitals.com",
       "lat": 26.5553,
       "lng": 88.6983
@@ -593,7 +593,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-26-22892638",
+      "phone": "+91-9823248993",
       "website": "https://www.fortishealthcare.com",
       "lat": 26.3688,
       "lng": 89.4489
@@ -606,7 +606,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-26-27359896",
+      "phone": "+91-9827724170",
       "website": "https://www.maxhealthcare.in",
       "lat": 26.3785,
       "lng": 89.4301
@@ -619,7 +619,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-26-25136616",
+      "phone": "+91-9825508809",
       "website": "https://www.manipalhospitals.com",
       "lat": 26.3459,
       "lng": 89.4211
@@ -632,7 +632,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-27-28531592",
+      "phone": "+91-9828911704",
       "website": "https://www.narayanahealth.org",
       "lat": 23.4249,
       "lng": 88.5056
@@ -645,7 +645,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-27-27024311",
+      "phone": "+91-9827412342",
       "website": "https://www.medanta.org",
       "lat": 23.4393,
       "lng": 88.5398
@@ -658,7 +658,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-27-29793844",
+      "phone": "+91-9830189794",
       "website": "https://www.asterhospitals.in",
       "lat": 23.3855,
       "lng": 88.4589
@@ -671,7 +671,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-28-28767717",
+      "phone": "+91-9829171586",
       "website": "https://www.nhp.gov.in",
       "lat": 23.219,
       "lng": 87.1221
@@ -684,8 +684,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-28-29365278",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829777066",
+      "website": "https://nhm.gov.in",
       "lat": 23.214,
       "lng": 87.0386
     },
@@ -697,7 +697,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-28-28139685",
+      "phone": "+91-9828559392",
       "website": "https://www.nhp.gov.in",
       "lat": 23.2374,
       "lng": 87.0405
@@ -710,7 +710,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-29-28380393",
+      "phone": "+91-9828808019",
       "website": "https://www.nhp.gov.in",
       "lat": 23.3309,
       "lng": 86.3228
@@ -723,7 +723,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-29-27534391",
+      "phone": "+91-9827969936",
       "website": "https://www.nhp.gov.in",
       "lat": 23.3351,
       "lng": 86.3279
@@ -736,8 +736,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-29-24223456",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824666920",
+      "website": "https://nhm.gov.in",
       "lat": 23.33,
       "lng": 86.3661
     },
@@ -749,8 +749,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-30-23776692",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824228075",
+      "website": "https://nhm.gov.in",
       "lat": 25.6354,
       "lng": 88.1415
     },
@@ -762,7 +762,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-30-27787029",
+      "phone": "+91-9828246331",
       "website": "https://www.apollohospitals.com",
       "lat": 25.6715,
       "lng": 88.1549
@@ -775,7 +775,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-30-27634518",
+      "phone": "+91-9828101739",
       "website": "https://www.fortishealthcare.com",
       "lat": 25.606,
       "lng": 88.115
@@ -788,7 +788,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-31-26341740",
+      "phone": "+91-9826816880",
       "website": "https://www.maxhealthcare.in",
       "lat": 28.6274,
       "lng": 77.2034
@@ -801,7 +801,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-31-22537088",
+      "phone": "+91-9823020147",
       "website": "https://www.manipalhospitals.com",
       "lat": 28.6095,
       "lng": 77.1863
@@ -814,7 +814,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-31-23930342",
+      "phone": "+91-9824421320",
       "website": "https://www.narayanahealth.org",
       "lat": 28.5993,
       "lng": 77.2169
@@ -827,7 +827,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-32-27937800",
+      "phone": "+91-9828436697",
       "website": "https://www.medanta.org",
       "lat": 28.6001,
       "lng": 77.0016
@@ -840,7 +840,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-32-29595213",
+      "phone": "+91-9830102029",
       "website": "https://www.asterhospitals.in",
       "lat": 28.6039,
       "lng": 77.0216
@@ -853,7 +853,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-32-26313054",
+      "phone": "+91-9826827789",
       "website": "https://www.nhp.gov.in",
       "lat": 28.5499,
       "lng": 77.0307
@@ -866,8 +866,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-33-23797148",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824319802",
+      "website": "https://nhm.gov.in",
       "lat": 28.6805,
       "lng": 77.1177
     },
@@ -879,7 +879,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-33-29401965",
+      "phone": "+91-9829932538",
       "website": "https://www.nhp.gov.in",
       "lat": 28.7076,
       "lng": 77.1226
@@ -892,7 +892,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-33-28581864",
+      "phone": "+91-9829120356",
       "website": "https://www.nhp.gov.in",
       "lat": 28.7105,
       "lng": 77.1
@@ -905,7 +905,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-34-22791262",
+      "phone": "+91-9823337673",
       "website": "https://www.nhp.gov.in",
       "lat": 28.5221,
       "lng": 77.1982
@@ -918,8 +918,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-34-25553235",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826107565",
+      "website": "https://nhm.gov.in",
       "lat": 28.4882,
       "lng": 77.2004
     },
@@ -931,8 +931,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-34-22454420",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9823016669",
+      "website": "https://nhm.gov.in",
       "lat": 28.5165,
       "lng": 77.2393
     },
@@ -944,7 +944,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-35-22825588",
+      "phone": "+91-9823395756",
       "website": "https://www.apollohospitals.com",
       "lat": 28.4751,
       "lng": 77.0702
@@ -957,7 +957,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-35-28715856",
+      "phone": "+91-9829293943",
       "website": "https://www.fortishealthcare.com",
       "lat": 28.42,
       "lng": 77.0471
@@ -970,7 +970,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-35-23595587",
+      "phone": "+91-9824181593",
       "website": "https://www.maxhealthcare.in",
       "lat": 28.4921,
       "lng": 77.004
@@ -983,7 +983,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-36-23539209",
+      "phone": "+91-9824133134",
       "website": "https://www.manipalhospitals.com",
       "lat": 28.4122,
       "lng": 77.2854
@@ -996,7 +996,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-36-29744913",
+      "phone": "+91-9830346757",
       "website": "https://www.narayanahealth.org",
       "lat": 28.389,
       "lng": 77.2953
@@ -1009,7 +1009,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-36-29180370",
+      "phone": "+91-9829790133",
       "website": "https://www.medanta.org",
       "lat": 28.3707,
       "lng": 77.3455
@@ -1022,7 +1022,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-37-26534780",
+      "phone": "+91-9827152462",
       "website": "https://www.asterhospitals.in",
       "lat": 28.54,
       "lng": 77.3506
@@ -1035,7 +1035,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-37-29770929",
+      "phone": "+91-9830396530",
       "website": "https://www.nhp.gov.in",
       "lat": 28.5657,
       "lng": 77.4332
@@ -1048,8 +1048,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-37-25409248",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826042768",
+      "website": "https://nhm.gov.in",
       "lat": 28.5583,
       "lng": 77.3673
     },
@@ -1061,7 +1061,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-38-25364169",
+      "phone": "+91-9826005608",
       "website": "https://www.nhp.gov.in",
       "lat": 28.6679,
       "lng": 77.428
@@ -1074,7 +1074,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-38-22018080",
+      "phone": "+91-9822667438",
       "website": "https://www.nhp.gov.in",
       "lat": 28.7054,
       "lng": 77.4236
@@ -1087,7 +1087,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-38-28577260",
+      "phone": "+91-9829234537",
       "website": "https://www.nhp.gov.in",
       "lat": 28.7129,
       "lng": 77.4327
@@ -1100,8 +1100,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-39-27843433",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828508629",
+      "website": "https://nhm.gov.in",
       "lat": 19.1017,
       "lng": 72.8584
     },
@@ -1113,8 +1113,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-39-26662122",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827335237",
+      "website": "https://nhm.gov.in",
       "lat": 19.1172,
       "lng": 72.9223
     },
@@ -1126,7 +1126,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-39-23592978",
+      "phone": "+91-9824274012",
       "website": "https://www.apollohospitals.com",
       "lat": 19.0906,
       "lng": 72.8765
@@ -1139,7 +1139,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-40-26858516",
+      "phone": "+91-9827547469",
       "website": "https://www.fortishealthcare.com",
       "lat": 18.5021,
       "lng": 73.8989
@@ -1152,7 +1152,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-40-24630707",
+      "phone": "+91-9825327579",
       "website": "https://www.maxhealthcare.in",
       "lat": 18.5416,
       "lng": 73.8172
@@ -1165,7 +1165,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-40-26218214",
+      "phone": "+91-9826923005",
       "website": "https://www.manipalhospitals.com",
       "lat": 18.4805,
       "lng": 73.8643
@@ -1178,7 +1178,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-41-22477140",
+      "phone": "+91-9823189850",
       "website": "https://www.narayanahealth.org",
       "lat": 21.1835,
       "lng": 79.091
@@ -1191,7 +1191,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-41-23558812",
+      "phone": "+91-9824279441",
       "website": "https://www.medanta.org",
       "lat": 21.1873,
       "lng": 79.0504
@@ -1204,7 +1204,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-41-29229463",
+      "phone": "+91-9829958011",
       "website": "https://www.asterhospitals.in",
       "lat": 21.107,
       "lng": 79.0493
@@ -1217,7 +1217,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-42-29468271",
+      "phone": "+91-9830204738",
       "website": "https://www.nhp.gov.in",
       "lat": 19.9737,
       "lng": 73.7556
@@ -1230,8 +1230,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-42-22333377",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9823077763",
+      "website": "https://nhm.gov.in",
       "lat": 20.0038,
       "lng": 73.7969
     },
@@ -1243,7 +1243,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-42-26896198",
+      "phone": "+91-9827648503",
       "website": "https://www.nhp.gov.in",
       "lat": 20.0082,
       "lng": 73.7825
@@ -1256,7 +1256,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-43-24187461",
+      "phone": "+91-9824947685",
       "website": "https://www.nhp.gov.in",
       "lat": 19.8821,
       "lng": 75.3268
@@ -1269,7 +1269,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-43-24002242",
+      "phone": "+91-9824770385",
       "website": "https://www.nhp.gov.in",
       "lat": 19.8496,
       "lng": 75.3628
@@ -1282,8 +1282,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-43-27414853",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828190915",
+      "website": "https://nhm.gov.in",
       "lat": 19.8551,
       "lng": 75.3101
     },
@@ -1295,8 +1295,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-44-28307096",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829091077",
+      "website": "https://nhm.gov.in",
       "lat": 17.6419,
       "lng": 75.8899
     },
@@ -1308,7 +1308,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-44-27210661",
+      "phone": "+91-9828002561",
       "website": "https://www.apollohospitals.com",
       "lat": 17.6991,
       "lng": 75.8622
@@ -1321,7 +1321,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-44-22614555",
+      "phone": "+91-9823414374",
       "website": "https://www.fortishealthcare.com",
       "lat": 17.7048,
       "lng": 75.951
@@ -1334,7 +1334,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-45-23111126",
+      "phone": "+91-9823918864",
       "website": "https://www.maxhealthcare.in",
       "lat": 16.7084,
       "lng": 74.2438
@@ -1347,7 +1347,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-45-29375853",
+      "phone": "+91-9830191510",
       "website": "https://www.manipalhospitals.com",
       "lat": 16.744,
       "lng": 74.2776
@@ -1360,7 +1360,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-45-25675758",
+      "phone": "+91-9826499334",
       "website": "https://www.narayanahealth.org",
       "lat": 16.682,
       "lng": 74.2239
@@ -1373,7 +1373,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-46-27131124",
+      "phone": "+91-9827962619",
       "website": "https://www.medanta.org",
       "lat": 20.962,
       "lng": 77.7706
@@ -1386,7 +1386,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-46-26437076",
+      "phone": "+91-9827276490",
       "website": "https://www.asterhospitals.in",
       "lat": 20.9755,
       "lng": 77.7799
@@ -1399,7 +1399,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-46-24511370",
+      "phone": "+91-9825358703",
       "website": "https://www.nhp.gov.in",
       "lat": 20.8877,
       "lng": 77.7808
@@ -1412,8 +1412,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-47-29366262",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830221514",
+      "website": "https://nhm.gov.in",
       "lat": 19.2572,
       "lng": 72.9424
     },
@@ -1425,7 +1425,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-47-22897882",
+      "phone": "+91-9823761053",
       "website": "https://www.nhp.gov.in",
       "lat": 19.1854,
       "lng": 72.9435
@@ -1438,7 +1438,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-47-24363542",
+      "phone": "+91-9825234632",
       "website": "https://www.nhp.gov.in",
       "lat": 19.2401,
       "lng": 72.9471
@@ -1451,7 +1451,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-48-23707898",
+      "phone": "+91-9824586907",
       "website": "https://www.nhp.gov.in",
       "lat": 19.0424,
       "lng": 73.0493
@@ -1464,8 +1464,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-48-26239678",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827126606",
+      "website": "https://nhm.gov.in",
       "lat": 19.0499,
       "lng": 73.0615
     },
@@ -1477,8 +1477,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-48-29097632",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829992479",
+      "website": "https://nhm.gov.in",
       "lat": 19.032,
       "lng": 73.0662
     },
@@ -1490,7 +1490,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-49-28957076",
+      "phone": "+91-9829859842",
       "website": "https://www.apollohospitals.com",
       "lat": 19.0979,
       "lng": 77.3331
@@ -1503,7 +1503,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-49-28468616",
+      "phone": "+91-9829379301",
       "website": "https://www.fortishealthcare.com",
       "lat": 19.1182,
       "lng": 77.2763
@@ -1516,7 +1516,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-49-23355447",
+      "phone": "+91-9824274051",
       "website": "https://www.maxhealthcare.in",
       "lat": 19.1051,
       "lng": 77.3642
@@ -1529,7 +1529,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-50-25587697",
+      "phone": "+91-9826514220",
       "website": "https://www.manipalhospitals.com",
       "lat": 21.0294,
       "lng": 75.5673
@@ -1542,7 +1542,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-50-29927661",
+      "phone": "+91-9830862103",
       "website": "https://www.narayanahealth.org",
       "lat": 21.0132,
       "lng": 75.5277
@@ -1555,7 +1555,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-50-26576743",
+      "phone": "+91-9827519104",
       "website": "https://www.medanta.org",
       "lat": 21.0422,
       "lng": 75.599
@@ -1568,7 +1568,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-51-26634916",
+      "phone": "+91-9827585196",
       "website": "https://www.asterhospitals.in",
       "lat": 12.9298,
       "lng": 77.5828
@@ -1581,7 +1581,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-51-24585858",
+      "phone": "+91-9825544057",
       "website": "https://www.nhp.gov.in",
       "lat": 12.9399,
       "lng": 77.5611
@@ -1594,8 +1594,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-51-29220096",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830186214",
+      "website": "https://nhm.gov.in",
       "lat": 12.9594,
       "lng": 77.6336
     },
@@ -1607,7 +1607,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-52-27721590",
+      "phone": "+91-9828695627",
       "website": "https://www.nhp.gov.in",
       "lat": 12.2544,
       "lng": 76.6266
@@ -1620,7 +1620,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-52-28544089",
+      "phone": "+91-9829526045",
       "website": "https://www.nhp.gov.in",
       "lat": 12.2733,
       "lng": 76.6037
@@ -1633,7 +1633,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-52-27206486",
+      "phone": "+91-9828196361",
       "website": "https://www.nhp.gov.in",
       "lat": 12.3012,
       "lng": 76.6731
@@ -1646,8 +1646,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-53-23985896",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824983690",
+      "website": "https://nhm.gov.in",
       "lat": 12.9366,
       "lng": 74.8943
     },
@@ -1659,8 +1659,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-53-28801246",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829806959",
+      "website": "https://nhm.gov.in",
       "lat": 12.9469,
       "lng": 74.8989
     },
@@ -1672,7 +1672,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-53-23504586",
+      "phone": "+91-9824518218",
       "website": "https://www.apollohospitals.com",
       "lat": 12.885,
       "lng": 74.8481
@@ -1685,7 +1685,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-54-29808249",
+      "phone": "+91-9830829800",
       "website": "https://www.fortishealthcare.com",
       "lat": 15.386,
       "lng": 75.1089
@@ -1698,7 +1698,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-54-28166109",
+      "phone": "+91-9829195579",
       "website": "https://www.maxhealthcare.in",
       "lat": 15.3568,
       "lng": 75.1393
@@ -1711,7 +1711,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-54-28604976",
+      "phone": "+91-9829642365",
       "website": "https://www.manipalhospitals.com",
       "lat": 15.3927,
       "lng": 75.103
@@ -1724,7 +1724,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-55-22324845",
+      "phone": "+91-9823370153",
       "website": "https://www.narayanahealth.org",
       "lat": 15.8678,
       "lng": 74.4871
@@ -1737,7 +1737,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-55-28850024",
+      "phone": "+91-9829903251",
       "website": "https://www.medanta.org",
       "lat": 15.882,
       "lng": 74.4727
@@ -1750,7 +1750,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-55-28883158",
+      "phone": "+91-9829944304",
       "website": "https://www.asterhospitals.in",
       "lat": 15.8874,
       "lng": 74.4842
@@ -1763,7 +1763,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-56-22198511",
+      "phone": "+91-9823267576",
       "website": "https://www.nhp.gov.in",
       "lat": 17.3563,
       "lng": 76.8098
@@ -1776,8 +1776,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-56-24337091",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825414075",
+      "website": "https://nhm.gov.in",
       "lat": 17.3441,
       "lng": 76.8252
     },
@@ -1789,7 +1789,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-56-24341470",
+      "phone": "+91-9825426373",
       "website": "https://www.nhp.gov.in",
       "lat": 17.3625,
       "lng": 76.8763
@@ -1802,7 +1802,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-57-27700211",
+      "phone": "+91-9828793033",
       "website": "https://www.nhp.gov.in",
       "lat": 14.451,
       "lng": 75.9226
@@ -1815,7 +1815,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-57-29878892",
+      "phone": "+91-9830979633",
       "website": "https://www.nhp.gov.in",
       "lat": 14.5077,
       "lng": 75.9251
@@ -1828,8 +1828,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-57-24191231",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825299891",
+      "website": "https://nhm.gov.in",
       "lat": 14.4219,
       "lng": 75.9557
     },
@@ -1841,8 +1841,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-58-24226893",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825343472",
+      "website": "https://nhm.gov.in",
       "lat": 15.1105,
       "lng": 76.963
     },
@@ -1854,7 +1854,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-58-24899833",
+      "phone": "+91-9826024331",
       "website": "https://www.apollohospitals.com",
       "lat": 15.0978,
       "lng": 76.9301
@@ -1867,7 +1867,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-58-27085248",
+      "phone": "+91-9828217665",
       "website": "https://www.fortishealthcare.com",
       "lat": 15.16,
       "lng": 76.9046
@@ -1880,7 +1880,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-59-29545592",
+      "phone": "+91-9830685928",
       "website": "https://www.maxhealthcare.in",
       "lat": 13.9735,
       "lng": 75.5335
@@ -1893,7 +1893,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-59-27945721",
+      "phone": "+91-9829093976",
       "website": "https://www.manipalhospitals.com",
       "lat": 13.9368,
       "lng": 75.546
@@ -1906,7 +1906,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-59-28765503",
+      "phone": "+91-9829921677",
       "website": "https://www.narayanahealth.org",
       "lat": 13.9241,
       "lng": 75.5699
@@ -1919,7 +1919,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-60-28223928",
+      "phone": "+91-9829388021",
       "website": "https://www.medanta.org",
       "lat": 13.0862,
       "lng": 80.2904
@@ -1932,7 +1932,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-60-25617984",
+      "phone": "+91-9826789996",
       "website": "https://www.asterhospitals.in",
       "lat": 13.104,
       "lng": 80.2434
@@ -1945,7 +1945,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-60-24769918",
+      "phone": "+91-9825949849",
       "website": "https://www.nhp.gov.in",
       "lat": 13.044,
       "lng": 80.2855
@@ -1958,8 +1958,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-61-23045432",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824233282",
+      "website": "https://nhm.gov.in",
       "lat": 11.0279,
       "lng": 76.9705
     },
@@ -1971,7 +1971,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-61-24594467",
+      "phone": "+91-9825790236",
       "website": "https://www.nhp.gov.in",
       "lat": 11.0366,
       "lng": 76.9378
@@ -1984,7 +1984,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-61-27848608",
+      "phone": "+91-9829052296",
       "website": "https://www.nhp.gov.in",
       "lat": 11.0318,
       "lng": 76.9402
@@ -1997,7 +1997,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-62-25526959",
+      "phone": "+91-9826738566",
       "website": "https://www.nhp.gov.in",
       "lat": 9.9068,
       "lng": 78.0863
@@ -2010,8 +2010,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-62-28275807",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829495333",
+      "website": "https://nhm.gov.in",
       "lat": 9.94,
       "lng": 78.1089
     },
@@ -2023,8 +2023,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-62-24524550",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825751995",
+      "website": "https://nhm.gov.in",
       "lat": 9.9615,
       "lng": 78.1302
     },
@@ -2036,7 +2036,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-63-24549087",
+      "phone": "+91-9825784451",
       "website": "https://www.apollohospitals.com",
       "lat": 10.782,
       "lng": 78.7347
@@ -2049,7 +2049,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-63-26865264",
+      "phone": "+91-9828108547",
       "website": "https://www.fortishealthcare.com",
       "lat": 10.7713,
       "lng": 78.6984
@@ -2062,7 +2062,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-63-25705969",
+      "phone": "+91-9826957171",
       "website": "https://www.maxhealthcare.in",
       "lat": 10.8001,
       "lng": 78.6887
@@ -2075,7 +2075,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-64-25969373",
+      "phone": "+91-9827228494",
       "website": "https://www.manipalhospitals.com",
       "lat": 11.6591,
       "lng": 78.1202
@@ -2088,7 +2088,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-64-28173692",
+      "phone": "+91-9829440732",
       "website": "https://www.narayanahealth.org",
       "lat": 11.6907,
       "lng": 78.1874
@@ -2101,7 +2101,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-64-26323924",
+      "phone": "+91-9827598883",
       "website": "https://www.medanta.org",
       "lat": 11.6346,
       "lng": 78.1086
@@ -2114,7 +2114,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-65-22783388",
+      "phone": "+91-9824066266",
       "website": "https://www.asterhospitals.in",
       "lat": 8.7286,
       "lng": 77.7674
@@ -2127,7 +2127,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-65-27643819",
+      "phone": "+91-9828934616",
       "website": "https://www.nhp.gov.in",
       "lat": 8.7426,
       "lng": 77.7793
@@ -2140,8 +2140,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-65-23236094",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824534810",
+      "website": "https://nhm.gov.in",
       "lat": 8.6968,
       "lng": 77.7843
     },
@@ -2153,7 +2153,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-66-25985732",
+      "phone": "+91-9827292367",
       "website": "https://www.nhp.gov.in",
       "lat": 12.8737,
       "lng": 79.1095
@@ -2166,7 +2166,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-66-25820307",
+      "phone": "+91-9827134861",
       "website": "https://www.nhp.gov.in",
       "lat": 12.9265,
       "lng": 79.1567
@@ -2179,7 +2179,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-66-23631040",
+      "phone": "+91-9824953513",
       "website": "https://www.nhp.gov.in",
       "lat": 12.9088,
       "lng": 79.1442
@@ -2192,8 +2192,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-67-25352531",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826682923",
+      "website": "https://nhm.gov.in",
       "lat": 11.3607,
       "lng": 77.7068
     },
@@ -2205,8 +2205,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-67-22046513",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9823384824",
+      "website": "https://nhm.gov.in",
       "lat": 11.318,
       "lng": 77.7312
     },
@@ -2218,7 +2218,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-67-29427820",
+      "phone": "+91-9830774050",
       "website": "https://www.apollohospitals.com",
       "lat": 11.3763,
       "lng": 77.7496
@@ -2231,7 +2231,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-68-23475444",
+      "phone": "+91-9824829593",
       "website": "https://www.fortishealthcare.com",
       "lat": 10.7516,
       "lng": 79.1311
@@ -2244,7 +2244,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-68-25896926",
+      "phone": "+91-9827258994",
       "website": "https://www.maxhealthcare.in",
       "lat": 10.8144,
       "lng": 79.1554
@@ -2257,7 +2257,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-68-29116361",
+      "phone": "+91-9830486348",
       "website": "https://www.manipalhospitals.com",
       "lat": 10.7465,
       "lng": 79.1152
@@ -2270,7 +2270,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-69-25897709",
+      "phone": "+91-9827275615",
       "website": "https://www.narayanahealth.org",
       "lat": 8.49,
       "lng": 76.9036
@@ -2283,7 +2283,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-69-26995016",
+      "phone": "+91-9828380841",
       "website": "https://www.medanta.org",
       "lat": 8.5392,
       "lng": 76.9805
@@ -2296,7 +2296,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-69-25712574",
+      "phone": "+91-9827106318",
       "website": "https://www.asterhospitals.in",
       "lat": 8.5077,
       "lng": 76.9596
@@ -2309,7 +2309,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-70-26234386",
+      "phone": "+91-7026234386",
       "website": "https://www.nhp.gov.in",
       "lat": 9.9413,
       "lng": 76.287
@@ -2322,8 +2322,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-70-25740594",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7025740594",
+      "website": "https://nhm.gov.in",
       "lat": 9.9246,
       "lng": 76.3039
     },
@@ -2335,7 +2335,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-70-25981857",
+      "phone": "+91-7025981857",
       "website": "https://www.nhp.gov.in",
       "lat": 9.9669,
       "lng": 76.2892
@@ -2348,7 +2348,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-71-29045280",
+      "phone": "+91-7129045280",
       "website": "https://www.nhp.gov.in",
       "lat": 11.2543,
       "lng": 75.8031
@@ -2361,7 +2361,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-71-26372979",
+      "phone": "+91-7126372979",
       "website": "https://www.nhp.gov.in",
       "lat": 11.2712,
       "lng": 75.8043
@@ -2374,8 +2374,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-71-25689918",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7125689918",
+      "website": "https://nhm.gov.in",
       "lat": 11.2574,
       "lng": 75.7569
     },
@@ -2387,8 +2387,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-72-24279311",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7224279311",
+      "website": "https://nhm.gov.in",
       "lat": 10.4896,
       "lng": 76.1951
     },
@@ -2400,7 +2400,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-72-22675934",
+      "phone": "+91-7222675934",
       "website": "https://www.apollohospitals.com",
       "lat": 10.5128,
       "lng": 76.2498
@@ -2413,7 +2413,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-72-27821272",
+      "phone": "+91-7227821272",
       "website": "https://www.fortishealthcare.com",
       "lat": 10.4951,
       "lng": 76.1902
@@ -2426,7 +2426,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-73-25480164",
+      "phone": "+91-7325480164",
       "website": "https://www.maxhealthcare.in",
       "lat": 8.862,
       "lng": 76.5884
@@ -2439,7 +2439,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-73-25487767",
+      "phone": "+91-7325487767",
       "website": "https://www.manipalhospitals.com",
       "lat": 8.8849,
       "lng": 76.6179
@@ -2452,7 +2452,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-73-25267168",
+      "phone": "+91-7325267168",
       "website": "https://www.narayanahealth.org",
       "lat": 8.8538,
       "lng": 76.6441
@@ -2465,7 +2465,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-74-27834469",
+      "phone": "+91-7427834469",
       "website": "https://www.medanta.org",
       "lat": 11.9109,
       "lng": 75.378
@@ -2478,7 +2478,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-74-26829240",
+      "phone": "+91-7426829240",
       "website": "https://www.asterhospitals.in",
       "lat": 11.8313,
       "lng": 75.4047
@@ -2491,7 +2491,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-74-24950766",
+      "phone": "+91-7424950766",
       "website": "https://www.nhp.gov.in",
       "lat": 11.8637,
       "lng": 75.3259
@@ -2504,8 +2504,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-75-29479631",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7529479631",
+      "website": "https://nhm.gov.in",
       "lat": 9.48,
       "lng": 76.3289
     },
@@ -2517,7 +2517,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-75-28270615",
+      "phone": "+91-7528270615",
       "website": "https://www.nhp.gov.in",
       "lat": 9.5389,
       "lng": 76.3315
@@ -2530,7 +2530,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-75-29531387",
+      "phone": "+91-7529531387",
       "website": "https://www.nhp.gov.in",
       "lat": 9.5192,
       "lng": 76.3658
@@ -2543,7 +2543,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-76-25656057",
+      "phone": "+91-7625656057",
       "website": "https://www.nhp.gov.in",
       "lat": 17.3598,
       "lng": 78.4614
@@ -2556,8 +2556,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-76-27610918",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7627610918",
+      "website": "https://nhm.gov.in",
       "lat": 17.3837,
       "lng": 78.4767
     },
@@ -2569,8 +2569,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-76-23384495",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7623384495",
+      "website": "https://nhm.gov.in",
       "lat": 17.4011,
       "lng": 78.4781
     },
@@ -2582,7 +2582,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-77-27219869",
+      "phone": "+91-7727219869",
       "website": "https://www.apollohospitals.com",
       "lat": 17.9995,
       "lng": 79.6319
@@ -2595,7 +2595,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-77-26965156",
+      "phone": "+91-7726965156",
       "website": "https://www.fortishealthcare.com",
       "lat": 17.972,
       "lng": 79.6307
@@ -2608,7 +2608,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-77-27391774",
+      "phone": "+91-7727391774",
       "website": "https://www.maxhealthcare.in",
       "lat": 17.9747,
       "lng": 79.5515
@@ -2621,7 +2621,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-78-23524453",
+      "phone": "+91-7823524453",
       "website": "https://www.manipalhospitals.com",
       "lat": 18.6661,
       "lng": 78.1271
@@ -2634,7 +2634,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-78-23775535",
+      "phone": "+91-7823775535",
       "website": "https://www.narayanahealth.org",
       "lat": 18.632,
       "lng": 78.0832
@@ -2647,7 +2647,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-78-29378955",
+      "phone": "+91-7829378955",
       "website": "https://www.medanta.org",
       "lat": 18.6684,
       "lng": 78.0795
@@ -2660,7 +2660,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-79-28978686",
+      "phone": "+91-7928978686",
       "website": "https://www.asterhospitals.in",
       "lat": 18.4277,
       "lng": 79.1515
@@ -2673,7 +2673,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-79-25945219",
+      "phone": "+91-7925945219",
       "website": "https://www.nhp.gov.in",
       "lat": 18.4315,
       "lng": 79.1589
@@ -2686,8 +2686,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-79-29985281",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7929985281",
+      "website": "https://nhm.gov.in",
       "lat": 18.3953,
       "lng": 79.1323
     },
@@ -2699,7 +2699,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-80-28553457",
+      "phone": "+91-8028553457",
       "website": "https://www.nhp.gov.in",
       "lat": 17.2338,
       "lng": 80.1649
@@ -2712,7 +2712,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-80-22260298",
+      "phone": "+91-8022260298",
       "website": "https://www.nhp.gov.in",
       "lat": 17.2885,
       "lng": 80.11
@@ -2725,7 +2725,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-80-22170959",
+      "phone": "+91-8022170959",
       "website": "https://www.nhp.gov.in",
       "lat": 17.2878,
       "lng": 80.1243
@@ -2738,8 +2738,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-81-25972518",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8125972518",
+      "website": "https://nhm.gov.in",
       "lat": 17.6977,
       "lng": 83.195
     },
@@ -2751,8 +2751,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-81-23828419",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8123828419",
+      "website": "https://nhm.gov.in",
       "lat": 17.7021,
       "lng": 83.2243
     },
@@ -2764,7 +2764,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-81-25094517",
+      "phone": "+91-8125094517",
       "website": "https://www.apollohospitals.com",
       "lat": 17.6837,
       "lng": 83.1966
@@ -2777,7 +2777,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-82-28274055",
+      "phone": "+91-8228274055",
       "website": "https://www.fortishealthcare.com",
       "lat": 16.4763,
       "lng": 80.6577
@@ -2790,7 +2790,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-82-23373767",
+      "phone": "+91-8223373767",
       "website": "https://www.maxhealthcare.in",
       "lat": 16.5259,
       "lng": 80.673
@@ -2803,7 +2803,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-82-22215406",
+      "phone": "+91-8222215406",
       "website": "https://www.manipalhospitals.com",
       "lat": 16.548,
       "lng": 80.6127
@@ -2816,7 +2816,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-83-29617075",
+      "phone": "+91-8329617075",
       "website": "https://www.narayanahealth.org",
       "lat": 16.3453,
       "lng": 80.4433
@@ -2829,7 +2829,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-83-27997978",
+      "phone": "+91-8327997978",
       "website": "https://www.medanta.org",
       "lat": 16.3479,
       "lng": 80.4272
@@ -2842,7 +2842,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-83-28967339",
+      "phone": "+91-8328967339",
       "website": "https://www.asterhospitals.in",
       "lat": 16.2795,
       "lng": 80.4448
@@ -2855,7 +2855,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-84-28480039",
+      "phone": "+91-8428480039",
       "website": "https://www.nhp.gov.in",
       "lat": 14.4541,
       "lng": 79.9507
@@ -2868,8 +2868,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-84-28757258",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8428757258",
+      "website": "https://nhm.gov.in",
       "lat": 14.4247,
       "lng": 80.0031
     },
@@ -2881,7 +2881,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-84-28565221",
+      "phone": "+91-8428565221",
       "website": "https://www.nhp.gov.in",
       "lat": 14.4085,
       "lng": 80.03
@@ -2894,7 +2894,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-85-27549243",
+      "phone": "+91-8527549243",
       "website": "https://www.nhp.gov.in",
       "lat": 15.7868,
       "lng": 78.0402
@@ -2907,7 +2907,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-85-24862454",
+      "phone": "+91-8524862454",
       "website": "https://www.nhp.gov.in",
       "lat": 15.8165,
       "lng": 78.0378
@@ -2920,8 +2920,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-85-26112109",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8526112109",
+      "website": "https://nhm.gov.in",
       "lat": 15.7842,
       "lng": 78.0301
     },
@@ -2933,8 +2933,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-11-27331674",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829113449",
+      "website": "https://nhm.gov.in",
       "lat": 13.5933,
       "lng": 79.4607
     },
@@ -2946,7 +2946,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-11-23283382",
+      "phone": "+91-9825073076",
       "website": "https://www.apollohospitals.com",
       "lat": 13.664,
       "lng": 79.4156
@@ -2959,7 +2959,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-11-27456432",
+      "phone": "+91-9829254045",
       "website": "https://www.fortishealthcare.com",
       "lat": 13.623,
       "lng": 79.4402
@@ -2972,7 +2972,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-12-26514521",
+      "phone": "+91-9828320053",
       "website": "https://www.maxhealthcare.in",
       "lat": 16.9798,
       "lng": 81.8317
@@ -2985,7 +2985,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-12-28926763",
+      "phone": "+91-9830740214",
       "website": "https://www.manipalhospitals.com",
       "lat": 17.0252,
       "lng": 81.8008
@@ -2998,7 +2998,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-12-29144687",
+      "phone": "+91-9830966057",
       "website": "https://www.narayanahealth.org",
       "lat": 17.0213,
       "lng": 81.7832
@@ -3011,7 +3011,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-13-24339819",
+      "phone": "+91-9826169108",
       "website": "https://www.medanta.org",
       "lat": 14.659,
       "lng": 77.6397
@@ -3024,7 +3024,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-13-25898257",
+      "phone": "+91-9827735465",
       "website": "https://www.asterhospitals.in",
       "lat": 14.7162,
       "lng": 77.5775
@@ -3037,7 +3037,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-13-24821899",
+      "phone": "+91-9826667026",
       "website": "https://www.nhp.gov.in",
       "lat": 14.6882,
       "lng": 77.6157
@@ -3050,8 +3050,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-14-23525383",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825378429",
+      "website": "https://nhm.gov.in",
       "lat": 22.9801,
       "lng": 72.603
     },
@@ -3063,7 +3063,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-14-24167217",
+      "phone": "+91-9826028182",
       "website": "https://www.nhp.gov.in",
       "lat": 23.0214,
       "lng": 72.5583
@@ -3076,7 +3076,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-14-27881955",
+      "phone": "+91-9829750839",
       "website": "https://www.nhp.gov.in",
       "lat": 23.0081,
       "lng": 72.6056
@@ -3089,7 +3089,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-15-26333783",
+      "phone": "+91-9828210586",
       "website": "https://www.nhp.gov.in",
       "lat": 21.2044,
       "lng": 72.8361
@@ -3102,8 +3102,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-15-28040424",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829925146",
+      "website": "https://nhm.gov.in",
       "lat": 21.2105,
       "lng": 72.7938
     },
@@ -3115,8 +3115,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-15-24015983",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825908624",
+      "website": "https://nhm.gov.in",
       "lat": 21.1618,
       "lng": 72.8361
     },
@@ -3128,7 +3128,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-16-26117307",
+      "phone": "+91-9828017867",
       "website": "https://www.apollohospitals.com",
       "lat": 22.3244,
       "lng": 73.1943
@@ -3141,7 +3141,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-16-24468226",
+      "phone": "+91-9826376705",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.3025,
       "lng": 73.1378
@@ -3154,7 +3154,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-16-24568642",
+      "phone": "+91-9826485040",
       "website": "https://www.maxhealthcare.in",
       "lat": 22.2821,
       "lng": 73.1985
@@ -3167,7 +3167,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-17-26642867",
+      "phone": "+91-9828567184",
       "website": "https://www.manipalhospitals.com",
       "lat": 22.3187,
       "lng": 70.7904
@@ -3180,7 +3180,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-17-28257359",
+      "phone": "+91-9830189595",
       "website": "https://www.narayanahealth.org",
       "lat": 22.3067,
       "lng": 70.7955
@@ -3193,7 +3193,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-17-25806291",
+      "phone": "+91-9827746446",
       "website": "https://www.medanta.org",
       "lat": 22.3084,
       "lng": 70.7889
@@ -3206,7 +3206,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-18-23012134",
+      "phone": "+91-9824960208",
       "website": "https://www.asterhospitals.in",
       "lat": 21.7439,
       "lng": 72.1295
@@ -3219,7 +3219,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-18-28231738",
+      "phone": "+91-9830187731",
       "website": "https://www.nhp.gov.in",
       "lat": 21.7844,
       "lng": 72.1353
@@ -3232,8 +3232,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-18-23553149",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825517061",
+      "website": "https://nhm.gov.in",
       "lat": 21.7677,
       "lng": 72.1755
     },
@@ -3245,7 +3245,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-19-24319446",
+      "phone": "+91-9826291277",
       "website": "https://www.nhp.gov.in",
       "lat": 22.4429,
       "lng": 70.0792
@@ -3258,7 +3258,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-19-26400973",
+      "phone": "+91-9828380723",
       "website": "https://www.nhp.gov.in",
       "lat": 22.4909,
       "lng": 70.1006
@@ -3271,7 +3271,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-19-28984592",
+      "phone": "+91-9830972261",
       "website": "https://www.nhp.gov.in",
       "lat": 22.4794,
       "lng": 70.1009
@@ -3284,8 +3284,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-20-23505264",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825500852",
+      "website": "https://nhm.gov.in",
       "lat": 21.4947,
       "lng": 70.4334
     },
@@ -3297,8 +3297,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-20-23061854",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825065361",
+      "website": "https://nhm.gov.in",
       "lat": 21.5044,
       "lng": 70.4766
     },
@@ -3310,7 +3310,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-20-26641911",
+      "phone": "+91-9828653337",
       "website": "https://www.apollohospitals.com",
       "lat": 21.5019,
       "lng": 70.5006
@@ -3323,7 +3323,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-21-27350838",
+      "phone": "+91-9829370183",
       "website": "https://www.fortishealthcare.com",
       "lat": 23.2233,
       "lng": 69.7069
@@ -3336,7 +3336,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-21-29320903",
+      "phone": "+91-9831348167",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.2752,
       "lng": 69.6661
@@ -3349,7 +3349,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-21-26015745",
+      "phone": "+91-9828050928",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.1981,
       "lng": 69.6475
@@ -3362,7 +3362,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-22-22430979",
+      "phone": "+91-9824474081",
       "website": "https://www.narayanahealth.org",
       "lat": 23.2102,
       "lng": 72.6085
@@ -3375,7 +3375,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-22-22957032",
+      "phone": "+91-9825008053",
       "website": "https://www.medanta.org",
       "lat": 23.1933,
       "lng": 72.6695
@@ -3388,7 +3388,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-22-22621446",
+      "phone": "+91-9824680386",
       "website": "https://www.asterhospitals.in",
       "lat": 23.2446,
       "lng": 72.628
@@ -3401,7 +3401,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-23-23272778",
+      "phone": "+91-9825339637",
       "website": "https://www.nhp.gov.in",
       "lat": 26.9193,
       "lng": 75.8041
@@ -3414,8 +3414,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-23-24548757",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826623535",
+      "website": "https://nhm.gov.in",
       "lat": 26.8808,
       "lng": 75.793
     },
@@ -3427,7 +3427,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-23-26681455",
+      "phone": "+91-9828764152",
       "website": "https://www.nhp.gov.in",
       "lat": 26.8751,
       "lng": 75.7646
@@ -3440,7 +3440,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-24-28633214",
+      "phone": "+91-9830723830",
       "website": "https://www.nhp.gov.in",
       "lat": 26.2627,
       "lng": 73.0339
@@ -3453,7 +3453,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-24-25190842",
+      "phone": "+91-9827289377",
       "website": "https://www.nhp.gov.in",
       "lat": 26.2496,
       "lng": 73.0491
@@ -3466,8 +3466,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-24-29215600",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831322054",
+      "website": "https://nhm.gov.in",
       "lat": 26.2344,
       "lng": 73.0191
     },
@@ -3479,8 +3479,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-25-26770009",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828884382",
+      "website": "https://nhm.gov.in",
       "lat": 24.5934,
       "lng": 73.7061
     },
@@ -3492,7 +3492,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-25-28208319",
+      "phone": "+91-9830330611",
       "website": "https://www.apollohospitals.com",
       "lat": 24.5963,
       "lng": 73.7224
@@ -3505,7 +3505,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-25-27247200",
+      "phone": "+91-9829377411",
       "website": "https://www.fortishealthcare.com",
       "lat": 24.5493,
       "lng": 73.7361
@@ -3518,7 +3518,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-26-23317490",
+      "phone": "+91-9825455620",
       "website": "https://www.maxhealthcare.in",
       "lat": 25.1878,
       "lng": 75.8792
@@ -3531,7 +3531,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-26-23313090",
+      "phone": "+91-9825459139",
       "website": "https://www.manipalhospitals.com",
       "lat": 25.1904,
       "lng": 75.8695
@@ -3544,7 +3544,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-26-26981249",
+      "phone": "+91-9829135217",
       "website": "https://www.narayanahealth.org",
       "lat": 25.169,
       "lng": 75.8603
@@ -3557,7 +3557,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-27-24416798",
+      "phone": "+91-9826578685",
       "website": "https://www.medanta.org",
       "lat": 28.0202,
       "lng": 73.2698
@@ -3570,7 +3570,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-27-25808690",
+      "phone": "+91-9827978496",
       "website": "https://www.asterhospitals.in",
       "lat": 28.0415,
       "lng": 73.3302
@@ -3583,7 +3583,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-27-24219245",
+      "phone": "+91-9826396970",
       "website": "https://www.nhp.gov.in",
       "lat": 27.9843,
       "lng": 73.2879
@@ -3596,8 +3596,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-28-27546405",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829732049",
+      "website": "https://nhm.gov.in",
       "lat": 26.4758,
       "lng": 74.6512
     },
@@ -3609,7 +3609,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-28-22962813",
+      "phone": "+91-9825156376",
       "website": "https://www.nhp.gov.in",
       "lat": 26.4773,
       "lng": 74.6127
@@ -3622,7 +3622,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-28-29620307",
+      "phone": "+91-9831821789",
       "website": "https://www.nhp.gov.in",
       "lat": 26.4539,
       "lng": 74.6532
@@ -3635,7 +3635,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-29-22500280",
+      "phone": "+91-9824709681",
       "website": "https://www.nhp.gov.in",
       "lat": 27.5319,
       "lng": 76.6024
@@ -3648,8 +3648,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-29-28282712",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830500032",
+      "website": "https://nhm.gov.in",
       "lat": 27.5229,
       "lng": 76.6173
     },
@@ -3661,8 +3661,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-29-25683886",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827909125",
+      "website": "https://nhm.gov.in",
       "lat": 27.5822,
       "lng": 76.6725
     },
@@ -3674,7 +3674,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-30-27869791",
+      "phone": "+91-9830102949",
       "website": "https://www.apollohospitals.com",
       "lat": 25.3069,
       "lng": 74.6483
@@ -3687,7 +3687,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-30-26529693",
+      "phone": "+91-9828770770",
       "website": "https://www.fortishealthcare.com",
       "lat": 25.3319,
       "lng": 74.6108
@@ -3700,7 +3700,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-30-22334376",
+      "phone": "+91-9824583372",
       "website": "https://www.maxhealthcare.in",
       "lat": 25.3401,
       "lng": 74.5935
@@ -3713,7 +3713,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-31-27064317",
+      "phone": "+91-9829321232",
       "website": "https://www.manipalhospitals.com",
       "lat": 27.6444,
       "lng": 75.1609
@@ -3726,7 +3726,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-31-27656424",
+      "phone": "+91-9829921258",
       "website": "https://www.narayanahealth.org",
       "lat": 27.5869,
       "lng": 75.103
@@ -3739,7 +3739,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-31-29975773",
+      "phone": "+91-9832248526",
       "website": "https://www.medanta.org",
       "lat": 27.6396,
       "lng": 75.1466
@@ -3752,7 +3752,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-32-28890580",
+      "phone": "+91-9831171252",
       "website": "https://www.asterhospitals.in",
       "lat": 29.8607,
       "lng": 73.901
@@ -3765,7 +3765,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-32-28344042",
+      "phone": "+91-9830632633",
       "website": "https://www.nhp.gov.in",
       "lat": 29.8831,
       "lng": 73.8358
@@ -3778,8 +3778,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 350,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-32-25709689",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828006199",
+      "website": "https://nhm.gov.in",
       "lat": 29.8746,
       "lng": 73.8789
     },
@@ -3791,7 +3791,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-33-26910100",
+      "phone": "+91-9829214529",
       "website": "https://www.nhp.gov.in",
       "lat": 26.9531,
       "lng": 70.8796
@@ -3804,7 +3804,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-33-22765396",
+      "phone": "+91-9825077744",
       "website": "https://www.nhp.gov.in",
       "lat": 26.9099,
       "lng": 70.9366
@@ -3817,7 +3817,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-33-24693231",
+      "phone": "+91-9827013498",
       "website": "https://www.nhp.gov.in",
       "lat": 26.913,
       "lng": 70.9001
@@ -3830,8 +3830,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-34-24766593",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827094779",
+      "website": "https://nhm.gov.in",
       "lat": 25.7674,
       "lng": 71.4289
     },
@@ -3843,8 +3843,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-34-27558153",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829894258",
+      "website": "https://nhm.gov.in",
       "lat": 25.7441,
       "lng": 71.3963
     },
@@ -3856,7 +3856,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 480,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-34-26614544",
+      "phone": "+91-9828958568",
       "website": "https://www.apollohospitals.com",
       "lat": 25.7922,
       "lng": 71.4249
@@ -3869,7 +3869,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-35-24117275",
+      "phone": "+91-9826469218",
       "website": "https://www.fortishealthcare.com",
       "lat": 23.2182,
       "lng": 77.3755
@@ -3882,7 +3882,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-35-25390466",
+      "phone": "+91-9827750328",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.244,
       "lng": 77.4549
@@ -3895,7 +3895,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 370,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-35-22009655",
+      "phone": "+91-9824377436",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.2927,
       "lng": 77.4418
@@ -3908,7 +3908,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-36-25466571",
+      "phone": "+91-9827842271",
       "website": "https://www.narayanahealth.org",
       "lat": 22.7338,
       "lng": 75.8615
@@ -3921,7 +3921,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-36-27223031",
+      "phone": "+91-9829606650",
       "website": "https://www.medanta.org",
       "lat": 22.6795,
       "lng": 75.8594
@@ -3934,7 +3934,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 250,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-36-28375262",
+      "phone": "+91-9830766800",
       "website": "https://www.asterhospitals.in",
       "lat": 22.7427,
       "lng": 75.869
@@ -3947,7 +3947,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-37-23099018",
+      "phone": "+91-9825498475",
       "website": "https://www.nhp.gov.in",
       "lat": 23.1411,
       "lng": 79.9654
@@ -3960,8 +3960,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-37-27857345",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830264721",
+      "website": "https://nhm.gov.in",
       "lat": 23.22,
       "lng": 79.9808
     },
@@ -3973,7 +3973,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-37-27285009",
+      "phone": "+91-9829700304",
       "website": "https://www.nhp.gov.in",
       "lat": 23.1801,
       "lng": 79.944
@@ -3986,7 +3986,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-38-23328572",
+      "phone": "+91-9825751786",
       "website": "https://www.nhp.gov.in",
       "lat": 26.2281,
       "lng": 78.1593
@@ -3999,7 +3999,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-38-25422473",
+      "phone": "+91-9827853606",
       "website": "https://www.nhp.gov.in",
       "lat": 26.2013,
       "lng": 78.139
@@ -4012,8 +4012,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 170,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-38-29658210",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9832097262",
+      "website": "https://nhm.gov.in",
       "lat": 26.1817,
       "lng": 78.2271
     },
@@ -4025,8 +4025,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-39-27433382",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829880353",
+      "website": "https://nhm.gov.in",
       "lat": 23.1417,
       "lng": 75.8287
     },
@@ -4038,7 +4038,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-39-28011304",
+      "phone": "+91-9830466194",
       "website": "https://www.apollohospitals.com",
       "lat": 23.2064,
       "lng": 75.7884
@@ -4051,7 +4051,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 410,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-39-25485385",
+      "phone": "+91-9827948194",
       "website": "https://www.fortishealthcare.com",
       "lat": 23.1578,
       "lng": 75.807
@@ -4064,7 +4064,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-40-24044563",
+      "phone": "+91-9826515291",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.8689,
       "lng": 78.781
@@ -4077,7 +4077,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-40-23598955",
+      "phone": "+91-9826077602",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.8349,
       "lng": 78.7058
@@ -4090,7 +4090,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 390,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-40-29376323",
+      "phone": "+91-9831862889",
       "website": "https://www.narayanahealth.org",
       "lat": 23.8768,
       "lng": 78.7385
@@ -4103,7 +4103,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-41-28481668",
+      "phone": "+91-9830976153",
       "website": "https://www.medanta.org",
       "lat": 24.5035,
       "lng": 81.265
@@ -4116,7 +4116,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-41-29837043",
+      "phone": "+91-9832339447",
       "website": "https://www.asterhospitals.in",
       "lat": 24.5623,
       "lng": 81.296
@@ -4129,7 +4129,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-41-22021518",
+      "phone": "+91-9824531841",
       "website": "https://www.nhp.gov.in",
       "lat": 24.5621,
       "lng": 81.2827
@@ -4142,8 +4142,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-42-26923590",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829441832",
+      "website": "https://nhm.gov.in",
       "lat": 24.581,
       "lng": 80.8141
     },
@@ -4155,7 +4155,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-42-29258331",
+      "phone": "+91-9831784492",
       "website": "https://www.nhp.gov.in",
       "lat": 24.6077,
       "lng": 80.8466
@@ -4168,7 +4168,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-42-24895109",
+      "phone": "+91-9827429189",
       "website": "https://www.nhp.gov.in",
       "lat": 24.5689,
       "lng": 80.8357
@@ -4181,7 +4181,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-43-25164267",
+      "phone": "+91-9827706266",
       "website": "https://www.nhp.gov.in",
       "lat": 23.3164,
       "lng": 75.0604
@@ -4194,8 +4194,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-43-23582530",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826132448",
+      "website": "https://nhm.gov.in",
       "lat": 23.3275,
       "lng": 75.0207
     },
@@ -4207,8 +4207,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 75,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-43-25212592",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827770429",
+      "website": "https://nhm.gov.in",
       "lat": 23.3748,
       "lng": 75.0132
     },
@@ -4220,7 +4220,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-44-22366140",
+      "phone": "+91-9824931896",
       "website": "https://www.apollohospitals.com",
       "lat": 22.0334,
       "lng": 78.963
@@ -4233,7 +4233,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-44-29662407",
+      "phone": "+91-9832236082",
       "website": "https://www.fortishealthcare.com",
       "lat": 22.041,
       "lng": 78.9358
@@ -4246,7 +4246,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-44-27567425",
+      "phone": "+91-9830149019",
       "website": "https://www.maxhealthcare.in",
       "lat": 22.0854,
       "lng": 78.9279
@@ -4259,7 +4259,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-45-23275951",
+      "phone": "+91-9825865464",
       "website": "https://www.manipalhospitals.com",
       "lat": 21.2777,
       "lng": 81.6433
@@ -4272,7 +4272,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-45-26213523",
+      "phone": "+91-9828810955",
       "website": "https://www.narayanahealth.org",
       "lat": 21.251,
       "lng": 81.5879
@@ -4285,7 +4285,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 530,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-45-22841919",
+      "phone": "+91-9825447270",
       "website": "https://www.medanta.org",
       "lat": 21.2933,
       "lng": 81.6145
@@ -4298,7 +4298,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-46-26411997",
+      "phone": "+91-9829025267",
       "website": "https://www.asterhospitals.in",
       "lat": 22.1134,
       "lng": 82.1355
@@ -4311,7 +4311,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-46-23209263",
+      "phone": "+91-9825830452",
       "website": "https://www.nhp.gov.in",
       "lat": 22.1166,
       "lng": 82.0973
@@ -4324,7 +4324,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-47-23294875",
+      "phone": "+91-9825923983",
       "website": "https://www.nhp.gov.in",
       "lat": 21.1823,
       "lng": 81.2988
@@ -4337,7 +4337,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-47-24223172",
+      "phone": "+91-9826860199",
       "website": "https://www.nhp.gov.in",
       "lat": 21.1521,
       "lng": 81.3102
@@ -4350,8 +4350,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-48-27451224",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830096170",
+      "website": "https://nhm.gov.in",
       "lat": 22.345,
       "lng": 82.7674
     },
@@ -4363,8 +4363,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-48-27656920",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830309785",
+      "website": "https://nhm.gov.in",
       "lat": 22.3217,
       "lng": 82.7347
     },
@@ -4376,7 +4376,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-49-24656346",
+      "phone": "+91-9827317130",
       "website": "https://www.fortishealthcare.com",
       "lat": 19.1071,
       "lng": 81.9979
@@ -4389,7 +4389,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-49-26093200",
+      "phone": "+91-9828761903",
       "website": "https://www.maxhealthcare.in",
       "lat": 19.0862,
       "lng": 82.0436
@@ -4402,7 +4402,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-50-22573954",
+      "phone": "+91-9825250576",
       "website": "https://www.narayanahealth.org",
       "lat": 23.1521,
       "lng": 83.1577
@@ -4415,7 +4415,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-50-24410709",
+      "phone": "+91-9827095250",
       "website": "https://www.medanta.org",
       "lat": 23.0947,
       "lng": 83.2161
@@ -4428,7 +4428,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-51-25640416",
+      "phone": "+91-9828332876",
       "website": "https://www.nhp.gov.in",
       "lat": 20.3409,
       "lng": 85.8467
@@ -4441,8 +4441,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-51-27904664",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830605043",
+      "website": "https://nhm.gov.in",
       "lat": 20.3392,
       "lng": 85.8479
     },
@@ -4454,7 +4454,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-52-27821703",
+      "phone": "+91-9830530001",
       "website": "https://www.nhp.gov.in",
       "lat": 20.496,
       "lng": 85.8779
@@ -4467,7 +4467,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-52-24721051",
+      "phone": "+91-9827437268",
       "website": "https://www.nhp.gov.in",
       "lat": 20.4445,
       "lng": 85.8406
@@ -4480,8 +4480,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-53-25144394",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827868530",
+      "website": "https://nhm.gov.in",
       "lat": 22.2871,
       "lng": 84.835
     },
@@ -4493,7 +4493,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-53-25456540",
+      "phone": "+91-9828188595",
       "website": "https://www.apollohospitals.com",
       "lat": 22.2542,
       "lng": 84.8306
@@ -4506,7 +4506,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-54-23425926",
+      "phone": "+91-9826165900",
       "website": "https://www.maxhealthcare.in",
       "lat": 19.3209,
       "lng": 84.8204
@@ -4519,7 +4519,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-54-25209014",
+      "phone": "+91-9827956907",
       "website": "https://www.manipalhospitals.com",
       "lat": 19.2858,
       "lng": 84.804
@@ -4532,7 +4532,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-55-29657364",
+      "phone": "+91-9832413176",
       "website": "https://www.medanta.org",
       "lat": 21.4777,
       "lng": 83.9579
@@ -4545,7 +4545,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-55-27351131",
+      "phone": "+91-9830114862",
       "website": "https://www.asterhospitals.in",
       "lat": 21.4744,
       "lng": 83.9571
@@ -4558,8 +4558,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-56-22078831",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9824850481",
+      "website": "https://nhm.gov.in",
       "lat": 21.4713,
       "lng": 86.8915
     },
@@ -4571,7 +4571,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-56-24412829",
+      "phone": "+91-9827192398",
       "website": "https://www.nhp.gov.in",
       "lat": 21.5293,
       "lng": 86.9104
@@ -4584,7 +4584,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-57-25705497",
+      "phone": "+91-9828492985",
       "website": "https://www.nhp.gov.in",
       "lat": 19.8295,
       "lng": 85.8004
@@ -4597,8 +4597,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-57-24509487",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827304894",
+      "website": "https://nhm.gov.in",
       "lat": 19.8536,
       "lng": 85.8751
     },
@@ -4610,7 +4610,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-58-24097975",
+      "phone": "+91-9826901301",
       "website": "https://www.apollohospitals.com",
       "lat": 18.826,
       "lng": 82.7055
@@ -4623,7 +4623,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-58-25227040",
+      "phone": "+91-9828038285",
       "website": "https://www.fortishealthcare.com",
       "lat": 18.8096,
       "lng": 82.6945
@@ -4636,7 +4636,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-59-25199115",
+      "phone": "+91-9828018279",
       "website": "https://www.manipalhospitals.com",
       "lat": 26.8785,
       "lng": 80.9108
@@ -4649,7 +4649,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-59-27865978",
+      "phone": "+91-9830693061",
       "website": "https://www.narayanahealth.org",
       "lat": 26.8532,
       "lng": 80.9529
@@ -4662,7 +4662,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-60-27521631",
+      "phone": "+91-9830356633",
       "website": "https://www.asterhospitals.in",
       "lat": 26.4315,
       "lng": 80.3749
@@ -4675,7 +4675,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-60-29256711",
+      "phone": "+91-9832099632",
       "website": "https://www.nhp.gov.in",
       "lat": 26.4405,
       "lng": 80.2876
@@ -4688,7 +4688,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-61-22411412",
+      "phone": "+91-9825262252",
       "website": "https://www.nhp.gov.in",
       "lat": 25.3343,
       "lng": 82.9959
@@ -4701,7 +4701,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-61-28986359",
+      "phone": "+91-9831845118",
       "website": "https://www.nhp.gov.in",
       "lat": 25.3546,
       "lng": 82.996
@@ -4714,8 +4714,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-62-28701324",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831568002",
+      "website": "https://nhm.gov.in",
       "lat": 27.2131,
       "lng": 77.9889
     },
@@ -4727,8 +4727,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-62-23837143",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826711740",
+      "website": "https://nhm.gov.in",
       "lat": 27.1524,
       "lng": 78.0353
     },
@@ -4740,7 +4740,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-63-27685500",
+      "phone": "+91-9830568016",
       "website": "https://www.fortishealthcare.com",
       "lat": 25.4481,
       "lng": 81.8572
@@ -4753,7 +4753,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-63-27711426",
+      "phone": "+91-9830601861",
       "website": "https://www.maxhealthcare.in",
       "lat": 25.4588,
       "lng": 81.8704
@@ -4766,7 +4766,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-64-29578299",
+      "phone": "+91-9832476653",
       "website": "https://www.narayanahealth.org",
       "lat": 29.015,
       "lng": 77.7179
@@ -4779,7 +4779,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-64-28615344",
+      "phone": "+91-9831521617",
       "website": "https://www.medanta.org",
       "lat": 28.996,
       "lng": 77.6649
@@ -4792,7 +4792,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-65-28143479",
+      "phone": "+91-9831057671",
       "website": "https://www.nhp.gov.in",
       "lat": 28.3617,
       "lng": 79.4376
@@ -4805,8 +4805,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-65-24740718",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827662829",
+      "website": "https://nhm.gov.in",
       "lat": 28.3338,
       "lng": 79.4673
     },
@@ -4818,7 +4818,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-66-23108636",
+      "phone": "+91-9826038666",
       "website": "https://www.nhp.gov.in",
       "lat": 27.9197,
       "lng": 78.0588
@@ -4831,7 +4831,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-66-25069035",
+      "phone": "+91-9828006984",
       "website": "https://www.nhp.gov.in",
       "lat": 27.9232,
       "lng": 78.1219
@@ -4844,8 +4844,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-67-28966509",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831912377",
+      "website": "https://nhm.gov.in",
       "lat": 28.8414,
       "lng": 78.8105
     },
@@ -4857,7 +4857,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-67-29920421",
+      "phone": "+91-9832874208",
       "website": "https://www.apollohospitals.com",
       "lat": 28.8084,
       "lng": 78.8106
@@ -4870,7 +4870,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-68-28262593",
+      "phone": "+91-9831224299",
       "website": "https://www.maxhealthcare.in",
       "lat": 26.759,
       "lng": 83.4008
@@ -4883,7 +4883,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-68-25928648",
+      "phone": "+91-9828898273",
       "website": "https://www.manipalhospitals.com",
       "lat": 26.7939,
       "lng": 83.4006
@@ -4896,7 +4896,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-69-23892593",
+      "phone": "+91-9826870137",
       "website": "https://www.medanta.org",
       "lat": 25.4901,
       "lng": 78.5362
@@ -4909,7 +4909,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-69-25333729",
+      "phone": "+91-9828319192",
       "website": "https://www.asterhospitals.in",
       "lat": 25.4808,
       "lng": 78.5887
@@ -4922,8 +4922,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-70-25068343",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7025068343",
+      "website": "https://nhm.gov.in",
       "lat": 27.5345,
       "lng": 77.7011
     },
@@ -4935,7 +4935,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-70-24218439",
+      "phone": "+91-7024218439",
       "website": "https://www.nhp.gov.in",
       "lat": 27.4555,
       "lng": 77.6642
@@ -4948,7 +4948,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-71-27644093",
+      "phone": "+91-7127644093",
       "website": "https://www.nhp.gov.in",
       "lat": 26.7955,
       "lng": 82.1957
@@ -4961,8 +4961,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-71-25196273",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7125196273",
+      "website": "https://nhm.gov.in",
       "lat": 26.8146,
       "lng": 82.1784
     },
@@ -4974,7 +4974,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-72-22908872",
+      "phone": "+91-7222908872",
       "website": "https://www.apollohospitals.com",
       "lat": 25.6231,
       "lng": 85.1772
@@ -4987,7 +4987,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-72-27197135",
+      "phone": "+91-7227197135",
       "website": "https://www.fortishealthcare.com",
       "lat": 25.6098,
       "lng": 85.135
@@ -5000,7 +5000,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-73-29677723",
+      "phone": "+91-7329677723",
       "website": "https://www.manipalhospitals.com",
       "lat": 24.826,
       "lng": 85.0057
@@ -5013,7 +5013,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-73-27330154",
+      "phone": "+91-7327330154",
       "website": "https://www.narayanahealth.org",
       "lat": 24.8013,
       "lng": 85.0135
@@ -5026,7 +5026,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-74-24534954",
+      "phone": "+91-7424534954",
       "website": "https://www.asterhospitals.in",
       "lat": 25.2716,
       "lng": 87.021
@@ -5039,7 +5039,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-74-22380396",
+      "phone": "+91-7422380396",
       "website": "https://www.nhp.gov.in",
       "lat": 25.2559,
       "lng": 86.9497
@@ -5052,7 +5052,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-75-26132434",
+      "phone": "+91-7526132434",
       "website": "https://www.nhp.gov.in",
       "lat": 26.1611,
       "lng": 85.3471
@@ -5065,7 +5065,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-75-26509267",
+      "phone": "+91-7526509267",
       "website": "https://www.nhp.gov.in",
       "lat": 26.0864,
       "lng": 85.3408
@@ -5078,8 +5078,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-76-27624446",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7627624446",
+      "website": "https://nhm.gov.in",
       "lat": 25.7443,
       "lng": 87.4711
     },
@@ -5091,8 +5091,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-76-26531463",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7626531463",
+      "website": "https://nhm.gov.in",
       "lat": 25.8175,
       "lng": 87.493
     },
@@ -5104,7 +5104,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-77-23296232",
+      "phone": "+91-7723296232",
       "website": "https://www.fortishealthcare.com",
       "lat": 26.1469,
       "lng": 85.9136
@@ -5117,7 +5117,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-77-28993524",
+      "phone": "+91-7728993524",
       "website": "https://www.maxhealthcare.in",
       "lat": 26.1889,
       "lng": 85.9057
@@ -5130,7 +5130,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-78-29981941",
+      "phone": "+91-7829981941",
       "website": "https://www.narayanahealth.org",
       "lat": 25.5531,
       "lng": 84.652
@@ -5143,7 +5143,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-78-23822590",
+      "phone": "+91-7823822590",
       "website": "https://www.medanta.org",
       "lat": 25.5343,
       "lng": 84.6774
@@ -5156,7 +5156,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-79-29176036",
+      "phone": "+91-7929176036",
       "website": "https://www.nhp.gov.in",
       "lat": 23.339,
       "lng": 85.3501
@@ -5169,8 +5169,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-79-25081428",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-7925081428",
+      "website": "https://nhm.gov.in",
       "lat": 23.3317,
       "lng": 85.3529
     },
@@ -5182,7 +5182,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-80-25008774",
+      "phone": "+91-8025008774",
       "website": "https://www.nhp.gov.in",
       "lat": 22.8086,
       "lng": 86.2459
@@ -5195,7 +5195,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-80-23024749",
+      "phone": "+91-8023024749",
       "website": "https://www.nhp.gov.in",
       "lat": 22.765,
       "lng": 86.1827
@@ -5208,8 +5208,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-81-22769012",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8122769012",
+      "website": "https://nhm.gov.in",
       "lat": 23.8361,
       "lng": 86.4596
     },
@@ -5221,7 +5221,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-81-27009223",
+      "phone": "+91-8127009223",
       "website": "https://www.apollohospitals.com",
       "lat": 23.8103,
       "lng": 86.4432
@@ -5234,7 +5234,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-82-24797677",
+      "phone": "+91-8224797677",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.7117,
       "lng": 86.1107
@@ -5247,7 +5247,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-82-26736023",
+      "phone": "+91-8226736023",
       "website": "https://www.manipalhospitals.com",
       "lat": 23.6462,
       "lng": 86.1174
@@ -5260,7 +5260,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-83-26649031",
+      "phone": "+91-8326649031",
       "website": "https://www.medanta.org",
       "lat": 23.966,
       "lng": 85.3934
@@ -5273,7 +5273,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-83-29295534",
+      "phone": "+91-8329295534",
       "website": "https://www.asterhospitals.in",
       "lat": 23.9661,
       "lng": 85.3381
@@ -5286,8 +5286,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-84-28615623",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8428615623",
+      "website": "https://nhm.gov.in",
       "lat": 24.4612,
       "lng": 86.7195
     },
@@ -5299,7 +5299,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-84-29200832",
+      "phone": "+91-8429200832",
       "website": "https://www.nhp.gov.in",
       "lat": 24.5212,
       "lng": 86.6501
@@ -5312,7 +5312,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-85-26531655",
+      "phone": "+91-8526531655",
       "website": "https://www.nhp.gov.in",
       "lat": 30.7769,
       "lng": 76.8233
@@ -5325,8 +5325,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-85-27545353",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-8527545353",
+      "website": "https://nhm.gov.in",
       "lat": 30.7109,
       "lng": 76.7501
     },
@@ -5338,7 +5338,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-11-25005154",
+      "phone": "+91-9828251944",
       "website": "https://www.apollohospitals.com",
       "lat": 30.934,
       "lng": 75.8242
@@ -5351,7 +5351,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-11-24715991",
+      "phone": "+91-9827970700",
       "website": "https://www.fortishealthcare.com",
       "lat": 30.9271,
       "lng": 75.8337
@@ -5364,7 +5364,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-12-23063327",
+      "phone": "+91-9826325955",
       "website": "https://www.manipalhospitals.com",
       "lat": 31.5904,
       "lng": 74.8512
@@ -5377,7 +5377,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-12-28255093",
+      "phone": "+91-9831525640",
       "website": "https://www.narayanahealth.org",
       "lat": 31.6558,
       "lng": 74.8746
@@ -5390,7 +5390,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-13-25037003",
+      "phone": "+91-9828315469",
       "website": "https://www.asterhospitals.in",
       "lat": 31.2867,
       "lng": 75.5715
@@ -5403,7 +5403,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-13-26226505",
+      "phone": "+91-9829512890",
       "website": "https://www.nhp.gov.in",
       "lat": 31.3272,
       "lng": 75.541
@@ -5416,7 +5416,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-14-28100556",
+      "phone": "+91-9831394860",
       "website": "https://www.nhp.gov.in",
       "lat": 30.3147,
       "lng": 76.3973
@@ -5429,7 +5429,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-14-26374249",
+      "phone": "+91-9829676472",
       "website": "https://www.nhp.gov.in",
       "lat": 30.3653,
       "lng": 76.4199
@@ -5442,8 +5442,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-15-22261310",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825571452",
+      "website": "https://nhm.gov.in",
       "lat": 30.1931,
       "lng": 74.9584
     },
@@ -5455,8 +5455,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-15-25369009",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828687070",
+      "website": "https://nhm.gov.in",
       "lat": 30.1715,
       "lng": 74.9436
     },
@@ -5468,7 +5468,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-16-27976055",
+      "phone": "+91-9831302035",
       "website": "https://www.fortishealthcare.com",
       "lat": 30.3716,
       "lng": 76.7414
@@ -5481,7 +5481,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-16-22677719",
+      "phone": "+91-9826011618",
       "website": "https://www.maxhealthcare.in",
       "lat": 30.4151,
       "lng": 76.7383
@@ -5494,7 +5494,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-17-23058571",
+      "phone": "+91-9826400389",
       "website": "https://www.narayanahealth.org",
       "lat": 29.3749,
       "lng": 76.9319
@@ -5507,7 +5507,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-17-26599947",
+      "phone": "+91-9829949684",
       "website": "https://www.medanta.org",
       "lat": 29.3707,
       "lng": 76.9755
@@ -5520,7 +5520,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-18-27011286",
+      "phone": "+91-9830368942",
       "website": "https://www.nhp.gov.in",
       "lat": 28.9146,
       "lng": 76.5959
@@ -5533,8 +5533,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-18-27078688",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830444263",
+      "website": "https://nhm.gov.in",
       "lat": 28.8983,
       "lng": 76.6024
     },
@@ -5546,7 +5546,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-19-22959774",
+      "phone": "+91-9826333268",
       "website": "https://www.nhp.gov.in",
       "lat": 29.1429,
       "lng": 75.7481
@@ -5559,7 +5559,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-19-28450526",
+      "phone": "+91-9831831939",
       "website": "https://www.nhp.gov.in",
       "lat": 29.181,
       "lng": 75.7353
@@ -5572,8 +5572,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-20-25607688",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828997020",
+      "website": "https://nhm.gov.in",
       "lat": 29.6903,
       "lng": 77.0234
     },
@@ -5585,7 +5585,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-20-24843164",
+      "phone": "+91-9828240415",
       "website": "https://www.apollohospitals.com",
       "lat": 29.6813,
       "lng": 76.9661
@@ -5598,7 +5598,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-21-28120433",
+      "phone": "+91-9831525603",
       "website": "https://www.maxhealthcare.in",
       "lat": 31.1343,
       "lng": 77.1643
@@ -5611,7 +5611,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-21-27579329",
+      "phone": "+91-9830992418",
       "website": "https://www.manipalhospitals.com",
       "lat": 31.0684,
       "lng": 77.1668
@@ -5624,7 +5624,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-22-27761472",
+      "phone": "+91-9831182480",
       "website": "https://www.medanta.org",
       "lat": 32.1969,
       "lng": 76.3642
@@ -5637,7 +5637,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-22-28977408",
+      "phone": "+91-9832406335",
       "website": "https://www.asterhospitals.in",
       "lat": 32.2571,
       "lng": 76.2844
@@ -5650,8 +5650,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-23-28246064",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831682910",
+      "website": "https://nhm.gov.in",
       "lat": 31.5519,
       "lng": 76.9121
     },
@@ -5663,7 +5663,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-23-26667176",
+      "phone": "+91-9830111941",
       "website": "https://www.nhp.gov.in",
       "lat": 31.6107,
       "lng": 76.9463
@@ -5676,7 +5676,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-24-26711741",
+      "phone": "+91-9830164425",
       "website": "https://www.nhp.gov.in",
       "lat": 30.8649,
       "lng": 77.1378
@@ -5689,8 +5689,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-24-24966195",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828426798",
+      "website": "https://nhm.gov.in",
       "lat": 30.8892,
       "lng": 77.0627
     },
@@ -5702,7 +5702,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-25-25547851",
+      "phone": "+91-9829016373",
       "website": "https://www.apollohospitals.com",
       "lat": 30.3501,
       "lng": 78.0719
@@ -5715,7 +5715,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-25-24412810",
+      "phone": "+91-9827889251",
       "website": "https://www.fortishealthcare.com",
       "lat": 30.3496,
       "lng": 78.0521
@@ -5728,7 +5728,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-26-26847931",
+      "phone": "+91-9830332291",
       "website": "https://www.manipalhospitals.com",
       "lat": 29.9547,
       "lng": 78.1508
@@ -5741,7 +5741,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-26-26044897",
+      "phone": "+91-9829537176",
       "website": "https://www.narayanahealth.org",
       "lat": 29.9464,
       "lng": 78.1331
@@ -5754,7 +5754,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-27-29091506",
+      "phone": "+91-9832591704",
       "website": "https://www.asterhospitals.in",
       "lat": 29.1935,
       "lng": 79.4777
@@ -5767,7 +5767,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-27-24336799",
+      "phone": "+91-9827844916",
       "website": "https://www.nhp.gov.in",
       "lat": 29.2234,
       "lng": 79.4783
@@ -5780,7 +5780,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-28-29089675",
+      "phone": "+91-9832605711",
       "website": "https://www.nhp.gov.in",
       "lat": 30.0936,
       "lng": 78.2952
@@ -5793,7 +5793,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-28-27215397",
+      "phone": "+91-9830739352",
       "website": "https://www.nhp.gov.in",
       "lat": 30.0924,
       "lng": 78.2917
@@ -5806,8 +5806,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-29-22220233",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9825752107",
+      "website": "https://nhm.gov.in",
       "lat": 28.9977,
       "lng": 79.4269
     },
@@ -5819,8 +5819,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-29-27817257",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831357050",
+      "website": "https://nhm.gov.in",
       "lat": 28.9973,
       "lng": 79.4283
     },
@@ -5832,7 +5832,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-30-27894664",
+      "phone": "+91-9831442376",
       "website": "https://www.fortishealthcare.com",
       "lat": 34.0628,
       "lng": 74.7685
@@ -5845,7 +5845,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-30-24944597",
+      "phone": "+91-9828500228",
       "website": "https://www.maxhealthcare.in",
       "lat": 34.1073,
       "lng": 74.8352
@@ -5858,7 +5858,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-31-26750645",
+      "phone": "+91-9830314195",
       "website": "https://www.narayanahealth.org",
       "lat": 32.6821,
       "lng": 74.8903
@@ -5871,7 +5871,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-31-28215698",
+      "phone": "+91-9831787167",
       "website": "https://www.medanta.org",
       "lat": 32.7408,
       "lng": 74.8183
@@ -5884,7 +5884,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-32-28258839",
+      "phone": "+91-9831838227",
       "website": "https://www.nhp.gov.in",
       "lat": 33.7431,
       "lng": 75.1065
@@ -5897,8 +5897,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-32-25805456",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829392763",
+      "website": "https://nhm.gov.in",
       "lat": 33.7338,
       "lng": 75.1376
     },
@@ -5910,7 +5910,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-33-28053185",
+      "phone": "+91-9831648411",
       "website": "https://www.nhp.gov.in",
       "lat": 34.1383,
       "lng": 77.5654
@@ -5923,7 +5923,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-33-27001487",
+      "phone": "+91-9830604632",
       "website": "https://www.nhp.gov.in",
       "lat": 34.1368,
       "lng": 77.6168
@@ -5936,8 +5936,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-34-23320449",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826931513",
+      "website": "https://nhm.gov.in",
       "lat": 34.5165,
       "lng": 76.0946
     },
@@ -5949,7 +5949,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-34-22684355",
+      "phone": "+91-9826303338",
       "website": "https://www.apollohospitals.com",
       "lat": 34.5768,
       "lng": 76.0944
@@ -5962,7 +5962,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-35-26074025",
+      "phone": "+91-9829700927",
       "website": "https://www.maxhealthcare.in",
       "lat": 26.124,
       "lng": 91.7508
@@ -5975,7 +5975,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-35-23808323",
+      "phone": "+91-9827443144",
       "website": "https://www.manipalhospitals.com",
       "lat": 26.1541,
       "lng": 91.7285
@@ -5988,7 +5988,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-36-25606376",
+      "phone": "+91-9829249116",
       "website": "https://www.medanta.org",
       "lat": 27.4957,
       "lng": 94.8772
@@ -6001,7 +6001,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-36-26975570",
+      "phone": "+91-9830626229",
       "website": "https://www.asterhospitals.in",
       "lat": 27.4378,
       "lng": 94.928
@@ -6014,8 +6014,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-37-22380988",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9826039566",
+      "website": "https://nhm.gov.in",
       "lat": 24.8321,
       "lng": 92.7939
     },
@@ -6027,7 +6027,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-37-22459544",
+      "phone": "+91-9826126041",
       "website": "https://www.nhp.gov.in",
       "lat": 24.8081,
       "lng": 92.8225
@@ -6040,7 +6040,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-38-23771959",
+      "phone": "+91-9827446375",
       "website": "https://www.nhp.gov.in",
       "lat": 26.7066,
       "lng": 94.1858
@@ -6053,8 +6053,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-38-24428058",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828110393",
+      "website": "https://nhm.gov.in",
       "lat": 26.775,
       "lng": 94.2275
     },
@@ -6066,7 +6066,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-39-28266408",
+      "phone": "+91-9831956662",
       "website": "https://www.apollohospitals.com",
       "lat": 26.6373,
       "lng": 92.7483
@@ -6079,7 +6079,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-39-26467624",
+      "phone": "+91-9830165797",
       "website": "https://www.fortishealthcare.com",
       "lat": 26.6466,
       "lng": 92.7592
@@ -6092,7 +6092,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-40-28990681",
+      "phone": "+91-9832696773",
       "website": "https://www.manipalhospitals.com",
       "lat": 26.3647,
       "lng": 92.684
@@ -6105,7 +6105,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-40-25330874",
+      "phone": "+91-9829044885",
       "website": "https://www.narayanahealth.org",
       "lat": 26.3615,
       "lng": 92.6709
@@ -6118,7 +6118,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-41-22157215",
+      "phone": "+91-9825879145",
       "website": "https://www.asterhospitals.in",
       "lat": 25.6114,
       "lng": 91.8521
@@ -6131,7 +6131,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-41-24626142",
+      "phone": "+91-9828355991",
       "website": "https://www.nhp.gov.in",
       "lat": 25.5752,
       "lng": 91.8553
@@ -6144,7 +6144,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-42-27951708",
+      "phone": "+91-9831689476",
       "website": "https://www.nhp.gov.in",
       "lat": 25.521,
       "lng": 90.2092
@@ -6157,7 +6157,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-42-25397657",
+      "phone": "+91-9829143344",
       "website": "https://www.nhp.gov.in",
       "lat": 25.5268,
       "lng": 90.1837
@@ -6170,8 +6170,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-43-28721977",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9832475583",
+      "website": "https://nhm.gov.in",
       "lat": 23.7884,
       "lng": 91.271
     },
@@ -6183,8 +6183,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-43-27784868",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831546393",
+      "website": "https://nhm.gov.in",
       "lat": 23.8718,
       "lng": 91.2832
     },
@@ -6196,7 +6196,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-44-29084048",
+      "phone": "+91-9832853492",
       "website": "https://www.fortishealthcare.com",
       "lat": 23.5711,
       "lng": 91.4462
@@ -6209,7 +6209,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-44-25359216",
+      "phone": "+91-9829136579",
       "website": "https://www.maxhealthcare.in",
       "lat": 23.4978,
       "lng": 91.4775
@@ -6222,7 +6222,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-45-24602771",
+      "phone": "+91-9828388053",
       "website": "https://www.narayanahealth.org",
       "lat": 24.8192,
       "lng": 93.9274
@@ -6235,7 +6235,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-45-28535714",
+      "phone": "+91-9832328915",
       "website": "https://www.medanta.org",
       "lat": 24.8391,
       "lng": 93.9117
@@ -6248,7 +6248,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-46-22956524",
+      "phone": "+91-9826757644",
       "website": "https://www.nhp.gov.in",
       "lat": 24.3034,
       "lng": 93.6842
@@ -6261,8 +6261,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-46-28511474",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9832320513",
+      "website": "https://nhm.gov.in",
       "lat": 24.3361,
       "lng": 93.6558
     },
@@ -6274,7 +6274,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-47-28869838",
+      "phone": "+91-9832686796",
       "website": "https://www.nhp.gov.in",
       "lat": 23.7135,
       "lng": 92.7381
@@ -6287,7 +6287,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-47-22862386",
+      "phone": "+91-9826687263",
       "website": "https://www.nhp.gov.in",
       "lat": 23.7402,
       "lng": 92.6859
@@ -6300,8 +6300,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-48-27053288",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830886084",
+      "website": "https://nhm.gov.in",
       "lat": 22.8538,
       "lng": 92.7072
     },
@@ -6313,7 +6313,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-48-22632109",
+      "phone": "+91-9826472824",
       "website": "https://www.apollohospitals.com",
       "lat": 22.8544,
       "lng": 92.7577
@@ -6326,7 +6326,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 420,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-49-26144954",
+      "phone": "+91-9829993588",
       "website": "https://www.maxhealthcare.in",
       "lat": 25.646,
       "lng": 94.1332
@@ -6339,7 +6339,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 355,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-49-26860930",
+      "phone": "+91-9830717483",
       "website": "https://www.manipalhospitals.com",
       "lat": 25.6719,
       "lng": 94.1143
@@ -6352,7 +6352,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 500,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-50-26735300",
+      "phone": "+91-9830599772",
       "website": "https://www.medanta.org",
       "lat": 25.9045,
       "lng": 93.7648
@@ -6365,7 +6365,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 235,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-50-24711267",
+      "phone": "+91-9828583658",
       "website": "https://www.asterhospitals.in",
       "lat": 25.922,
       "lng": 93.7704
@@ -6378,8 +6378,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 320,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-51-23266322",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9827146632",
+      "website": "https://nhm.gov.in",
       "lat": 27.1172,
       "lng": 93.6167
     },
@@ -6391,7 +6391,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 95,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-51-27296442",
+      "phone": "+91-9831184671",
       "website": "https://www.nhp.gov.in",
       "lat": 27.079,
       "lng": 93.6025
@@ -6404,7 +6404,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 190,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-52-22471205",
+      "phone": "+91-9826367353",
       "website": "https://www.nhp.gov.in",
       "lat": 28.0455,
       "lng": 95.3036
@@ -6417,8 +6417,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 155,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-52-25873376",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9829777443",
+      "website": "https://nhm.gov.in",
       "lat": 28.0499,
       "lng": 95.2856
     },
@@ -6430,7 +6430,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 450,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-53-28976777",
+      "phone": "+91-9832888763",
       "website": "https://www.apollohospitals.com",
       "lat": 27.5818,
       "lng": 91.8195
@@ -6443,7 +6443,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 395,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-53-29174720",
+      "phone": "+91-9833094625",
       "website": "https://www.fortishealthcare.com",
       "lat": 27.5669,
       "lng": 91.8724
@@ -6456,7 +6456,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 340,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 6:30 PM",
-      "phone": "+91-54-25225272",
+      "phone": "+91-9829153096",
       "website": "https://www.manipalhospitals.com",
       "lat": 27.2945,
       "lng": 88.6223
@@ -6469,7 +6469,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 375,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-54-28642249",
+      "phone": "+91-9832577992",
       "website": "https://www.narayanahealth.org",
       "lat": 27.328,
       "lng": 88.6187
@@ -6482,7 +6482,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 220,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-55-29625663",
+      "phone": "+91-9833569325",
       "website": "https://www.asterhospitals.in",
       "lat": 27.1885,
       "lng": 88.3226
@@ -6495,7 +6495,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-55-24697161",
+      "phone": "+91-9828648742",
       "website": "https://www.nhp.gov.in",
       "lat": 27.1949,
       "lng": 88.3776
@@ -6508,7 +6508,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 80,
       "hours": "24x7 Emergency | OPD: 10:00 AM - 8:00 PM",
-      "phone": "+91-56-22519034",
+      "phone": "+91-9826478534",
       "website": "https://www.nhp.gov.in",
       "lat": 15.5004,
       "lng": 73.8279
@@ -6521,7 +6521,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 125,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-56-29024428",
+      "phone": "+91-9832991847",
       "website": "https://www.nhp.gov.in",
       "lat": 15.4864,
       "lng": 73.8558
@@ -6534,8 +6534,8 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 140,
       "hours": "24x7 Emergency & OPD",
-      "phone": "+91-57-26232463",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9830207801",
+      "website": "https://nhm.gov.in",
       "lat": 15.2691,
       "lng": 74.0055
     },
@@ -6547,8 +6547,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 60,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-57-27935961",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9831919218",
+      "website": "https://nhm.gov.in",
       "lat": 15.2964,
       "lng": 73.9447
     },
@@ -6560,7 +6560,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 380,
       "hours": "24x7 Emergency | OPD: 8:30 AM - 8:00 PM",
-      "phone": "+91-58-26385128",
+      "phone": "+91-9830376304",
       "website": "https://www.fortishealthcare.com",
       "lat": 11.936,
       "lng": 79.8028
@@ -6573,7 +6573,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 435,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:30 PM",
-      "phone": "+91-58-29700211",
+      "phone": "+91-9833699306",
       "website": "https://www.maxhealthcare.in",
       "lat": 11.9515,
       "lng": 79.7961
@@ -6586,7 +6586,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 360,
       "hours": "24x7 Emergency | OPD: 8:00 AM - 7:00 PM",
-      "phone": "+91-59-24838429",
+      "phone": "+91-9828845443",
       "website": "https://www.narayanahealth.org",
       "lat": 11.6039,
       "lng": 92.7183
@@ -6599,7 +6599,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 515,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 8:00 PM",
-      "phone": "+91-59-27292260",
+      "phone": "+91-9831307193",
       "website": "https://www.medanta.org",
       "lat": 11.6395,
       "lng": 92.6862
@@ -6612,7 +6612,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 65,
       "hours": "24x7 Maternity & Emergency",
-      "phone": "+91-60-22792773",
+      "phone": "+91-9826815625",
       "website": "https://www.nhp.gov.in",
       "lat": 10.5726,
       "lng": 72.5967
@@ -6625,8 +6625,8 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 335,
       "hours": "24x7 Emergency & Trauma",
-      "phone": "+91-60-24113893",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828144664",
+      "website": "https://nhm.gov.in",
       "lat": 10.5645,
       "lng": 72.6256
     },
@@ -6638,7 +6638,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 110,
       "hours": "24x7 Pediatric & NICU",
-      "phone": "+91-61-29602953",
+      "phone": "+91-9833641643",
       "website": "https://www.nhp.gov.in",
       "lat": 20.4175,
       "lng": 72.8469
@@ -6651,7 +6651,7 @@ window.ACCMED_DATA = {
       "size": "Medium",
       "beds": 205,
       "hours": "24x7 Cath Lab & Stroke Unit",
-      "phone": "+91-61-22683688",
+      "phone": "+91-9826730297",
       "website": "https://www.nhp.gov.in",
       "lat": 20.4066,
       "lng": 72.8013
@@ -6664,8 +6664,8 @@ window.ACCMED_DATA = {
       "size": "Small",
       "beds": 45,
       "hours": "8:00 AM - 9:00 PM",
-      "phone": "+91-62-24934509",
-      "website": "https://www.nhp.gov.in",
+      "phone": "+91-9828989037",
+      "website": "https://nhm.gov.in",
       "lat": 20.284,
       "lng": 72.976
     },
@@ -6677,7 +6677,7 @@ window.ACCMED_DATA = {
       "size": "Large",
       "beds": 465,
       "hours": "24x7 Emergency | OPD: 9:00 AM - 7:00 PM",
-      "phone": "+91-62-27554392",
+      "phone": "+91-9831616839",
       "website": "https://www.apollohospitals.com",
       "lat": 20.2595,
       "lng": 73.0223
@@ -6691,7 +6691,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Khardaha, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8284326901",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Subhashis Nair",
@@ -6700,7 +6700,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kolkata, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8949821104",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Ananya Joshi",
@@ -6709,7 +6709,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Howrah, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8014483259",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Debashis Menon",
@@ -6718,7 +6718,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Barrackpore, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8234394343",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rajesh Hegde",
@@ -6727,7 +6727,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Barasat, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9594153054",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Priya Verma",
@@ -6736,7 +6736,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kalyani, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9664626750",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Vikram Joshi",
@@ -6745,7 +6745,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Durgapur, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9195899838",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
@@ -6754,7 +6754,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Asansol, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8724822249",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Siddharth Mishra",
@@ -6763,7 +6763,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Siliguri, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9116897878",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Kavita Verma",
@@ -6772,7 +6772,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Malda, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8387476648",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Manoj Kulkarni",
@@ -6781,7 +6781,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kharagpur, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8185612389",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
@@ -6790,7 +6790,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Burdwan, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8188150483",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Arvind Mishra",
@@ -6799,7 +6799,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Haldia, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7590638074",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Sneha Sharma",
@@ -6808,7 +6808,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Berhampore, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8119773736",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Sourav Deshmukh",
@@ -6817,7 +6817,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jalpaiguri, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7629139693",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
@@ -6826,7 +6826,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Cooch Behar, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7450730308",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Harish Tiwari",
@@ -6835,7 +6835,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Krishnanagar, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7252848770",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Swati Bose",
@@ -6844,7 +6844,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Bankura, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9767023256",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
@@ -6853,7 +6853,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Purulia, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8663580748",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Shalini Das",
@@ -6862,7 +6862,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Raiganj, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9736579013",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Farhan Rathore",
@@ -6871,7 +6871,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, New Delhi, Delhi",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7123696760",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Gurpreet Bose",
@@ -6880,7 +6880,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Dwarka, Delhi",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8103591006",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Rakesh Patel",
@@ -6889,7 +6889,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Rohini, Delhi",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7429488282",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pallavi Choudhury",
@@ -6898,7 +6898,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Saket, Delhi",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8234430218",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Karthik Rathore",
@@ -6907,7 +6907,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Gurugram, Haryana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7531633703",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Deepika Sen",
@@ -6916,7 +6916,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Faridabad, Haryana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9724191885",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Abhijit Rao",
@@ -6925,7 +6925,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Noida, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9651031697",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
@@ -6934,7 +6934,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ghaziabad, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9363167366",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Moumita Agarwal",
@@ -6943,7 +6943,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Mumbai, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7143163852",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Nitin Mukherjee",
@@ -6952,7 +6952,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Pune, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8193798652",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Arijit Rao",
@@ -6961,7 +6961,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Nagpur, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9357941133",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Subhashis Singh",
@@ -6970,7 +6970,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Nashik, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8455590031",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Ananya Subramanian",
@@ -6979,7 +6979,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Aurangabad, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7933668841",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Debashis Mukherjee",
@@ -6988,7 +6988,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Solapur, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7766779993",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Rajesh Reddy",
@@ -6997,7 +6997,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kolhapur, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7783750562",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Priya Kapoor",
@@ -7006,7 +7006,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Amravati, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9649671474",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Vikram Subramanian",
@@ -7015,7 +7015,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Thane, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9736435430",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
@@ -7024,7 +7024,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Navi Mumbai, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8205398907",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Siddharth Iyer",
@@ -7033,7 +7033,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Nanded, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8869167749",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Kavita Kapoor",
@@ -7042,7 +7042,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Jalgaon, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8512846932",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Manoj Pillai",
@@ -7051,7 +7051,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bengaluru, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9549760052",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Nandini Chatterjee",
@@ -7060,7 +7060,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Mysuru, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8647979135",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Arvind Iyer",
@@ -7069,7 +7069,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Mangaluru, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8371831241",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sneha Malhotra",
@@ -7078,7 +7078,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Hubballi, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9676736174",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Sourav Menon",
@@ -7087,7 +7087,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Belagavi, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9625589254",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
@@ -7096,7 +7096,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kalaburagi, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7453542768",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Harish Nair",
@@ -7105,7 +7105,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Davanagere, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7170994040",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Swati Joshi",
@@ -7114,7 +7114,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Ballari, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8574758655",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Pradeep Menon",
@@ -7123,7 +7123,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Shivamogga, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8817123446",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Shalini Hegde",
@@ -7132,7 +7132,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Chennai, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9331177621",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Farhan Verma",
@@ -7141,7 +7141,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Coimbatore, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9789126341",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Gurpreet Joshi",
@@ -7150,7 +7150,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Madurai, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7934020993",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rakesh Ghosh",
@@ -7159,7 +7159,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Tiruchirappalli, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9500531012",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Pallavi Mishra",
@@ -7168,7 +7168,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Salem, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7893868893",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Karthik Verma",
@@ -7177,7 +7177,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Tirunelveli, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8682129313",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Deepika Kulkarni",
@@ -7186,7 +7186,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Vellore, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9723167340",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
@@ -7195,7 +7195,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Erode, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7300539102",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Tanmoy Mishra",
@@ -7204,7 +7204,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Thanjavur, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9676169130",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Moumita Sharma",
@@ -7213,7 +7213,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Thiruvananthapuram, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9898755820",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Nitin Deshmukh",
@@ -7222,7 +7222,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kochi, Kerala",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7087364381",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
@@ -7231,7 +7231,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kozhikode, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7174561964",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Subhashis Tiwari",
@@ -7240,7 +7240,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Thrissur, Kerala",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8644959015",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Ananya Bose",
@@ -7249,7 +7249,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kollam, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7772560615",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Debashis Deshmukh",
@@ -7258,7 +7258,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kannur, Kerala",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7267459140",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Rajesh Das",
@@ -7267,7 +7267,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Alappuzha, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7735713694",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Priya Rathore",
@@ -7276,7 +7276,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Hyderabad, Telangana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8044222987",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Vikram Bose",
@@ -7285,7 +7285,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Warangal, Telangana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9749895191",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Meenakshi Patel",
@@ -7294,7 +7294,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Nizamabad, Telangana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8098629142",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Siddharth Choudhury",
@@ -7303,7 +7303,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Karimnagar, Telangana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7450815020",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Kavita Rathore",
@@ -7312,7 +7312,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Khammam, Telangana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7940071925",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Manoj Sen",
@@ -7321,7 +7321,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Visakhapatnam, Andhra Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9280828191",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Nandini Rao",
@@ -7330,7 +7330,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Vijayawada, Andhra Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9486571487",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Arvind Choudhury",
@@ -7339,7 +7339,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Guntur, Andhra Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8469990654",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Sneha Agarwal",
@@ -7348,7 +7348,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Nellore, Andhra Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7017220384",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sourav Mukherjee",
@@ -7357,7 +7357,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kurnool, Andhra Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7062243544",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Rituparna Rao",
@@ -7366,7 +7366,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Tirupati, Andhra Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7706629597",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Harish Singh",
@@ -7375,7 +7375,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Rajahmundry, Andhra Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8798389807",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Swati Subramanian",
@@ -7384,7 +7384,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Anantapur, Andhra Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8729465476",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
@@ -7393,7 +7393,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ahmedabad, Gujarat",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7364347762",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Shalini Reddy",
@@ -7402,7 +7402,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Surat, Gujarat",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7778649472",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Farhan Kapoor",
@@ -7411,7 +7411,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Vadodara, Gujarat",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7399216258",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
@@ -7420,7 +7420,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Rajkot, Gujarat",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7781365027",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Rakesh Banerjee",
@@ -7429,7 +7429,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bhavnagar, Gujarat",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9093791633",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pallavi Iyer",
@@ -7438,7 +7438,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jamnagar, Gujarat",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8497818232",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Karthik Kapoor",
@@ -7447,7 +7447,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Junagadh, Gujarat",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7363275513",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Deepika Pillai",
@@ -7456,7 +7456,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bhuj, Gujarat",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8955380261",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Abhijit Chatterjee",
@@ -7465,7 +7465,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Gandhinagar, Gujarat",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7053892831",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Tanmoy Iyer",
@@ -7474,7 +7474,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Jaipur, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8688785372",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Moumita Malhotra",
@@ -7483,7 +7483,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Jodhpur, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7792728818",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Nitin Menon",
@@ -7492,7 +7492,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Udaipur, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7954466261",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Arijit Chatterjee",
@@ -7501,7 +7501,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kota, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7005190584",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Subhashis Nair",
@@ -7510,7 +7510,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bikaner, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8156141531",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Ananya Joshi",
@@ -7519,7 +7519,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Ajmer, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8869964600",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Debashis Menon",
@@ -7528,7 +7528,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Alwar, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7613797080",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rajesh Hegde",
@@ -7537,7 +7537,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bhilwara, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9189621221",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Priya Verma",
@@ -7546,7 +7546,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Sikar, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8715357265",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Vikram Joshi",
@@ -7555,7 +7555,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Sri Ganganagar, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7221778951",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
@@ -7564,7 +7564,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Jaisalmer, Rajasthan",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8782876496",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Siddharth Mishra",
@@ -7573,7 +7573,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Barmer, Rajasthan",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9576976535",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Kavita Verma",
@@ -7582,7 +7582,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Bhopal, Madhya Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8815812665",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Manoj Kulkarni",
@@ -7591,7 +7591,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Indore, Madhya Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8279471621",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
@@ -7600,7 +7600,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jabalpur, Madhya Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7142693318",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Arvind Mishra",
@@ -7609,7 +7609,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Gwalior, Madhya Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8267758929",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Sneha Sharma",
@@ -7618,7 +7618,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Ujjain, Madhya Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7831112128",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Sourav Deshmukh",
@@ -7627,7 +7627,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Sagar, Madhya Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8170118855",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
@@ -7636,7 +7636,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Rewa, Madhya Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8129841604",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Harish Tiwari",
@@ -7645,7 +7645,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Satna, Madhya Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9401796127",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Swati Bose",
@@ -7654,7 +7654,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Ratlam, Madhya Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9058623587",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
@@ -7663,7 +7663,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Chhindwara, Madhya Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9528086271",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Shalini Das",
@@ -7672,7 +7672,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Raipur, Chhattisgarh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9409053583",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Farhan Rathore",
@@ -7681,7 +7681,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Bilaspur, Chhattisgarh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7437115811",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Gurpreet Bose",
@@ -7690,7 +7690,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Durg, Chhattisgarh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8154481567",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rakesh Patel",
@@ -7699,7 +7699,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Korba, Chhattisgarh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8109394252",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Pallavi Choudhury",
@@ -7708,7 +7708,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jagdalpur, Chhattisgarh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7573799742",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Karthik Rathore",
@@ -7717,7 +7717,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ambikapur, Chhattisgarh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8522472722",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Deepika Sen",
@@ -7726,7 +7726,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bhubaneswar, Odisha",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9070033891",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Abhijit Rao",
@@ -7735,7 +7735,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Cuttack, Odisha",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9659127675",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
@@ -7744,7 +7744,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Rourkela, Odisha",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7206769988",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Moumita Agarwal",
@@ -7753,7 +7753,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Brahmapur, Odisha",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7121148462",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Nitin Mukherjee",
@@ -7762,7 +7762,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Sambalpur, Odisha",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7660515741",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Arijit Rao",
@@ -7771,7 +7771,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Balasore, Odisha",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9592336144",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Subhashis Singh",
@@ -7780,7 +7780,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Puri, Odisha",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7137351365",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Ananya Subramanian",
@@ -7789,7 +7789,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Koraput, Odisha",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8016077552",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Debashis Mukherjee",
@@ -7798,7 +7798,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Lucknow, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8304981176",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Rajesh Reddy",
@@ -7807,7 +7807,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kanpur, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8551243202",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Priya Kapoor",
@@ -7816,7 +7816,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Varanasi, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7119994790",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Vikram Subramanian",
@@ -7825,7 +7825,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Agra, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7626247501",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
@@ -7834,7 +7834,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Prayagraj, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8169716265",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Siddharth Iyer",
@@ -7843,7 +7843,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Meerut, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9837095948",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Kavita Kapoor",
@@ -7852,7 +7852,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Bareilly, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8087645811",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Manoj Pillai",
@@ -7861,7 +7861,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Aligarh, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7407858237",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Nandini Chatterjee",
@@ -7870,7 +7870,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Moradabad, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8431862431",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Arvind Iyer",
@@ -7879,7 +7879,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Gorakhpur, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9435667637",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Sneha Malhotra",
@@ -7888,7 +7888,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Jhansi, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8266954438",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Sourav Menon",
@@ -7897,7 +7897,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Mathura, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7612175038",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
@@ -7906,7 +7906,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ayodhya, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9267775211",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Harish Nair",
@@ -7915,7 +7915,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Patna, Bihar",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8203778062",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Swati Joshi",
@@ -7924,7 +7924,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Gaya, Bihar",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7873920828",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Pradeep Menon",
@@ -7933,7 +7933,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Bhagalpur, Bihar",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9382565640",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Shalini Hegde",
@@ -7942,7 +7942,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Muzaffarpur, Bihar",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7258666440",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Farhan Verma",
@@ -7951,7 +7951,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Purnia, Bihar",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8974133652",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Gurpreet Joshi",
@@ -7960,7 +7960,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Darbhanga, Bihar",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8787448504",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Rakesh Ghosh",
@@ -7969,7 +7969,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Arrah, Bihar",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8052523447",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Pallavi Mishra",
@@ -7978,7 +7978,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Ranchi, Jharkhand",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7262352981",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Karthik Verma",
@@ -7987,7 +7987,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Jamshedpur, Jharkhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9165748750",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Deepika Kulkarni",
@@ -7996,7 +7996,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Dhanbad, Jharkhand",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8004368447",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
@@ -8005,7 +8005,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Bokaro, Jharkhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8974665851",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Tanmoy Mishra",
@@ -8014,7 +8014,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Hazaribagh, Jharkhand",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7546068183",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Moumita Sharma",
@@ -8023,7 +8023,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Deoghar, Jharkhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8151968606",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Nitin Deshmukh",
@@ -8032,7 +8032,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Chandigarh, Chandigarh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7138756210",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
@@ -8041,7 +8041,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ludhiana, Punjab",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9014767008",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Subhashis Tiwari",
@@ -8050,7 +8050,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Amritsar, Punjab",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7899693816",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Ananya Bose",
@@ -8059,7 +8059,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jalandhar, Punjab",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9593517518",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Debashis Deshmukh",
@@ -8068,7 +8068,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Patiala, Punjab",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7245897973",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rajesh Das",
@@ -8077,7 +8077,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Bathinda, Punjab",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9089063242",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Priya Rathore",
@@ -8086,7 +8086,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Ambala, Haryana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8190477251",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Vikram Bose",
@@ -8095,7 +8095,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Panipat, Haryana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9625099051",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Meenakshi Patel",
@@ -8104,7 +8104,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Rohtak, Haryana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7524214081",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Siddharth Choudhury",
@@ -8113,7 +8113,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Hisar, Haryana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7467889635",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Kavita Rathore",
@@ -8122,7 +8122,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Karnal, Haryana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9221967432",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Manoj Sen",
@@ -8131,7 +8131,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Shimla, Himachal Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7114026545",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Nandini Rao",
@@ -8140,7 +8140,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Dharamshala, Himachal Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7220340932",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Arvind Choudhury",
@@ -8149,7 +8149,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Mandi, Himachal Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9551094562",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sneha Agarwal",
@@ -8158,7 +8158,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Solan, Himachal Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8200357467",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sourav Mukherjee",
@@ -8167,7 +8167,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Dehradun, Uttarakhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8254584349",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Rituparna Rao",
@@ -8176,7 +8176,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Haridwar, Uttarakhand",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7106189310",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Harish Singh",
@@ -8185,7 +8185,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Haldwani, Uttarakhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7502799006",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Swati Subramanian",
@@ -8194,7 +8194,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Rishikesh, Uttarakhand",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8474358623",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
@@ -8203,7 +8203,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Rudrapur, Uttarakhand",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8219068188",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Shalini Reddy",
@@ -8212,7 +8212,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Srinagar, Jammu and Kashmir",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9500420077",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Farhan Kapoor",
@@ -8221,7 +8221,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Jammu, Jammu and Kashmir",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8880628047",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
@@ -8230,7 +8230,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Anantnag, Jammu and Kashmir",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8734958096",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Rakesh Banerjee",
@@ -8239,7 +8239,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Leh, Ladakh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8304251207",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pallavi Iyer",
@@ -8248,7 +8248,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kargil, Ladakh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9128446528",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Karthik Kapoor",
@@ -8257,7 +8257,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Guwahati, Assam",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7817924869",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Deepika Pillai",
@@ -8266,7 +8266,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Dibrugarh, Assam",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7084934385",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Abhijit Chatterjee",
@@ -8275,7 +8275,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Silchar, Assam",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8635277861",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Tanmoy Iyer",
@@ -8284,7 +8284,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Jorhat, Assam",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8268083619",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Moumita Malhotra",
@@ -8293,7 +8293,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Tezpur, Assam",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7385844311",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Nitin Menon",
@@ -8302,7 +8302,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Nagaon, Assam",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9539444116",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Arijit Chatterjee",
@@ -8311,7 +8311,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Shillong, Meghalaya",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9306968493",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Subhashis Nair",
@@ -8320,7 +8320,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Tura, Meghalaya",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7703190199",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Ananya Joshi",
@@ -8329,7 +8329,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Agartala, Tripura",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7935774382",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Debashis Menon",
@@ -8338,7 +8338,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Udaipur, Tripura",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7655926074",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Rajesh Hegde",
@@ -8347,7 +8347,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Imphal, Manipur",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7444719706",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Priya Verma",
@@ -8356,7 +8356,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Churachandpur, Manipur",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8481232630",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Vikram Joshi",
@@ -8365,7 +8365,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Aizawl, Mizoram",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9337568341",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Meenakshi Ghosh",
@@ -8374,7 +8374,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Lunglei, Mizoram",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7287699381",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Siddharth Mishra",
@@ -8383,7 +8383,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kohima, Nagaland",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9770651889",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Kavita Verma",
@@ -8392,7 +8392,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Dimapur, Nagaland",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9188355537",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Manoj Kulkarni",
@@ -8401,7 +8401,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Itanagar, Arunachal Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9325018511",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Nandini Bhattacharya",
@@ -8410,7 +8410,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Pasighat, Arunachal Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8802281063",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Arvind Mishra",
@@ -8419,7 +8419,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Tawang, Arunachal Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7951449315",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Sneha Sharma",
@@ -8428,7 +8428,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Gangtok, Sikkim",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9789730644",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Sourav Deshmukh",
@@ -8437,7 +8437,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Namchi, Sikkim",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9332493584",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Rituparna Bhattacharya",
@@ -8446,7 +8446,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Panaji, Goa",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7570457381",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Harish Tiwari",
@@ -8455,7 +8455,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Margao, Goa",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8667039391",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Swati Bose",
@@ -8464,7 +8464,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Puducherry, Puducherry",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7397636342",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Pradeep Deshmukh",
@@ -8473,7 +8473,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Port Blair, Andaman and Nicobar Islands",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9595428202",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Shalini Das",
@@ -8482,7 +8482,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kavaratti, Lakshadweep",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7775774752",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Farhan Rathore",
@@ -8491,7 +8491,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Daman, Dadra and Nagar Haveli and Daman and Diu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7086157303",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Gurpreet Bose",
@@ -8500,7 +8500,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Silvassa, Dadra and Nagar Haveli and Daman and Diu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8815485009",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Rakesh Patel",
@@ -8509,7 +8509,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Khardaha, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8208871263",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Pallavi Choudhury",
@@ -8518,7 +8518,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kolkata, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9633482305",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Karthik Rathore",
@@ -8527,7 +8527,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Howrah, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7425290209",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Deepika Sen",
@@ -8536,7 +8536,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Barrackpore, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9897421300",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Abhijit Rao",
@@ -8545,7 +8545,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Barasat, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7215450539",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Tanmoy Choudhury",
@@ -8554,7 +8554,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kalyani, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8304672739",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Moumita Agarwal",
@@ -8563,7 +8563,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Durgapur, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8722563843",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Nitin Mukherjee",
@@ -8572,7 +8572,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Asansol, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9520363665",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Arijit Rao",
@@ -8581,7 +8581,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Siliguri, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9697985353",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Subhashis Singh",
@@ -8590,7 +8590,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Malda, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7241626426",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Ananya Subramanian",
@@ -8599,7 +8599,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kharagpur, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8038894192",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Debashis Mukherjee",
@@ -8608,7 +8608,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Burdwan, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7243068979",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Rajesh Reddy",
@@ -8617,7 +8617,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Haldia, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8526499143",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Priya Kapoor",
@@ -8626,7 +8626,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Berhampore, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8695255156",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Vikram Subramanian",
@@ -8635,7 +8635,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Jalpaiguri, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7420582260",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Meenakshi Banerjee",
@@ -8644,7 +8644,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Cooch Behar, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9096487042",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Siddharth Iyer",
@@ -8653,7 +8653,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Krishnanagar, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7596226912",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Kavita Kapoor",
@@ -8662,7 +8662,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Bankura, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8417675911",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Manoj Pillai",
@@ -8671,7 +8671,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Purulia, West Bengal",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9844917263",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Nandini Chatterjee",
@@ -8680,7 +8680,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Raiganj, West Bengal",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9724326274",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Arvind Iyer",
@@ -8689,7 +8689,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, New Delhi, Delhi",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8697730056",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Sneha Malhotra",
@@ -8698,7 +8698,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Dwarka, Delhi",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7996531581",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Sourav Menon",
@@ -8707,7 +8707,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Rohini, Delhi",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7530752291",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rituparna Chatterjee",
@@ -8716,7 +8716,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Saket, Delhi",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9324339552",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Harish Nair",
@@ -8725,7 +8725,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Gurugram, Haryana",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8133878012",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Swati Joshi",
@@ -8734,7 +8734,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Faridabad, Haryana",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7930720336",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Pradeep Menon",
@@ -8743,7 +8743,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Noida, Uttar Pradesh",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7821135729",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Shalini Hegde",
@@ -8752,7 +8752,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Ghaziabad, Uttar Pradesh",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9080982199",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Farhan Verma",
@@ -8761,7 +8761,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Mumbai, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7899326406",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Gurpreet Joshi",
@@ -8770,7 +8770,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Pune, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9048049691",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Rakesh Ghosh",
@@ -8779,7 +8779,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Nagpur, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9013379924",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Pallavi Mishra",
@@ -8788,7 +8788,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Nashik, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7306175873",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Karthik Verma",
@@ -8797,7 +8797,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Aurangabad, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9100332103",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Deepika Kulkarni",
@@ -8806,7 +8806,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Solapur, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8939286106",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Abhijit Bhattacharya",
@@ -8815,7 +8815,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Kolhapur, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7505232439",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Tanmoy Mishra",
@@ -8824,7 +8824,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Amravati, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9158591851",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.medanta.org"
     },
     {
       "name": "Dr. Moumita Sharma",
@@ -8833,7 +8833,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Thane, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9361389316",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Nitin Deshmukh",
@@ -8842,7 +8842,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Navi Mumbai, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8106383874",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Arijit Bhattacharya",
@@ -8851,7 +8851,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Nanded, Maharashtra",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7134913718",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.apollohospitals.com"
     },
     {
       "name": "Dr. Subhashis Tiwari",
@@ -8860,7 +8860,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Jalgaon, Maharashtra",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7266115958",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Ananya Bose",
@@ -8869,7 +8869,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Bengaluru, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9101985598",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Debashis Deshmukh",
@@ -8878,7 +8878,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Mysuru, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7867295344",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rajesh Das",
@@ -8887,7 +8887,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Mangaluru, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-7690784991",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Priya Rathore",
@@ -8896,7 +8896,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Hubballi, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8365091016",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Vikram Bose",
@@ -8905,7 +8905,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Belagavi, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9093813969",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.narayanahealth.org"
     },
     {
       "name": "Dr. Meenakshi Patel",
@@ -8914,7 +8914,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kalaburagi, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8631992203",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Siddharth Choudhury",
@@ -8923,7 +8923,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Davanagere, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8787747967",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Kavita Rathore",
@@ -8932,7 +8932,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Ballari, Karnataka",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9103449596",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Manoj Sen",
@@ -8941,7 +8941,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Shivamogga, Karnataka",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8582542096",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Nandini Rao",
@@ -8950,7 +8950,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Chennai, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9636899783",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Arvind Choudhury",
@@ -8959,7 +8959,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Coimbatore, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8330648985",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sneha Agarwal",
@@ -8968,7 +8968,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Madurai, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8486119564",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Sourav Mukherjee",
@@ -8977,7 +8977,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Tiruchirappalli, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9256417852",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Rituparna Rao",
@@ -8986,7 +8986,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Salem, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7517967619",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.manipalhospitals.com"
     },
     {
       "name": "Dr. Harish Singh",
@@ -8995,7 +8995,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Tirunelveli, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8361973471",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Swati Subramanian",
@@ -9004,7 +9004,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Vellore, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-8521836741",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pradeep Mukherjee",
@@ -9013,7 +9013,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Erode, Tamil Nadu",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8114789516",
-      "website": "https://www.nmc.org.in"
+      "website": "https://nhm.gov.in"
     },
     {
       "name": "Dr. Shalini Reddy",
@@ -9022,7 +9022,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Thanjavur, Tamil Nadu",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-7470750970",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     },
     {
       "name": "Dr. Farhan Kapoor",
@@ -9031,7 +9031,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Thiruvananthapuram, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-9822951853",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.asterhospitals.in"
     },
     {
       "name": "Dr. Gurpreet Subramanian",
@@ -9040,7 +9040,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kochi, Kerala",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9405855268",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Rakesh Banerjee",
@@ -9049,7 +9049,7 @@ window.ACCMED_DATA = {
       "chamber": "Polyclinic & Diagnostics, Kozhikode, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8306527139",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.nhp.gov.in"
     },
     {
       "name": "Dr. Pallavi Iyer",
@@ -9058,7 +9058,7 @@ window.ACCMED_DATA = {
       "chamber": "City Medical Centre, Thrissur, Kerala",
       "hours": "Tue, Thu, Sat: 11:00 AM - 4:00 PM",
       "phone": "+91-9492558567",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.fortishealthcare.com"
     },
     {
       "name": "Dr. Karthik Kapoor",
@@ -9067,7 +9067,7 @@ window.ACCMED_DATA = {
       "chamber": "Super Speciality Clinic, Kollam, Kerala",
       "hours": "Mon–Sat: 10:00 AM - 2:00 PM & 5:30 PM - 8:30 PM",
       "phone": "+91-8687483616",
-      "website": "https://www.nmc.org.in"
+      "website": "https://www.maxhealthcare.in"
     }
   ],
   "ambulances": [
@@ -9077,43 +9077,43 @@ window.ACCMED_DATA = {
       "city": "Khardaha",
       "state": "West Bengal",
       "phone": "+91-8347951827",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 22.7028,
       "lng": 88.3443
     },
     {
       "serviceName": "Kolkata Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Khardaha Municipal Health & Diagnostic Centre",
+      "hospital": "Kolkata Central Max Super Speciality Medical Centre",
       "city": "Kolkata",
       "state": "West Bengal",
       "phone": "+91-9473242495",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 22.5439,
       "lng": 88.3279
     },
     {
       "serviceName": "Howrah 108 / Emergency Critical Care Van",
-      "hospital": "New Khardaha Apollo Multispeciality Hospital",
+      "hospital": "New Howrah Aster Prime Multispeciality Hospital",
       "city": "Howrah",
       "state": "West Bengal",
       "phone": "+91-9258790658",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.5893,
       "lng": 88.3006
     },
     {
       "serviceName": "Barrackpore Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kolkata Fortis Memorial & Trauma Institute",
+      "hospital": "Barrackpore Care & Cure Maternity Nursing Home",
       "city": "Barrackpore",
       "state": "West Bengal",
       "phone": "+91-8523352917",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.8021,
       "lng": 88.406
     },
     {
       "serviceName": "Barasat 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kolkata Central Max Super Speciality Medical Centre",
+      "hospital": "Barasat Central City Heart & Neuro Super Speciality",
       "city": "Barasat",
       "state": "West Bengal",
       "phone": "+91-8622030885",
@@ -9123,37 +9123,37 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Kalyani Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Kolkata Manipal Multispeciality Healthcare",
+      "hospital": "New Kalyani Fortis Memorial & Trauma Institute",
       "city": "Kalyani",
       "state": "West Bengal",
       "phone": "+91-9634350441",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.fortishealthcare.com",
       "lat": 22.9749,
       "lng": 88.4017
     },
     {
       "serviceName": "Durgapur 108 / Emergency Critical Care Van",
-      "hospital": "Howrah Narayana Multispeciality & Cardiac Care",
+      "hospital": "Durgapur Max Super Speciality Medical Centre",
       "city": "Durgapur",
       "state": "West Bengal",
       "phone": "+91-9288576249",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.517,
       "lng": 87.2912
     },
     {
       "serviceName": "Asansol Neonatal & Oxygen Support Ambulance",
-      "hospital": "Howrah Central Medanta Critical Care & Research Centre",
+      "hospital": "Asansol Central Aster Prime Multispeciality Hospital",
       "city": "Asansol",
       "state": "West Bengal",
       "phone": "+91-9911556254",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 23.6378,
       "lng": 86.9349
     },
     {
       "serviceName": "Siliguri 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Howrah Aster Prime Multispeciality Hospital",
+      "hospital": "New Siliguri Sunrise Mother & Child Care Hospital",
       "city": "Siliguri",
       "state": "West Bengal",
       "phone": "+91-9957995755",
@@ -9163,67 +9163,67 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Malda Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Barrackpore Care & Cure Maternity Nursing Home",
+      "hospital": "Malda City Heart & Neuro Super Speciality",
       "city": "Malda",
       "state": "West Bengal",
       "phone": "+91-8026724089",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 25.0053,
       "lng": 88.1717
     },
     {
       "serviceName": "Kharagpur 108 / Emergency Critical Care Van",
-      "hospital": "Barrackpore Central District Civil & Referral Hospital",
+      "hospital": "Kharagpur Central Fortis Memorial & Trauma Institute",
       "city": "Kharagpur",
       "state": "West Bengal",
       "phone": "+91-9198562855",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.fortishealthcare.com",
       "lat": 22.3353,
       "lng": 87.224
     },
     {
       "serviceName": "Burdwan Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Barrackpore LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "New Burdwan Medanta Critical Care & Research Centre",
       "city": "Burdwan",
       "state": "West Bengal",
       "phone": "+91-9868683638",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.medanta.org",
       "lat": 23.208,
       "lng": 87.8658
     },
     {
       "serviceName": "Haldia 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Barasat Sunrise Mother & Child Care Hospital",
+      "hospital": "Haldia Aster Prime Multispeciality Hospital",
       "city": "Haldia",
       "state": "West Bengal",
       "phone": "+91-8240960639",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.067,
       "lng": 88.091
     },
     {
       "serviceName": "Berhampore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Barasat Central City Heart & Neuro Super Speciality",
+      "hospital": "Berhampore Central Sunrise Mother & Child Care Hospital",
       "city": "Berhampore",
       "state": "West Bengal",
       "phone": "+91-8916591689",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 24.119,
       "lng": 88.2207
     },
     {
       "serviceName": "Jalpaiguri 108 / Emergency Critical Care Van",
-      "hospital": "New Barasat Sub-Divisional / State General Hospital",
+      "hospital": "New Jalpaiguri Apollo Multispeciality Hospital",
       "city": "Jalpaiguri",
       "state": "West Bengal",
       "phone": "+91-8316861629",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 26.5114,
       "lng": 88.7585
     },
     {
       "serviceName": "Cooch Behar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kalyani Municipal Health & Diagnostic Centre",
+      "hospital": "Cooch Behar Fortis Memorial & Trauma Institute",
       "city": "Cooch Behar",
       "state": "West Bengal",
       "phone": "+91-9827957920",
@@ -9233,27 +9233,27 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Krishnanagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kalyani Central Apollo Multispeciality Hospital",
+      "hospital": "Krishnanagar Central Medanta Critical Care & Research Centre",
       "city": "Krishnanagar",
       "state": "West Bengal",
       "phone": "+91-9668262610",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.medanta.org",
       "lat": 23.4013,
       "lng": 88.4657
     },
     {
       "serviceName": "Bankura Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Kalyani Fortis Memorial & Trauma Institute",
+      "hospital": "New Bankura LifeLine Ortho & Trauma Nursing Home",
       "city": "Bankura",
       "state": "West Bengal",
       "phone": "+91-8449053652",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.2556,
       "lng": 87.0799
     },
     {
       "serviceName": "Purulia 108 / Emergency Critical Care Van",
-      "hospital": "Durgapur Max Super Speciality Medical Centre",
+      "hospital": "Purulia Sunrise Mother & Child Care Hospital",
       "city": "Purulia",
       "state": "West Bengal",
       "phone": "+91-8488089463",
@@ -9263,37 +9263,37 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Raiganj Neonatal & Oxygen Support Ambulance",
-      "hospital": "Durgapur Central Manipal Multispeciality Healthcare",
+      "hospital": "Raiganj Central Apollo Multispeciality Hospital",
       "city": "Raiganj",
       "state": "West Bengal",
       "phone": "+91-9043731299",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.6243,
       "lng": 88.1412
     },
     {
       "serviceName": "New Delhi 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Durgapur Narayana Multispeciality & Cardiac Care",
+      "hospital": "New New Delhi Narayana Multispeciality & Cardiac Care",
       "city": "New Delhi",
       "state": "Delhi",
       "phone": "+91-8980587820",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 28.6008,
       "lng": 77.2353
     },
     {
       "serviceName": "Dwarka Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Asansol Medanta Critical Care & Research Centre",
+      "hospital": "Dwarka Medanta Critical Care & Research Centre",
       "city": "Dwarka",
       "state": "Delhi",
       "phone": "+91-9744374205",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.medanta.org",
       "lat": 28.6088,
       "lng": 77.03
     },
     {
       "serviceName": "Rohini 108 / Emergency Critical Care Van",
-      "hospital": "Asansol Central Aster Prime Multispeciality Hospital",
+      "hospital": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Rohini",
       "state": "Delhi",
       "phone": "+91-8054558281",
@@ -9303,177 +9303,177 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Saket Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Asansol Care & Cure Maternity Nursing Home",
+      "hospital": "New Saket Municipal Health & Diagnostic Centre",
       "city": "Saket",
       "state": "Delhi",
       "phone": "+91-9364986507",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 28.5091,
       "lng": 77.2385
     },
     {
       "serviceName": "Gurugram 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Siliguri District Civil & Referral Hospital",
+      "hospital": "Gurugram Apollo Multispeciality Hospital",
       "city": "Gurugram",
       "state": "Haryana",
       "phone": "+91-8087388238",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 28.4575,
       "lng": 77.064
     },
     {
       "serviceName": "Faridabad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Siliguri Central LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Faridabad Central Narayana Multispeciality & Cardiac Care",
       "city": "Faridabad",
       "state": "Haryana",
       "phone": "+91-9895585711",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 28.3871,
       "lng": 77.2819
     },
     {
       "serviceName": "Noida 108 / Emergency Critical Care Van",
-      "hospital": "New Siliguri Sunrise Mother & Child Care Hospital",
+      "hospital": "New Noida District Civil & Referral Hospital",
       "city": "Noida",
       "state": "Uttar Pradesh",
       "phone": "+91-9574332349",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 28.5374,
       "lng": 77.4087
     },
     {
       "serviceName": "Ghaziabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "Malda City Heart & Neuro Super Speciality",
+      "hospital": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
       "city": "Ghaziabad",
       "state": "Uttar Pradesh",
       "phone": "+91-9245829369",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 28.6949,
       "lng": 77.4332
     },
     {
       "serviceName": "Mumbai 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Malda Central Sub-Divisional / State General Hospital",
+      "hospital": "Mumbai Municipal Health & Diagnostic Centre",
       "city": "Mumbai",
       "state": "Maharashtra",
       "phone": "+91-9876124404",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 19.0513,
       "lng": 72.873
     },
     {
       "serviceName": "Pune Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Malda Municipal Health & Diagnostic Centre",
+      "hospital": "New Pune Manipal Multispeciality Healthcare",
       "city": "Pune",
       "state": "Maharashtra",
       "phone": "+91-9372229848",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.manipalhospitals.com",
       "lat": 18.5134,
       "lng": 73.833
     },
     {
       "serviceName": "Nagpur 108 / Emergency Critical Care Van",
-      "hospital": "Kharagpur Apollo Multispeciality Hospital",
+      "hospital": "Nagpur Narayana Multispeciality & Cardiac Care",
       "city": "Nagpur",
       "state": "Maharashtra",
       "phone": "+91-9644390147",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 21.1794,
       "lng": 79.118
     },
     {
       "serviceName": "Nashik Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kharagpur Central Fortis Memorial & Trauma Institute",
+      "hospital": "Nashik Central District Civil & Referral Hospital",
       "city": "Nashik",
       "state": "Maharashtra",
       "phone": "+91-8204028098",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 19.999,
       "lng": 73.7947
     },
     {
       "serviceName": "Aurangabad 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Kharagpur Max Super Speciality Medical Centre",
+      "hospital": "New Aurangabad Sub-Divisional / State General Hospital",
       "city": "Aurangabad",
       "state": "Maharashtra",
       "phone": "+91-9567578875",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 19.8663,
       "lng": 75.3798
     },
     {
       "serviceName": "Solapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Burdwan Manipal Multispeciality Healthcare",
+      "hospital": "Solapur Municipal Health & Diagnostic Centre",
       "city": "Solapur",
       "state": "Maharashtra",
       "phone": "+91-9506279878",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 17.6473,
       "lng": 75.8947
     },
     {
       "serviceName": "Kolhapur 108 / Emergency Critical Care Van",
-      "hospital": "Burdwan Central Narayana Multispeciality & Cardiac Care",
+      "hospital": "Kolhapur Central Manipal Multispeciality Healthcare",
       "city": "Kolhapur",
       "state": "Maharashtra",
       "phone": "+91-8866289963",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.manipalhospitals.com",
       "lat": 16.7037,
       "lng": 74.2799
     },
     {
       "serviceName": "Amravati Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Burdwan Medanta Critical Care & Research Centre",
+      "hospital": "New Amravati Care & Cure Maternity Nursing Home",
       "city": "Amravati",
       "state": "Maharashtra",
       "phone": "+91-8914283149",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 20.9159,
       "lng": 77.7876
     },
     {
       "serviceName": "Thane 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Haldia Aster Prime Multispeciality Hospital",
+      "hospital": "Thane District Civil & Referral Hospital",
       "city": "Thane",
       "state": "Maharashtra",
       "phone": "+91-8975247880",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 19.2347,
       "lng": 72.9933
     },
     {
       "serviceName": "Navi Mumbai Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Haldia Central Care & Cure Maternity Nursing Home",
+      "hospital": "Navi Mumbai Central Sub-Divisional / State General Hospital",
       "city": "Navi Mumbai",
       "state": "Maharashtra",
       "phone": "+91-9602351555",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 19.0314,
       "lng": 73.0345
     },
     {
       "serviceName": "Nanded 108 / Emergency Critical Care Van",
-      "hospital": "New Haldia District Civil & Referral Hospital",
+      "hospital": "New Nanded Max Super Speciality Medical Centre",
       "city": "Nanded",
       "state": "Maharashtra",
       "phone": "+91-8896047721",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.108,
       "lng": 77.3351
     },
     {
       "serviceName": "Jalgaon Neonatal & Oxygen Support Ambulance",
-      "hospital": "Berhampore LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Jalgaon Manipal Multispeciality Healthcare",
       "city": "Jalgaon",
       "state": "Maharashtra",
       "phone": "+91-9244161712",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.manipalhospitals.com",
       "lat": 21.0332,
       "lng": 75.599
     },
     {
       "serviceName": "Bengaluru 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Berhampore Central Sunrise Mother & Child Care Hospital",
+      "hospital": "Bengaluru Central Care & Cure Maternity Nursing Home",
       "city": "Bengaluru",
       "state": "Karnataka",
       "phone": "+91-8479948070",
@@ -9483,57 +9483,57 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Mysuru Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Berhampore City Heart & Neuro Super Speciality",
+      "hospital": "New Mysuru City Heart & Neuro Super Speciality",
       "city": "Mysuru",
       "state": "Karnataka",
       "phone": "+91-8258955398",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 12.3297,
       "lng": 76.6519
     },
     {
       "serviceName": "Mangaluru 108 / Emergency Critical Care Van",
-      "hospital": "Jalpaiguri Sub-Divisional / State General Hospital",
+      "hospital": "Mangaluru Sub-Divisional / State General Hospital",
       "city": "Mangaluru",
       "state": "Karnataka",
       "phone": "+91-9569838047",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 12.8903,
       "lng": 74.8591
     },
     {
       "serviceName": "Hubballi Neonatal & Oxygen Support Ambulance",
-      "hospital": "Jalpaiguri Municipal Health & Diagnostic Centre",
+      "hospital": "Hubballi Central Max Super Speciality Medical Centre",
       "city": "Hubballi",
       "state": "Karnataka",
       "phone": "+91-9841645601",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 15.3357,
       "lng": 75.1333
     },
     {
       "serviceName": "Belagavi 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Jalpaiguri Apollo Multispeciality Hospital",
+      "hospital": "New Belagavi Aster Prime Multispeciality Hospital",
       "city": "Belagavi",
       "state": "Karnataka",
       "phone": "+91-9922941363",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 15.8291,
       "lng": 74.5113
     },
     {
       "serviceName": "Kalaburagi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Cooch Behar Fortis Memorial & Trauma Institute",
+      "hospital": "Kalaburagi Care & Cure Maternity Nursing Home",
       "city": "Kalaburagi",
       "state": "Karnataka",
       "phone": "+91-9740139579",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 17.3407,
       "lng": 76.7985
     },
     {
       "serviceName": "Davanagere 108 / Emergency Critical Care Van",
-      "hospital": "Cooch Behar Central Max Super Speciality Medical Centre",
+      "hospital": "Davanagere Central City Heart & Neuro Super Speciality",
       "city": "Davanagere",
       "state": "Karnataka",
       "phone": "+91-9354353292",
@@ -9543,7 +9543,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Ballari Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Cooch Behar Manipal Multispeciality Healthcare",
+      "hospital": "New Ballari Fortis Memorial & Trauma Institute",
       "city": "Ballari",
       "state": "Karnataka",
       "phone": "+91-8450410679",
@@ -9553,27 +9553,27 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Shivamogga 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Krishnanagar Narayana Multispeciality & Cardiac Care",
+      "hospital": "Shivamogga Max Super Speciality Medical Centre",
       "city": "Shivamogga",
       "state": "Karnataka",
       "phone": "+91-8517563334",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 13.9421,
       "lng": 75.5986
     },
     {
       "serviceName": "Chennai Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Krishnanagar Central Medanta Critical Care & Research Centre",
+      "hospital": "Chennai Central Aster Prime Multispeciality Hospital",
       "city": "Chennai",
       "state": "Tamil Nadu",
       "phone": "+91-9558772580",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 13.0947,
       "lng": 80.2912
     },
     {
       "serviceName": "Coimbatore 108 / Emergency Critical Care Van",
-      "hospital": "New Krishnanagar Aster Prime Multispeciality Hospital",
+      "hospital": "New Coimbatore Sunrise Mother & Child Care Hospital",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
       "phone": "+91-8941252096",
@@ -9583,97 +9583,97 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Madurai Neonatal & Oxygen Support Ambulance",
-      "hospital": "Bankura Care & Cure Maternity Nursing Home",
+      "hospital": "Madurai City Heart & Neuro Super Speciality",
       "city": "Madurai",
       "state": "Tamil Nadu",
       "phone": "+91-8293195498",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 9.9311,
       "lng": 78.1226
     },
     {
       "serviceName": "Tiruchirappalli 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Bankura Central District Civil & Referral Hospital",
+      "hospital": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
       "city": "Tiruchirappalli",
       "state": "Tamil Nadu",
       "phone": "+91-8122232946",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.fortishealthcare.com",
       "lat": 10.7839,
       "lng": 78.7317
     },
     {
       "serviceName": "Salem Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Bankura LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "New Salem Medanta Critical Care & Research Centre",
       "city": "Salem",
       "state": "Tamil Nadu",
       "phone": "+91-8119062034",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.medanta.org",
       "lat": 11.6873,
       "lng": 78.1209
     },
     {
       "serviceName": "Tirunelveli 108 / Emergency Critical Care Van",
-      "hospital": "Purulia Sunrise Mother & Child Care Hospital",
+      "hospital": "Tirunelveli Aster Prime Multispeciality Hospital",
       "city": "Tirunelveli",
       "state": "Tamil Nadu",
       "phone": "+91-8948514910",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 8.6746,
       "lng": 77.7621
     },
     {
       "serviceName": "Vellore Neonatal & Oxygen Support Ambulance",
-      "hospital": "Purulia Central City Heart & Neuro Super Speciality",
+      "hospital": "Vellore Central Sunrise Mother & Child Care Hospital",
       "city": "Vellore",
       "state": "Tamil Nadu",
       "phone": "+91-8351653914",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 12.8993,
       "lng": 79.1716
     },
     {
       "serviceName": "Erode 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Purulia Sub-Divisional / State General Hospital",
+      "hospital": "New Erode Apollo Multispeciality Hospital",
       "city": "Erode",
       "state": "Tamil Nadu",
       "phone": "+91-9780278723",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 11.3405,
       "lng": 77.7523
     },
     {
       "serviceName": "Thanjavur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Raiganj Municipal Health & Diagnostic Centre",
+      "hospital": "Thanjavur Fortis Memorial & Trauma Institute",
       "city": "Thanjavur",
       "state": "Tamil Nadu",
       "phone": "+91-9652271344",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.fortishealthcare.com",
       "lat": 10.7688,
       "lng": 79.1625
     },
     {
       "serviceName": "Thiruvananthapuram 108 / Emergency Critical Care Van",
-      "hospital": "Raiganj Central Apollo Multispeciality Hospital",
+      "hospital": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
       "city": "Thiruvananthapuram",
       "state": "Kerala",
       "phone": "+91-9083531298",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.medanta.org",
       "lat": 8.5426,
       "lng": 76.9485
     },
     {
       "serviceName": "Kochi Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Raiganj Fortis Memorial & Trauma Institute",
+      "hospital": "New Kochi LifeLine Ortho & Trauma Nursing Home",
       "city": "Kochi",
       "state": "Kerala",
       "phone": "+91-8610111846",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 9.9501,
       "lng": 76.2906
     },
     {
       "serviceName": "Kozhikode 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Delhi Max Super Speciality Medical Centre",
+      "hospital": "Kozhikode Sunrise Mother & Child Care Hospital",
       "city": "Kozhikode",
       "state": "Kerala",
       "phone": "+91-9860598395",
@@ -9683,7 +9683,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Thrissur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Delhi Central Manipal Multispeciality Healthcare",
+      "hospital": "Thrissur Central Apollo Multispeciality Hospital",
       "city": "Thrissur",
       "state": "Kerala",
       "phone": "+91-9328766059",
@@ -9693,27 +9693,27 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Kollam 108 / Emergency Critical Care Van",
-      "hospital": "New New Delhi Narayana Multispeciality & Cardiac Care",
+      "hospital": "New Kollam Narayana Multispeciality & Cardiac Care",
       "city": "Kollam",
       "state": "Kerala",
       "phone": "+91-8312534219",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 8.9317,
       "lng": 76.6123
     },
     {
       "serviceName": "Kannur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Dwarka Medanta Critical Care & Research Centre",
+      "hospital": "Kannur Medanta Critical Care & Research Centre",
       "city": "Kannur",
       "state": "Kerala",
       "phone": "+91-8812810895",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.medanta.org",
       "lat": 11.8554,
       "lng": 75.3492
     },
     {
       "serviceName": "Alappuzha 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Dwarka Central Aster Prime Multispeciality Hospital",
+      "hospital": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Alappuzha",
       "state": "Kerala",
       "phone": "+91-8874853204",
@@ -9723,177 +9723,177 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Hyderabad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Dwarka Care & Cure Maternity Nursing Home",
+      "hospital": "New Hyderabad Municipal Health & Diagnostic Centre",
       "city": "Hyderabad",
       "state": "Telangana",
       "phone": "+91-8037444282",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 17.3973,
       "lng": 78.5021
     },
     {
       "serviceName": "Warangal 108 / Emergency Critical Care Van",
-      "hospital": "Rohini District Civil & Referral Hospital",
+      "hospital": "Warangal Apollo Multispeciality Hospital",
       "city": "Warangal",
       "state": "Telangana",
       "phone": "+91-8203597528",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 17.9384,
       "lng": 79.5786
     },
     {
       "serviceName": "Nizamabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "Rohini Central LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
       "city": "Nizamabad",
       "state": "Telangana",
       "phone": "+91-9328499925",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 18.6727,
       "lng": 78.1257
     },
     {
       "serviceName": "Karimnagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Rohini Sunrise Mother & Child Care Hospital",
+      "hospital": "New Karimnagar District Civil & Referral Hospital",
       "city": "Karimnagar",
       "state": "Telangana",
       "phone": "+91-9019025389",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 18.4497,
       "lng": 79.1641
     },
     {
       "serviceName": "Khammam Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Saket City Heart & Neuro Super Speciality",
+      "hospital": "Khammam LifeLine Ortho & Trauma Nursing Home",
       "city": "Khammam",
       "state": "Telangana",
       "phone": "+91-9204390560",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 17.225,
       "lng": 80.188
     },
     {
       "serviceName": "Visakhapatnam 108 / Emergency Critical Care Van",
-      "hospital": "Saket Central Sub-Divisional / State General Hospital",
+      "hospital": "Visakhapatnam Municipal Health & Diagnostic Centre",
       "city": "Visakhapatnam",
       "state": "Andhra Pradesh",
       "phone": "+91-9566930078",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 17.6832,
       "lng": 83.2576
     },
     {
       "serviceName": "Vijayawada Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Saket Municipal Health & Diagnostic Centre",
+      "hospital": "New Vijayawada Manipal Multispeciality Healthcare",
       "city": "Vijayawada",
       "state": "Andhra Pradesh",
       "phone": "+91-9224264505",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.manipalhospitals.com",
       "lat": 16.5224,
       "lng": 80.681
     },
     {
       "serviceName": "Guntur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Gurugram Apollo Multispeciality Hospital",
+      "hospital": "Guntur Narayana Multispeciality & Cardiac Care",
       "city": "Guntur",
       "state": "Andhra Pradesh",
       "phone": "+91-9761397044",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 16.3327,
       "lng": 80.4574
     },
     {
       "serviceName": "Nellore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Gurugram Central Fortis Memorial & Trauma Institute",
+      "hospital": "Nellore Central District Civil & Referral Hospital",
       "city": "Nellore",
       "state": "Andhra Pradesh",
       "phone": "+91-9952320730",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 14.4446,
       "lng": 79.9888
     },
     {
       "serviceName": "Kurnool 108 / Emergency Critical Care Van",
-      "hospital": "New Gurugram Max Super Speciality Medical Centre",
+      "hospital": "New Kurnool Sub-Divisional / State General Hospital",
       "city": "Kurnool",
       "state": "Andhra Pradesh",
       "phone": "+91-9185420237",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 15.8615,
       "lng": 78.0063
     },
     {
       "serviceName": "Tirupati Neonatal & Oxygen Support Ambulance",
-      "hospital": "Faridabad Manipal Multispeciality Healthcare",
+      "hospital": "Tirupati Municipal Health & Diagnostic Centre",
       "city": "Tirupati",
       "state": "Andhra Pradesh",
       "phone": "+91-9794576255",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 13.605,
       "lng": 79.4221
     },
     {
       "serviceName": "Rajahmundry 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Faridabad Central Narayana Multispeciality & Cardiac Care",
+      "hospital": "Rajahmundry Central Manipal Multispeciality Healthcare",
       "city": "Rajahmundry",
       "state": "Andhra Pradesh",
       "phone": "+91-8539153007",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.manipalhospitals.com",
       "lat": 17.0289,
       "lng": 81.7993
     },
     {
       "serviceName": "Anantapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Faridabad Medanta Critical Care & Research Centre",
+      "hospital": "New Anantapur Care & Cure Maternity Nursing Home",
       "city": "Anantapur",
       "state": "Andhra Pradesh",
       "phone": "+91-8673086434",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 14.681,
       "lng": 77.6325
     },
     {
       "serviceName": "Ahmedabad 108 / Emergency Critical Care Van",
-      "hospital": "Noida Aster Prime Multispeciality Hospital",
+      "hospital": "Ahmedabad District Civil & Referral Hospital",
       "city": "Ahmedabad",
       "state": "Gujarat",
       "phone": "+91-9459717292",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 23.0188,
       "lng": 72.5725
     },
     {
       "serviceName": "Surat Neonatal & Oxygen Support Ambulance",
-      "hospital": "Noida Central Care & Cure Maternity Nursing Home",
+      "hospital": "Surat Central Sub-Divisional / State General Hospital",
       "city": "Surat",
       "state": "Gujarat",
       "phone": "+91-9496883912",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 21.1348,
       "lng": 72.8281
     },
     {
       "serviceName": "Vadodara 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Noida District Civil & Referral Hospital",
+      "hospital": "New Vadodara Max Super Speciality Medical Centre",
       "city": "Vadodara",
       "state": "Gujarat",
       "phone": "+91-9009812853",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 22.2989,
       "lng": 73.2065
     },
     {
       "serviceName": "Rajkot Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Ghaziabad LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Rajkot Manipal Multispeciality Healthcare",
       "city": "Rajkot",
       "state": "Gujarat",
       "phone": "+91-8714085800",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.manipalhospitals.com",
       "lat": 22.2697,
       "lng": 70.7961
     },
     {
       "serviceName": "Bhavnagar 108 / Emergency Critical Care Van",
-      "hospital": "Ghaziabad Central Sunrise Mother & Child Care Hospital",
+      "hospital": "Bhavnagar Central Care & Cure Maternity Nursing Home",
       "city": "Bhavnagar",
       "state": "Gujarat",
       "phone": "+91-8208980931",
@@ -9903,57 +9903,57 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Jamnagar Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Ghaziabad City Heart & Neuro Super Speciality",
+      "hospital": "New Jamnagar City Heart & Neuro Super Speciality",
       "city": "Jamnagar",
       "state": "Gujarat",
       "phone": "+91-8226171875",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.4332,
       "lng": 70.0504
     },
     {
       "serviceName": "Junagadh 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Mumbai Sub-Divisional / State General Hospital",
+      "hospital": "Junagadh Sub-Divisional / State General Hospital",
       "city": "Junagadh",
       "state": "Gujarat",
       "phone": "+91-8443794085",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 21.5605,
       "lng": 70.4696
     },
     {
       "serviceName": "Bhuj Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Mumbai Municipal Health & Diagnostic Centre",
+      "hospital": "Bhuj Central Max Super Speciality Medical Centre",
       "city": "Bhuj",
       "state": "Gujarat",
       "phone": "+91-9377459081",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.2814,
       "lng": 69.6575
     },
     {
       "serviceName": "Gandhinagar 108 / Emergency Critical Care Van",
-      "hospital": "New Mumbai Apollo Multispeciality Hospital",
+      "hospital": "New Gandhinagar Aster Prime Multispeciality Hospital",
       "city": "Gandhinagar",
       "state": "Gujarat",
       "phone": "+91-9236959236",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 23.182,
       "lng": 72.674
     },
     {
       "serviceName": "Jaipur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Pune Fortis Memorial & Trauma Institute",
+      "hospital": "Jaipur Care & Cure Maternity Nursing Home",
       "city": "Jaipur",
       "state": "Rajasthan",
       "phone": "+91-9767127431",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.9247,
       "lng": 75.7751
     },
     {
       "serviceName": "Jodhpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Pune Central Max Super Speciality Medical Centre",
+      "hospital": "Jodhpur Central City Heart & Neuro Super Speciality",
       "city": "Jodhpur",
       "state": "Rajasthan",
       "phone": "+91-8584880419",
@@ -9963,37 +9963,37 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Udaipur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Pune Manipal Multispeciality Healthcare",
+      "hospital": "New Udaipur Fortis Memorial & Trauma Institute",
       "city": "Udaipur",
       "state": "Rajasthan",
       "phone": "+91-8729710455",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.fortishealthcare.com",
       "lat": 24.6059,
       "lng": 73.7508
     },
     {
       "serviceName": "Kota 108 / Emergency Critical Care Van",
-      "hospital": "Nagpur Narayana Multispeciality & Cardiac Care",
+      "hospital": "Kota Max Super Speciality Medical Centre",
       "city": "Kota",
       "state": "Rajasthan",
       "phone": "+91-9517198276",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 25.2313,
       "lng": 75.8587
     },
     {
       "serviceName": "Bikaner Neonatal & Oxygen Support Ambulance",
-      "hospital": "Nagpur Central Medanta Critical Care & Research Centre",
+      "hospital": "Bikaner Central Aster Prime Multispeciality Hospital",
       "city": "Bikaner",
       "state": "Rajasthan",
       "phone": "+91-9242840102",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 28.0027,
       "lng": 73.2996
     },
     {
       "serviceName": "Ajmer 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Nagpur Aster Prime Multispeciality Hospital",
+      "hospital": "New Ajmer Sunrise Mother & Child Care Hospital",
       "city": "Ajmer",
       "state": "Rajasthan",
       "phone": "+91-8903234704",
@@ -10003,67 +10003,67 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Alwar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Nashik Care & Cure Maternity Nursing Home",
+      "hospital": "Alwar City Heart & Neuro Super Speciality",
       "city": "Alwar",
       "state": "Rajasthan",
       "phone": "+91-8369714222",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 27.5778,
       "lng": 76.6281
     },
     {
       "serviceName": "Bhilwara 108 / Emergency Critical Care Van",
-      "hospital": "Nashik Central District Civil & Referral Hospital",
+      "hospital": "Bhilwara Central Fortis Memorial & Trauma Institute",
       "city": "Bhilwara",
       "state": "Rajasthan",
       "phone": "+91-8051241544",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.fortishealthcare.com",
       "lat": 25.3172,
       "lng": 74.5994
     },
     {
       "serviceName": "Sikar Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Nashik LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "New Sikar Medanta Critical Care & Research Centre",
       "city": "Sikar",
       "state": "Rajasthan",
       "phone": "+91-8110068515",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.medanta.org",
       "lat": 27.6172,
       "lng": 75.1561
     },
     {
       "serviceName": "Sri Ganganagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Aurangabad Sunrise Mother & Child Care Hospital",
+      "hospital": "Sri Ganganagar Aster Prime Multispeciality Hospital",
       "city": "Sri Ganganagar",
       "state": "Rajasthan",
       "phone": "+91-8159542077",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 29.923,
       "lng": 73.8694
     },
     {
       "serviceName": "Jaisalmer Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Aurangabad Central City Heart & Neuro Super Speciality",
+      "hospital": "Jaisalmer Central Sunrise Mother & Child Care Hospital",
       "city": "Jaisalmer",
       "state": "Rajasthan",
       "phone": "+91-8767880747",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.8931,
       "lng": 70.9374
     },
     {
       "serviceName": "Barmer 108 / Emergency Critical Care Van",
-      "hospital": "New Aurangabad Sub-Divisional / State General Hospital",
+      "hospital": "New Barmer Apollo Multispeciality Hospital",
       "city": "Barmer",
       "state": "Rajasthan",
       "phone": "+91-8184928367",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.7524,
       "lng": 71.3798
     },
     {
       "serviceName": "Bhopal Neonatal & Oxygen Support Ambulance",
-      "hospital": "Solapur Municipal Health & Diagnostic Centre",
+      "hospital": "Bhopal Fortis Memorial & Trauma Institute",
       "city": "Bhopal",
       "state": "Madhya Pradesh",
       "phone": "+91-9887751799",
@@ -10073,27 +10073,27 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Indore 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Solapur Central Apollo Multispeciality Hospital",
+      "hospital": "Indore Central Medanta Critical Care & Research Centre",
       "city": "Indore",
       "state": "Madhya Pradesh",
       "phone": "+91-9050741051",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.medanta.org",
       "lat": 22.7037,
       "lng": 75.8292
     },
     {
       "serviceName": "Jabalpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Solapur Fortis Memorial & Trauma Institute",
+      "hospital": "New Jabalpur LifeLine Ortho & Trauma Nursing Home",
       "city": "Jabalpur",
       "state": "Madhya Pradesh",
       "phone": "+91-9708038972",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.1746,
       "lng": 79.9684
     },
     {
       "serviceName": "Gwalior 108 / Emergency Critical Care Van",
-      "hospital": "Kolhapur Max Super Speciality Medical Centre",
+      "hospital": "Gwalior Sunrise Mother & Child Care Hospital",
       "city": "Gwalior",
       "state": "Madhya Pradesh",
       "phone": "+91-9824287550",
@@ -10103,37 +10103,37 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Ujjain Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kolhapur Central Manipal Multispeciality Healthcare",
+      "hospital": "Ujjain Central Apollo Multispeciality Hospital",
       "city": "Ujjain",
       "state": "Madhya Pradesh",
       "phone": "+91-9399882856",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.apollohospitals.com",
       "lat": 23.1761,
       "lng": 75.8263
     },
     {
       "serviceName": "Sagar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Kolhapur Narayana Multispeciality & Cardiac Care",
+      "hospital": "New Sagar Narayana Multispeciality & Cardiac Care",
       "city": "Sagar",
       "state": "Madhya Pradesh",
       "phone": "+91-9248978742",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 23.8243,
       "lng": 78.7311
     },
     {
       "serviceName": "Rewa Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Amravati Medanta Critical Care & Research Centre",
+      "hospital": "Rewa Medanta Critical Care & Research Centre",
       "city": "Rewa",
       "state": "Madhya Pradesh",
       "phone": "+91-8488949306",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.medanta.org",
       "lat": 24.5263,
       "lng": 81.3241
     },
     {
       "serviceName": "Satna 108 / Emergency Critical Care Van",
-      "hospital": "Amravati Central Aster Prime Multispeciality Hospital",
+      "hospital": "Satna Central LifeLine Ortho & Trauma Nursing Home",
       "city": "Satna",
       "state": "Madhya Pradesh",
       "phone": "+91-9551641584",
@@ -10143,97 +10143,97 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Ratlam Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Amravati Care & Cure Maternity Nursing Home",
+      "hospital": "New Ratlam Municipal Health & Diagnostic Centre",
       "city": "Ratlam",
       "state": "Madhya Pradesh",
       "phone": "+91-8473070689",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 23.3647,
       "lng": 75.0417
     },
     {
       "serviceName": "Chhindwara 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Thane District Civil & Referral Hospital",
+      "hospital": "Chhindwara Apollo Multispeciality Hospital",
       "city": "Chhindwara",
       "state": "Madhya Pradesh",
       "phone": "+91-9364883044",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 22.0598,
       "lng": 78.9293
     },
     {
       "serviceName": "Raipur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Thane Central LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Raipur Central Narayana Multispeciality & Cardiac Care",
       "city": "Raipur",
       "state": "Chhattisgarh",
       "phone": "+91-8835536651",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 21.2378,
       "lng": 81.5959
     },
     {
       "serviceName": "Bilaspur 108 / Emergency Critical Care Van",
-      "hospital": "New Thane Sunrise Mother & Child Care Hospital",
+      "hospital": "Bilaspur Aster Prime Multispeciality Hospital",
       "city": "Bilaspur",
       "state": "Chhattisgarh",
       "phone": "+91-9473858637",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.0471,
       "lng": 82.1589
     },
     {
       "serviceName": "Durg Neonatal & Oxygen Support Ambulance",
-      "hospital": "Navi Mumbai City Heart & Neuro Super Speciality",
+      "hospital": "Durg Central Sunrise Mother & Child Care Hospital",
       "city": "Durg",
       "state": "Chhattisgarh",
       "phone": "+91-8624116755",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 21.1719,
       "lng": 81.2988
     },
     {
       "serviceName": "Korba 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Navi Mumbai Central Sub-Divisional / State General Hospital",
+      "hospital": "Korba Sub-Divisional / State General Hospital",
       "city": "Korba",
       "state": "Chhattisgarh",
       "phone": "+91-9975615183",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 22.3894,
       "lng": 82.7252
     },
     {
       "serviceName": "Jagdalpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Navi Mumbai Municipal Health & Diagnostic Centre",
+      "hospital": "Jagdalpur Central Max Super Speciality Medical Centre",
       "city": "Jagdalpur",
       "state": "Chhattisgarh",
       "phone": "+91-9925398008",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.0795,
       "lng": 82.0071
     },
     {
       "serviceName": "Ambikapur 108 / Emergency Critical Care Van",
-      "hospital": "Nanded Apollo Multispeciality Hospital",
+      "hospital": "Ambikapur Narayana Multispeciality & Cardiac Care",
       "city": "Ambikapur",
       "state": "Chhattisgarh",
       "phone": "+91-9091049739",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 23.1552,
       "lng": 83.1607
     },
     {
       "serviceName": "Bhubaneswar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Nanded Central Fortis Memorial & Trauma Institute",
+      "hospital": "Bhubaneswar Central District Civil & Referral Hospital",
       "city": "Bhubaneswar",
       "state": "Odisha",
       "phone": "+91-8622625376",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 20.3159,
       "lng": 85.8448
     },
     {
       "serviceName": "Cuttack 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Nanded Max Super Speciality Medical Centre",
+      "hospital": "Cuttack Sunrise Mother & Child Care Hospital",
       "city": "Cuttack",
       "state": "Odisha",
       "phone": "+91-8794989220",
@@ -10243,7 +10243,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Rourkela Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Jalgaon Manipal Multispeciality Healthcare",
+      "hospital": "Rourkela Central Apollo Multispeciality Hospital",
       "city": "Rourkela",
       "state": "Odisha",
       "phone": "+91-8784282362",
@@ -10253,127 +10253,127 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Brahmapur 108 / Emergency Critical Care Van",
-      "hospital": "Jalgaon Central Narayana Multispeciality & Cardiac Care",
+      "hospital": "Brahmapur Max Super Speciality Medical Centre",
       "city": "Brahmapur",
       "state": "Odisha",
       "phone": "+91-9527879946",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.3269,
       "lng": 84.7788
     },
     {
       "serviceName": "Sambalpur Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Jalgaon Medanta Critical Care & Research Centre",
+      "hospital": "Sambalpur Central Aster Prime Multispeciality Hospital",
       "city": "Sambalpur",
       "state": "Odisha",
       "phone": "+91-9178477215",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 21.4975,
       "lng": 83.9785
     },
     {
       "serviceName": "Balasore 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Bengaluru Aster Prime Multispeciality Hospital",
+      "hospital": "Balasore District Civil & Referral Hospital",
       "city": "Balasore",
       "state": "Odisha",
       "phone": "+91-9538451973",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 21.5265,
       "lng": 86.9032
     },
     {
       "serviceName": "Puri Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Bengaluru Central Care & Cure Maternity Nursing Home",
+      "hospital": "Puri Central Sub-Divisional / State General Hospital",
       "city": "Puri",
       "state": "Odisha",
       "phone": "+91-9356315992",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 19.8185,
       "lng": 85.8089
     },
     {
       "serviceName": "Koraput 108 / Emergency Critical Care Van",
-      "hospital": "New Bengaluru District Civil & Referral Hospital",
+      "hospital": "Koraput Apollo Multispeciality Hospital",
       "city": "Koraput",
       "state": "Odisha",
       "phone": "+91-8478112125",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 18.7944,
       "lng": 82.7471
     },
     {
       "serviceName": "Lucknow Neonatal & Oxygen Support Ambulance",
-      "hospital": "Mysuru LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Lucknow Central Narayana Multispeciality & Cardiac Care",
       "city": "Lucknow",
       "state": "Uttar Pradesh",
       "phone": "+91-9897764732",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 26.8303,
       "lng": 80.9219
     },
     {
       "serviceName": "Kanpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Mysuru Central Sunrise Mother & Child Care Hospital",
+      "hospital": "Kanpur Aster Prime Multispeciality Hospital",
       "city": "Kanpur",
       "state": "Uttar Pradesh",
       "phone": "+91-8753759786",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 26.4555,
       "lng": 80.3116
     },
     {
       "serviceName": "Varanasi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Mysuru City Heart & Neuro Super Speciality",
+      "hospital": "Varanasi Central Sunrise Mother & Child Care Hospital",
       "city": "Varanasi",
       "state": "Uttar Pradesh",
       "phone": "+91-9804395800",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 25.3531,
       "lng": 82.9609
     },
     {
       "serviceName": "Agra 108 / Emergency Critical Care Van",
-      "hospital": "Mangaluru Sub-Divisional / State General Hospital",
+      "hospital": "Agra Sub-Divisional / State General Hospital",
       "city": "Agra",
       "state": "Uttar Pradesh",
       "phone": "+91-9601194108",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 27.1959,
       "lng": 78.005
     },
     {
       "serviceName": "Prayagraj Neonatal & Oxygen Support Ambulance",
-      "hospital": "Mangaluru Municipal Health & Diagnostic Centre",
+      "hospital": "Prayagraj Central Max Super Speciality Medical Centre",
       "city": "Prayagraj",
       "state": "Uttar Pradesh",
       "phone": "+91-9154032185",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 25.407,
       "lng": 81.85
     },
     {
       "serviceName": "Meerut 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Mangaluru Apollo Multispeciality Hospital",
+      "hospital": "Meerut Narayana Multispeciality & Cardiac Care",
       "city": "Meerut",
       "state": "Uttar Pradesh",
       "phone": "+91-8603081058",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 29.0237,
       "lng": 77.743
     },
     {
       "serviceName": "Bareilly Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Hubballi Fortis Memorial & Trauma Institute",
+      "hospital": "Bareilly Central District Civil & Referral Hospital",
       "city": "Bareilly",
       "state": "Uttar Pradesh",
       "phone": "+91-9716814433",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 28.3941,
       "lng": 79.3963
     },
     {
       "serviceName": "Aligarh 108 / Emergency Critical Care Van",
-      "hospital": "Hubballi Central Max Super Speciality Medical Centre",
+      "hospital": "Aligarh Sunrise Mother & Child Care Hospital",
       "city": "Aligarh",
       "state": "Uttar Pradesh",
       "phone": "+91-8158910836",
@@ -10383,137 +10383,137 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Moradabad Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Hubballi Manipal Multispeciality Healthcare",
+      "hospital": "Moradabad Central Apollo Multispeciality Hospital",
       "city": "Moradabad",
       "state": "Uttar Pradesh",
       "phone": "+91-8758318908",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.apollohospitals.com",
       "lat": 28.8552,
       "lng": 78.734
     },
     {
       "serviceName": "Gorakhpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Belagavi Narayana Multispeciality & Cardiac Care",
+      "hospital": "Gorakhpur Max Super Speciality Medical Centre",
       "city": "Gorakhpur",
       "state": "Uttar Pradesh",
       "phone": "+91-9657169770",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 26.7505,
       "lng": 83.3826
     },
     {
       "serviceName": "Jhansi Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Belagavi Central Medanta Critical Care & Research Centre",
+      "hospital": "Jhansi Central Aster Prime Multispeciality Hospital",
       "city": "Jhansi",
       "state": "Uttar Pradesh",
       "phone": "+91-9583396413",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.4474,
       "lng": 78.529
     },
     {
       "serviceName": "Mathura 108 / Emergency Critical Care Van",
-      "hospital": "New Belagavi Aster Prime Multispeciality Hospital",
+      "hospital": "Mathura District Civil & Referral Hospital",
       "city": "Mathura",
       "state": "Uttar Pradesh",
       "phone": "+91-9807663914",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 27.4533,
       "lng": 77.6761
     },
     {
       "serviceName": "Ayodhya Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kalaburagi Care & Cure Maternity Nursing Home",
+      "hospital": "Ayodhya Central Sub-Divisional / State General Hospital",
       "city": "Ayodhya",
       "state": "Uttar Pradesh",
       "phone": "+91-8900280220",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 26.8304,
       "lng": 82.1612
     },
     {
       "serviceName": "Patna 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kalaburagi Central District Civil & Referral Hospital",
+      "hospital": "Patna Apollo Multispeciality Hospital",
       "city": "Patna",
       "state": "Bihar",
       "phone": "+91-9410933496",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.5627,
       "lng": 85.1053
     },
     {
       "serviceName": "Gaya Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Kalaburagi LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Gaya Central Narayana Multispeciality & Cardiac Care",
       "city": "Gaya",
       "state": "Bihar",
       "phone": "+91-8487941584",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 24.7668,
       "lng": 85.0023
     },
     {
       "serviceName": "Bhagalpur 108 / Emergency Critical Care Van",
-      "hospital": "Davanagere Sunrise Mother & Child Care Hospital",
+      "hospital": "Bhagalpur Aster Prime Multispeciality Hospital",
       "city": "Bhagalpur",
       "state": "Bihar",
       "phone": "+91-9161445038",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.2661,
       "lng": 86.9505
     },
     {
       "serviceName": "Muzaffarpur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Davanagere Central City Heart & Neuro Super Speciality",
+      "hospital": "Muzaffarpur Central Sunrise Mother & Child Care Hospital",
       "city": "Muzaffarpur",
       "state": "Bihar",
       "phone": "+91-9330470161",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.1261,
       "lng": 85.4039
     },
     {
       "serviceName": "Purnia 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Davanagere Sub-Divisional / State General Hospital",
+      "hospital": "Purnia Sub-Divisional / State General Hospital",
       "city": "Purnia",
       "state": "Bihar",
       "phone": "+91-8740049318",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 25.7918,
       "lng": 87.5031
     },
     {
       "serviceName": "Darbhanga Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Ballari Municipal Health & Diagnostic Centre",
+      "hospital": "Darbhanga Central Max Super Speciality Medical Centre",
       "city": "Darbhanga",
       "state": "Bihar",
       "phone": "+91-8103822255",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 26.1466,
       "lng": 85.882
     },
     {
       "serviceName": "Arrah 108 / Emergency Critical Care Van",
-      "hospital": "Ballari Central Apollo Multispeciality Hospital",
+      "hospital": "Arrah Narayana Multispeciality & Cardiac Care",
       "city": "Arrah",
       "state": "Bihar",
       "phone": "+91-9559717355",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 25.565,
       "lng": 84.6765
     },
     {
       "serviceName": "Ranchi Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Ballari Fortis Memorial & Trauma Institute",
+      "hospital": "Ranchi Central District Civil & Referral Hospital",
       "city": "Ranchi",
       "state": "Jharkhand",
       "phone": "+91-8270975517",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 23.3717,
       "lng": 85.3212
     },
     {
       "serviceName": "Jamshedpur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Shivamogga Max Super Speciality Medical Centre",
+      "hospital": "Jamshedpur Sunrise Mother & Child Care Hospital",
       "city": "Jamshedpur",
       "state": "Jharkhand",
       "phone": "+91-9085584167",
@@ -10523,7 +10523,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Dhanbad Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Shivamogga Central Manipal Multispeciality Healthcare",
+      "hospital": "Dhanbad Central Apollo Multispeciality Hospital",
       "city": "Dhanbad",
       "state": "Jharkhand",
       "phone": "+91-9730615577",
@@ -10533,127 +10533,127 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Bokaro 108 / Emergency Critical Care Van",
-      "hospital": "New Shivamogga Narayana Multispeciality & Cardiac Care",
+      "hospital": "Bokaro Max Super Speciality Medical Centre",
       "city": "Bokaro",
       "state": "Jharkhand",
       "phone": "+91-9857272324",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.651,
       "lng": 86.185
     },
     {
       "serviceName": "Hazaribagh Neonatal & Oxygen Support Ambulance",
-      "hospital": "Chennai Medanta Critical Care & Research Centre",
+      "hospital": "Hazaribagh Central Aster Prime Multispeciality Hospital",
       "city": "Hazaribagh",
       "state": "Jharkhand",
       "phone": "+91-8918781176",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 23.9976,
       "lng": 85.3263
     },
     {
       "serviceName": "Deoghar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Chennai Central Aster Prime Multispeciality Hospital",
+      "hospital": "Deoghar District Civil & Referral Hospital",
       "city": "Deoghar",
       "state": "Jharkhand",
       "phone": "+91-9030512052",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 24.5221,
       "lng": 86.7018
     },
     {
       "serviceName": "Chandigarh Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Chennai Care & Cure Maternity Nursing Home",
+      "hospital": "Chandigarh Central Sub-Divisional / State General Hospital",
       "city": "Chandigarh",
       "state": "Chandigarh",
       "phone": "+91-9305120084",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 30.7172,
       "lng": 76.7845
     },
     {
       "serviceName": "Ludhiana 108 / Emergency Critical Care Van",
-      "hospital": "Coimbatore District Civil & Referral Hospital",
+      "hospital": "Ludhiana Apollo Multispeciality Hospital",
       "city": "Ludhiana",
       "state": "Punjab",
       "phone": "+91-9856961007",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 30.9152,
       "lng": 75.8605
     },
     {
       "serviceName": "Amritsar Neonatal & Oxygen Support Ambulance",
-      "hospital": "Coimbatore Central LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Amritsar Central Narayana Multispeciality & Cardiac Care",
       "city": "Amritsar",
       "state": "Punjab",
       "phone": "+91-9257728343",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 31.6572,
       "lng": 74.8874
     },
     {
       "serviceName": "Jalandhar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Coimbatore Sunrise Mother & Child Care Hospital",
+      "hospital": "Jalandhar Aster Prime Multispeciality Hospital",
       "city": "Jalandhar",
       "state": "Punjab",
       "phone": "+91-8256975639",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 31.3456,
       "lng": 75.5639
     },
     {
       "serviceName": "Patiala Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Madurai City Heart & Neuro Super Speciality",
+      "hospital": "Patiala Central Sunrise Mother & Child Care Hospital",
       "city": "Patiala",
       "state": "Punjab",
       "phone": "+91-8320067290",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 30.3184,
       "lng": 76.353
     },
     {
       "serviceName": "Bathinda 108 / Emergency Critical Care Van",
-      "hospital": "Madurai Central Sub-Divisional / State General Hospital",
+      "hospital": "Bathinda Sub-Divisional / State General Hospital",
       "city": "Bathinda",
       "state": "Punjab",
       "phone": "+91-9983090460",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 30.2474,
       "lng": 74.9372
     },
     {
       "serviceName": "Ambala Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Madurai Municipal Health & Diagnostic Centre",
+      "hospital": "Ambala Central Max Super Speciality Medical Centre",
       "city": "Ambala",
       "state": "Haryana",
       "phone": "+91-9069413883",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 30.3889,
       "lng": 76.7994
     },
     {
       "serviceName": "Panipat 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Tiruchirappalli Apollo Multispeciality Hospital",
+      "hospital": "Panipat Narayana Multispeciality & Cardiac Care",
       "city": "Panipat",
       "state": "Haryana",
       "phone": "+91-9476374304",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 29.3692,
       "lng": 76.9677
     },
     {
       "serviceName": "Rohtak Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Tiruchirappalli Central Fortis Memorial & Trauma Institute",
+      "hospital": "Rohtak Central District Civil & Referral Hospital",
       "city": "Rohtak",
       "state": "Haryana",
       "phone": "+91-9230166603",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 28.8704,
       "lng": 76.6135
     },
     {
       "serviceName": "Hisar 108 / Emergency Critical Care Van",
-      "hospital": "New Tiruchirappalli Max Super Speciality Medical Centre",
+      "hospital": "Hisar Sunrise Mother & Child Care Hospital",
       "city": "Hisar",
       "state": "Haryana",
       "phone": "+91-9245421232",
@@ -10663,137 +10663,137 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Karnal Neonatal & Oxygen Support Ambulance",
-      "hospital": "Salem Manipal Multispeciality Healthcare",
+      "hospital": "Karnal Central Apollo Multispeciality Hospital",
       "city": "Karnal",
       "state": "Haryana",
       "phone": "+91-8807519634",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.apollohospitals.com",
       "lat": 29.6523,
       "lng": 76.9628
     },
     {
       "serviceName": "Shimla 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Salem Central Narayana Multispeciality & Cardiac Care",
+      "hospital": "Shimla Max Super Speciality Medical Centre",
       "city": "Shimla",
       "state": "Himachal Pradesh",
       "phone": "+91-8505561068",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 31.0901,
       "lng": 77.1419
     },
     {
       "serviceName": "Dharamshala Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Salem Medanta Critical Care & Research Centre",
+      "hospital": "Dharamshala Central Aster Prime Multispeciality Hospital",
       "city": "Dharamshala",
       "state": "Himachal Pradesh",
       "phone": "+91-8017050405",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 32.2146,
       "lng": 76.3443
     },
     {
       "serviceName": "Mandi 108 / Emergency Critical Care Van",
-      "hospital": "Tirunelveli Aster Prime Multispeciality Hospital",
+      "hospital": "Mandi District Civil & Referral Hospital",
       "city": "Mandi",
       "state": "Himachal Pradesh",
       "phone": "+91-8334927367",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 31.5562,
       "lng": 76.9127
     },
     {
       "serviceName": "Solan Neonatal & Oxygen Support Ambulance",
-      "hospital": "Tirunelveli Central Care & Cure Maternity Nursing Home",
+      "hospital": "Solan Central Sub-Divisional / State General Hospital",
       "city": "Solan",
       "state": "Himachal Pradesh",
       "phone": "+91-9825182710",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 30.9055,
       "lng": 77.065
     },
     {
       "serviceName": "Dehradun 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Tirunelveli District Civil & Referral Hospital",
+      "hospital": "Dehradun Apollo Multispeciality Hospital",
       "city": "Dehradun",
       "state": "Uttarakhand",
       "phone": "+91-8293656388",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 30.3208,
       "lng": 78.04
     },
     {
       "serviceName": "Haridwar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Vellore LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Haridwar Central Narayana Multispeciality & Cardiac Care",
       "city": "Haridwar",
       "state": "Uttarakhand",
       "phone": "+91-9063060493",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 29.9067,
       "lng": 78.1573
     },
     {
       "serviceName": "Haldwani 108 / Emergency Critical Care Van",
-      "hospital": "Vellore Central Sunrise Mother & Child Care Hospital",
+      "hospital": "Haldwani Aster Prime Multispeciality Hospital",
       "city": "Haldwani",
       "state": "Uttarakhand",
       "phone": "+91-8277583339",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 29.2507,
       "lng": 79.5513
     },
     {
       "serviceName": "Rishikesh Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Vellore City Heart & Neuro Super Speciality",
+      "hospital": "Rishikesh Central Sunrise Mother & Child Care Hospital",
       "city": "Rishikesh",
       "state": "Uttarakhand",
       "phone": "+91-9874178302",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 30.0605,
       "lng": 78.2581
     },
     {
       "serviceName": "Rudrapur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Erode Sub-Divisional / State General Hospital",
+      "hospital": "Rudrapur Sub-Divisional / State General Hospital",
       "city": "Rudrapur",
       "state": "Uttarakhand",
       "phone": "+91-8454945247",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 28.9716,
       "lng": 79.4135
     },
     {
       "serviceName": "Srinagar Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Erode Municipal Health & Diagnostic Centre",
+      "hospital": "Srinagar Central Max Super Speciality Medical Centre",
       "city": "Srinagar",
       "state": "Jammu and Kashmir",
       "phone": "+91-8207331916",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 34.0785,
       "lng": 74.791
     },
     {
       "serviceName": "Jammu 108 / Emergency Critical Care Van",
-      "hospital": "New Erode Apollo Multispeciality Hospital",
+      "hospital": "Jammu Narayana Multispeciality & Cardiac Care",
       "city": "Jammu",
       "state": "Jammu and Kashmir",
       "phone": "+91-9586720082",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 32.7155,
       "lng": 74.8925
     },
     {
       "serviceName": "Anantnag Neonatal & Oxygen Support Ambulance",
-      "hospital": "Thanjavur Fortis Memorial & Trauma Institute",
+      "hospital": "Anantnag Central District Civil & Referral Hospital",
       "city": "Anantnag",
       "state": "Jammu and Kashmir",
       "phone": "+91-9624687831",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 33.7404,
       "lng": 75.1453
     },
     {
       "serviceName": "Leh 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Thanjavur Central Max Super Speciality Medical Centre",
+      "hospital": "Leh Sunrise Mother & Child Care Hospital",
       "city": "Leh",
       "state": "Ladakh",
       "phone": "+91-8443949932",
@@ -10803,7 +10803,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Kargil Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Thanjavur Manipal Multispeciality Healthcare",
+      "hospital": "Kargil Central Apollo Multispeciality Hospital",
       "city": "Kargil",
       "state": "Ladakh",
       "phone": "+91-9244853193",
@@ -10813,127 +10813,127 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Guwahati 108 / Emergency Critical Care Van",
-      "hospital": "Thiruvananthapuram Narayana Multispeciality & Cardiac Care",
+      "hospital": "Guwahati Max Super Speciality Medical Centre",
       "city": "Guwahati",
       "state": "Assam",
       "phone": "+91-9947727842",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 26.1285,
       "lng": 91.7445
     },
     {
       "serviceName": "Dibrugarh Neonatal & Oxygen Support Ambulance",
-      "hospital": "Thiruvananthapuram Central Medanta Critical Care & Research Centre",
+      "hospital": "Dibrugarh Central Aster Prime Multispeciality Hospital",
       "city": "Dibrugarh",
       "state": "Assam",
       "phone": "+91-8658172784",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 27.4579,
       "lng": 94.9492
     },
     {
       "serviceName": "Silchar 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Thiruvananthapuram Aster Prime Multispeciality Hospital",
+      "hospital": "Silchar District Civil & Referral Hospital",
       "city": "Silchar",
       "state": "Assam",
       "phone": "+91-9045748200",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 24.8521,
       "lng": 92.7895
     },
     {
       "serviceName": "Jorhat Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kochi Care & Cure Maternity Nursing Home",
+      "hospital": "Jorhat Central Sub-Divisional / State General Hospital",
       "city": "Jorhat",
       "state": "Assam",
       "phone": "+91-9887041775",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 26.737,
       "lng": 94.1861
     },
     {
       "serviceName": "Tezpur 108 / Emergency Critical Care Van",
-      "hospital": "Kochi Central District Civil & Referral Hospital",
+      "hospital": "Tezpur Apollo Multispeciality Hospital",
       "city": "Tezpur",
       "state": "Assam",
       "phone": "+91-9287557843",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 26.6219,
       "lng": 92.7977
     },
     {
       "serviceName": "Nagaon Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Kochi LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Nagaon Central Narayana Multispeciality & Cardiac Care",
       "city": "Nagaon",
       "state": "Assam",
       "phone": "+91-9940681516",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 26.3208,
       "lng": 92.7054
     },
     {
       "serviceName": "Shillong 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Kozhikode Sunrise Mother & Child Care Hospital",
+      "hospital": "Shillong Aster Prime Multispeciality Hospital",
       "city": "Shillong",
       "state": "Meghalaya",
       "phone": "+91-8088170505",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.6142,
       "lng": 91.8701
     },
     {
       "serviceName": "Tura Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kozhikode Central City Heart & Neuro Super Speciality",
+      "hospital": "Tura Central Sunrise Mother & Child Care Hospital",
       "city": "Tura",
       "state": "Meghalaya",
       "phone": "+91-8954619064",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 25.5397,
       "lng": 90.2263
     },
     {
       "serviceName": "Agartala 108 / Emergency Critical Care Van",
-      "hospital": "New Kozhikode Sub-Divisional / State General Hospital",
+      "hospital": "Agartala Sub-Divisional / State General Hospital",
       "city": "Agartala",
       "state": "Tripura",
       "phone": "+91-9340698208",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 23.8314,
       "lng": 91.2975
     },
     {
       "serviceName": "Udaipur Neonatal & Oxygen Support Ambulance",
-      "hospital": "Thrissur Municipal Health & Diagnostic Centre",
+      "hospital": "Udaipur Central Max Super Speciality Medical Centre",
       "city": "Udaipur",
       "state": "Tripura",
       "phone": "+91-8793043119",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.546,
       "lng": 91.5005
     },
     {
       "serviceName": "Imphal 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Thrissur Central Apollo Multispeciality Hospital",
+      "hospital": "Imphal Narayana Multispeciality & Cardiac Care",
       "city": "Imphal",
       "state": "Manipur",
       "phone": "+91-9235319694",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 24.8129,
       "lng": 93.9446
     },
     {
       "serviceName": "Churachandpur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Thrissur Fortis Memorial & Trauma Institute",
+      "hospital": "Churachandpur Central District Civil & Referral Hospital",
       "city": "Churachandpur",
       "state": "Manipur",
       "phone": "+91-9907862534",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 24.336,
       "lng": 93.7172
     },
     {
       "serviceName": "Aizawl 108 / Emergency Critical Care Van",
-      "hospital": "Kollam Max Super Speciality Medical Centre",
+      "hospital": "Aizawl Sunrise Mother & Child Care Hospital",
       "city": "Aizawl",
       "state": "Mizoram",
       "phone": "+91-9370681256",
@@ -10943,137 +10943,137 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Lunglei Neonatal & Oxygen Support Ambulance",
-      "hospital": "Kollam Central Manipal Multispeciality Healthcare",
+      "hospital": "Lunglei Central Apollo Multispeciality Hospital",
       "city": "Lunglei",
       "state": "Mizoram",
       "phone": "+91-9759387833",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.apollohospitals.com",
       "lat": 22.8967,
       "lng": 92.7012
     },
     {
       "serviceName": "Kohima 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Kollam Narayana Multispeciality & Cardiac Care",
+      "hospital": "Kohima Max Super Speciality Medical Centre",
       "city": "Kohima",
       "state": "Nagaland",
       "phone": "+91-8813496193",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.maxhealthcare.in",
       "lat": 25.6883,
       "lng": 94.0819
     },
     {
       "serviceName": "Dimapur Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Kannur Medanta Critical Care & Research Centre",
+      "hospital": "Dimapur Central Aster Prime Multispeciality Hospital",
       "city": "Dimapur",
       "state": "Nagaland",
       "phone": "+91-8145183822",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.9478,
       "lng": 93.7408
     },
     {
       "serviceName": "Itanagar 108 / Emergency Critical Care Van",
-      "hospital": "Kannur Central Aster Prime Multispeciality Hospital",
+      "hospital": "Itanagar District Civil & Referral Hospital",
       "city": "Itanagar",
       "state": "Arunachal Pradesh",
       "phone": "+91-9309453463",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 27.1217,
       "lng": 93.5997
     },
     {
       "serviceName": "Pasighat Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Kannur Care & Cure Maternity Nursing Home",
+      "hospital": "Pasighat Central Sub-Divisional / State General Hospital",
       "city": "Pasighat",
       "state": "Arunachal Pradesh",
       "phone": "+91-8034522924",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 28.0439,
       "lng": 95.3248
     },
     {
       "serviceName": "Tawang 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Alappuzha District Civil & Referral Hospital",
+      "hospital": "Tawang Apollo Multispeciality Hospital",
       "city": "Tawang",
       "state": "Arunachal Pradesh",
       "phone": "+91-9699983137",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.apollohospitals.com",
       "lat": 27.5925,
       "lng": 91.8654
     },
     {
       "serviceName": "Gangtok Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Alappuzha Central LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Gangtok Central Narayana Multispeciality & Cardiac Care",
       "city": "Gangtok",
       "state": "Sikkim",
       "phone": "+91-9460759036",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.narayanahealth.org",
       "lat": 27.3227,
       "lng": 88.6356
     },
     {
       "serviceName": "Namchi 108 / Emergency Critical Care Van",
-      "hospital": "New Alappuzha Sunrise Mother & Child Care Hospital",
+      "hospital": "Namchi Aster Prime Multispeciality Hospital",
       "city": "Namchi",
       "state": "Sikkim",
       "phone": "+91-9928675597",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.asterhospitals.in",
       "lat": 27.1391,
       "lng": 88.4037
     },
     {
       "serviceName": "Panaji Neonatal & Oxygen Support Ambulance",
-      "hospital": "Hyderabad City Heart & Neuro Super Speciality",
+      "hospital": "Panaji Central Sunrise Mother & Child Care Hospital",
       "city": "Panaji",
       "state": "Goa",
       "phone": "+91-9581923703",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 15.4745,
       "lng": 73.8614
     },
     {
       "serviceName": "Margao 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Hyderabad Central Sub-Divisional / State General Hospital",
+      "hospital": "Margao Sub-Divisional / State General Hospital",
       "city": "Margao",
       "state": "Goa",
       "phone": "+91-8281325213",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 15.3097,
       "lng": 74.0046
     },
     {
       "serviceName": "Puducherry Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Hyderabad Municipal Health & Diagnostic Centre",
+      "hospital": "Puducherry Central Max Super Speciality Medical Centre",
       "city": "Puducherry",
       "state": "Puducherry",
       "phone": "+91-9141450880",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.maxhealthcare.in",
       "lat": 11.929,
       "lng": 79.831
     },
     {
       "serviceName": "Port Blair 108 / Emergency Critical Care Van",
-      "hospital": "Warangal Apollo Multispeciality Hospital",
+      "hospital": "Port Blair Narayana Multispeciality & Cardiac Care",
       "city": "Port Blair",
       "state": "Andaman and Nicobar Islands",
       "phone": "+91-9707573298",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 11.6113,
       "lng": 92.6943
     },
     {
       "serviceName": "Kavaratti Neonatal & Oxygen Support Ambulance",
-      "hospital": "Warangal Central Fortis Memorial & Trauma Institute",
+      "hospital": "Kavaratti Central District Civil & Referral Hospital",
       "city": "Kavaratti",
       "state": "Lakshadweep",
       "phone": "+91-9482551800",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 10.5247,
       "lng": 72.5994
     },
     {
       "serviceName": "Daman 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "New Warangal Max Super Speciality Medical Centre",
+      "hospital": "Daman Sunrise Mother & Child Care Hospital",
       "city": "Daman",
       "state": "Dadra and Nagar Haveli and Daman and Diu",
       "phone": "+91-8377112960",
@@ -11083,7 +11083,7 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Silvassa Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Nizamabad Manipal Multispeciality Healthcare",
+      "hospital": "Silvassa Central Apollo Multispeciality Hospital",
       "city": "Silvassa",
       "state": "Dadra and Nagar Haveli and Daman and Diu",
       "phone": "+91-8538541970",
@@ -11093,81 +11093,81 @@ window.ACCMED_DATA = {
     },
     {
       "serviceName": "Khardaha 108 / Emergency Critical Care Van",
-      "hospital": "Nizamabad Central Narayana Multispeciality & Cardiac Care",
+      "hospital": "Khardaha Municipal Health & Diagnostic Centre",
       "city": "Khardaha",
       "state": "West Bengal",
       "phone": "+91-9084583380",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 22.7176,
       "lng": 88.3715
     },
     {
       "serviceName": "Kolkata Neonatal & Oxygen Support Ambulance",
-      "hospital": "New Nizamabad Medanta Critical Care & Research Centre",
+      "hospital": "New Kolkata Manipal Multispeciality Healthcare",
       "city": "Kolkata",
       "state": "West Bengal",
       "phone": "+91-9327292543",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://www.manipalhospitals.com",
       "lat": 22.5474,
       "lng": 88.3751
     },
     {
       "serviceName": "Howrah 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Karimnagar Aster Prime Multispeciality Hospital",
+      "hospital": "Howrah Narayana Multispeciality & Cardiac Care",
       "city": "Howrah",
       "state": "West Bengal",
       "phone": "+91-9416061849",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.narayanahealth.org",
       "lat": 22.5581,
       "lng": 88.2727
     },
     {
       "serviceName": "Barrackpore Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "Karimnagar Central Care & Cure Maternity Nursing Home",
+      "hospital": "Barrackpore Central District Civil & Referral Hospital",
       "city": "Barrackpore",
       "state": "West Bengal",
       "phone": "+91-8646568926",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://nhm.gov.in",
       "lat": 22.7748,
       "lng": 88.3794
     },
     {
       "serviceName": "Barasat 108 / Emergency Critical Care Van",
-      "hospital": "New Karimnagar District Civil & Referral Hospital",
+      "hospital": "New Barasat Sub-Divisional / State General Hospital",
       "city": "Barasat",
       "state": "West Bengal",
       "phone": "+91-8703836972",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://nhm.gov.in",
       "lat": 22.7071,
       "lng": 88.4952
     },
     {
       "serviceName": "Kalyani Neonatal & Oxygen Support Ambulance",
-      "hospital": "Khammam LifeLine Ortho & Trauma Nursing Home",
+      "hospital": "Kalyani Municipal Health & Diagnostic Centre",
       "city": "Kalyani",
       "state": "West Bengal",
       "phone": "+91-8205085674",
-      "website": "https://www.fortishealthcare.com",
+      "website": "https://nhm.gov.in",
       "lat": 22.9432,
       "lng": 88.4643
     },
     {
       "serviceName": "Durgapur 24x7 ALS Cardiac & Ventilator Ambulance",
-      "hospital": "Khammam Central Sunrise Mother & Child Care Hospital",
+      "hospital": "Durgapur Central Manipal Multispeciality Healthcare",
       "city": "Durgapur",
       "state": "West Bengal",
       "phone": "+91-8612657945",
-      "website": "https://www.nhp.gov.in",
+      "website": "https://www.manipalhospitals.com",
       "lat": 23.5065,
       "lng": 87.3085
     },
     {
       "serviceName": "Asansol Rapid Trauma & ICU Rescue Fleet",
-      "hospital": "New Khammam City Heart & Neuro Super Speciality",
+      "hospital": "New Asansol Care & Cure Maternity Nursing Home",
       "city": "Asansol",
       "state": "West Bengal",
       "phone": "+91-8859697910",
-      "website": "https://www.apollohospitals.com",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.7029,
       "lng": 86.9546
     }
@@ -11189,8 +11189,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-11-28361231",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828361231",
+      "website": "https://nhm.gov.in",
       "lat": 22.7086,
       "lng": 88.3656
     },
@@ -11207,8 +11207,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-12-26292897",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826300816",
+      "website": "https://www.maxhealthcare.in",
       "lat": 22.5796,
       "lng": 88.3517
     },
@@ -11226,8 +11226,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-13-26840812",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826856650",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.6052,
       "lng": 88.2887
     },
@@ -11245,8 +11245,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-14-28922259",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828946016",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.7914,
       "lng": 88.4218
     },
@@ -11266,8 +11266,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-15-27950691",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827982367",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.6916,
       "lng": 88.4496
     },
@@ -11284,8 +11284,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-16-23988695",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824028290",
+      "website": "https://www.fortishealthcare.com",
       "lat": 22.9542,
       "lng": 88.4039
     },
@@ -11303,8 +11303,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-17-26131518",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826179032",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.5359,
       "lng": 87.3128
     },
@@ -11322,8 +11322,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-18-26508443",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826563876",
+      "website": "https://www.asterhospitals.in",
       "lat": 23.6816,
       "lng": 86.9584
     },
@@ -11343,8 +11343,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-19-26548706",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826612058",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.702,
       "lng": 88.4061
     },
@@ -11361,8 +11361,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-20-28816936",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828888207",
+      "website": "https://www.nhp.gov.in",
       "lat": 25.0443,
       "lng": 88.1756
     },
@@ -11380,8 +11380,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-21-24453198",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824532388",
+      "website": "https://www.fortishealthcare.com",
       "lat": 22.3504,
       "lng": 87.2312
     },
@@ -11399,8 +11399,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-22-24176892",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824264001",
+      "website": "https://www.medanta.org",
       "lat": 23.2074,
       "lng": 87.8889
     },
@@ -11420,8 +11420,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-23-28195987",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828291015",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.031,
       "lng": 88.0585
     },
@@ -11438,8 +11438,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-24-23080391",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9823183338",
+      "website": "https://www.nhp.gov.in",
       "lat": 24.1034,
       "lng": 88.2268
     },
@@ -11457,8 +11457,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-25-26220757",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826331623",
+      "website": "https://www.apollohospitals.com",
       "lat": 26.5586,
       "lng": 88.72
     },
@@ -11476,8 +11476,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-26-27152108",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827270893",
+      "website": "https://www.fortishealthcare.com",
       "lat": 26.3379,
       "lng": 89.4475
     },
@@ -11497,8 +11497,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-27-28957105",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829083809",
+      "website": "https://www.medanta.org",
       "lat": 23.4285,
       "lng": 88.5012
     },
@@ -11515,8 +11515,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-28-23693491",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9823828114",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.2365,
       "lng": 87.1021
     },
@@ -11534,8 +11534,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-29-24849935",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824992477",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.3156,
       "lng": 86.3436
     },
@@ -11553,8 +11553,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-30-27509787",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827660248",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.616,
       "lng": 88.1544
     },
@@ -11574,8 +11574,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-31-27745019",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827903399",
+      "website": "https://www.narayanahealth.org",
       "lat": 28.6333,
       "lng": 77.2303
     },
@@ -11592,8 +11592,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-32-27611437",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827777736",
+      "website": "https://www.medanta.org",
       "lat": 28.593,
       "lng": 77.0518
     },
@@ -11611,8 +11611,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-33-25247215",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825421433",
+      "website": "https://www.nhp.gov.in",
       "lat": 28.7261,
       "lng": 77.1284
     },
@@ -11630,8 +11630,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-34-26077459",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826259596",
+      "website": "https://nhm.gov.in",
       "lat": 28.5279,
       "lng": 77.2271
     },
@@ -11651,8 +11651,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-35-26702451",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826892507",
+      "website": "https://www.apollohospitals.com",
       "lat": 28.4632,
       "lng": 77.0658
     },
@@ -11669,8 +11669,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-36-23859131",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824057106",
+      "website": "https://www.narayanahealth.org",
       "lat": 28.4278,
       "lng": 77.3301
     },
@@ -11688,8 +11688,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-37-25076445",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825282339",
+      "website": "https://nhm.gov.in",
       "lat": 28.5193,
       "lng": 77.4309
     },
@@ -11707,8 +11707,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-38-26772628",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826986441",
+      "website": "https://www.nhp.gov.in",
       "lat": 28.6502,
       "lng": 77.4828
     },
@@ -11728,8 +11728,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-39-23729666",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9823951398",
+      "website": "https://nhm.gov.in",
       "lat": 19.0711,
       "lng": 72.9172
     },
@@ -11746,8 +11746,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-40-24987647",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825217298",
+      "website": "https://www.manipalhospitals.com",
       "lat": 18.4972,
       "lng": 73.8757
     },
@@ -11765,8 +11765,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-41-28780871",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829018441",
+      "website": "https://www.narayanahealth.org",
       "lat": 21.1339,
       "lng": 79.1051
     },
@@ -11784,8 +11784,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-42-28308064",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828553553",
+      "website": "https://nhm.gov.in",
       "lat": 19.9918,
       "lng": 73.7991
     },
@@ -11805,8 +11805,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-43-24733251",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824986659",
+      "website": "https://nhm.gov.in",
       "lat": 19.9013,
       "lng": 75.3677
     },
@@ -11823,8 +11823,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-44-27782130",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828043457",
+      "website": "https://nhm.gov.in",
       "lat": 17.648,
       "lng": 75.8889
     },
@@ -11842,8 +11842,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-45-27519518",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827788764",
+      "website": "https://www.manipalhospitals.com",
       "lat": 16.6785,
       "lng": 74.2816
     },
@@ -11861,8 +11861,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-46-25454797",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825731962",
+      "website": "https://www.nhp.gov.in",
       "lat": 20.9151,
       "lng": 77.7337
     },
@@ -11882,8 +11882,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-47-27315225",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827600309",
+      "website": "https://nhm.gov.in",
       "lat": 19.2571,
       "lng": 72.9924
     },
@@ -11900,8 +11900,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-48-23798806",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824091809",
+      "website": "https://nhm.gov.in",
       "lat": 19.0038,
       "lng": 73.0497
     },
@@ -11919,8 +11919,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-49-26452719",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826753641",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.1718,
       "lng": 77.3604
     },
@@ -11938,8 +11938,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-50-28502056",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828810897",
+      "website": "https://www.manipalhospitals.com",
       "lat": 20.9779,
       "lng": 75.5919
     },
@@ -11959,8 +11959,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-51-25094444",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825411204",
+      "website": "https://www.nhp.gov.in",
       "lat": 12.9433,
       "lng": 77.5804
     },
@@ -11977,8 +11977,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-52-25076639",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825401318",
+      "website": "https://www.nhp.gov.in",
       "lat": 12.3167,
       "lng": 76.6535
     },
@@ -11996,8 +11996,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-53-27105877",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827438475",
+      "website": "https://nhm.gov.in",
       "lat": 12.8855,
       "lng": 74.8666
     },
@@ -12015,8 +12015,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-54-28266475",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828606992",
+      "website": "https://www.maxhealthcare.in",
       "lat": 15.3578,
       "lng": 75.1202
     },
@@ -12036,8 +12036,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-55-28315254",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828663690",
+      "website": "https://www.asterhospitals.in",
       "lat": 15.8733,
       "lng": 74.5192
     },
@@ -12054,8 +12054,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-56-26379357",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826735712",
+      "website": "https://www.nhp.gov.in",
       "lat": 17.3309,
       "lng": 76.8166
     },
@@ -12073,8 +12073,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-57-26095993",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826460267",
+      "website": "https://www.nhp.gov.in",
       "lat": 14.4608,
       "lng": 75.9208
     },
@@ -12092,8 +12092,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-58-27881796",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828253989",
+      "website": "https://www.fortishealthcare.com",
       "lat": 15.0996,
       "lng": 76.9433
     },
@@ -12113,8 +12113,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-59-23781328",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824161440",
+      "website": "https://www.maxhealthcare.in",
       "lat": 13.9484,
       "lng": 75.5648
     },
@@ -12131,8 +12131,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-60-28571242",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828959273",
+      "website": "https://www.asterhospitals.in",
       "lat": 13.0985,
       "lng": 80.2987
     },
@@ -12150,8 +12150,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-61-27483077",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827879027",
+      "website": "https://www.nhp.gov.in",
       "lat": 11.0086,
       "lng": 76.9933
     },
@@ -12169,8 +12169,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-62-24777138",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825181007",
+      "website": "https://www.nhp.gov.in",
       "lat": 9.9248,
       "lng": 78.1056
     },
@@ -12190,8 +12190,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-63-25378951",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825790739",
+      "website": "https://www.fortishealthcare.com",
       "lat": 10.7775,
       "lng": 78.7109
     },
@@ -12208,8 +12208,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-64-27749144",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828168851",
+      "website": "https://www.medanta.org",
       "lat": 11.6925,
       "lng": 78.1691
     },
@@ -12227,8 +12227,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-65-28725660",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829153286",
+      "website": "https://www.asterhospitals.in",
       "lat": 8.7349,
       "lng": 77.7204
     },
@@ -12246,8 +12246,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-66-28252774",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828688319",
+      "website": "https://www.nhp.gov.in",
       "lat": 12.9392,
       "lng": 79.1293
     },
@@ -12267,8 +12267,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-67-24042176",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824485640",
+      "website": "https://www.apollohospitals.com",
       "lat": 11.3754,
       "lng": 77.6898
     },
@@ -12285,8 +12285,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-68-26829551",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827280934",
+      "website": "https://www.fortishealthcare.com",
       "lat": 10.7471,
       "lng": 79.1744
     },
@@ -12304,8 +12304,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-69-24697168",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825156470",
+      "website": "https://www.medanta.org",
       "lat": 8.5638,
       "lng": 76.9694
     },
@@ -12323,8 +12323,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-70-28452571",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7028452571",
+      "website": "https://www.nhp.gov.in",
       "lat": 9.9153,
       "lng": 76.2973
     },
@@ -12344,8 +12344,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-71-25298641",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7125298641",
+      "website": "https://www.nhp.gov.in",
       "lat": 11.2263,
       "lng": 75.7692
     },
@@ -12362,8 +12362,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-72-23691393",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7223691393",
+      "website": "https://www.apollohospitals.com",
       "lat": 10.5173,
       "lng": 76.2467
     },
@@ -12381,8 +12381,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-73-24388525",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7324388525",
+      "website": "https://www.narayanahealth.org",
       "lat": 8.8573,
       "lng": 76.6241
     },
@@ -12400,8 +12400,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-74-28867339",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7428867339",
+      "website": "https://www.medanta.org",
       "lat": 11.8949,
       "lng": 75.3647
     },
@@ -12421,8 +12421,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-75-23765034",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7523765034",
+      "website": "https://www.nhp.gov.in",
       "lat": 9.5144,
       "lng": 76.2989
     },
@@ -12439,8 +12439,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-76-26999744",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7626999744",
+      "website": "https://nhm.gov.in",
       "lat": 17.3512,
       "lng": 78.4942
     },
@@ -12458,8 +12458,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-77-27357414",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7727357414",
+      "website": "https://www.apollohospitals.com",
       "lat": 17.9833,
       "lng": 79.5548
     },
@@ -12477,8 +12477,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-78-28835091",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7828835091",
+      "website": "https://www.narayanahealth.org",
       "lat": 18.66,
       "lng": 78.0637
     },
@@ -12498,8 +12498,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-79-26542626",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7926542626",
+      "website": "https://nhm.gov.in",
       "lat": 18.4541,
       "lng": 79.127
     },
@@ -12516,8 +12516,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-80-24920545",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8024920545",
+      "website": "https://www.nhp.gov.in",
       "lat": 17.2379,
       "lng": 80.1699
     },
@@ -12535,8 +12535,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-81-23859221",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8123859221",
+      "website": "https://nhm.gov.in",
       "lat": 17.6551,
       "lng": 83.2079
     },
@@ -12554,8 +12554,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-82-25510335",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8225510335",
+      "website": "https://www.manipalhospitals.com",
       "lat": 16.4772,
       "lng": 80.6699
     },
@@ -12575,8 +12575,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-83-24116911",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8324116911",
+      "website": "https://www.narayanahealth.org",
       "lat": 16.318,
       "lng": 80.4507
     },
@@ -12593,8 +12593,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-84-23573878",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8423573878",
+      "website": "https://nhm.gov.in",
       "lat": 14.445,
       "lng": 79.9472
     },
@@ -12612,8 +12612,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-85-28452764",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8528452764",
+      "website": "https://nhm.gov.in",
       "lat": 15.8012,
       "lng": 78.0254
     },
@@ -12631,8 +12631,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-11-24787238",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825381163",
+      "website": "https://nhm.gov.in",
       "lat": 13.639,
       "lng": 79.3913
     },
@@ -12652,8 +12652,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-12-26453672",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827055516",
+      "website": "https://www.manipalhospitals.com",
       "lat": 17.0098,
       "lng": 81.7994
     },
@@ -12670,8 +12670,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-13-24822380",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825432143",
+      "website": "https://www.nhp.gov.in",
       "lat": 14.6488,
       "lng": 77.5686
     },
@@ -12689,8 +12689,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-14-24033117",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824650799",
+      "website": "https://nhm.gov.in",
       "lat": 23.0297,
       "lng": 72.5621
     },
@@ -12708,8 +12708,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-15-26601973",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827227574",
+      "website": "https://nhm.gov.in",
       "lat": 21.1554,
       "lng": 72.8023
     },
@@ -12729,8 +12729,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-16-25323373",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825956893",
+      "website": "https://www.maxhealthcare.in",
       "lat": 22.3188,
       "lng": 73.1611
     },
@@ -12747,8 +12747,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-17-28041545",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828682984",
+      "website": "https://www.manipalhospitals.com",
       "lat": 22.3119,
       "lng": 70.8108
     },
@@ -12766,8 +12766,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-18-28792133",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829441491",
+      "website": "https://www.nhp.gov.in",
       "lat": 21.7266,
       "lng": 72.1797
     },
@@ -12785,8 +12785,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-19-25530418",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826187695",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.4471,
       "lng": 70.0663
     },
@@ -12806,8 +12806,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-20-24582481",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825247677",
+      "website": "https://nhm.gov.in",
       "lat": 21.542,
       "lng": 70.4415
     },
@@ -12824,8 +12824,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-21-23457759",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824130874",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.2647,
       "lng": 69.6904
     },
@@ -12843,8 +12843,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-22-25007738",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825688772",
+      "website": "https://www.asterhospitals.in",
       "lat": 23.2152,
       "lng": 72.6059
     },
@@ -12862,8 +12862,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-23-27190802",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827879755",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.9234,
       "lng": 75.753
     },
@@ -12883,8 +12883,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-24-23101225",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9823798097",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.2779,
       "lng": 73.059
     },
@@ -12901,8 +12901,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-25-24107152",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824811943",
+      "website": "https://www.fortishealthcare.com",
       "lat": 24.5763,
       "lng": 73.7396
     },
@@ -12920,8 +12920,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-26-26530459",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827243169",
+      "website": "https://www.maxhealthcare.in",
       "lat": 25.203,
       "lng": 75.8794
     },
@@ -12939,8 +12939,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-27-26951157",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827671786",
+      "website": "https://www.asterhospitals.in",
       "lat": 28.0593,
       "lng": 73.3335
     },
@@ -12960,8 +12960,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-28-23140000",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9823868548",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.4569,
       "lng": 74.601
     },
@@ -12978,8 +12978,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-29-24809782",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825546249",
+      "website": "https://www.nhp.gov.in",
       "lat": 27.5162,
       "lng": 76.5994
     },
@@ -12997,8 +12997,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-30-26338456",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827082842",
+      "website": "https://www.fortishealthcare.com",
       "lat": 25.3412,
       "lng": 74.6416
     },
@@ -13016,8 +13016,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-31-27203103",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827955408",
+      "website": "https://www.medanta.org",
       "lat": 27.6308,
       "lng": 75.1337
     },
@@ -13037,8 +13037,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-32-26374547",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827134771",
+      "website": "https://www.asterhospitals.in",
       "lat": 29.8704,
       "lng": 73.8801
     },
@@ -13055,8 +13055,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-33-28167777",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828935920",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.8879,
       "lng": 70.875
     },
@@ -13074,8 +13074,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-34-23662880",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824438942",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.753,
       "lng": 71.373
     },
@@ -13093,8 +13093,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-35-24303397",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825087378",
+      "website": "https://www.fortishealthcare.com",
       "lat": 23.2628,
       "lng": 77.4039
     },
@@ -13114,8 +13114,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-36-28320845",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829112745",
+      "website": "https://www.medanta.org",
       "lat": 22.7407,
       "lng": 75.8697
     },
@@ -13132,8 +13132,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-37-28395171",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829194990",
+      "website": "https://www.nhp.gov.in",
       "lat": 23.1468,
       "lng": 80.0023
     },
@@ -13151,8 +13151,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-38-25001835",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825809573",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.1829,
       "lng": 78.1497
     },
@@ -13170,8 +13170,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-39-26644712",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827460369",
+      "website": "https://www.apollohospitals.com",
       "lat": 23.1458,
       "lng": 75.7975
     },
@@ -13191,8 +13191,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-40-23461613",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824285189",
+      "website": "https://www.narayanahealth.org",
       "lat": 23.8235,
       "lng": 78.7571
     },
@@ -13209,8 +13209,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-41-24473424",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825304919",
+      "website": "https://www.medanta.org",
       "lat": 24.5058,
       "lng": 81.3203
     },
@@ -13228,8 +13228,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-42-28884605",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829724019",
+      "website": "https://www.nhp.gov.in",
       "lat": 24.5614,
       "lng": 80.8319
     },
@@ -13247,8 +13247,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-43-25908373",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826755706",
+      "website": "https://nhm.gov.in",
       "lat": 23.3333,
       "lng": 75.0593
     },
@@ -13268,8 +13268,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-44-25174721",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826029973",
+      "website": "https://www.apollohospitals.com",
       "lat": 22.0308,
       "lng": 78.9084
     },
@@ -13286,8 +13286,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-45-25254559",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826117730",
+      "website": "https://www.narayanahealth.org",
       "lat": 21.27,
       "lng": 81.599
     },
@@ -13305,8 +13305,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-46-23246258",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824117348",
+      "website": "https://www.asterhospitals.in",
       "lat": 22.0665,
       "lng": 82.1352
     },
@@ -13324,8 +13324,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-47-27394407",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828273416",
+      "website": "https://www.nhp.gov.in",
       "lat": 21.1555,
       "lng": 81.3019
     },
@@ -13345,8 +13345,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-48-27837304",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828724232",
+      "website": "https://nhm.gov.in",
       "lat": 22.3697,
       "lng": 82.7498
     },
@@ -13363,8 +13363,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-49-27284748",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828179595",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.0636,
       "lng": 82.0087
     },
@@ -13382,8 +13382,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-50-27755385",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828658151",
+      "website": "https://www.narayanahealth.org",
       "lat": 23.092,
       "lng": 83.1721
     },
@@ -13401,8 +13401,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-51-23863228",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824773913",
+      "website": "https://nhm.gov.in",
       "lat": 20.3276,
       "lng": 85.8384
     },
@@ -13422,8 +13422,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-52-23967488",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824886092",
+      "website": "https://www.nhp.gov.in",
       "lat": 20.4408,
       "lng": 85.8837
     },
@@ -13440,8 +13440,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-53-23369416",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824295939",
+      "website": "https://www.apollohospitals.com",
       "lat": 22.2891,
       "lng": 84.8146
     },
@@ -13459,8 +13459,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-54-23385721",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824320163",
+      "website": "https://www.maxhealthcare.in",
       "lat": 19.3127,
       "lng": 84.7847
     },
@@ -13478,8 +13478,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-55-24259001",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825201362",
+      "website": "https://www.asterhospitals.in",
       "lat": 21.4412,
       "lng": 84.018
     },
@@ -13499,8 +13499,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-56-23296651",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824246931",
+      "website": "https://nhm.gov.in",
       "lat": 21.4976,
       "lng": 86.9466
     },
@@ -13517,8 +13517,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-57-28500437",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829458636",
+      "website": "https://nhm.gov.in",
       "lat": 19.807,
       "lng": 85.8169
     },
@@ -13536,8 +13536,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-58-26491813",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827457931",
+      "website": "https://www.apollohospitals.com",
       "lat": 18.8468,
       "lng": 82.6979
     },
@@ -13555,8 +13555,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-59-23653364",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824627401",
+      "website": "https://www.narayanahealth.org",
       "lat": 26.8524,
       "lng": 80.9158
     },
@@ -13576,8 +13576,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-60-28648265",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9829630221",
+      "website": "https://www.asterhospitals.in",
       "lat": 26.4821,
       "lng": 80.3062
     },
@@ -13594,8 +13594,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-61-27326626",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828316501",
+      "website": "https://www.nhp.gov.in",
       "lat": 25.3561,
       "lng": 83.0102
     },
@@ -13613,8 +13613,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-62-23578196",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824575990",
+      "website": "https://nhm.gov.in",
       "lat": 27.2069,
       "lng": 78.0374
     },
@@ -13632,8 +13632,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-63-25606321",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826612034",
+      "website": "https://www.maxhealthcare.in",
       "lat": 25.422,
       "lng": 81.8505
     },
@@ -13653,8 +13653,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-64-23066850",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824080482",
+      "website": "https://www.narayanahealth.org",
       "lat": 28.974,
       "lng": 77.6897
     },
@@ -13671,8 +13671,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-65-25549376",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826570927",
+      "website": "https://nhm.gov.in",
       "lat": 28.3862,
       "lng": 79.4098
     },
@@ -13690,8 +13690,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-66-26089303",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827118773",
+      "website": "https://www.nhp.gov.in",
       "lat": 27.9047,
       "lng": 78.0875
     },
@@ -13709,8 +13709,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-67-24639322",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825676711",
+      "website": "https://www.apollohospitals.com",
       "lat": 28.8572,
       "lng": 78.777
     },
@@ -13730,8 +13730,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-68-25056273",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826101581",
+      "website": "https://www.maxhealthcare.in",
       "lat": 26.7326,
       "lng": 83.4078
     },
@@ -13748,8 +13748,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-69-23200573",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824253800",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.427,
       "lng": 78.5562
     },
@@ -13767,8 +13767,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-70-28817170",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7028817170",
+      "website": "https://nhm.gov.in",
       "lat": 27.5226,
       "lng": 77.7098
     },
@@ -13786,8 +13786,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-71-23012264",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7123012264",
+      "website": "https://nhm.gov.in",
       "lat": 26.8129,
       "lng": 82.1899
     },
@@ -13807,8 +13807,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-72-25579586",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7225579586",
+      "website": "https://www.apollohospitals.com",
       "lat": 25.5624,
       "lng": 85.14
     },
@@ -13825,8 +13825,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-73-24997894",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7324997894",
+      "website": "https://www.narayanahealth.org",
       "lat": 24.785,
       "lng": 85.0371
     },
@@ -13844,8 +13844,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-74-24194315",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7424194315",
+      "website": "https://www.asterhospitals.in",
       "lat": 25.2594,
       "lng": 86.9516
     },
@@ -13863,8 +13863,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-75-24941732",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7524941732",
+      "website": "https://www.nhp.gov.in",
       "lat": 26.1527,
       "lng": 85.3663
     },
@@ -13884,8 +13884,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-76-28879129",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7628879129",
+      "website": "https://nhm.gov.in",
       "lat": 25.8087,
       "lng": 87.472
     },
@@ -13902,8 +13902,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-77-23712213",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7723712213",
+      "website": "https://www.maxhealthcare.in",
       "lat": 26.1607,
       "lng": 85.8922
     },
@@ -13921,8 +13921,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-78-28345352",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7828345352",
+      "website": "https://www.narayanahealth.org",
       "lat": 25.5797,
       "lng": 84.6263
     },
@@ -13940,8 +13940,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-79-27763225",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-7927763225",
+      "website": "https://nhm.gov.in",
       "lat": 23.3091,
       "lng": 85.3226
     },
@@ -13961,8 +13961,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-80-24096460",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8024096460",
+      "website": "https://www.nhp.gov.in",
       "lat": 22.7835,
       "lng": 86.1838
     },
@@ -13979,8 +13979,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-81-25642486",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8125642486",
+      "website": "https://www.apollohospitals.com",
       "lat": 23.8298,
       "lng": 86.4218
     },
@@ -13998,8 +13998,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-82-25736796",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8225736796",
+      "website": "https://www.maxhealthcare.in",
       "lat": 23.6547,
       "lng": 86.1329
     },
@@ -14017,8 +14017,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-83-23626523",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8323626523",
+      "website": "https://www.asterhospitals.in",
       "lat": 24.028,
       "lng": 85.3346
     },
@@ -14038,8 +14038,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-84-27904886",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8427904886",
+      "website": "https://nhm.gov.in",
       "lat": 24.4539,
       "lng": 86.6633
     },
@@ -14056,8 +14056,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-85-26771239",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-8526771239",
+      "website": "https://nhm.gov.in",
       "lat": 30.7306,
       "lng": 76.7719
     },
@@ -14075,8 +14075,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-11-27495660",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828683510",
+      "website": "https://www.apollohospitals.com",
       "lat": 30.8897,
       "lng": 75.8789
     },
@@ -14094,8 +14094,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-12-26790955",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827986724",
+      "website": "https://www.narayanahealth.org",
       "lat": 31.6187,
       "lng": 74.8535
     },
@@ -14115,8 +14115,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-13-24005907",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825209595",
+      "website": "https://www.asterhospitals.in",
       "lat": 31.2932,
       "lng": 75.6008
     },
@@ -14133,8 +14133,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-14-25551940",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826763547",
+      "website": "https://www.nhp.gov.in",
       "lat": 30.3659,
       "lng": 76.4027
     },
@@ -14152,8 +14152,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-15-23338310",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824557836",
+      "website": "https://nhm.gov.in",
       "lat": 30.1882,
       "lng": 74.974
     },
@@ -14171,8 +14171,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-16-24244230",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825471675",
+      "website": "https://www.maxhealthcare.in",
       "lat": 30.3455,
       "lng": 76.7566
     },
@@ -14192,8 +14192,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-17-25984186",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827219550",
+      "website": "https://www.narayanahealth.org",
       "lat": 29.3826,
       "lng": 76.9274
     },
@@ -14210,8 +14210,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-18-25506857",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826750140",
+      "website": "https://nhm.gov.in",
       "lat": 28.8763,
       "lng": 76.6459
     },
@@ -14229,8 +14229,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-19-23260735",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9824511937",
+      "website": "https://www.nhp.gov.in",
       "lat": 29.1854,
       "lng": 75.7501
     },
@@ -14248,8 +14248,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-20-27663678",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828922799",
+      "website": "https://www.apollohospitals.com",
       "lat": 29.7055,
       "lng": 76.9705
     },
@@ -14269,8 +14269,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-21-26875899",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9828142939",
+      "website": "https://www.maxhealthcare.in",
       "lat": 31.073,
       "lng": 77.1969
     },
@@ -14287,8 +14287,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-22-24018823",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825293782",
+      "website": "https://www.asterhospitals.in",
       "lat": 32.18,
       "lng": 76.3498
     },
@@ -14306,8 +14306,8 @@ window.ACCMED_DATA = {
         "B-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-23-24864688",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9826147566",
+      "website": "https://nhm.gov.in",
       "lat": 31.5597,
       "lng": 76.9441
     },
@@ -14325,8 +14325,8 @@ window.ACCMED_DATA = {
         "AB+"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-24-26122573",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9827413370",
+      "website": "https://nhm.gov.in",
       "lat": 30.9194,
       "lng": 77.1317
     },
@@ -14346,8 +14346,8 @@ window.ACCMED_DATA = {
         "AB-"
       ],
       "hours": "24x7 Emergency Blood & Platelet Issue",
-      "phone": "+91-25-23704973",
-      "website": "https://eraktkosh.mohfw.gov.in",
+      "phone": "+91-9825003689",
+      "website": "https://www.apollohospitals.com",
       "lat": 30.3231,
       "lng": 78.0129
     }
