@@ -4408,9 +4408,1502 @@ window.ACCMED_DATA = {
       "website": "https://www.fortishealthcare.com",
       "lat": 22.5174,
       "lng": 88.3976
+    },
+    {
+      "serviceName": "St. John Ambulance Association (HQ), Kolkata",
+      "hospital": "St. John Ambulance Association, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-22484775",
+      "website": "https://www.stjohnindia.org",
+      "lat": 22.5411,
+      "lng": 88.3514
+    },
+    {
+      "serviceName": "Relief Medical Ambulance Services, Kolkata",
+      "hospital": "Relief Medical Services, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24754169",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5186,
+      "lng": 88.3478
+    },
+    {
+      "serviceName": "LifeCare Medical Ambulance Services, Kolkata",
+      "hospital": "LifeCare Medical Services, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24754628",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5215,
+      "lng": 88.3522
+    },
+    {
+      "serviceName": "Dhanwantry Ambulance Service, Kolkata",
+      "hospital": "Dhanwantry Ambulance, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-24495594",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5024,
+      "lng": 88.3489
+    },
+    {
+      "serviceName": "Peerless Hospital 24x7 Ambulance Desk, Kolkata",
+      "hospital": "Peerless Hospital & B.K. Roy Research Foundation",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-40111222",
+      "website": "https://www.peerlessone.in",
+      "lat": 22.4956,
+      "lng": 88.3937
+    },
+    {
+      "serviceName": "Medica Superspecialty Emergency Ambulance, Kolkata",
+      "hospital": "Medica Superspecialty Hospital, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-66520000",
+      "website": "https://www.medicahospitals.in",
+      "lat": 22.4926,
+      "lng": 88.3958
+    },
+    {
+      "serviceName": "Manipal Hospitals Salt Lake Emergency Desk, Kolkata",
+      "hospital": "Manipal Hospitals Salt Lake, Kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "phone": "033-22221111",
+      "website": "https://www.manipalhospitals.com",
+      "lat": 22.5781,
+      "lng": 88.4076
+    },
+    {
+      "serviceName": "Howrah District Hospital Emergency & Ambulance Desk",
+      "hospital": "Howrah District Hospital",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "phone": "033-26411227",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.5958,
+      "lng": 88.2636
+    },
+    {
+      "serviceName": "Barrackpore Sub-Divisional Hospital Emergency Desk",
+      "hospital": "Barrackpore Hospital, North 24 Parganas",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "phone": "033-25921212",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.7474,
+      "lng": 88.3627
+    },
+    {
+      "serviceName": "Barasat District Hospital Emergency Desk",
+      "hospital": "Barasat Government Medical College & Hospital",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "phone": "033-25840347",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.7204,
+      "lng": 88.4812
+    },
+    {
+      "serviceName": "Kalyani Gandhi Memorial Hospital Emergency Desk",
+      "hospital": "College of Medicine & JNM Hospital, Kalyani",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "phone": "033-25898433",
+      "website": "https://wbhealth.gov.in",
+      "lat": 22.9751,
+      "lng": 88.4345
+    },
+    {
+      "serviceName": "Durgapur Sub-Divisional Hospital Emergency Desk",
+      "hospital": "Durgapur Sub-Divisional Hospital",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "phone": "0343-2533951",
+      "website": "https://wbhealth.gov.in",
+      "lat": 23.5204,
+      "lng": 87.3119
+    },
+    {
+      "serviceName": "Asansol District Hospital Emergency Desk",
+      "hospital": "Asansol District Hospital",
+      "city": "Asansol",
+      "state": "West Bengal",
+      "phone": "0341-2214601",
+      "website": "https://wbhealth.gov.in",
+      "lat": 23.6739,
+      "lng": 86.9524
+    },
+    {
+      "serviceName": "North Bengal Medical College Emergency Desk, Siliguri",
+      "hospital": "North Bengal Medical College & Hospital",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "phone": "0353-2585174",
+      "website": "https://wbhealth.gov.in",
+      "lat": 26.7271,
+      "lng": 88.3953
+    },
+    {
+      "serviceName": "AIIMS New Delhi Main & Emergency Control",
+      "hospital": "All India Institute of Medical Sciences, New Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-26588500",
+      "website": "https://www.aiims.edu",
+      "lat": 28.5672,
+      "lng": 77.21
+    },
+    {
+      "serviceName": "Fortis Escorts Heart Institute Emergency Desk",
+      "hospital": "Fortis Escorts Heart Institute, Okhla",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-47135000",
+      "website": "https://www.fortishealthcare.com",
+      "lat": 28.5616,
+      "lng": 77.2786
+    },
+    {
+      "serviceName": "Sir Ganga Ram Hospital Emergency & Ambulance",
+      "hospital": "Sir Ganga Ram Hospital, Rajinder Nagar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-25750000",
+      "website": "https://sgrh.com",
+      "lat": 28.6412,
+      "lng": 77.1904
+    },
+    {
+      "serviceName": "Max Super Speciality Hospital Saket Emergency",
+      "hospital": "Max Super Speciality Hospital, Saket",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "phone": "011-26515050",
+      "website": "https://www.maxhealthcare.in",
+      "lat": 28.5276,
+      "lng": 77.2116
+    },
+    {
+      "serviceName": "Medanta The Medicity Emergency & Ambulance, Gurugram",
+      "hospital": "Medanta - The Medicity",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "phone": "0124-4141414",
+      "website": "https://www.medanta.org",
+      "lat": 28.4395,
+      "lng": 77.0419
+    },
+    {
+      "serviceName": "St. John Ambulance Maharashtra HQ, Mumbai",
+      "hospital": "St. John Ambulance Association, Mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-22662028",
+      "website": "https://www.stjohnindia.org",
+      "lat": 18.9322,
+      "lng": 72.8322
+    },
+    {
+      "serviceName": "Lilavati Hospital Emergency & Ambulance, Mumbai",
+      "hospital": "Lilavati Hospital & Research Centre, Bandra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-26751000",
+      "website": "https://www.lilavatihospital.com",
+      "lat": 19.0509,
+      "lng": 72.8286
+    },
+    {
+      "serviceName": "Kokilaben Dhirubhai Ambani Hospital Emergency, Mumbai",
+      "hospital": "Kokilaben Hospital, Andheri West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "phone": "022-30999999",
+      "website": "https://www.kokilabenhospital.com",
+      "lat": 19.1311,
+      "lng": 72.8266
+    },
+    {
+      "serviceName": "Ruby Hall Clinic Emergency & Ambulance, Pune",
+      "hospital": "Ruby Hall Clinic, Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "phone": "020-26163391",
+      "website": "https://rubyhall.com",
+      "lat": 18.5335,
+      "lng": 73.8794
+    },
+    {
+      "serviceName": "Wockhardt Hospitals Emergency Desk, Nagpur",
+      "hospital": "Wockhardt Super Speciality Hospital, Nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "phone": "0712-6624444",
+      "website": "https://www.wockhardthospitals.com",
+      "lat": 21.1539,
+      "lng": 79.0691
+    },
+    {
+      "serviceName": "Manipal Hospital Old Airport Rd Emergency, Bengaluru",
+      "hospital": "Manipal Hospitals, Bengaluru",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "phone": "080-25024444",
+      "website": "https://www.manipalhospitals.com",
+      "lat": 12.9585,
+      "lng": 77.6484
+    },
+    {
+      "serviceName": "Narayana Health City Emergency & Ambulance, Bengaluru",
+      "hospital": "Narayana Institute of Cardiac Sciences, Bommasandra",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "phone": "080-71222222",
+      "website": "https://www.narayanahealth.org",
+      "lat": 12.8065,
+      "lng": 77.6939
+    },
+    {
+      "serviceName": "K.R. Hospital & Mysore Medical Emergency Desk",
+      "hospital": "Krishnarajendra Hospital, Mysuru",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "phone": "0821-2421652",
+      "website": "https://karunadu.karnataka.gov.in",
+      "lat": 12.3137,
+      "lng": 76.6476
+    },
+    {
+      "serviceName": "KMC Hospital Attavar Emergency Desk, Mangaluru",
+      "hospital": "Kasturba Medical College Hospital, Mangaluru",
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "phone": "0824-2444590",
+      "website": "https://manipal.edu",
+      "lat": 12.8669,
+      "lng": 74.843
+    },
+    {
+      "serviceName": "Apollo Hospitals Greams Rd Emergency Desk, Chennai",
+      "hospital": "Apollo Hospitals, Greams Lane",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "phone": "044-28290200",
+      "website": "https://www.apollohospitals.com",
+      "lat": 13.063,
+      "lng": 80.2518
+    },
+    {
+      "serviceName": "MIOT International Emergency & Ambulance, Chennai",
+      "hospital": "MIOT International, Manapakkam",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "phone": "044-22492250",
+      "website": "https://www.miotinternational.com",
+      "lat": 13.0235,
+      "lng": 80.1842
+    },
+    {
+      "serviceName": "PSG Hospitals Emergency & Ambulance, Coimbatore",
+      "hospital": "PSG Institute of Medical Sciences & Research",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "phone": "0422-2570170",
+      "website": "https://www.psghospitals.com",
+      "lat": 11.0189,
+      "lng": 77.0085
+    },
+    {
+      "serviceName": "Meenakshi Mission Hospital Emergency, Madurai",
+      "hospital": "Meenakshi Mission Hospital & Research Centre",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "phone": "0452-2588741",
+      "website": "https://www.mmhrc.in",
+      "lat": 9.9565,
+      "lng": 78.1538
+    },
+    {
+      "serviceName": "CMC Vellore Emergency & Casualty Desk",
+      "hospital": "Christian Medical College, Vellore",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "phone": "0416-2222102",
+      "website": "https://www.cmch-vellore.edu",
+      "lat": 12.9248,
+      "lng": 79.1353
+    },
+    {
+      "serviceName": "Amrita Hospital Emergency & Ambulance, Kochi",
+      "hospital": "Amrita Institute of Medical Sciences, Kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "phone": "0484-2851234",
+      "website": "https://www.amritahospitals.org",
+      "lat": 10.0339,
+      "lng": 76.2918
+    },
+    {
+      "serviceName": "KIMS Health Emergency & Ambulance, Thiruvananthapuram",
+      "hospital": "KIMS Health, Anayara",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "phone": "0471-2941400",
+      "website": "https://www.kimshealth.org",
+      "lat": 8.5165,
+      "lng": 76.9122
+    },
+    {
+      "serviceName": "Baby Memorial Hospital Emergency, Kozhikode",
+      "hospital": "Baby Memorial Hospital, Kozhikode",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "phone": "0495-2723272",
+      "website": "https://www.bmh.edu.in",
+      "lat": 11.2649,
+      "lng": 75.7867
+    },
+    {
+      "serviceName": "Yashoda Hospitals Emergency & Ambulance, Hyderabad",
+      "hospital": "Yashoda Hospitals, Secunderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "phone": "040-45674567",
+      "website": "https://www.yashodahospitals.com",
+      "lat": 17.4399,
+      "lng": 78.4983
+    },
+    {
+      "serviceName": "Care Hospitals Banjara Hills Emergency, Hyderabad",
+      "hospital": "CARE Hospitals, Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "phone": "040-61656565",
+      "website": "https://www.carehospitals.com",
+      "lat": 17.4126,
+      "lng": 78.4482
+    },
+    {
+      "serviceName": "SevenHills Hospital Emergency Desk, Visakhapatnam",
+      "hospital": "SevenHills Hospital, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "phone": "0891-6677777",
+      "website": "https://www.sevenhillshospital.com",
+      "lat": 17.7382,
+      "lng": 83.3156
+    },
+    {
+      "serviceName": "Ramesh Hospitals Emergency & Ambulance, Vijayawada",
+      "hospital": "Ramesh Hospitals, Vijayawada",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "phone": "0866-2495000",
+      "website": "https://www.rameshospitals.com",
+      "lat": 16.5175,
+      "lng": 80.6256
+    },
+    {
+      "serviceName": "Zydus Hospitals Emergency & Ambulance, Ahmedabad",
+      "hospital": "Zydus Hospitals, SG Highway",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "phone": "079-66190200",
+      "website": "https://zydushospitals.com",
+      "lat": 23.0637,
+      "lng": 72.5023
+    },
+    {
+      "serviceName": "Kiran Multi Super Speciality Emergency, Surat",
+      "hospital": "Kiran Multi Super Speciality Hospital, Surat",
+      "city": "Surat",
+      "state": "Gujarat",
+      "phone": "0261-7161111",
+      "website": "https://www.kiranmedicalcollege.com",
+      "lat": 21.2248,
+      "lng": 72.8902
+    },
+    {
+      "serviceName": "Fortis Escorts Hospital Emergency, Jaipur",
+      "hospital": "Fortis Escorts Hospital, Malviya Nagar",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "phone": "0141-2547000",
+      "website": "https://www.fortishealthcare.com",
+      "lat": 26.8548,
+      "lng": 75.8058
+    },
+    {
+      "serviceName": "Medanta Hospital Lucknow Emergency & Ambulance",
+      "hospital": "Medanta Super Speciality Hospital, Lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "phone": "0522-4505050",
+      "website": "https://www.medanta.org",
+      "lat": 26.8351,
+      "lng": 81.0085
+    },
+    {
+      "serviceName": "KIMS Hospital Emergency & Ambulance, Bhubaneswar",
+      "hospital": "Kalinga Institute of Medical Sciences, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "phone": "0674-2304400",
+      "website": "https://kims.kiit.ac.in",
+      "lat": 20.3547,
+      "lng": 85.8195
+    },
+    {
+      "serviceName": "Paras HMRI Hospital Emergency Desk, Patna",
+      "hospital": "Paras HMRI Hospital, Bailey Rd",
+      "city": "Patna",
+      "state": "Bihar",
+      "phone": "0612-7107777",
+      "website": "https://www.parashospitals.com",
+      "lat": 25.5998,
+      "lng": 85.0934
+    },
+    {
+      "serviceName": "Rajendra Institute of Medical Sciences Emergency, Ranchi",
+      "hospital": "RIMS, Ranchi",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "phone": "0651-2541538",
+      "website": "https://www.rimsranchi.org",
+      "lat": 23.3687,
+      "lng": 85.3446
+    },
+    {
+      "serviceName": "Narayana Superspeciality Hospital Emergency, Guwahati",
+      "hospital": "Narayana Superspeciality Hospital, Amingaon",
+      "city": "Guwahati",
+      "state": "Assam",
+      "phone": "0361-7122222",
+      "website": "https://www.narayanahealth.org",
+      "lat": 26.1972,
+      "lng": 91.6894
+    },
+    {
+      "serviceName": "PGIMER Chandigarh Emergency & Trauma Desk",
+      "hospital": "Postgraduate Institute of Medical Education & Research",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "phone": "0172-2747585",
+      "website": "https://pgimer.edu.in",
+      "lat": 30.7649,
+      "lng": 76.7751
     }
   ],
-  "bloodBanks": [],
+  "bloodBanks": [
+    {
+      "name": "Central Blood Bank (IBTM & IH), Manicktala",
+      "type": "State Govt Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "205, Vivekananda Rd, Manicktala, Kolkata, West Bengal 700006",
+      "phone": "033-23510619",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Medical College & Hospital Blood Bank, Kolkata",
+      "type": "Medical College Blood Bank",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "88, College St, College Square, Kolkata, West Bengal 700073",
+      "phone": "033-22551538",
+      "website": "https://www.medicalcollegekolkata.in",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "SSKM Hospital Blood Bank, Kolkata",
+      "type": "State Govt Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "244, A.J.C. Bose Rd, Kolkata, West Bengal 700020",
+      "phone": "033-22234147",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "R.G. Kar Medical College and Hospital Blood Bank, Kolkata",
+      "type": "Medical College Blood Bank",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "1, Khudiram Bose Sarani, Belgachia Rd, Kolkata, West Bengal 700004",
+      "phone": "033-25331277",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Bhoruka Blood Bank, Kolkata",
+      "type": "Blood Centre",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "address": "Kolkata, West Bengal",
+      "phone": "033-2456850",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Howrah District Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "address": "10, 11 Biplabi Haren Ghosh Sarani, Kadamtala, Howrah, West Bengal 711101",
+      "phone": "033-26418818",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Barasat District Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Barasat",
+      "state": "West Bengal",
+      "address": "P.O. Barasat, North 24 Parganas, West Bengal 700124",
+      "phone": "033-25840347",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Barrackpore (Dr. B.N. Bose) S.D. Hospital Blood Bank",
+      "type": "State Govt Blood Centre",
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "address": "Talpukur, Barrackpore, North 24 Parganas, West Bengal 700120",
+      "phone": "033-25923676",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Gandhi Memorial Hospital Blood Bank, Kalyani",
+      "type": "State Govt Blood Centre",
+      "city": "Kalyani",
+      "state": "West Bengal",
+      "address": "Alipore Rd, Kalyani, Nadia, West Bengal 741251",
+      "phone": "033-25898443",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Siliguri Terrai Lions Blood Bank",
+      "type": "Blood Centre",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "0353-2548925",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Rotary Blood Bank, Siliguri",
+      "type": "Blood Centre",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "address": "Siliguri, West Bengal",
+      "phone": "0353-2513240",
+      "website": "https://www.eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "AIIMS Blood Bank, New Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Ansari Nagar, New Delhi",
+      "phone": "011-26594405",
+      "website": "https://www.aiims.edu",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Indian Red Cross Society Blood Centre, New Delhi",
+      "type": "Red Cross Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "1, Red Cross Road, New Delhi - 110001",
+      "phone": "011-23716441",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "O+",
+        "O-",
+        "AB+",
+        "AB-"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Lions Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-42258494",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Rotary Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-29054066",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "White Cross Blood Bank, New Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "New Delhi, Delhi",
+      "phone": "011-26831063",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Pitampura Blood Bank, Delhi",
+      "type": "Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Pitampura, Delhi",
+      "phone": "011-27011212",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Sir Ganga Ram Hospital Blood Bank, New Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Rajinder Nagar, New Delhi",
+      "phone": "011-42251800",
+      "website": "https://sgrh.com",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Lal Bahadur Shastri Hospital Blood Bank, Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Delhi",
+      "phone": "011-22786688",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Dharamshila Cancer Foundation Blood Bank, Delhi",
+      "type": "Hospital Blood Centre",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Delhi",
+      "phone": "011-43066424",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Ashirwad Blood Bank (Dadar), Mumbai",
+      "type": "Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Dadar, Mumbai, Maharashtra",
+      "phone": "022-24154826",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "St. George Blood Bank (Byculla), Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Byculla, Mumbai, Maharashtra",
+      "phone": "022-22620344",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Sir J.J. Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Mumbai, Maharashtra",
+      "phone": "022-23739400",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "G.T. Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "L.T. Marg, Mumbai, Maharashtra",
+      "phone": "022-22621464",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Navjivan Blood Bank (Borivali), Mumbai",
+      "type": "Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Borivali, Mumbai, Maharashtra",
+      "phone": "022-28935133",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Indian Red Cross Society Blood Bank, Mumbai",
+      "type": "Red Cross Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Shaheed Bhagat Singh Marg, Mumbai, Maharashtra",
+      "phone": "022-22663195",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Kokilaben Dhirubhai Ambani Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Andheri, Mumbai, Maharashtra",
+      "phone": "022-30900900",
+      "website": "https://www.kokilabenhospital.com",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Tata Memorial Hospital Blood Bank, Mumbai",
+      "type": "Hospital Blood Centre",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "Parel, Mumbai, Maharashtra",
+      "phone": "022-24127096",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Lions Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-22266807",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Naveen Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26341907",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Navarang Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-23521233",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Unique Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26700685",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Grace Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-23336608",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "BKF Voluntary Blood Bank, Bengaluru",
+      "type": "Blood Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "Bengaluru, Karnataka",
+      "phone": "080-26392697",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Indian Red Cross Society Blood Bank, Chennai",
+      "type": "Red Cross Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Egmore, Chennai, Tamil Nadu",
+      "phone": "044-28554548",
+      "website": "https://ircstnb.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Janseva Blood Services, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-24835401",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Jeevan Blood Bank, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-28220494",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Lions Blood Bank, Chennai",
+      "type": "Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-28414949",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Rotary Blood Bank Vijaya Hospital, Chennai",
+      "type": "Hospital Blood Centre",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "address": "Chennai, Tamil Nadu",
+      "phone": "044-24881392",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Surat Raktdan Kendra, Surat",
+      "type": "Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Surat, Gujarat",
+      "phone": "0261-2424594",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Lok Samarpan Raktdan Kendra, Surat",
+      "type": "Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "Surat, Gujarat",
+      "phone": "0261-2547575",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Mahavir Cardiac Blood Bank, Surat",
+      "type": "Hospital Blood Centre",
+      "city": "Surat",
+      "state": "Gujarat",
+      "address": "RTO, Surat, Gujarat",
+      "phone": "0261-2471770",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IGIMS Blood Bank, Patna",
+      "type": "Hospital Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2297099",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Kurji Holy Family Blood Bank, Patna",
+      "type": "Hospital Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2262540",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Life Line Blood Bank, Patna",
+      "type": "Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2303025",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Patliputra Blood Bank, Patna",
+      "type": "Blood Centre",
+      "city": "Patna",
+      "state": "Bihar",
+      "address": "Patna, Bihar",
+      "phone": "0612-2300840",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "General Hospital Blood Bank, Ambala",
+      "type": "Hospital Blood Centre",
+      "city": "Ambala",
+      "state": "Haryana",
+      "address": "Ambala City, Haryana",
+      "phone": "0171-2552908",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Sanjeevani Blood Bank, Ambala",
+      "type": "Blood Centre",
+      "city": "Ambala",
+      "state": "Haryana",
+      "address": "Ambala, Haryana",
+      "phone": "0171-2626557",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Faridabad General Hospital Blood Bank",
+      "type": "Hospital Blood Centre",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "address": "Faridabad, Haryana",
+      "phone": "0129-2411881",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "Gurugram General Hospital Blood Bank",
+      "type": "Hospital Blood Centre",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "address": "Gurugram, Haryana",
+      "phone": "0124-2321121",
+      "website": "https://eraktkosh.mohfw.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Hyderabad",
+      "type": "Red Cross Blood Centre",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "address": "Vidya Nagar, Hyderabad - 500044, Telangana",
+      "phone": "040-27633087",
+      "website": "https://redcross.cgg.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "O-",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Karimnagar",
+      "type": "Red Cross Blood Centre",
+      "city": "Karimnagar",
+      "state": "Telangana",
+      "address": "Osmanpura, Karimnagar, Telangana",
+      "phone": "9849518963",
+      "website": "https://redcross.cgg.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Nalgonda",
+      "type": "Red Cross Blood Centre",
+      "city": "Nalgonda",
+      "state": "Telangana",
+      "address": "Near RTC Bus Stand, Nalgonda - 508001, Telangana",
+      "phone": "08682-245790",
+      "website": "https://redcross.cgg.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Nizamabad",
+      "type": "Red Cross Blood Centre",
+      "city": "Nizamabad",
+      "state": "Telangana",
+      "address": "Khaleelwadi, Nizamabad, Telangana",
+      "phone": "08462-222002",
+      "website": "https://redcross.cgg.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Warangal",
+      "type": "Red Cross Blood Centre",
+      "city": "Warangal",
+      "state": "Telangana",
+      "address": "Subedari, Hanamkonda, Warangal, Telangana",
+      "phone": "0870-2456765",
+      "website": "https://redcross.cgg.gov.in",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Blood Centre, Anantapur",
+      "type": "Red Cross Blood Centre",
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "address": "Govt. G.G. Hospital Compound, Anantapur - 515005, Andhra Pradesh",
+      "phone": "08554-246344",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Red Cross Blood Bank, Guntur",
+      "type": "Red Cross Blood Centre",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "address": "Zillaparishath Compound, Guntur, Andhra Pradesh",
+      "phone": "9505540341",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Blood Centre, Kadapa",
+      "type": "Red Cross Blood Centre",
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "address": "Trunk Road, Kadapa - 516001, Andhra Pradesh",
+      "phone": "08562-272829",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Blood Bank, Kurnool",
+      "type": "Red Cross Blood Centre",
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "address": "DM & HO Compound, Kurnool - 518002, Andhra Pradesh",
+      "phone": "08518-255347",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Blood Bank, Vijayawada",
+      "type": "Red Cross Blood Centre",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "address": "Gandhi Nagar, Vijayawada - 520003, Andhra Pradesh",
+      "phone": "8977008540",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    },
+    {
+      "name": "IRCS Blood Bank, Visakhapatnam",
+      "type": "Red Cross Blood Centre",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "address": "Maharanipet, Visakhapatnam - 530002, Andhra Pradesh",
+      "phone": "8331018934",
+      "website": "https://www.indianredcross.org",
+      "groupsAvailable": [
+        "A+",
+        "B+",
+        "O+",
+        "AB+"
+      ],
+      "status": "Available"
+    }
+  ],
   "medicines": [
     {
       "name": "Paracetamol 650 mg (Dolo-650 / Calpol)",
