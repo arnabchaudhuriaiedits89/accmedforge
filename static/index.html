@@ -549,10 +549,10 @@
         </div>
       </div>
 
-      <div id="activeMemberBox" class="hidden bg-slate-900/90 border border-yellow-400/50 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-lg">
-        <div>
-          <p id="activeMemberHeading" class="member-badge-title text-xs sm:text-sm font-bold uppercase text-emerald-300">★ Active Member</p>
-          <p id="activeMemberEmail" class="member-logged-email text-sm sm:text-base font-bold mt-1"></p>
+      <div id="activeMemberBox" class="hidden bg-slate-900 border border-yellow-400/60 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-lg">
+        <div class="space-y-1">
+          <p id="activeMemberHeading" style="color: #6EE7B7;" class="member-badge-title text-xs sm:text-sm font-bold uppercase">★ ACTIVE MEMBER</p>
+          <p id="activeMemberEmail" style="color: #FACC15;" class="member-logged-email text-sm sm:text-base font-bold"></p>
         </div>
         <button
           type="button"
@@ -785,7 +785,7 @@
 
   <!-- APPLICATION LOGIC -->
   <script>
-    const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyZGSYcWeUnVp5nUHcSHWOzS3NG82AIqkfpqH3_HdnXITnXoUNBI1ojhzNIEP0cqMVcFw/exec';
+    const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec';
     const OTP_SEND_ENDPOINT = '/api/send-otp';
     const ADMIN_AUTH_ENDPOINT = '/api/admin-auth';
     const SHEET_SYNC_ENDPOINT = '/api/sync-sheet';
