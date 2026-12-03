@@ -1,3 +1,4 @@
+import datetime
 import hmac
 import os
 from typing import Optional
@@ -19,6 +20,26 @@ SENDER_NAME = os.getenv("SENDER_NAME", "ACC Med Forge").strip()
 ADMIN_EMAIL = os.getenv("ADMIN_EMAIL", "").strip()
 ADMIN_PASSWORD = (os.getenv("ADMIN_PASSWORD") or "MeherArnab1989").strip()
 AUTH_SECRET = os.getenv("AUTH_SECRET", "accmedforge-dev-secret").strip()
+APPS_SCRIPT_URL = os.getenv(
+    "APPS_SCRIPT_WEB_APP_URL",
+    "https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec",
+).strip()
+
+SERVER_USERS: list[dict] = []
+SERVER_LOGS: list[dict] = []
+
+
+class SheetSyncRequest(BaseModel):
+    action: str
+    full_name: Optional[str] = ""
+    email: Optional[str] = ""
+    phone: Optional[str] = ""
+    password: Optional[str] = ""
+    created_at: Optional[str] = ""
+    status: Optional[str] = "Verified"
+    timestamp: Optional[str] = ""
+    log_action: Optional[str] = ""
+    details: Optional[str] = ""
 
 
 class SendOtpRequest(BaseModel):
@@ -45,6 +66,81 @@ async def health_check():
         "brevo_configured": bool(BREVO_API_KEY),
         "sender_email": SENDER_EMAIL,
         "admin_password_configured": bool(ADMIN_PASSWORD),
+        "apps_script_configured": bool(APPS_SCRIPT_URL),
+    }
+
+
+@app.post("/api/sync-sheet")
+async def sync_sheet(payload: SheetSyncRequest):
+    ts = payload.timestamp or payload.created_at or datetime.datetime.now(datetime.timezone.utc).isoformat()
+    action = (payload.action or "").strip().lower()
+    email = (payload.email or "").strip()
+
+    if action == "signup":
+        SERVER_USERS.append(
+            {
+                "Full_Name": payload.full_name or "",
+                "Email": email,
+                "Phone": payload.phone or "",
+                "Created_At": ts,
+                "Status": payload.status or "Verified",
+            }
+        )
+
+    SERVER_LOGS.append(
+        {
+            "Timestamp": ts,
+            "Action": payload.log_action or action.upper() or "EVENT",
+            "Email": email,
+            "Details": payload.details or f"Action={action}",
+        }
+    )
+
+    forwarded = False
+    script_status = None
+    if APPS_SCRIPT_URL:
+        try:
+            async with httpx.AsyncClient(timeout=15.0, follow_redirects=True) as client:
+                resp = await client.post(APPS_SCRIPT_URL, json=payload.model_dump())
+                script_status = resp.status_code
+                forwarded = resp.status_code in (200, 201, 202)
+        except httpx.RequestError:
+            forwarded = False
+
+    return {
+        "ok": True,
+        "forwarded_to_apps_script": forwarded,
+        "apps_script_status": script_status,
+    }
+
+
+@app.post("/api/admin-data")
+async def get_admin_data(payload: AdminAuthRequest):
+    provided = (payload.password or "").strip()
+    if not provided or not hmac.compare_digest(provided, ADMIN_PASSWORD):
+        return JSONResponse(status_code=401, content={"authorized": False, "message": "Invalid admin password."})
+
+    users = list(SERVER_USERS)
+    logs = list(SERVER_LOGS)
+
+    if APPS_SCRIPT_URL:
+        try:
+            async with httpx.AsyncClient(timeout=15.0, follow_redirects=True) as client:
+                resp = await client.get(APPS_SCRIPT_URL, params={"action": "admin_data"})
+                if resp.status_code == 200:
+                    data = resp.json()
+                    if isinstance(data, dict):
+                        if isinstance(data.get("users"), list) and data["users"]:
+                            users = data["users"]
+                        if isinstance(data.get("logs"), list) and data["logs"]:
+                            logs = data["logs"]
+        except Exception:
+            pass
+
+    return {
+        "authorized": True,
+        "users": users,
+        "logs": logs,
     }
 
 
