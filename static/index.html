@@ -190,26 +190,14 @@
         </span>
       </nav>
 
-      <!-- Right: Quick Emergency & Login -->
+      <!-- Right: Emergency SOS -->
       <div class="flex items-center gap-2.5">
-        <a href="tel:112" class="hidden md:inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold transition">
+        <a href="tel:112" class="inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold transition">
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
           </svg>
           SOS 112 / 108
         </a>
-
-        <button
-          id="loginTriggerBtn"
-          onclick="openLoginModal()"
-          class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-base font-heading font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-md shadow-sky-500/20 transition"
-        >
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          <span id="loginBtnText">Quick Login</span>
-        </button>
       </div>
     </div>
   </header>
@@ -474,34 +462,6 @@
     </div>
   </footer>
 
-  <!-- QUICK LOGIN MODAL -->
-  <div id="loginModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-surface border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl">
-      <div class="flex items-center justify-between">
-        <h3 class="text-xl font-bold text-white">Quick Portal Sign-In</h3>
-        <button onclick="closeLoginModal()" class="text-slate-300 hover:text-white text-lg font-bold px-2">✕</button>
-      </div>
-      <p class="text-xs text-slate-300">Sign in to bookmark hospitals, save emergency contacts, and access personalized health alerts on accmedforge.in.</p>
-
-      <div class="space-y-3">
-        <button onclick="completeQuickLogin('Google User')" class="w-full flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-slate-900 font-semibold py-3 rounded-2xl text-sm transition">
-          Continue with Google
-        </button>
-        <button onclick="completeQuickLogin('Facebook User')" class="w-full flex items-center justify-center gap-3 bg-[#1877F2] hover:bg-blue-600 text-white font-semibold py-3 rounded-2xl text-sm transition">
-          Continue with Facebook
-        </button>
-      </div>
-
-      <div class="border-t border-slate-700 pt-4">
-        <label class="block text-xs text-slate-300 mb-1.5">Or Enter Your Name for Instant Guest Pass</label>
-        <div class="flex gap-2">
-          <input id="guestNameInput" type="text" placeholder="e.g., Arnab" class="flex-1 bg-base border border-slate-700 rounded-xl px-3 py-2 text-sm text-white outline-none focus:border-accent" />
-          <button onclick="completeQuickLogin(document.getElementById('guestNameInput').value || 'Member')" class="bg-accent hover:bg-accentHover text-base font-bold px-4 py-2 rounded-xl text-sm">Enter</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- LOAD STRUCTURED MEDICAL DATA -->
   <script src="/static/accmed-data.js"></script>
 
@@ -568,13 +528,6 @@
         color: '#38BDF8',
         dark: '#0F172A',
         style: 'double-wing',
-        objectType: 'favicon-mark'
-      },
-      modal: {
-        label: 'QUICK PORTAL SIGN-IN',
-        color: '#34D399',
-        dark: '#092E24',
-        style: 'radar-iris',
         objectType: 'favicon-mark'
       }
     };
@@ -843,10 +796,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      const savedUser = localStorage.getItem('accmed_user');
-      if (savedUser) {
-        document.getElementById('loginBtnText').textContent = savedUser;
-      }
+      localStorage.removeItem('accmed_user');
       populateStateDropdownFromData();
       playEntryCanvasAnimation('home');
     });
@@ -1206,20 +1156,6 @@
       } else {
         radarMapInstance.invalidateSize();
       }
-    }
-
-    // Quick Login Modal Controls
-    function openLoginModal() {
-      document.getElementById('loginModal').classList.remove('hidden');
-      playEntryCanvasAnimation('modal');
-    }
-    function closeLoginModal() {
-      document.getElementById('loginModal').classList.add('hidden');
-    }
-    function completeQuickLogin(name) {
-      localStorage.setItem('accmed_user', name);
-      document.getElementById('loginBtnText').textContent = name;
-      closeLoginModal();
     }
 
     function capitalize(str) {
