@@ -120,6 +120,21 @@
       display: none;
     }
 
+    /* Top Auth Drawer Smooth Slide */
+    @keyframes topDrawerDrop {
+      0% {
+        opacity: 0;
+        transform: translateY(-14px) scale(0.985);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    .top-drawer-anim {
+      animation: topDrawerDrop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
     /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
@@ -229,12 +244,23 @@
         </span>
       </nav>
 
-      <!-- Right: Auth Trigger + Emergency SOS -->
+      <!-- Right: Top Auth Drawer Trigger + Active Member Chip / Log Out + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
+        <div id="headerLoggedInChip" class="hidden items-center gap-2 bg-slate-900 border border-yellow-400/60 px-3 py-1.5 rounded-full text-xs">
+          <span id="headerLoggedInEmail" class="member-logged-email font-bold truncate max-w-[165px]"></span>
+          <button
+            type="button"
+            onclick="handleSignOut()"
+            class="bg-rose-600 hover:bg-rose-500 text-white font-bold px-2.5 py-1 rounded-full text-[11px] transition"
+          >
+            Log Out
+          </button>
+        </div>
+
         <button
           id="headerAuthBtn"
           type="button"
-          onclick="scrollToAuthCard('signup')"
+          onclick="toggleTopAuthDrawer('signup')"
           class="text-accent hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/40 px-3.5 py-2 rounded-full text-xs font-bold transition"
         >
           Sign Up / Login
@@ -249,6 +275,175 @@
       </div>
     </div>
   </header>
+
+  <!-- TOP COLLAPSIBLE AUTH & ACCOUNT DRAWER (HIDDEN BY DEFAULT UNTIL CLICKED) -->
+  <div id="topAuthDrawer" class="hidden sticky top-[76px] z-30 bg-slate-950/95 backdrop-blur-lg border-b border-sky-500/30 shadow-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 top-drawer-anim space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-accent">Top Member Access & Session</p>
+          <h2 class="text-lg sm:text-xl font-bold text-white">Sign Up, Verify OTP, Sign In & Log Out</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            onclick="setActiveAuthTab('signup')"
+            id="blockTabSignUp"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition"
+          >
+            Sign Up & Verify OTP
+          </button>
+          <button
+            type="button"
+            onclick="setActiveAuthTab('signin')"
+            id="blockTabSignIn"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition"
+          >
+            Member Sign In
+          </button>
+          <button
+            type="button"
+            onclick="closeTopAuthDrawer()"
+            aria-label="Close Sign Up / Login Panel"
+            class="bg-surface hover:bg-slate-700 text-slate-200 hover:text-white border border-slate-600 px-3 py-1.5 rounded-xl text-xs font-bold transition"
+          >
+            ✕ Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Session Banner inside Top Drawer (Guest vs Logged-In with Log Out) -->
+      <div id="guestSessionBox" class="bg-surface border border-slate-700 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Active User Session</p>
+          <p class="text-sm font-bold text-white mt-0.5">Guest User (Sign Up or Sign In above)</p>
+        </div>
+        <span class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">No Active Session</span>
+      </div>
+
+      <div id="activeMemberBox" class="hidden bg-slate-900 border border-yellow-400/60 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4 shadow-lg">
+        <div class="space-y-1">
+          <p id="activeMemberHeading" style="color: #6EE7B7;" class="member-badge-title text-xs sm:text-sm font-bold uppercase">★ ACTIVE MEMBER</p>
+          <p id="activeMemberEmail" style="color: #FACC15;" class="member-logged-email text-sm sm:text-base font-bold"></p>
+        </div>
+        <button
+          type="button"
+          onclick="handleSignOut()"
+          class="bg-rose-600 hover:bg-rose-500 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition"
+        >
+          Log Out
+        </button>
+      </div>
+
+      <!-- TWO SIDE-BY-SIDE AUTH BLOCKS: SIGN UP & VERIFY OTP | MEMBER SIGN IN -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+        <!-- BLOCK 1: SIGN UP & VERIFY OTP -->
+        <div id="cardSignUpOtp" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-sky-500/15 text-accent border border-sky-500/30">
+              Sign Up & Verify OTP
+            </span>
+          </div>
+
+          <form id="signUpOtpForm" onsubmit="handleSignUpSendOtp(event)" class="space-y-3.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name</label>
+                <input id="signupName" type="text" required placeholder="Full Name" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Email Address</label>
+                <input id="signupEmail" type="email" required placeholder="Email Address" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Phone Number</label>
+                <input id="signupPhone" type="tel" required placeholder="Phone Number" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Create Secure Password</label>
+                <div class="relative">
+                  <input id="signupPassword" type="password" required placeholder="Create Secure Password" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+                  <button
+                    type="button"
+                    onclick="togglePasswordVisibility('signupPassword', 'signupEyeIcon')"
+                    aria-label="Toggle Sign Up Password Visibility"
+                    class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+                  >
+                    <span id="signupEyeIcon">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button id="sendOtpBtn" type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
+              ✦ 1. Register & Send Verification OTP
+            </button>
+
+            <div class="pt-2 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+              <input id="signupOtpInput" type="text" maxlength="6" placeholder="Enter 6-Digit Email OTP" class="w-full bg-base border border-slate-700 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none tracking-wider" />
+              <button id="verifyOtpBtn" type="button" onclick="handleVerifyOtpAndRegister()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
+                🔑 2. Verify OTP & Activate Account
+              </button>
+            </div>
+
+            <div id="signUpStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
+          </form>
+        </div>
+
+        <!-- BLOCK 2: MEMBER SIGN IN -->
+        <div id="cardMemberSignIn" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+              Member Sign In
+            </span>
+          </div>
+
+          <form id="memberSignInForm" onsubmit="handleMemberSignIn(event)" class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Registered Email Address</label>
+              <input id="signinEmail" type="email" required placeholder="Registered Email Address (e.g. user@gmail.com)" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Password</label>
+              <div class="relative">
+                <input id="signinPassword" type="password" required placeholder="Password" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+                <button
+                  type="button"
+                  onclick="togglePasswordVisibility('signinPassword', 'signinEyeIcon')"
+                  aria-label="Toggle Sign In Password Visibility"
+                  class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+                >
+                  <span id="signinEyeIcon">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full bg-accent hover:bg-accentHover text-base font-heading font-bold py-2.5 rounded-xl text-sm transition">
+              🚀 Sign In to Account
+            </button>
+
+            <div id="signInStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
 
   <!-- STATUS TOAST BANNER FOR AUTH / OTP / SHEET FEEDBACK -->
   <div id="portalToast" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
@@ -506,172 +701,6 @@
       </div>
     </section>
 
-    <!-- ACCOUNT SESSION & AUTHENTICATION BLOCK (SIGN UP + VERIFY OTP | MEMBER SIGN IN | LOG OUT) -->
-    <section id="accountAuthSection" class="bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
-      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-700 pb-4">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-wider text-accent">Account Access & Session</p>
-          <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Member Sign Up, OTP Verification & Sign In</h2>
-        </div>
-
-        <button
-          type="button"
-          onclick="scrollToAuthCard('signup')"
-          class="bg-accent hover:bg-accentHover text-base font-heading font-bold px-4 py-2 rounded-xl text-xs transition"
-        >
-          ✦ Sign Up / Login
-        </button>
-      </div>
-
-      <!-- Active Session Banner (Guest vs Logged-In with Log Out Only) -->
-      <div id="guestSessionBox" class="bg-base border border-slate-700 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Active User Session</p>
-          <p class="text-sm sm:text-base font-bold text-white mt-0.5">Guest User (Please Sign Up / Login)</p>
-        </div>
-        <div class="flex items-center gap-2">
-          <button
-            type="button"
-            onclick="setActiveAuthTab('signup')"
-            id="blockTabSignUp"
-            class="px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition"
-          >
-            Sign Up & Verify OTP
-          </button>
-          <button
-            type="button"
-            onclick="setActiveAuthTab('signin')"
-            id="blockTabSignIn"
-            class="px-4 py-2 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition"
-          >
-            Member Sign In
-          </button>
-        </div>
-      </div>
-
-      <div id="activeMemberBox" class="hidden bg-slate-900 border border-yellow-400/60 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-lg">
-        <div class="space-y-1">
-          <p id="activeMemberHeading" style="color: #6EE7B7;" class="member-badge-title text-xs sm:text-sm font-bold uppercase">★ ACTIVE MEMBER</p>
-          <p id="activeMemberEmail" style="color: #FACC15;" class="member-logged-email text-sm sm:text-base font-bold"></p>
-        </div>
-        <button
-          type="button"
-          onclick="handleSignOut()"
-          class="bg-rose-600 hover:bg-rose-500 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition"
-        >
-          Log Out
-        </button>
-      </div>
-
-      <!-- TWO SEPARATE BLOCKS: SIGN UP & VERIFY OTP | MEMBER SIGN IN -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-        <!-- BLOCK 1: SIGN UP & VERIFY OTP -->
-        <div id="cardSignUpOtp" class="bg-base border border-slate-700 rounded-2xl p-5 space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-sky-500/15 text-accent border border-sky-500/30">
-              Sign Up & Verify OTP
-            </span>
-          </div>
-
-          <form id="signUpOtpForm" onsubmit="handleSignUpSendOtp(event)" class="space-y-3.5">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name</label>
-                <input id="signupName" type="text" required placeholder="Full Name" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-              </div>
-              <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1">Email Address</label>
-                <input id="signupEmail" type="email" required placeholder="Email Address" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1">Phone Number</label>
-                <input id="signupPhone" type="tel" required placeholder="Phone Number" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-              </div>
-              <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1">Create Secure Password</label>
-                <div class="relative">
-                  <input id="signupPassword" type="password" required placeholder="Create Secure Password" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-                  <button
-                    type="button"
-                    onclick="togglePasswordVisibility('signupPassword', 'signupEyeIcon')"
-                    aria-label="Toggle Sign Up Password Visibility"
-                    class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
-                  >
-                    <span id="signupEyeIcon">
-                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                        <circle cx="12" cy="12" r="3"></circle>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <button id="sendOtpBtn" type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
-              ✦ 1. Register & Send Verification OTP
-            </button>
-
-            <div class="pt-2 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
-              <input id="signupOtpInput" type="text" maxlength="6" placeholder="Enter 6-Digit Email OTP" class="w-full bg-surface border border-slate-700 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none tracking-wider" />
-              <button id="verifyOtpBtn" type="button" onclick="handleVerifyOtpAndRegister()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
-                🔑 2. Verify OTP & Activate Account
-              </button>
-            </div>
-
-            <div id="signUpStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
-          </form>
-        </div>
-
-        <!-- BLOCK 2: MEMBER SIGN IN -->
-        <div id="cardMemberSignIn" class="bg-base border border-slate-700 rounded-2xl p-5 space-y-4">
-          <div class="flex items-center justify-between">
-            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-              Member Sign In
-            </span>
-          </div>
-
-          <form id="memberSignInForm" onsubmit="handleMemberSignIn(event)" class="space-y-3.5">
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 mb-1">Registered Email Address</label>
-              <input id="signinEmail" type="email" required placeholder="Registered Email Address (e.g. user@gmail.com)" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-            </div>
-
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 mb-1">Password</label>
-              <div class="relative">
-                <input id="signinPassword" type="password" required placeholder="Password" class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
-                <button
-                  type="button"
-                  onclick="togglePasswordVisibility('signinPassword', 'signinEyeIcon')"
-                  aria-label="Toggle Sign In Password Visibility"
-                  class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
-                >
-                  <span id="signinEyeIcon">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                      <circle cx="12" cy="12" r="3"></circle>
-                    </svg>
-                  </span>
-                </button>
-              </div>
-            </div>
-
-            <button type="submit" class="w-full bg-accent hover:bg-accentHover text-base font-heading font-bold py-2.5 rounded-xl text-sm transition">
-              🚀 Sign In to Account
-            </button>
-
-            <div id="signInStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
-          </form>
-        </div>
-
-      </div>
-    </section>
-
   </main>
 
   <!-- ADMIN PANEL MODAL: PASSWORD-GATED + LIVE VIEW FROM AccMedForge_DB -->
@@ -850,35 +879,53 @@
       const tabUp = document.getElementById('blockTabSignUp');
       const tabIn = document.getElementById('blockTabSignIn');
       if (mode === 'signin') {
-        tabIn.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-emerald-400 text-slate-950 border border-emerald-300 transition';
-        tabUp.className = 'px-4 py-2 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
+        tabIn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold bg-emerald-400 text-slate-950 border border-emerald-300 transition';
+        tabUp.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
         document.getElementById('cardMemberSignIn').classList.add('ring-2', 'ring-emerald-400/50');
         document.getElementById('cardSignUpOtp').classList.remove('ring-2', 'ring-sky-400/50');
       } else {
-        tabUp.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition';
-        tabIn.className = 'px-4 py-2 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
+        tabUp.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition';
+        tabIn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
         document.getElementById('cardSignUpOtp').classList.add('ring-2', 'ring-sky-400/50');
         document.getElementById('cardMemberSignIn').classList.remove('ring-2', 'ring-emerald-400/50');
       }
     }
 
-    function scrollToAuthCard(mode = 'signup') {
+    function openTopAuthDrawer(mode = 'signup') {
+      const drawer = document.getElementById('topAuthDrawer');
+      drawer.classList.remove('hidden');
       setActiveAuthTab(mode);
-      const sec = document.getElementById('accountAuthSection');
-      if (sec) {
-        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
       if (mode === 'signin') {
-        setTimeout(() => document.getElementById('signinEmail')?.focus(), 250);
+        setTimeout(() => document.getElementById('signinEmail')?.focus(), 160);
       } else {
-        setTimeout(() => document.getElementById('signupName')?.focus(), 250);
+        setTimeout(() => document.getElementById('signupName')?.focus(), 160);
       }
+    }
+
+    function closeTopAuthDrawer() {
+      document.getElementById('topAuthDrawer').classList.add('hidden');
+    }
+
+    function toggleTopAuthDrawer(mode = 'signup') {
+      const drawer = document.getElementById('topAuthDrawer');
+      if (!drawer.classList.contains('hidden')) {
+        closeTopAuthDrawer();
+      } else {
+        openTopAuthDrawer(mode);
+      }
+    }
+
+    function scrollToAuthCard(mode = 'signup') {
+      openTopAuthDrawer(mode);
     }
 
     function renderSessionBoxes() {
       const guestBox = document.getElementById('guestSessionBox');
       const memberBox = document.getElementById('activeMemberBox');
       const headerBtn = document.getElementById('headerAuthBtn');
+      const headerChip = document.getElementById('headerLoggedInChip');
+      const headerChipEmail = document.getElementById('headerLoggedInEmail');
       const raw = localStorage.getItem('accmed_user');
 
       if (raw) {
@@ -889,7 +936,11 @@
           memberBox.classList.add('flex');
           document.getElementById('activeMemberHeading').textContent = `★ ACTIVE MEMBER (${(user.name || 'MEMBER').toUpperCase()})`;
           document.getElementById('activeMemberEmail').textContent = `Logged In: ${user.email}`;
-          headerBtn.textContent = user.name || 'Member Account';
+
+          headerChip.classList.remove('hidden');
+          headerChip.classList.add('flex');
+          headerChipEmail.textContent = user.email;
+          headerBtn.textContent = 'Account';
           return;
         } catch (err) {
           localStorage.removeItem('accmed_user');
@@ -899,6 +950,8 @@
       memberBox.classList.add('hidden');
       memberBox.classList.remove('flex');
       guestBox.classList.remove('hidden');
+      headerChip.classList.add('hidden');
+      headerChip.classList.remove('flex');
       headerBtn.textContent = 'Sign Up / Login';
     }
 
@@ -1548,6 +1601,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       localStorage.removeItem('accmed_user');
+      closeTopAuthDrawer();
       renderSessionBoxes();
       setActiveAuthTab('signup');
       populateStateDropdownFromData();
