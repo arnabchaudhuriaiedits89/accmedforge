@@ -1,3 +1,4 @@
+import hmac
 import os
 from typing import Optional
 import httpx
@@ -12,10 +13,11 @@ os.makedirs("static", exist_ok=True)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 BREVO_API_KEY = os.getenv("BREVO_API_KEY", "").strip()
-BREVO_SMTP_KEY = os.getenv("BREVO_SNTP_KEY", "").strip()
+BREVO_SMTP_KEY = os.getenv("BREVO_SMTP_KEY", os.getenv("BREVO_SNTP_KEY", "")).strip()
 SENDER_EMAIL = os.getenv("SENDER_EMAIL", "support@accmedforge.in").strip()
 SENDER_NAME = os.getenv("SENDER_NAME", "ACC Med Forge").strip()
 ADMIN_EMAIL = os.getenv("ADMIN_EMAIL", "").strip()
+ADMIN_PASSWORD = (os.getenv("ADMIN_PASSWORD") or "MeherArnab1989").strip()
 AUTH_SECRET = os.getenv("AUTH_SECRET", "accmedforge-dev-secret").strip()
 
 
@@ -24,6 +26,10 @@ class SendOtpRequest(BaseModel):
     email: EmailStr
     phone: Optional[str] = ""
     otp: str
+
+
+class AdminAuthRequest(BaseModel):
+    password: str
 
 
 @app.get("/")
@@ -38,7 +44,26 @@ async def health_check():
         "site": "accmedforge.in",
         "brevo_configured": bool(BREVO_API_KEY),
         "sender_email": SENDER_EMAIL,
+        "admin_password_configured": bool(ADMIN_PASSWORD),
     }
+
+
+@app.post("/api/admin-auth")
+async def admin_auth(payload: AdminAuthRequest):
+    provided = (payload.password or "").strip()
+    if provided and hmac.compare_digest(provided, ADMIN_PASSWORD):
+        return {
+            "authorized": True,
+            "message": "Admin authenticated.",
+        }
+
+    return JSONResponse(
+        status_code=401,
+        content={
+            "authorized": False,
+            "message": "Invalid admin password.",
+        },
+    )
 
 
 @app.post("/api/send-otp")
