@@ -9,10 +9,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/static/favicon.png" />
 
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -29,7 +29,8 @@
           },
           fontFamily: {
             heading: ['"Plus Jakarta Sans"', 'sans-serif'],
-            body: ['Inter', 'sans-serif']
+            body: ['Inter', 'sans-serif'],
+            display: ['"Space Grotesk"', '"Plus Jakarta Sans"', 'sans-serif']
           }
         }
       }
@@ -49,6 +50,16 @@
     }
     h1, h2, h3, h4, .font-heading {
       font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .member-badge-title {
+      font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: 0.08em;
+    }
+    .member-logged-email {
+      font-family: 'Plus Jakarta Sans', 'Space Grotesk', sans-serif;
+      color: #FACC15;
+      letter-spacing: 0.02em;
     }
 
     /* High-Contrast Classy Surface */
@@ -538,10 +549,10 @@
         </div>
       </div>
 
-      <div id="activeMemberBox" class="hidden bg-emerald-950/30 border border-emerald-500/40 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
+      <div id="activeMemberBox" class="hidden bg-slate-900/90 border border-yellow-400/50 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-lg">
         <div>
-          <p id="activeMemberHeading" class="text-xs font-bold uppercase tracking-wider text-emerald-300">★ Active Member</p>
-          <p id="activeMemberEmail" class="text-sm sm:text-base font-bold text-white mt-0.5"></p>
+          <p id="activeMemberHeading" class="member-badge-title text-xs sm:text-sm font-bold uppercase text-emerald-300">★ Active Member</p>
+          <p id="activeMemberEmail" class="member-logged-email text-sm sm:text-base font-bold mt-1"></p>
         </div>
         <button
           type="button"
@@ -777,6 +788,8 @@
     const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyZGSYcWeUnVp5nUHcSHWOzS3NG82AIqkfpqH3_HdnXITnXoUNBI1ojhzNIEP0cqMVcFw/exec';
     const OTP_SEND_ENDPOINT = '/api/send-otp';
     const ADMIN_AUTH_ENDPOINT = '/api/admin-auth';
+    const SHEET_SYNC_ENDPOINT = '/api/sync-sheet';
+    const ADMIN_DATA_ENDPOINT = '/api/admin-data';
 
     let currentView = 'home';
     let currentRoom = 'hospitals';
@@ -874,7 +887,7 @@
           guestBox.classList.add('hidden');
           memberBox.classList.remove('hidden');
           memberBox.classList.add('flex');
-          document.getElementById('activeMemberHeading').textContent = `★ Active Member (${(user.name || 'MEMBER').toUpperCase()})`;
+          document.getElementById('activeMemberHeading').textContent = `★ ACTIVE MEMBER (${(user.name || 'MEMBER').toUpperCase()})`;
           document.getElementById('activeMemberEmail').textContent = `Logged In: ${user.email}`;
           headerBtn.textContent = user.name || 'Member Account';
           return;
@@ -903,12 +916,24 @@
     }
 
     async function postToAppsScript(payload) {
+      try {
+        const resp = await fetch(SHEET_SYNC_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (resp.ok) {
+          return await resp.json().catch(() => ({ ok: true }));
+        }
+      } catch (err) {}
+
       await fetch(APPS_SCRIPT_WEB_APP_URL, {
         method: 'POST',
         mode: 'no-cors',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(payload)
       });
+      return { ok: true };
     }
 
     async function handleSignUpSendOtp(event) {
@@ -1138,50 +1163,70 @@
       }
     }
 
-    async function refreshAdminData() {
-      if (!adminAuthenticated) return;
+    function renderAdminTables(data) {
       const statusEl = document.getElementById('adminStatusBanner');
       const usersBody = document.getElementById('adminUsersTableBody');
       const logsBody = document.getElementById('adminLogsTableBody');
 
+      const users = Array.isArray(data.users) ? data.users : [];
+      const logs = Array.isArray(data.logs) ? data.logs : [];
+
+      if (users.length === 0) {
+        usersBody.innerHTML = `<tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No user rows found yet.</td></tr>`;
+      } else {
+        usersBody.innerHTML = users.map(u => `
+          <tr class="border-t border-slate-800">
+            <td class="px-3.5 py-2">${u.Full_Name || u.full_name || ''}</td>
+            <td class="px-3.5 py-2 text-sky-300">${u.Email || u.email || ''}</td>
+            <td class="px-3.5 py-2">${u.Phone || u.phone || ''}</td>
+            <td class="px-3.5 py-2 text-slate-400">${u.Created_At || u.created_at || ''}</td>
+            <td class="px-3.5 py-2 text-emerald-300">${u.Status || u.status || ''}</td>
+          </tr>
+        `).join('');
+      }
+
+      if (logs.length === 0) {
+        logsBody.innerHTML = `<tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No admin logs found yet.</td></tr>`;
+      } else {
+        logsBody.innerHTML = logs.slice().reverse().map(l => `
+          <tr class="border-t border-slate-800">
+            <td class="px-3.5 py-2 text-slate-400">${l.Timestamp || l.timestamp || ''}</td>
+            <td class="px-3.5 py-2 font-semibold text-amber-300">${l.Action || l.log_action || l.action || ''}</td>
+            <td class="px-3.5 py-2 text-sky-300">${l.Email || l.email || ''}</td>
+            <td class="px-3.5 py-2">${l.Details || l.details || ''}</td>
+          </tr>
+        `).join('');
+      }
+
+      statusEl.textContent = `Synced: ${users.length} Users and ${logs.length} AdminLogs loaded from AccMedForge_DB.`;
+    }
+
+    async function refreshAdminData() {
+      if (!adminAuthenticated) return;
+      const statusEl = document.getElementById('adminStatusBanner');
       statusEl.textContent = 'Fetching latest Users and AdminLogs from AccMedForge_DB...';
+
+      try {
+        const backendRes = await fetch(ADMIN_DATA_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: verifiedAdminPassword })
+        });
+        if (backendRes.ok) {
+          const backendData = await backendRes.json();
+          if (backendData && (backendData.users || backendData.logs)) {
+            renderAdminTables(backendData);
+            return;
+          }
+        }
+      } catch (err) {}
+
       try {
         const res = await fetch(`${APPS_SCRIPT_WEB_APP_URL}?action=admin_data`);
         const data = await res.json();
-
-        const users = Array.isArray(data.users) ? data.users : [];
-        const logs = Array.isArray(data.logs) ? data.logs : [];
-
-        if (users.length === 0) {
-          usersBody.innerHTML = `<tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No user rows found yet.</td></tr>`;
-        } else {
-          usersBody.innerHTML = users.map(u => `
-            <tr class="border-t border-slate-800">
-              <td class="px-3.5 py-2">${u.Full_Name || u.full_name || ''}</td>
-              <td class="px-3.5 py-2 text-sky-300">${u.Email || u.email || ''}</td>
-              <td class="px-3.5 py-2">${u.Phone || u.phone || ''}</td>
-              <td class="px-3.5 py-2 text-slate-400">${u.Created_At || u.created_at || ''}</td>
-              <td class="px-3.5 py-2 text-emerald-300">${u.Status || u.status || ''}</td>
-            </tr>
-          `).join('');
-        }
-
-        if (logs.length === 0) {
-          logsBody.innerHTML = `<tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No admin logs found yet.</td></tr>`;
-        } else {
-          logsBody.innerHTML = logs.slice().reverse().map(l => `
-            <tr class="border-t border-slate-800">
-              <td class="px-3.5 py-2 text-slate-400">${l.Timestamp || l.timestamp || ''}</td>
-              <td class="px-3.5 py-2 font-semibold text-amber-300">${l.Action || l.log_action || l.action || ''}</td>
-              <td class="px-3.5 py-2 text-sky-300">${l.Email || l.email || ''}</td>
-              <td class="px-3.5 py-2">${l.Details || l.details || ''}</td>
-            </tr>
-          `).join('');
-        }
-
-        statusEl.textContent = `Synced: ${users.length} Users and ${logs.length} AdminLogs loaded from AccMedForge_DB.`;
+        renderAdminTables(data);
       } catch (err) {
-        statusEl.textContent = 'Could not read JSON directly from Apps Script endpoint.';
+        statusEl.textContent = 'Could not read JSON directly from Apps Script endpoint. Check Apps Script doGet(e) & deployment access.';
       }
     }
 
