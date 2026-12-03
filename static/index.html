@@ -78,6 +78,26 @@
       mix-blend-mode: screen;
     }
 
+    /* Discreet Admin Dot beside Logo */
+    .admin-dot {
+      width: 11px;
+      height: 11px;
+      min-width: 11px;
+      min-height: 11px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, #7DD3FC, #0284C7);
+      border: 1px solid rgba(186, 230, 253, 0.75);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.75);
+      opacity: 0.72;
+      cursor: pointer;
+      transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+    }
+    .admin-dot:hover {
+      opacity: 1;
+      transform: scale(1.2);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
+    }
+
     /* Section Door + Object Canvas Overlay */
     #entryAnimationCanvas {
       position: fixed;
@@ -113,7 +133,7 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Transparent Favicon + Blended Logo + Animation Bounded Over FORGE -->
+      <!-- Left: Transparent Favicon + Blended Logo + Admin Dot -->
       <div class="flex items-center gap-3.5">
         <div
           onclick="navigateTo('home')"
@@ -163,6 +183,14 @@
               </button>
             </div>
 
+            <button
+              type="button"
+              onclick="openAdminModal()"
+              aria-label="Open Admin Access"
+              title="Portal Access"
+              class="admin-dot shrink-0"
+            ></button>
+
             <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
             </span>
@@ -190,7 +218,7 @@
         </span>
       </nav>
 
-      <!-- Right: Auth Trigger + Admin Panel + Emergency SOS -->
+      <!-- Right: Auth Trigger + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
         <button
           id="headerAuthBtn"
@@ -199,14 +227,6 @@
           class="text-accent hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/40 px-3.5 py-2 rounded-full text-xs font-bold transition"
         >
           Sign Up / Login
-        </button>
-
-        <button
-          type="button"
-          onclick="openAdminModal()"
-          class="bg-surface hover:bg-slate-700 text-slate-200 border border-slate-600 px-3.5 py-2 rounded-full text-xs font-semibold transition"
-        >
-          Admin Panel
         </button>
 
         <a href="tel:112" class="inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold transition">
@@ -643,64 +663,97 @@
 
   </main>
 
-  <!-- ADMIN PANEL MODAL: LIVE VIEW FROM AccMedForge_DB -->
+  <!-- ADMIN PANEL MODAL: PASSWORD-GATED + LIVE VIEW FROM AccMedForge_DB -->
   <div id="adminModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="w-full max-w-4xl max-h-[88vh] overflow-y-auto bg-surface border border-slate-700 rounded-3xl p-6 shadow-2xl space-y-5">
       <div class="flex items-center justify-between gap-4 border-b border-slate-700 pb-3">
         <div>
-          <h3 class="text-xl font-bold text-white">ACC Med Forge — Admin Panel</h3>
-          <p class="text-xs text-slate-300">Live parallel sync check with <code class="text-accent">AccMedForge_DB</code> (Users & AdminLogs)</p>
+          <h3 class="text-xl font-bold text-white">ACC Med Forge — Admin Access</h3>
+          <p class="text-xs text-slate-300">Enter password to unlock live <code class="text-accent">AccMedForge_DB</code> (Users & AdminLogs)</p>
         </div>
         <div class="flex items-center gap-2">
-          <button type="button" onclick="refreshAdminData()" class="bg-base hover:bg-slate-900 text-accent border border-accent/40 px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
+          <button id="adminRefreshBtn" type="button" onclick="refreshAdminData()" class="hidden bg-base hover:bg-slate-900 text-accent border border-accent/40 px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
             ↻ Refresh Sheet Data
           </button>
           <button type="button" onclick="closeAdminModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
         </div>
       </div>
 
-      <div id="adminStatusBanner" class="text-xs text-slate-300 bg-base border border-slate-700 rounded-2xl px-4 py-2.5">
-        Ready to fetch latest rows from Apps Script Web App.
-      </div>
-
-      <!-- Users Table -->
-      <div class="space-y-2">
-        <h4 class="text-sm font-bold text-sky-300">Users Sheet</h4>
-        <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
-          <table class="w-full text-left text-xs text-slate-200">
-            <thead class="bg-slate-800/90 text-slate-300">
-              <tr>
-                <th class="px-3.5 py-2.5">Full_Name</th>
-                <th class="px-3.5 py-2.5">Email</th>
-                <th class="px-3.5 py-2.5">Phone</th>
-                <th class="px-3.5 py-2.5">Created_At</th>
-                <th class="px-3.5 py-2.5">Status</th>
-              </tr>
-            </thead>
-            <tbody id="adminUsersTableBody">
-              <tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No data loaded yet.</td></tr>
-            </tbody>
-          </table>
+      <!-- Password Gate (No ID field) -->
+      <form id="adminUnlockForm" onsubmit="handleAdminPasswordSubmit(event)" class="bg-base border border-slate-700 rounded-2xl p-4 sm:p-5 space-y-3 max-w-md">
+        <label for="adminPasswordInput" class="block text-xs font-bold uppercase tracking-wider text-accent">Admin Password</label>
+        <div class="relative">
+          <input
+            id="adminPasswordInput"
+            type="password"
+            required
+            placeholder="Enter Admin Password"
+            class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-11 py-2.5 text-sm text-white placeholder-slate-400 outline-none"
+          />
+          <button
+            type="button"
+            onclick="togglePasswordVisibility('adminPasswordInput', 'adminEyeIcon')"
+            aria-label="Toggle Admin Password Visibility"
+            class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+          >
+            <span id="adminEyeIcon">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </span>
+          </button>
         </div>
+        <button id="adminUnlockBtn" type="submit" class="w-full bg-accent hover:bg-accentHover text-base font-heading font-bold py-2.5 rounded-xl text-sm transition">
+          🔓 Unlock Admin Panel
+        </button>
+      </form>
+
+      <div id="adminStatusBanner" class="text-xs text-slate-300 bg-base border border-slate-700 rounded-2xl px-4 py-2.5">
+        Locked. Enter password above to view sheet data.
       </div>
 
-      <!-- AdminLogs Table -->
-      <div class="space-y-2">
-        <h4 class="text-sm font-bold text-emerald-300">AdminLogs Sheet</h4>
-        <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
-          <table class="w-full text-left text-xs text-slate-200">
-            <thead class="bg-slate-800/90 text-slate-300">
-              <tr>
-                <th class="px-3.5 py-2.5">Timestamp</th>
-                <th class="px-3.5 py-2.5">Action</th>
-                <th class="px-3.5 py-2.5">Email</th>
-                <th class="px-3.5 py-2.5">Details</th>
-              </tr>
-            </thead>
-            <tbody id="adminLogsTableBody">
-              <tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No logs loaded yet.</td></tr>
-            </tbody>
-          </table>
+      <!-- Unlocked Sheet Content -->
+      <div id="adminUnlockedContent" class="hidden space-y-5">
+        <!-- Users Table -->
+        <div class="space-y-2">
+          <h4 class="text-sm font-bold text-sky-300">Users Sheet</h4>
+          <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
+            <table class="w-full text-left text-xs text-slate-200">
+              <thead class="bg-slate-800/90 text-slate-300">
+                <tr>
+                  <th class="px-3.5 py-2.5">Full_Name</th>
+                  <th class="px-3.5 py-2.5">Email</th>
+                  <th class="px-3.5 py-2.5">Phone</th>
+                  <th class="px-3.5 py-2.5">Created_At</th>
+                  <th class="px-3.5 py-2.5">Status</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersTableBody">
+                <tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No data loaded yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- AdminLogs Table -->
+        <div class="space-y-2">
+          <h4 class="text-sm font-bold text-emerald-300">AdminLogs Sheet</h4>
+          <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
+            <table class="w-full text-left text-xs text-slate-200">
+              <thead class="bg-slate-800/90 text-slate-300">
+                <tr>
+                  <th class="px-3.5 py-2.5">Timestamp</th>
+                  <th class="px-3.5 py-2.5">Action</th>
+                  <th class="px-3.5 py-2.5">Email</th>
+                  <th class="px-3.5 py-2.5">Details</th>
+                </tr>
+              </thead>
+              <tbody id="adminLogsTableBody">
+                <tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No logs loaded yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
@@ -723,6 +776,7 @@
   <script>
     const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyZGSYcWeUnVp5nUHcSHWOzS3NG82AIqkfpqH3_HdnXITnXoUNBI1ojhzNIEP0cqMVcFw/exec';
     const OTP_SEND_ENDPOINT = '/api/send-otp';
+    const ADMIN_AUTH_ENDPOINT = '/api/admin-auth';
 
     let currentView = 'home';
     let currentRoom = 'hospitals';
@@ -731,6 +785,8 @@
 
     let pendingOtpCode = null;
     let pendingSignUpRecord = null;
+    let adminAuthenticated = false;
+    let verifiedAdminPassword = '';
 
     function showToast(message, tone = 'info') {
       const wrap = document.getElementById('portalToast');
@@ -1014,14 +1070,76 @@
 
     function openAdminModal() {
       document.getElementById('adminModal').classList.remove('hidden');
-      refreshAdminData();
+      const formEl = document.getElementById('adminUnlockForm');
+      const unlockedEl = document.getElementById('adminUnlockedContent');
+      const refreshBtn = document.getElementById('adminRefreshBtn');
+      const statusEl = document.getElementById('adminStatusBanner');
+
+      if (adminAuthenticated) {
+        formEl.classList.add('hidden');
+        unlockedEl.classList.remove('hidden');
+        refreshBtn.classList.remove('hidden');
+        refreshAdminData();
+      } else {
+        formEl.classList.remove('hidden');
+        unlockedEl.classList.add('hidden');
+        refreshBtn.classList.add('hidden');
+        statusEl.textContent = 'Locked. Enter password above to view sheet data.';
+        setTimeout(() => document.getElementById('adminPasswordInput')?.focus(), 120);
+      }
     }
 
     function closeAdminModal() {
       document.getElementById('adminModal').classList.add('hidden');
+      const passInput = document.getElementById('adminPasswordInput');
+      if (passInput) passInput.value = '';
+    }
+
+    async function handleAdminPasswordSubmit(event) {
+      event.preventDefault();
+      const passInput = document.getElementById('adminPasswordInput');
+      const unlockBtn = document.getElementById('adminUnlockBtn');
+      const statusEl = document.getElementById('adminStatusBanner');
+      const password = passInput.value;
+
+      if (!password) return;
+
+      unlockBtn.disabled = true;
+      unlockBtn.textContent = 'Verifying...';
+      statusEl.textContent = 'Verifying admin password...';
+
+      try {
+        const resp = await fetch(ADMIN_AUTH_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password })
+        });
+
+        const data = await resp.json().catch(() => ({}));
+        if (resp.ok && data.authorized) {
+          adminAuthenticated = true;
+          verifiedAdminPassword = password;
+          passInput.value = '';
+          document.getElementById('adminUnlockForm').classList.add('hidden');
+          document.getElementById('adminUnlockedContent').classList.remove('hidden');
+          document.getElementById('adminRefreshBtn').classList.remove('hidden');
+          statusEl.textContent = 'Admin unlocked. Fetching latest Users and AdminLogs...';
+          await refreshAdminData();
+        } else {
+          statusEl.textContent = data.message || 'Invalid password. Access denied.';
+          showToast('Invalid admin password.', 'error');
+        }
+      } catch (err) {
+        statusEl.textContent = 'Could not verify admin password with backend.';
+        showToast('Backend auth check failed.', 'error');
+      } finally {
+        unlockBtn.disabled = false;
+        unlockBtn.textContent = '🔓 Unlock Admin Panel';
+      }
     }
 
     async function refreshAdminData() {
+      if (!adminAuthenticated) return;
       const statusEl = document.getElementById('adminStatusBanner');
       const usersBody = document.getElementById('adminUsersTableBody');
       const logsBody = document.getElementById('adminLogsTableBody');
