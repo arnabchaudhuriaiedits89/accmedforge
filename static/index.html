@@ -968,6 +968,13 @@
       }
     }
 
+    function clearStatusBox(elId) {
+      const box = document.getElementById(elId);
+      if (!box) return;
+      box.textContent = '';
+      box.classList.add('hidden');
+    }
+
     async function postToAppsScript(payload) {
       try {
         const resp = await fetch(SHEET_SYNC_ENDPOINT, {
@@ -1077,7 +1084,8 @@
         pendingSignUpRecord = null;
         document.getElementById('signUpOtpForm').reset();
         renderSessionBoxes();
-        setStatusBox('signUpStatusBox', `Account verified and synced to AccMedForge_DB for ${email}.`, 'success');
+        clearStatusBox('signUpStatusBox');
+        clearStatusBox('signInStatusBox');
         showToast(`Account activated & logged in as ${email}.`, 'success');
       } catch (err) {
         setStatusBox('signUpStatusBox', 'Error syncing account to Google Sheet.', 'error');
@@ -1112,7 +1120,8 @@
 
         document.getElementById('memberSignInForm').reset();
         renderSessionBoxes();
-        setStatusBox('signInStatusBox', `Signed in as ${email}. Session logged to AdminLogs.`, 'success');
+        clearStatusBox('signInStatusBox');
+        clearStatusBox('signUpStatusBox');
         showToast(`Signed in as ${email}.`, 'success');
       } catch (err) {
         setStatusBox('signInStatusBox', 'Could not log member sign-in.', 'error');
@@ -1132,6 +1141,8 @@
       const nowIso = new Date().toISOString();
       localStorage.removeItem('accmed_user');
       renderSessionBoxes();
+      clearStatusBox('signInStatusBox');
+      clearStatusBox('signUpStatusBox');
 
       try {
         await postToAppsScript({
