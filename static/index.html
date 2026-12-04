@@ -141,22 +141,13 @@
         transform: translateY(0) scale(1);
       }
     }
-    @keyframes doctorGentleBob {
-      0%, 100% {
-        transform: translateY(0px);
-      }
-      50% {
-        transform: translateY(-7px);
-      }
-    }
     .doctor-welcome-img {
       max-height: 74vh;
       width: auto;
       max-width: 92vw;
       object-fit: contain;
       filter: drop-shadow(0 18px 34px rgba(2, 6, 23, 0.85));
-      animation: doctorFloatIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards,
-                 doctorGentleBob 3s ease-in-out 0.65s infinite;
+      animation: doctorFloatIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     @keyframes bannerPopIn {
