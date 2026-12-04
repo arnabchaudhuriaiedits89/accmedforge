@@ -10,6 +10,8 @@ from pydantic import BaseModel, EmailStr
 
 app = FastAPI(title="ACC Med Forge")
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 os.makedirs("static", exist_ok=True)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
@@ -25,10 +27,7 @@ APPS_SCRIPT_URL = os.getenv(
     "https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec",
 ).strip()
 
-# Welcome scene asset URL (keeping /blob/ path intact as requested)
-WELCOME_DOCTOR_IMAGE_URL = (
-    "https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png"
-)
+WELCOME_DOCTOR_IMAGE_PATH = "/medforge-doctor-welcome.png"
 WELCOME_BANNER_TEXT = "Welcome to ACC Med Forge!"
 
 SERVER_USERS: list[dict] = []
@@ -61,13 +60,21 @@ class AdminAuthRequest(BaseModel):
 
 @app.get("/")
 async def read_index():
-    return FileResponse(os.path.join("static", "index.html"))
+    return FileResponse(os.path.join(BASE_DIR, "static", "index.html"))
+
+
+@app.get("/medforge-doctor-welcome.png")
+async def get_welcome_doctor_image():
+    img_path = os.path.join(BASE_DIR, "medforge-doctor-welcome.png")
+    if not os.path.isfile(img_path):
+        raise HTTPException(status_code=404, detail="medforge-doctor-welcome.png not found in project root.")
+    return FileResponse(img_path, media_type="image/png")
 
 
 @app.get("/api/welcome-config")
 async def get_welcome_config():
     return {
-        "image_url": WELCOME_DOCTOR_IMAGE_URL,
+        "image_url": WELCOME_DOCTOR_IMAGE_PATH,
         "banner_text": WELCOME_BANNER_TEXT,
         "duration_ms": 4200,
     }
