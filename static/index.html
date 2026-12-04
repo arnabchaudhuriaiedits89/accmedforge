@@ -104,7 +104,7 @@
       background: radial-gradient(circle at 30% 30%, #7DD3FC, #0284C7);
       border: 1px solid rgba(186, 230, 253, 0.75);
       box-shadow: 0 0 10px rgba(56, 189, 248, 0.75);
-      opacity: 0.72;
+      opacity: 0.78;
       cursor: pointer;
       transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
     }
@@ -114,7 +114,7 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* Doctor Welcome Scene Overlay (AccAstroForge style) */
+    /* Smooth Doctor Welcome Scene Overlay (AccAstroForge style) */
     #medforgeWelcomeOverlay {
       position: fixed;
       inset: 0;
@@ -124,11 +124,12 @@
       align-items: center;
       justify-content: center;
       padding: 1.5rem;
-      background: radial-gradient(circle at 50% 35%, rgba(15, 23, 42, 0.76), rgba(2, 6, 23, 0.92));
+      background: radial-gradient(circle at 50% 42%, rgba(15, 23, 42, 0.72), rgba(2, 6, 23, 0.90));
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       opacity: 1;
-      transition: opacity 0.65s ease, visibility 0.65s ease;
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.8s ease;
+      will-change: opacity;
     }
     #medforgeWelcomeOverlay.welcome-fade-out {
       opacity: 0;
@@ -139,7 +140,7 @@
     @keyframes doctorFloatIn {
       0% {
         opacity: 0;
-        transform: translateY(28px) scale(0.94);
+        transform: translateY(36px) scale(0.985);
       }
       100% {
         opacity: 1;
@@ -152,21 +153,23 @@
       max-width: 92vw;
       object-fit: contain;
       filter: drop-shadow(0 18px 34px rgba(2, 6, 23, 0.85));
-      animation: doctorFloatIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: doctorFloatIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+      will-change: transform, opacity;
     }
 
     @keyframes bannerPopIn {
       0% {
         opacity: 0;
-        transform: translateY(14px) scale(0.96);
+        transform: translateY(16px);
       }
       100% {
         opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: translateY(0);
       }
     }
     .welcome-badge-pill {
-      animation: bannerPopIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;
+      animation: bannerPopIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+      will-change: transform, opacity;
     }
 
     /* Section Door + Object Canvas Overlay */
@@ -234,7 +237,7 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Slow Heartbeat Stethoscope+F Box + Pulled-Left Larger Logo + Admin Dot -->
+      <!-- Left: Slow Heartbeat Stethoscope+F Box + Logo + Nearby Mute Button & Admin Dot -->
       <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
@@ -250,7 +253,7 @@
         </div>
 
         <div class="flex flex-col ml-1 sm:ml-2 md:ml-3">
-          <div class="flex items-center gap-1">
+          <div class="flex items-end">
             <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-4">
               <img
                 src="/static/logo.png"
@@ -267,13 +270,16 @@
                 muted
                 playsinline
               ></video>
+            </div>
 
+            <!-- Mute Button & Admin Dot pulled right beside the end of MEDFORGE -->
+            <div class="inline-flex items-center gap-1.5 -ml-10 sm:-ml-16 md:-ml-20 mb-1 z-10">
               <button
                 id="audioToggleBtn"
                 type="button"
                 onclick="event.stopPropagation(); toggleLogoAudio();"
                 title="Toggle Logo Audio (Restarts from 0:00)"
-                class="ml-1 mb-0.5 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
+                class="bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
               >
                 <span id="audioIconWrap">
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -283,15 +289,15 @@
                   </svg>
                 </span>
               </button>
-            </div>
 
-            <button
-              type="button"
-              onclick="openAdminModal()"
-              aria-label="Open Admin Access"
-              title="Portal Access"
-              class="admin-dot shrink-0"
-            ></button>
+              <button
+                type="button"
+                onclick="openAdminModal()"
+                aria-label="Open Admin Access"
+                title="Portal Access"
+                class="admin-dot shrink-0"
+              ></button>
+            </div>
           </div>
           <p class="text-xs text-slate-300 mt-1 pl-1">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
         </div>
@@ -931,7 +937,7 @@
       overlay.classList.add('welcome-fade-out');
       welcomeHideTimeoutId = setTimeout(() => {
         overlay.style.display = 'none';
-      }, 680);
+      }, 820);
     }
 
     async function initWelcomeSceneOverlay() {
@@ -968,7 +974,9 @@
       };
 
       const normalizedUrl = targetUrl.includes('?') ? targetUrl : `${targetUrl}?raw=true`;
-      imgEl.src = normalizedUrl;
+      if (imgEl.getAttribute('src') !== normalizedUrl) {
+        imgEl.src = normalizedUrl;
+      }
 
       welcomeFadeTimeoutId = setTimeout(() => {
         dismissWelcomeOverlay();
