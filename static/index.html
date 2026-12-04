@@ -217,7 +217,7 @@
   <div id="medforgeWelcomeOverlay" onclick="dismissWelcomeOverlay()" title="Click anywhere to continue">
     <img
       id="medforgeWelcomeDoctorImg"
-      src="https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png"
+      src="https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true"
       alt="Welcome to ACC Med Forge Doctor Model"
       class="doctor-welcome-img select-none"
     />
@@ -908,8 +908,9 @@
     const ADMIN_DATA_ENDPOINT = '/api/admin-data';
     const WELCOME_CONFIG_ENDPOINT = '/api/welcome-config';
 
-    // Keeping /blob/ path intact as requested
-    const WELCOME_DOCTOR_BLOB_URL = 'https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png';
+    // Keeping /blob/ path intact with ?raw=true so browser renders the PNG directly
+    const WELCOME_DOCTOR_BLOB_URL = 'https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
+    const WELCOME_DOCTOR_BLOB_ALT_URL = 'https://github.com/amabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
     const DEFAULT_WELCOME_BANNER = 'Welcome to ACC Med Forge! 🩺';
 
     let currentView = 'home';
@@ -964,15 +965,18 @@
         }
       } catch (err) {}
 
-      // Maintain /blob/ URL path intact; if GitHub /blob/ HTML page doesn't load as direct image,
-      // gracefully fall back to /static/medforge-doctor-welcome.png while keeping constant intact
       imgEl.onerror = () => {
-        if (!imgEl.dataset.fallbackApplied) {
+        if (!imgEl.dataset.altTried) {
+          imgEl.dataset.altTried = '1';
+          imgEl.src = WELCOME_DOCTOR_BLOB_ALT_URL;
+        } else if (!imgEl.dataset.fallbackApplied) {
           imgEl.dataset.fallbackApplied = '1';
           imgEl.src = '/static/medforge-doctor-welcome.png';
         }
       };
-      imgEl.src = targetUrl;
+
+      const normalizedUrl = targetUrl.includes('?') ? targetUrl : `${targetUrl}?raw=true`;
+      imgEl.src = normalizedUrl;
 
       welcomeFadeTimeoutId = setTimeout(() => {
         dismissWelcomeOverlay();
