@@ -107,7 +107,7 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* AstroForge Welcome Overlay */
+    /* AstroForge Style Welcome Overlay */
     #welcome-avatar-overlay {
       position: fixed;
       top: 0;
@@ -116,15 +116,19 @@
       height: 100vh;
       background: rgba(2, 6, 23, 0.72);
       backdrop-filter: blur(6px);
-      display: flex;
+      display: none;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       z-index: 99999;
       pointer-events: none;
       opacity: 0;
-      animation: avatarAppearFade 4.5s ease-in-out forwards;
       will-change: transform, opacity;
+    }
+
+    #welcome-avatar-overlay.astro-play {
+      display: flex;
+      animation: avatarAppearFade 4.5s ease-in-out forwards;
     }
 
     .avatar-box {
@@ -216,7 +220,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- WELCOME AVATAR OVERLAY -->
+  <!-- ASTROFORGE STYLE WELCOME OVERLAY (IMAGE + BANNER TOGETHER) -->
   <div id="welcome-avatar-overlay">
     <div class="avatar-box">
       <img
@@ -224,32 +228,70 @@
         src="/static/medforge-doctor-welcome.png"
         class="avatar-front-img select-none"
         alt="Welcome to ACC Med Forge"
-        onerror="if (!this.dataset.fb1) { this.dataset.fb1 = '1'; this.src = '/avatar-front.png'; } else if (!this.dataset.fb2) { this.dataset.fb2 = '1'; this.src = 'https://raw.githubusercontent.com/arnabchaudhuriaiedits89/AccAstroForge/main/avatar-front.png'; }"
       />
       <div id="medforgeWelcomeBannerText" class="welcome-text">Welcome to ACC Med Forge! 🙏</div>
     </div>
   </div>
 
   <script>
-    setTimeout(() => {
-      const overlay = document.getElementById('welcome-avatar-overlay');
-      if (overlay) {
-        overlay.style.display = 'none';
+    (function runAstroWelcome() {
+      var overlay = document.getElementById('welcome-avatar-overlay');
+      var img = document.getElementById('medforgeWelcomeDoctorImg');
+      if (!overlay || !img) return;
+
+      var played = false;
+      function triggerAstroOnce() {
+        if (played) return;
+        played = true;
+        requestAnimationFrame(function () {
+          overlay.classList.add('astro-play');
+        });
+        setTimeout(function () {
+          if (overlay && overlay.parentNode) {
+            overlay.parentNode.removeChild(overlay);
+          }
+        }, 4550);
       }
-    }, 4500);
+
+      img.addEventListener('load', function () {
+        if (img.naturalWidth > 0) {
+          triggerAstroOnce();
+        }
+      }, { once: true });
+
+      img.addEventListener('error', function () {
+        if (!img.dataset.fb1) {
+          img.dataset.fb1 = '1';
+          img.src = '/avatar-front.png';
+        } else if (!img.dataset.fb2) {
+          img.dataset.fb2 = '1';
+          img.src = 'https://raw.githubusercontent.com/arnabchaudhuriaiedits89/AccAstroForge/main/avatar-front.png';
+        } else {
+          triggerAstroOnce();
+        }
+      });
+
+      if (img.complete && img.naturalWidth > 0) {
+        triggerAstroOnce();
+      } else {
+        setTimeout(function () {
+          if (!played && img.naturalWidth > 0) {
+            triggerAstroOnce();
+          }
+        }, 250);
+        setTimeout(function () {
+          triggerAstroOnce();
+        }, 1000);
+      }
+    })();
   </script>
 
-  <!-- CANVAS FOR SECTION DOORS & OBJECT ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
-
-  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW -->
   <img id="faviconPreloadImg" src="/static/favicon.png" alt="" class="hidden" />
 
-  <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Slow Heartbeat Stethoscope+F Box + Logo + Stacked Admin Dot (Top) & Mute Button (Bottom) beside FORGE -->
       <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
@@ -284,7 +326,6 @@
               ></video>
             </div>
 
-            <!-- Admin Dot on Top, Mute Button on Bottom, nudged slightly further left beside E -->
             <div class="inline-flex flex-col items-center gap-1 -ml-24 sm:-ml-40 md:-ml-48 mb-0.5 z-20">
               <button
                 type="button"
@@ -315,7 +356,6 @@
         </div>
       </div>
 
-      <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
         <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
           <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -334,7 +374,6 @@
         </span>
       </nav>
 
-      <!-- Right: Live IST Clock + Top Auth Drawer Trigger + Active Member Chip / Log Out + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
         <div
           id="liveIstClock"
@@ -374,7 +413,6 @@
     </div>
   </header>
 
-  <!-- TOP COLLAPSIBLE AUTH & ACCOUNT DRAWER (HIDDEN BY DEFAULT UNTIL CLICKED) -->
   <div id="topAuthDrawer" class="hidden sticky top-[76px] z-30 bg-slate-950/95 backdrop-blur-lg border-b border-sky-500/30 shadow-2xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 top-drawer-anim space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
@@ -410,7 +448,6 @@
         </div>
       </div>
 
-      <!-- Active Session Banner inside Top Drawer (Guest vs Logged-In with Log Out) -->
       <div id="guestSessionBox" class="bg-surface border border-slate-700 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
         <div>
           <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Active User Session</p>
@@ -433,10 +470,8 @@
         </button>
       </div>
 
-      <!-- TWO SIDE-BY-SIDE AUTH BLOCKS: SIGN UP & VERIFY OTP | MEMBER SIGN IN -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
 
-        <!-- BLOCK 1: SIGN UP & VERIFY OTP -->
         <div id="cardSignUpOtp" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
           <div class="flex items-center justify-between">
             <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-sky-500/15 text-accent border border-sky-500/30">
@@ -497,7 +532,6 @@
           </form>
         </div>
 
-        <!-- BLOCK 2: MEMBER SIGN IN -->
         <div id="cardMemberSignIn" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
           <div class="flex items-center justify-between">
             <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
@@ -543,7 +577,6 @@
     </div>
   </div>
 
-  <!-- STATUS TOAST BANNER FOR AUTH / OTP / SHEET FEEDBACK -->
   <div id="portalToast" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
     <div id="portalToastInner" class="flex items-center justify-between gap-4 px-4 py-3 rounded-2xl border text-xs sm:text-sm font-medium bg-surface border-sky-500/40 text-sky-200">
       <span id="portalToastMessage"></span>
@@ -551,10 +584,8 @@
     </div>
   </div>
 
-  <!-- MAIN CONTENT CONTAINER -->
   <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-10">
 
-    <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
     <section id="view-home" class="space-y-8">
       <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
         <div class="max-w-3xl space-y-4">
@@ -573,7 +604,6 @@
             Quickly browse hospitals, nursing homes, specialized doctors, 24×7 ambulances, blood banks, medicine references, and the interactive India radar map from one place.
           </p>
 
-          <!-- Global Quick Search -->
           <div class="pt-2 flex flex-col sm:flex-row gap-3">
             <div class="relative flex-1">
               <svg class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -598,7 +628,6 @@
         </div>
       </div>
 
-      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID -->
       <div>
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
@@ -614,7 +643,6 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <!-- Section 1: Hospitals & Nursing Homes -->
           <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
@@ -634,7 +662,6 @@
             </div>
           </div>
 
-          <!-- Section 2: Doctors Directory -->
           <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
@@ -653,7 +680,6 @@
             </div>
           </div>
 
-          <!-- Section 3: 24x7 Ambulance Fleet -->
           <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
@@ -675,7 +701,6 @@
             </div>
           </div>
 
-          <!-- Section 4: Blood Banks -->
           <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
@@ -692,7 +717,6 @@
             </div>
           </div>
 
-          <!-- Section 5: Medicines Guide -->
           <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
@@ -710,7 +734,6 @@
             </div>
           </div>
 
-          <!-- Section 6: Interactive India Radar Map -->
           <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
             <div>
               <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
@@ -733,7 +756,6 @@
       </div>
     </section>
 
-    <!-- VIEW 2: DIRECTORY WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
     <section id="view-rooms" class="hidden space-y-6">
       <div class="flex flex-wrap items-center gap-2 bg-surface p-2.5 rounded-2xl border border-slate-700">
         <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
@@ -744,7 +766,6 @@
         <button onclick="openRoom('map')" data-tab="map" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">India Radar Map</button>
       </div>
 
-      <!-- Filter Bar -->
       <div id="roomFilterBar" class="flex flex-col sm:flex-row gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
         <input
           id="roomSearchInput"
@@ -769,10 +790,8 @@
         </select>
       </div>
 
-      <!-- Dynamic Cards Grid -->
       <div id="roomContentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
 
-      <!-- Interactive India Radar Map Container -->
       <div id="indiaMapWrapper" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
           <div class="flex items-center gap-2">
@@ -789,7 +808,6 @@
       </div>
     </section>
 
-    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
     <section id="view-bathroom" class="hidden">
       <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
         <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
@@ -801,7 +819,6 @@
 
   </main>
 
-  <!-- ADMIN PANEL MODAL: PASSWORD-GATED + LIVE VIEW FROM AccMedForge_DB -->
   <div id="adminModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="w-full max-w-4xl max-h-[88vh] overflow-y-auto bg-surface border border-slate-700 rounded-3xl p-6 shadow-2xl space-y-5">
       <div class="flex items-center justify-between gap-4 border-b border-slate-700 pb-3">
@@ -817,7 +834,6 @@
         </div>
       </div>
 
-      <!-- Password Gate (No ID field) -->
       <form id="adminUnlockForm" onsubmit="handleAdminPasswordSubmit(event)" class="bg-base border border-slate-700 rounded-2xl p-4 sm:p-5 space-y-3 max-w-md">
         <label for="adminPasswordInput" class="block text-xs font-bold uppercase tracking-wider text-accent">Admin Password</label>
         <div class="relative">
@@ -851,9 +867,7 @@
         Locked. Enter password above to view sheet data.
       </div>
 
-      <!-- Unlocked Sheet Content -->
       <div id="adminUnlockedContent" class="hidden space-y-5">
-        <!-- Users Table -->
         <div class="space-y-2">
           <h4 class="text-sm font-bold text-sky-300">Users Sheet</h4>
           <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
@@ -874,7 +888,6 @@
           </div>
         </div>
 
-        <!-- AdminLogs Table -->
         <div class="space-y-2">
           <h4 class="text-sm font-bold text-emerald-300">AdminLogs Sheet</h4>
           <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
@@ -897,7 +910,6 @@
     </div>
   </div>
 
-  <!-- MEDICAL DISCLAIMER FOOTER -->
   <footer class="bg-surface border-t border-slate-800 mt-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-300">
@@ -907,10 +919,8 @@
     </div>
   </footer>
 
-  <!-- LOAD STRUCTURED MEDICAL DATA -->
   <script src="/static/accmed-data.js"></script>
 
-  <!-- APPLICATION LOGIC -->
   <script>
     const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec';
     const OTP_SEND_ENDPOINT = '/api/send-otp';
