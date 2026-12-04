@@ -114,7 +114,7 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* AstroForge-Style Welcome Scene Overlay (Rise from bottom -> Stay normal -> Fade out cleanly) */
+    /* Pranām Welcome Scene Overlay (Rise from bottom -> Stay normal -> Fade out cleanly; no door/gate) */
     @keyframes welcomeRiseStayFade {
       0% {
         opacity: 0;
@@ -172,7 +172,7 @@
       will-change: transform, opacity;
     }
 
-    /* Section Door + Object Canvas Overlay */
+    /* Section Door + Object Canvas Overlay (For directory sections & map) */
     #entryAnimationCanvas {
       position: fixed;
       inset: 0;
@@ -212,7 +212,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- DOCTOR WELCOME SCENE OVERLAY -->
+  <!-- DOCTOR PRANAM WELCOME SCENE OVERLAY (NO DOOR / GATE OVERLAY) -->
   <div id="medforgeWelcomeOverlay" onclick="dismissWelcomeOverlay()" title="Click anywhere to continue">
     <img
       id="medforgeWelcomeDoctorImg"
@@ -230,7 +230,7 @@
   <!-- CANVAS FOR SECTION DOORS & OBJECT ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
 
-  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW ON HOME / REFRESH -->
+  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW -->
   <img id="faviconPreloadImg" src="/static/favicon.png" alt="" class="hidden" />
 
   <!-- TOP NAVIGATION BAR -->
@@ -1709,7 +1709,7 @@
       ctx.restore();
     }
 
-    function playEntryCanvasAnimation(mode = 'home') {
+    function playEntryCanvasAnimation(mode = 'hospitals') {
       const canvas = document.getElementById('entryAnimationCanvas');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
@@ -1798,8 +1798,8 @@
       renderSessionBoxes();
       setActiveAuthTab('signup');
       populateStateDropdownFromData();
+      // Only show the Pranām welcome overlay on initial load; keep door/gate canvas off during Pranām
       initWelcomeSceneOverlay();
-      playEntryCanvasAnimation('home');
     });
 
     window.addEventListener('resize', () => {
@@ -1848,7 +1848,6 @@
 
       if (view === 'home') {
         document.getElementById('view-home').classList.remove('hidden');
-        playEntryCanvasAnimation('home');
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
