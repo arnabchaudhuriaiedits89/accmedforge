@@ -85,6 +85,21 @@
       animation: pulseRing 2.4s infinite;
     }
 
+    /* Stethoscope Heartbeat ("ধক ধক") Animation */
+    @keyframes stethoscopeHeartbeat {
+      0% { transform: scale(1); }
+      14% { transform: scale(1.14); }
+      28% { transform: scale(0.98); }
+      42% { transform: scale(1.11); }
+      70% { transform: scale(1); }
+      100% { transform: scale(1); }
+    }
+    .stethoscope-heartbeat {
+      animation: stethoscopeHeartbeat 1.35s ease-in-out infinite;
+      transform-origin: center;
+      will-change: transform;
+    }
+
     .blend-screen {
       mix-blend-mode: screen;
     }
@@ -229,12 +244,13 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Transparent Favicon + Blended Logo + Admin Dot -->
+      <!-- Left: Transparent Favicon with Heartbeat + Wider Blended Logo + Admin Dot -->
       <div class="flex items-center gap-3.5">
         <div
+          id="leftStethoscopePulse"
           onclick="navigateTo('home')"
           title="ACC Med Forge Home"
-          class="cursor-pointer relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border border-accent/40 bg-transparent badge-pulse shrink-0 flex items-center justify-center p-1"
+          class="cursor-pointer relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl overflow-hidden border border-accent/40 bg-transparent badge-pulse stethoscope-heartbeat shrink-0 flex items-center justify-center p-1"
         >
           <img
             src="/static/favicon.png"
@@ -245,17 +261,17 @@
 
         <div class="flex flex-col">
           <div class="flex items-center gap-2.5">
-            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-3">
+            <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-4">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="h-9 sm:h-11 w-auto max-w-[205px] sm:max-w-[245px] object-contain rounded-lg mt-1 blend-screen"
+                class="w-56 sm:w-72 md:w-80 h-10 sm:h-12 object-fill rounded-lg mt-1 blend-screen"
               />
 
               <video
                 id="brandLogoVideo"
                 src="/static/logo-video.mp4"
-                class="pointer-events-none absolute left-[45%] -top-2 h-8 sm:h-9 w-9 sm:w-10 object-contain blend-screen opacity-95"
+                class="pointer-events-none absolute left-[52%] -top-1 h-11 sm:h-14 w-16 sm:w-20 object-contain blend-screen opacity-100"
                 autoplay
                 loop
                 muted
@@ -286,10 +302,6 @@
               title="Portal Access"
               class="admin-dot shrink-0"
             ></button>
-
-            <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live India
-            </span>
           </div>
           <p class="text-xs text-slate-300 mt-1">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
         </div>
@@ -701,7 +713,7 @@
                   <line x1="12" y1="2" x2="12" y2="6"></line>
                 </svg>
               </div>
-              <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. Live India Health Radar Map</h3>
+              <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. India Health Radar Map</h3>
               <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Interactive radar view of hospitals, ambulances & blood banks pinned across India.</p>
             </div>
             <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-indigo-400">
@@ -756,7 +768,7 @@
       <div id="indiaMapWrapper" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
           <div class="flex items-center gap-2">
-            <span class="w-2.5 h-2.5 rounded-full bg-accent animate-ping"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
             <h3 class="font-bold text-white text-sm sm:text-base">India Medical & Emergency Radar</h3>
           </div>
           <div class="flex flex-wrap gap-2 text-xs">
@@ -899,7 +911,6 @@
     const ADMIN_DATA_ENDPOINT = '/api/admin-data';
     const WELCOME_CONFIG_ENDPOINT = '/api/welcome-config';
 
-    // Keeping /blob/ path intact with ?raw=true so browser renders the PNG directly
     const WELCOME_DOCTOR_BLOB_URL = 'https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
     const WELCOME_DOCTOR_BLOB_ALT_URL = 'https://github.com/amabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
     const DEFAULT_WELCOME_BANNER = 'Welcome to ACC Med Forge! 🩺';
@@ -1089,10 +1100,6 @@
       } else {
         openTopAuthDrawer(mode);
       }
-    }
-
-    function scrollToAuthCard(mode = 'signup') {
-      openTopAuthDrawer(mode);
     }
 
     function renderSessionBoxes() {
@@ -1469,7 +1476,6 @@
       }
     }
 
-    // Distinct Door-Opening + Section Object Animations
     const SECTION_DOOR_THEMES = {
       hospitals: {
         label: 'HOSPITALS & NURSING HOMES',
