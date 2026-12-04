@@ -25,6 +25,12 @@ APPS_SCRIPT_URL = os.getenv(
     "https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec",
 ).strip()
 
+# Welcome scene asset URL (keeping /blob/ path intact as requested)
+WELCOME_DOCTOR_IMAGE_URL = (
+    "https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png"
+)
+WELCOME_BANNER_TEXT = "Welcome to ACC Med Forge!"
+
 SERVER_USERS: list[dict] = []
 SERVER_LOGS: list[dict] = []
 
@@ -56,6 +62,15 @@ class AdminAuthRequest(BaseModel):
 @app.get("/")
 async def read_index():
     return FileResponse(os.path.join("static", "index.html"))
+
+
+@app.get("/api/welcome-config")
+async def get_welcome_config():
+    return {
+        "image_url": WELCOME_DOCTOR_IMAGE_URL,
+        "banner_text": WELCOME_BANNER_TEXT,
+        "duration_ms": 4200,
+    }
 
 
 @app.get("/health")
