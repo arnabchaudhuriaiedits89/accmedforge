@@ -107,7 +107,7 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* AstroForge Style Welcome Overlay */
+    /* MedForge Doctor Welcome Overlay */
     #welcome-avatar-overlay {
       position: fixed;
       top: 0;
@@ -116,19 +116,15 @@
       height: 100vh;
       background: rgba(2, 6, 23, 0.72);
       backdrop-filter: blur(6px);
-      display: none;
+      display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       z-index: 99999;
       pointer-events: none;
       opacity: 0;
-      will-change: transform, opacity;
-    }
-
-    #welcome-avatar-overlay.astro-play {
-      display: flex;
       animation: avatarAppearFade 4.5s ease-in-out forwards;
+      will-change: transform, opacity;
     }
 
     .avatar-box {
@@ -220,7 +216,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- ASTROFORGE STYLE WELCOME OVERLAY (IMAGE + BANNER TOGETHER) -->
+  <!-- MEDFORGE DOCTOR WELCOME OVERLAY -->
   <div id="welcome-avatar-overlay">
     <div class="avatar-box">
       <img
@@ -234,64 +230,25 @@
   </div>
 
   <script>
-    (function runAstroWelcome() {
-      var overlay = document.getElementById('welcome-avatar-overlay');
-      var img = document.getElementById('medforgeWelcomeDoctorImg');
-      if (!overlay || !img) return;
-
-      var played = false;
-      function triggerAstroOnce() {
-        if (played) return;
-        played = true;
-        requestAnimationFrame(function () {
-          overlay.classList.add('astro-play');
-        });
-        setTimeout(function () {
-          if (overlay && overlay.parentNode) {
-            overlay.parentNode.removeChild(overlay);
-          }
-        }, 4550);
+    setTimeout(() => {
+      const overlay = document.getElementById('welcome-avatar-overlay');
+      if (overlay) {
+        overlay.remove();
       }
-
-      img.addEventListener('load', function () {
-        if (img.naturalWidth > 0) {
-          triggerAstroOnce();
-        }
-      }, { once: true });
-
-      img.addEventListener('error', function () {
-        if (!img.dataset.fb1) {
-          img.dataset.fb1 = '1';
-          img.src = '/avatar-front.png';
-        } else if (!img.dataset.fb2) {
-          img.dataset.fb2 = '1';
-          img.src = 'https://raw.githubusercontent.com/arnabchaudhuriaiedits89/AccAstroForge/main/avatar-front.png';
-        } else {
-          triggerAstroOnce();
-        }
-      });
-
-      if (img.complete && img.naturalWidth > 0) {
-        triggerAstroOnce();
-      } else {
-        setTimeout(function () {
-          if (!played && img.naturalWidth > 0) {
-            triggerAstroOnce();
-          }
-        }, 250);
-        setTimeout(function () {
-          triggerAstroOnce();
-        }, 1000);
-      }
-    })();
+    }, 4500);
   </script>
 
+  <!-- CANVAS FOR SECTION DOORS & OBJECT ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
+
+  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW -->
   <img id="faviconPreloadImg" src="/static/favicon.png" alt="" class="hidden" />
 
+  <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
+      <!-- Left: Slow Heartbeat Stethoscope+F Box + Logo + Stacked Admin Dot (Top) & Mute Button (Bottom) beside FORGE -->
       <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
@@ -326,6 +283,7 @@
               ></video>
             </div>
 
+            <!-- Admin Dot on Top, Mute Button on Bottom, nudged slightly further left beside E -->
             <div class="inline-flex flex-col items-center gap-1 -ml-24 sm:-ml-40 md:-ml-48 mb-0.5 z-20">
               <button
                 type="button"
@@ -356,6 +314,7 @@
         </div>
       </div>
 
+      <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
         <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
           <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -374,6 +333,7 @@
         </span>
       </nav>
 
+      <!-- Right: Live IST Clock + Top Auth Drawer Trigger + Active Member Chip / Log Out + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
         <div
           id="liveIstClock"
@@ -413,6 +373,7 @@
     </div>
   </header>
 
+  <!-- TOP COLLAPSIBLE AUTH & ACCOUNT DRAWER (HIDDEN BY DEFAULT UNTIL CLICKED) -->
   <div id="topAuthDrawer" class="hidden sticky top-[76px] z-30 bg-slate-950/95 backdrop-blur-lg border-b border-sky-500/30 shadow-2xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 top-drawer-anim space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
