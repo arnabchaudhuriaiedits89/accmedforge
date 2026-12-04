@@ -115,15 +115,6 @@
     }
 
     /* Pranām Welcome Scene Overlay (Synced Quick Rise -> Stay -> Smooth Fade) */
-    @keyframes welcomeSyncedRise {
-      0% {
-        transform: translate3d(0, 95px, 0);
-      }
-      100% {
-        transform: translate3d(0, 0, 0);
-      }
-    }
-
     #medforgeWelcomeOverlay {
       position: fixed;
       inset: 0;
@@ -159,7 +150,7 @@
     }
 
     .doctor-welcome-img {
-      max-height: 70vh;
+      max-height: 62vh;
       width: auto;
       max-width: 90vw;
       object-fit: contain;
@@ -220,6 +211,25 @@
         class="doctor-welcome-img select-none"
         decoding="async"
       />
+
+      <!-- Clean Fallback Doctor Emblem if image asset is missing/blocked -->
+      <div
+        id="medforgeDoctorFallback"
+        class="hidden w-52 h-52 sm:w-60 sm:h-60 rounded-3xl bg-slate-900/95 border-2 border-sky-400/60 shadow-2xl flex flex-col items-center justify-center p-4"
+      >
+        <svg class="w-32 h-32 sm:w-36 sm:h-36" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="70" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" stroke-opacity="0.45" />
+          <circle cx="80" cy="50" r="18" fill="#F8FAFC" />
+          <path d="M58 46C58 34 68 27 80 27C92 27 102 34 102 46C96 41 88 39 80 39C72 39 64 41 58 46Z" fill="#38BDF8" />
+          <path d="M40 124C40 97 57 81 80 81C103 81 120 97 120 124H40Z" fill="#F1F5F9" />
+          <path d="M67 82L80 105L93 82" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M64 95C64 108 71 115 80 115C89 115 96 108 96 95" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+          <rect x="76" y="118" width="8" height="22" rx="2" fill="#EF4444" />
+          <rect x="69" y="125" width="22" height="8" rx="2" fill="#EF4444" />
+        </svg>
+        <span class="text-xs font-bold tracking-wider uppercase text-sky-300 mt-1">Medical Care Team</span>
+      </div>
+
       <div class="welcome-badge-pill inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-slate-900/95 border border-sky-400/50 shadow-2xl">
         <span id="medforgeWelcomeBannerText" class="font-heading font-extrabold text-base sm:text-xl text-white tracking-wide">
           Welcome to ACC Med Forge! 🙏
@@ -981,6 +991,18 @@
       scheduleWelcomeAutoDismiss(durationMs);
     }
 
+    function showDoctorFallback(imgEl) {
+      const fallbackEl = document.getElementById('medforgeDoctorFallback');
+      if (imgEl) imgEl.style.display = 'none';
+      if (fallbackEl) fallbackEl.classList.remove('hidden');
+    }
+
+    function showDoctorPhoto(imgEl) {
+      const fallbackEl = document.getElementById('medforgeDoctorFallback');
+      if (fallbackEl) fallbackEl.classList.add('hidden');
+      if (imgEl) imgEl.style.display = 'block';
+    }
+
     async function initWelcomeSceneOverlay() {
       const overlay = document.getElementById('medforgeWelcomeOverlay');
       const imgEl = document.getElementById('medforgeWelcomeDoctorImg');
@@ -992,11 +1014,23 @@
       // Start rising & showing the welcome stage immediately so the animation never gets skipped
       revealWelcomeStageOnce(durationMs);
 
+      const fallbackGuardTimer = setTimeout(() => {
+        if (!imgEl.complete || imgEl.naturalWidth === 0) {
+          showDoctorFallback(imgEl);
+        }
+      }, 900);
+
       imgEl.onload = async () => {
-        if (typeof imgEl.decode === 'function') {
-          try {
-            await imgEl.decode();
-          } catch (e) {}
+        clearTimeout(fallbackGuardTimer);
+        if (imgEl.naturalWidth > 0) {
+          showDoctorPhoto(imgEl);
+          if (typeof imgEl.decode === 'function') {
+            try {
+              await imgEl.decode();
+            } catch (e) {}
+          }
+        } else {
+          showDoctorFallback(imgEl);
         }
       };
 
@@ -1008,9 +1042,15 @@
           imgEl.dataset.altTried = '1';
           imgEl.src = WELCOME_DOCTOR_BLOB_ALT_URL;
         } else {
-          imgEl.style.display = 'none';
+          clearTimeout(fallbackGuardTimer);
+          showDoctorFallback(imgEl);
         }
       };
+
+      if (imgEl.complete && imgEl.naturalWidth > 0) {
+        clearTimeout(fallbackGuardTimer);
+        showDoctorPhoto(imgEl);
+      }
 
       try {
         const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
