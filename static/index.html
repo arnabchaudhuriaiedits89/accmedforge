@@ -6,12 +6,15 @@
   <title>ACC Med Forge | India's Unified Medical & Emergency Portal</title>
   <meta name="description" content="Find Large & Medium Hospitals, Nursing Homes, Specialized Doctors, 24x7 Ambulances, Blood Banks & Medicines across India." />
 
+  <!-- Favicon -->
   <link rel="icon" type="image/png" href="/static/favicon.png" />
 
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -34,6 +37,7 @@
     };
   </script>
 
+  <!-- Leaflet CSS & JS for Interactive India Map -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
@@ -47,6 +51,7 @@
     h1, h2, h3, h4, .font-heading {
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
+
     .member-badge-title {
       font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
       letter-spacing: 0.08em;
@@ -56,6 +61,8 @@
       color: #FACC15;
       letter-spacing: 0.02em;
     }
+
+    /* High-Contrast Classy Surface */
     .classy-panel {
       background-color: #1E293B;
       border: 1px solid #334155;
@@ -67,6 +74,8 @@
       border-color: #38BDF8;
       box-shadow: 0 16px 32px -12px rgba(56, 189, 248, 0.16);
     }
+
+    /* Gentle Whole-Box Heartbeat ("ধক ধক") for Stethoscope + F Box */
     @keyframes boxHeartbeatSlow {
       0% { transform: scale(1); }
       15% { transform: scale(1.07); }
@@ -80,9 +89,12 @@
       transform-origin: center;
       will-change: transform;
     }
+
     .blend-screen {
       mix-blend-mode: screen;
     }
+
+    /* Discreet Admin Dot beside Logo */
     .admin-dot {
       width: 11px;
       height: 11px;
@@ -101,6 +113,8 @@
       transform: scale(1.2);
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
+
+    /* Smooth Rise -> Hold -> Fade-Out Welcome Overlay (AstroForge Logic) */
     #welcome-avatar-overlay {
       position: fixed;
       top: 0;
@@ -119,6 +133,7 @@
       animation: avatarAppearFade 4.5s ease-in-out forwards;
       will-change: transform, opacity;
     }
+
     .avatar-box {
       text-align: center;
       display: flex;
@@ -129,6 +144,7 @@
       height: 100%;
       padding-top: 20px;
     }
+
     .avatar-front-img {
       max-height: 70vh;
       width: auto;
@@ -137,6 +153,7 @@
       display: block;
       filter: drop-shadow(0px 15px 35px rgba(0, 0, 0, 0.85));
     }
+
     .welcome-text {
       color: #ffffff;
       font-size: 1.4rem;
@@ -149,6 +166,7 @@
       box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.65);
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
+
     @keyframes avatarAppearFade {
       0% {
         opacity: 0;
@@ -168,6 +186,8 @@
         visibility: hidden;
       }
     }
+
+    /* Section Door + Object Canvas Overlay (For directory sections & map) */
     #entryAnimationCanvas {
       position: fixed;
       inset: 0;
@@ -177,17 +197,29 @@
       z-index: 60;
       display: none;
     }
+
+    /* Top Auth Drawer Smooth Slide */
     @keyframes topDrawerDrop {
-      0% { opacity: 0; transform: translateY(-14px) scale(0.985); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
+      0% {
+        opacity: 0;
+        transform: translateY(-14px) scale(0.985);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
     }
     .top-drawer-anim {
       animation: topDrawerDrop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
+    /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
     ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #38BDF8; }
+
+    /* High-Legibility Dark Map Tiles */
     .dark-map-tiles {
       filter: invert(100%) hue-rotate(180deg) brightness(94%) contrast(94%);
     }
@@ -195,6 +227,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
+  <!-- WELCOME DOCTOR OVERLAY (SMOOTH RISE -> STAY -> FADE OUT) -->
   <div id="welcome-avatar-overlay">
     <div class="avatar-box">
       <img
@@ -204,22 +237,30 @@
         alt="Welcome to ACC Med Forge"
         onerror="if (!this.dataset.fb1) { this.dataset.fb1 = '1'; this.src = '/avatar-front.png'; } else if (!this.dataset.fb2) { this.dataset.fb2 = '1'; this.src = 'https://raw.githubusercontent.com/arnabchaudhuriaiedits89/AccAstroForge/main/avatar-front.png'; }"
       />
-      <div class="welcome-text">Welcome to ACC Med Forge! 🙏</div>
+      <div id="medforgeWelcomeBannerText" class="welcome-text">Welcome to ACC Med Forge! 🙏</div>
     </div>
   </div>
 
   <script>
     setTimeout(() => {
       const overlay = document.getElementById('welcome-avatar-overlay');
-      if (overlay) overlay.style.display = 'none';
+      if (overlay) {
+        overlay.style.display = 'none';
+      }
     }, 4500);
   </script>
 
+  <!-- CANVAS FOR SECTION DOORS & OBJECT ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
+
+  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW -->
   <img id="faviconPreloadImg" src="/static/favicon.png" alt="" class="hidden" />
 
+  <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
+
+      <!-- Left: Slow Heartbeat Stethoscope+F Box + Logo + Stacked Admin Dot (Top) & Mute Button (Bottom) beside FORGE -->
       <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
@@ -242,6 +283,7 @@
                 alt="ACC Med Forge Logo"
                 class="w-64 sm:w-80 md:w-96 h-13 sm:h-16 object-contain object-left rounded-lg blend-screen"
               />
+
               <video
                 id="brandLogoVideo"
                 src="/static/logo-video.mp4"
@@ -253,8 +295,16 @@
               ></video>
             </div>
 
+            <!-- Admin Dot on Top, Mute Button on Bottom, nudged slightly further left beside E -->
             <div class="inline-flex flex-col items-center gap-1 -ml-24 sm:-ml-40 md:-ml-48 mb-0.5 z-20">
-              <button type="button" onclick="openAdminModal()" aria-label="Open Admin Access" title="Portal Access" class="admin-dot shrink-0"></button>
+              <button
+                type="button"
+                onclick="openAdminModal()"
+                aria-label="Open Admin Access"
+                title="Portal Access"
+                class="admin-dot shrink-0"
+              ></button>
+
               <button
                 id="audioToggleBtn"
                 type="button"
@@ -276,46 +326,1806 @@
         </div>
       </div>
 
+      <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
-        <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">Home</button>
+        <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
+          <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          Home
+        </button>
         <span id="crumbRoomWrap" class="hidden items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           <button id="crumbRoomBtn" onclick="navigateTo('rooms')" class="text-slate-200 hover:text-accent font-medium transition">Directory</button>
         </span>
         <span id="crumbBathWrap" class="hidden items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           <span id="crumbBathLabel" class="text-accent font-semibold">Details</span>
         </span>
       </nav>
 
+      <!-- Right: Live IST Clock + Top Auth Drawer Trigger + Active Member Chip / Log Out + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
-        <div id="liveIstClock" class="bg-slate-900 border border-amber-400/50 text-amber-300 font-display font-bold px-3 py-1.5 rounded-xl text-xs tracking-wider">--:--:-- IST</div>
-        <button id="headerAuthBtn" type="button" onclick="toggleTopAuthDrawer('signup')" class="text-accent hover:text-sky-300 bg-sky-500/10 border border-sky-400/40 px-3.5 py-2 rounded-full text-xs font-bold transition">Sign Up / Login</button>
-        <a href="tel:112" class="inline-flex items-center gap-1.5 bg-rose-500/15 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold">SOS 112 / 108</a>
+        <div
+          id="liveIstClock"
+          title="Indian Standard Time (IST)"
+          class="bg-slate-900 border border-amber-400/50 text-amber-300 font-display font-bold px-3 py-1.5 rounded-xl text-xs tracking-wider shadow-sm"
+        >
+          --:--:-- IST
+        </div>
+
+        <div id="headerLoggedInChip" class="hidden items-center gap-2 bg-slate-900 border border-yellow-400/60 px-3 py-1.5 rounded-full text-xs">
+          <span id="headerLoggedInEmail" class="member-logged-email font-bold truncate max-w-[165px]"></span>
+          <button
+            type="button"
+            onclick="handleSignOut()"
+            class="bg-rose-600 hover:bg-rose-500 text-white font-bold px-2.5 py-1 rounded-full text-[11px] transition"
+          >
+            Log Out
+          </button>
+        </div>
+
+        <button
+          id="headerAuthBtn"
+          type="button"
+          onclick="toggleTopAuthDrawer('signup')"
+          class="text-accent hover:text-sky-300 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/40 px-3.5 py-2 rounded-full text-xs font-bold transition"
+        >
+          Sign Up / Login
+        </button>
+
+        <a href="tel:112" class="inline-flex items-center gap-1.5 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/40 px-3.5 py-2 rounded-full text-xs font-semibold transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          SOS 112 / 108
+        </a>
       </div>
     </div>
   </header>
 
-  <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
-    <section id="view-home" class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9">
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-white">ACC Med Forge Portal</h1>
-      <p class="text-slate-300 mt-2 text-sm">Welcome scene active with smooth rise and fade-out.</p>
+  <!-- TOP COLLAPSIBLE AUTH & ACCOUNT DRAWER (HIDDEN BY DEFAULT UNTIL CLICKED) -->
+  <div id="topAuthDrawer" class="hidden sticky top-[76px] z-30 bg-slate-950/95 backdrop-blur-lg border-b border-sky-500/30 shadow-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 top-drawer-anim space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-accent">Top Member Access & Session</p>
+          <h2 class="text-lg sm:text-xl font-bold text-white">Sign Up, Verify OTP, Sign In & Log Out</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            onclick="setActiveAuthTab('signup')"
+            id="blockTabSignUp"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition"
+          >
+            Sign Up & Verify OTP
+          </button>
+          <button
+            type="button"
+            onclick="setActiveAuthTab('signin')"
+            id="blockTabSignIn"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition"
+          >
+            Member Sign In
+          </button>
+          <button
+            type="button"
+            onclick="closeTopAuthDrawer()"
+            aria-label="Close Sign Up / Login Panel"
+            class="bg-surface hover:bg-slate-700 text-slate-200 hover:text-white border border-slate-600 px-3 py-1.5 rounded-xl text-xs font-bold transition"
+          >
+            ✕ Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Session Banner inside Top Drawer (Guest vs Logged-In with Log Out) -->
+      <div id="guestSessionBox" class="bg-surface border border-slate-700 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Active User Session</p>
+          <p class="text-sm font-bold text-white mt-0.5">Guest User (Sign Up or Sign In above)</p>
+        </div>
+        <span class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">No Active Session</span>
+      </div>
+
+      <div id="activeMemberBox" class="hidden bg-slate-900 border border-yellow-400/60 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4 shadow-lg">
+        <div class="space-y-1">
+          <p id="activeMemberHeading" style="color: #6EE7B7;" class="member-badge-title text-xs sm:text-sm font-bold uppercase">★ ACTIVE MEMBER</p>
+          <p id="activeMemberEmail" style="color: #FACC15;" class="member-logged-email text-sm sm:text-base font-bold"></p>
+        </div>
+        <button
+          type="button"
+          onclick="handleSignOut()"
+          class="bg-rose-600 hover:bg-rose-500 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition"
+        >
+          Log Out
+        </button>
+      </div>
+
+      <!-- TWO SIDE-BY-SIDE AUTH BLOCKS: SIGN UP & VERIFY OTP | MEMBER SIGN IN -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+        <!-- BLOCK 1: SIGN UP & VERIFY OTP -->
+        <div id="cardSignUpOtp" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-sky-500/15 text-accent border border-sky-500/30">
+              Sign Up & Verify OTP
+            </span>
+          </div>
+
+          <form id="signUpOtpForm" onsubmit="handleSignUpSendOtp(event)" class="space-y-3.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name</label>
+                <input id="signupName" type="text" required placeholder="Full Name" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Email Address</label>
+                <input id="signupEmail" type="email" required placeholder="Email Address" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Phone Number</label>
+                <input id="signupPhone" type="tel" required placeholder="Phone Number" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Create Secure Password</label>
+                <div class="relative">
+                  <input id="signupPassword" type="password" required placeholder="Create Secure Password" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+                  <button
+                    type="button"
+                    onclick="togglePasswordVisibility('signupPassword', 'signupEyeIcon')"
+                    aria-label="Toggle Sign Up Password Visibility"
+                    class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+                  >
+                    <span id="signupEyeIcon">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <button id="sendOtpBtn" type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
+              ✦ 1. Register & Send Verification OTP
+            </button>
+
+            <div class="pt-2 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+              <input id="signupOtpInput" type="text" maxlength="6" placeholder="Enter 6-Digit Email OTP" class="w-full bg-base border border-slate-700 focus:border-emerald-400 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none tracking-wider" />
+              <button id="verifyOtpBtn" type="button" onclick="handleVerifyOtpAndRegister()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-heading font-bold py-2.5 rounded-xl text-sm transition">
+                🔑 2. Verify OTP & Activate Account
+              </button>
+            </div>
+
+            <div id="signUpStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
+          </form>
+        </div>
+
+        <!-- BLOCK 2: MEMBER SIGN IN -->
+        <div id="cardMemberSignIn" class="bg-surface border border-slate-700 rounded-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+              Member Sign In
+            </span>
+          </div>
+
+          <form id="memberSignInForm" onsubmit="handleMemberSignIn(event)" class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Registered Email Address</label>
+              <input id="signinEmail" type="email" required placeholder="Registered Email Address (e.g. user@gmail.com)" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Password</label>
+              <div class="relative">
+                <input id="signinPassword" type="password" required placeholder="Password" class="w-full bg-base border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-10 py-2.5 text-sm text-white placeholder-slate-400 outline-none" />
+                <button
+                  type="button"
+                  onclick="togglePasswordVisibility('signinPassword', 'signinEyeIcon')"
+                  aria-label="Toggle Sign In Password Visibility"
+                  class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+                >
+                  <span id="signinEyeIcon">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full bg-accent hover:bg-accentHover text-base font-heading font-bold py-2.5 rounded-xl text-sm transition">
+              🚀 Sign In to Account
+            </button>
+
+            <div id="signInStatusBox" class="hidden text-xs rounded-xl px-3.5 py-2.5 border"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STATUS TOAST BANNER FOR AUTH / OTP / SHEET FEEDBACK -->
+  <div id="portalToast" class="hidden max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-4">
+    <div id="portalToastInner" class="flex items-center justify-between gap-4 px-4 py-3 rounded-2xl border text-xs sm:text-sm font-medium bg-surface border-sky-500/40 text-sky-200">
+      <span id="portalToastMessage"></span>
+      <button type="button" onclick="hideToast()" class="text-slate-400 hover:text-white font-bold px-2">✕</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-10">
+
+    <!-- VIEW 1: PORTAL OVERVIEW & CORE SECTIONS -->
+    <section id="view-home" class="space-y-8">
+      <div class="rounded-3xl bg-surface border border-slate-700 p-6 sm:p-9 shadow-xl">
+        <div class="max-w-3xl space-y-4">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-semibold">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M12 8v8"></path>
+              <path d="M8 12h8"></path>
+            </svg>
+            Pan-India Medical & Emergency Portal
+          </span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+            Trusted <span class="text-accent">Hospitals, Doctors</span> & Emergency Care.
+          </h1>
+          <p style="color: #F1F5F9; font-size: 16px; font-weight: 500; line-height: 1.65;">
+            Quickly browse hospitals, nursing homes, specialized doctors, 24×7 ambulances, blood banks, medicine references, and the interactive India radar map from one place.
+          </p>
+
+          <!-- Global Quick Search -->
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <svg class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                id="globalSearchInput"
+                type="text"
+                onkeyup="handleGlobalSearch(event)"
+                placeholder="Search hospital, doctor, city, blood group, or medicine..."
+                class="w-full bg-base border border-slate-700 focus:border-accent rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition"
+              />
+            </div>
+            <button
+              onclick="openRoom('hospitals')"
+              class="bg-accent hover:bg-accentHover text-base font-heading font-bold px-6 py-3 rounded-2xl text-sm transition shrink-0"
+            >
+              Browse Directory
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 HEALTHCARE & EMERGENCY SECTIONS GRID -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            Healthcare & Emergency Sections
+          </h2>
+          <span class="text-xs px-3 py-1 rounded-full bg-surface border border-slate-700 text-slate-200">6 Sections</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Section 1: Hospitals & Nursing Homes -->
+          <div onclick="openRoom('hospitals')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-sky-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-accent flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                  <path d="M12 7v6"></path>
+                  <path d="M9 10h6"></path>
+                  <path d="M9 22v-4h6v4"></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-accent transition">1. Hospitals & Nursing Homes</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Large multispeciality hospitals & medium nursing homes with bed count, OPD timings & direct contacts.</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-accent">
+              <span>View Hospitals</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+
+          <!-- Section 2: Doctors Directory -->
+          <div onclick="openRoom('doctors')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-emerald-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"></path>
+                  <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"></path>
+                  <circle cx="20" cy="10" r="2"></circle>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-emerald-400 transition">2. Specialized Doctors</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Cardiologists, Gynecologists, Orthopedics, Oncologists, ENT & Homeopathic consultants.</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-emerald-400">
+              <span>View Doctors</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+
+          <!-- Section 3: 24x7 Ambulance Fleet -->
+          <div onclick="openRoom('ambulances')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-rose-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 17h4V5H2v12h3"></path>
+                  <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5"></path>
+                  <circle cx="7.5" cy="17.5" r="2.5"></circle>
+                  <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                  <path d="M7 9v4"></path>
+                  <path d="M5 11h4"></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-rose-400 transition">3. 24×7 Ambulance Fleet</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital-linked ALS/ICU ambulances & rapid trauma response numbers across major states.</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-rose-400">
+              <span>View Ambulances</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+
+          <!-- Section 4: Blood Banks -->
+          <div onclick="openRoom('blood')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-red-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-red-500/15 text-red-400 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition">4. Blood Banks & Donors</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Hospital blood centres & regional blood banks searchable by blood group (A+, O-, AB+ etc.).</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-red-400">
+              <span>View Blood Banks</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+
+          <!-- Section 5: Medicines Guide -->
+          <div onclick="openRoom('medicines')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-amber-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path>
+                  <path d="m8.5 8.5 7 7"></path>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-amber-400 transition">5. Standard & Advanced Medicines</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Common fever, cold, gastric, migraine & orthopedic medicine reference with dosage safety notes.</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-amber-400">
+              <span>View Medicines</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+
+          <!-- Section 6: Interactive India Radar Map -->
+          <div onclick="openRoom('map')" class="group cursor-pointer classy-panel rounded-3xl p-6 flex flex-col justify-between border-t-4 border-t-indigo-400">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <line x1="12" y1="2" x2="12" y2="6"></line>
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition">6. India Health Radar Map</h3>
+              <p style="color: #E2E8F0; font-size: 13px; line-height: 1.55;" class="mt-1.5">Interactive radar view of hospitals, ambulances & blood banks pinned across India.</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-700 flex items-center justify-between text-xs font-bold text-indigo-400">
+              <span>Launch Radar</span>
+              <span class="group-hover:translate-x-1 transition">→</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <!-- VIEW 2: DIRECTORY WORKSPACE (DYNAMIC CONTENT + FILTERS) -->
+    <section id="view-rooms" class="hidden space-y-6">
+      <div class="flex flex-wrap items-center gap-2 bg-surface p-2.5 rounded-2xl border border-slate-700">
+        <button onclick="openRoom('hospitals')" data-tab="hospitals" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Hospitals</button>
+        <button onclick="openRoom('doctors')" data-tab="doctors" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Doctors</button>
+        <button onclick="openRoom('ambulances')" data-tab="ambulances" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Ambulances</button>
+        <button onclick="openRoom('blood')" data-tab="blood" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Blood Banks</button>
+        <button onclick="openRoom('medicines')" data-tab="medicines" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">Medicines</button>
+        <button onclick="openRoom('map')" data-tab="map" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">India Radar Map</button>
+      </div>
+
+      <!-- Filter Bar -->
+      <div id="roomFilterBar" class="flex flex-col sm:flex-row gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
+        <input
+          id="roomSearchInput"
+          type="text"
+          oninput="renderActiveRoom()"
+          placeholder="Filter results by name, city, specialization, or blood group..."
+          class="flex-1 bg-base border border-slate-700 focus:border-accent rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 outline-none"
+        />
+        <select
+          id="stateFilterSelect"
+          onchange="renderActiveRoom()"
+          class="bg-base border border-slate-700 focus:border-accent rounded-xl px-4 py-2.5 text-sm text-white outline-none"
+        >
+          <option value="ALL">All States (India)</option>
+          <option value="West Bengal">West Bengal</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Maharashtra">Maharashtra</option>
+          <option value="Karnataka">Karnataka</option>
+          <option value="Tamil Nadu">Tamil Nadu</option>
+          <option value="Bihar">Bihar</option>
+          <option value="Uttar Pradesh">Uttar Pradesh</option>
+        </select>
+      </div>
+
+      <!-- Dynamic Cards Grid -->
+      <div id="roomContentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Interactive India Radar Map Container -->
+      <div id="indiaMapWrapper" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
+            <h3 class="font-bold text-white text-sm sm:text-base">India Medical & Emergency Radar</h3>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30">🏥 Hospitals</span>
+            <span class="px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30">🚑 Ambulances</span>
+            <span class="px-3 py-1 rounded-full bg-red-500/20 text-red-300 border border-red-500/30">🩸 Blood Banks</span>
+          </div>
+        </div>
+        <div id="indiaRadarMap" class="w-full h-[500px] rounded-3xl border border-slate-700 overflow-hidden z-10"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SINGLE RECORD DETAIL VIEW -->
+    <section id="view-bathroom" class="hidden">
+      <div class="max-w-3xl mx-auto bg-surface border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+        <button onclick="navigateTo('rooms')" class="inline-flex items-center gap-1.5 text-xs font-bold text-accent hover:underline">
+          ← Back to Directory
+        </button>
+        <div id="bathroomDetailContent" class="space-y-5"></div>
+      </div>
+    </section>
+
   </main>
 
+  <!-- ADMIN PANEL MODAL: PASSWORD-GATED + LIVE VIEW FROM AccMedForge_DB -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-4xl max-h-[88vh] overflow-y-auto bg-surface border border-slate-700 rounded-3xl p-6 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-700 pb-3">
+        <div>
+          <h3 class="text-xl font-bold text-white">ACC Med Forge — Admin Access</h3>
+          <p class="text-xs text-slate-300">Enter password to unlock live <code class="text-accent">AccMedForge_DB</code> (Users & AdminLogs)</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="adminRefreshBtn" type="button" onclick="refreshAdminData()" class="hidden bg-base hover:bg-slate-900 text-accent border border-accent/40 px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
+            ↻ Refresh Sheet Data
+          </button>
+          <button type="button" onclick="closeAdminModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
+        </div>
+      </div>
+
+      <!-- Password Gate (No ID field) -->
+      <form id="adminUnlockForm" onsubmit="handleAdminPasswordSubmit(event)" class="bg-base border border-slate-700 rounded-2xl p-4 sm:p-5 space-y-3 max-w-md">
+        <label for="adminPasswordInput" class="block text-xs font-bold uppercase tracking-wider text-accent">Admin Password</label>
+        <div class="relative">
+          <input
+            id="adminPasswordInput"
+            type="password"
+            required
+            placeholder="Enter Admin Password"
+            class="w-full bg-surface border border-slate-700 focus:border-accent rounded-xl pl-3.5 pr-11 py-2.5 text-sm text-white placeholder-slate-400 outline-none"
+          />
+          <button
+            type="button"
+            onclick="togglePasswordVisibility('adminPasswordInput', 'adminEyeIcon')"
+            aria-label="Toggle Admin Password Visibility"
+            class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-300 hover:text-accent p-1 transition"
+          >
+            <span id="adminEyeIcon">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </span>
+          </button>
+        </div>
+        <button id="adminUnlockBtn" type="submit" class="w-full bg-accent hover:bg-accentHover text-base font-heading font-bold py-2.5 rounded-xl text-sm transition">
+          🔓 Unlock Admin Panel
+        </button>
+      </form>
+
+      <div id="adminStatusBanner" class="text-xs text-slate-300 bg-base border border-slate-700 rounded-2xl px-4 py-2.5">
+        Locked. Enter password above to view sheet data.
+      </div>
+
+      <!-- Unlocked Sheet Content -->
+      <div id="adminUnlockedContent" class="hidden space-y-5">
+        <!-- Users Table -->
+        <div class="space-y-2">
+          <h4 class="text-sm font-bold text-sky-300">Users Sheet</h4>
+          <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
+            <table class="w-full text-left text-xs text-slate-200">
+              <thead class="bg-slate-800/90 text-slate-300">
+                <tr>
+                  <th class="px-3.5 py-2.5">Full_Name</th>
+                  <th class="px-3.5 py-2.5">Email</th>
+                  <th class="px-3.5 py-2.5">Phone</th>
+                  <th class="px-3.5 py-2.5">Created_At</th>
+                  <th class="px-3.5 py-2.5">Status</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersTableBody">
+                <tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No data loaded yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- AdminLogs Table -->
+        <div class="space-y-2">
+          <h4 class="text-sm font-bold text-emerald-300">AdminLogs Sheet</h4>
+          <div class="overflow-x-auto rounded-2xl border border-slate-700 bg-base">
+            <table class="w-full text-left text-xs text-slate-200">
+              <thead class="bg-slate-800/90 text-slate-300">
+                <tr>
+                  <th class="px-3.5 py-2.5">Timestamp</th>
+                  <th class="px-3.5 py-2.5">Action</th>
+                  <th class="px-3.5 py-2.5">Email</th>
+                  <th class="px-3.5 py-2.5">Details</th>
+                </tr>
+              </thead>
+              <tbody id="adminLogsTableBody">
+                <tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No logs loaded yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MEDICAL DISCLAIMER FOOTER -->
+  <footer class="bg-surface border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-300">
+        <p>© 2026 <strong class="text-white">ACC Med Forge</strong> (accmedforge.in). Informational & Emergency Directory.</p>
+        <p class="text-amber-300">Disclaimer: Medicine listings are for general reference only. Always consult a registered doctor before medication.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LOAD STRUCTURED MEDICAL DATA -->
+  <script src="/static/accmed-data.js"></script>
+
+  <!-- APPLICATION LOGIC -->
   <script>
+    const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec';
+    const OTP_SEND_ENDPOINT = '/api/send-otp';
+    const ADMIN_AUTH_ENDPOINT = '/api/admin-auth';
+    const SHEET_SYNC_ENDPOINT = '/api/sync-sheet';
+    const ADMIN_DATA_ENDPOINT = '/api/admin-data';
+    const WELCOME_CONFIG_ENDPOINT = '/api/welcome-config';
+
+    let currentView = 'home';
+    let currentRoom = 'hospitals';
+    let radarMapInstance = null;
+    let canvasRafId = null;
+
+    let pendingOtpCode = null;
+    let pendingSignUpRecord = null;
+    let adminAuthenticated = false;
+    let verifiedAdminPassword = '';
+
+    async function syncWelcomeBannerConfig() {
+      const textEl = document.getElementById('medforgeWelcomeBannerText');
+      if (!textEl) return;
+      try {
+        const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
+        if (resp.ok) {
+          const cfg = await resp.json();
+          if (cfg && cfg.banner_text) {
+            textEl.textContent = `${cfg.banner_text} 🙏`;
+          }
+        }
+      } catch (err) {}
+    }
+
+    function getIstTimestamp(dateObj = new Date()) {
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Kolkata',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+      }).formatToParts(dateObj);
+      const map = {};
+      parts.forEach(p => { map[p.type] = p.value; });
+      const ms = String(dateObj.getMilliseconds()).padStart(3, '0');
+      return `${map.year}-${map.month}-${map.day} ${map.hour}:${map.minute}:${map.second}.${ms} IST`;
+    }
+
     function updateLiveIstClock() {
-      const el = document.getElementById('liveIstClock');
-      if (!el) return;
-      const t = new Intl.DateTimeFormat('en-GB', {
+      const clockEl = document.getElementById('liveIstClock');
+      if (!clockEl) return;
+      const now = new Date();
+      const timeStr = new Intl.DateTimeFormat('en-GB', {
         timeZone: 'Asia/Kolkata',
         hour: '2-digit',
         minute: '2-digit',
         second: '2-digit',
         hour12: false
-      }).format(new Date());
-      el.textContent = `${t} IST`;
+      }).format(now);
+      clockEl.textContent = `${timeStr} IST`;
     }
-    setInterval(updateLiveIstClock, 1000);
-    updateLiveIstClock();
+
+    function showToast(message, tone = 'info') {
+      const wrap = document.getElementById('portalToast');
+      const inner = document.getElementById('portalToastInner');
+      const msg = document.getElementById('portalToastMessage');
+      msg.textContent = message;
+
+      if (tone === 'success') {
+        inner.className = 'flex items-center justify-between gap-4 px-4 py-3 rounded-2xl border text-xs sm:text-sm font-medium bg-emerald-950/80 border-emerald-500/40 text-emerald-200';
+      } else if (tone === 'error') {
+        inner.className = 'flex items-center justify-between gap-4 px-4 py-3 rounded-2xl border text-xs sm:text-sm font-medium bg-rose-950/80 border-rose-500/40 text-rose-200';
+      } else {
+        inner.className = 'flex items-center justify-between gap-4 px-4 py-3 rounded-2xl border text-xs sm:text-sm font-medium bg-surface border-sky-500/40 text-sky-200';
+      }
+      wrap.classList.remove('hidden');
+    }
+
+    function hideToast() {
+      document.getElementById('portalToast').classList.add('hidden');
+    }
+
+    function togglePasswordVisibility(inputId, iconWrapId) {
+      const input = document.getElementById(inputId);
+      const wrap = document.getElementById(iconWrapId);
+      if (!input || !wrap) return;
+
+      if (input.type === 'password') {
+        input.type = 'text';
+        wrap.innerHTML = `
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+            <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+            <line x1="1" y1="1" x2="23" y2="23"></line>
+          </svg>
+        `;
+      } else {
+        input.type = 'password';
+        wrap.innerHTML = `
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        `;
+      }
+    }
+
+    function setActiveAuthTab(mode) {
+      const tabUp = document.getElementById('blockTabSignUp');
+      const tabIn = document.getElementById('blockTabSignIn');
+      if (mode === 'signin') {
+        tabIn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold bg-emerald-400 text-slate-950 border border-emerald-300 transition';
+        tabUp.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
+        document.getElementById('cardMemberSignIn').classList.add('ring-2', 'ring-emerald-400/50');
+        document.getElementById('cardSignUpOtp').classList.remove('ring-2', 'ring-sky-400/50');
+      } else {
+        tabUp.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold bg-sky-500 text-slate-950 border border-sky-400 transition';
+        tabIn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-surface text-slate-200 border border-slate-600 hover:border-accent transition';
+        document.getElementById('cardSignUpOtp').classList.add('ring-2', 'ring-sky-400/50');
+        document.getElementById('cardMemberSignIn').classList.remove('ring-2', 'ring-emerald-400/50');
+      }
+    }
+
+    function openTopAuthDrawer(mode = 'signup') {
+      const drawer = document.getElementById('topAuthDrawer');
+      drawer.classList.remove('hidden');
+      setActiveAuthTab(mode);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (mode === 'signin') {
+        setTimeout(() => document.getElementById('signinEmail')?.focus(), 160);
+      } else {
+        setTimeout(() => document.getElementById('signupName')?.focus(), 160);
+      }
+    }
+
+    function closeTopAuthDrawer() {
+      document.getElementById('topAuthDrawer').classList.add('hidden');
+    }
+
+    function toggleTopAuthDrawer(mode = 'signup') {
+      const drawer = document.getElementById('topAuthDrawer');
+      if (!drawer.classList.contains('hidden')) {
+        closeTopAuthDrawer();
+      } else {
+        openTopAuthDrawer(mode);
+      }
+    }
+
+    function renderSessionBoxes() {
+      const guestBox = document.getElementById('guestSessionBox');
+      const memberBox = document.getElementById('activeMemberBox');
+      const headerBtn = document.getElementById('headerAuthBtn');
+      const headerChip = document.getElementById('headerLoggedInChip');
+      const headerChipEmail = document.getElementById('headerLoggedInEmail');
+      const raw = localStorage.getItem('accmed_user');
+
+      if (raw) {
+        try {
+          const user = JSON.parse(raw);
+          guestBox.classList.add('hidden');
+          memberBox.classList.remove('hidden');
+          memberBox.classList.add('flex');
+          document.getElementById('activeMemberHeading').textContent = `★ ACTIVE MEMBER (${(user.name || 'MEMBER').toUpperCase()})`;
+          document.getElementById('activeMemberEmail').textContent = `Logged In: ${user.email}`;
+
+          headerChip.classList.remove('hidden');
+          headerChip.classList.add('flex');
+          headerChipEmail.textContent = user.email;
+          headerBtn.textContent = 'Account';
+          return;
+        } catch (err) {
+          localStorage.removeItem('accmed_user');
+        }
+      }
+
+      memberBox.classList.add('hidden');
+      memberBox.classList.remove('flex');
+      guestBox.classList.remove('hidden');
+      headerChip.classList.add('hidden');
+      headerChip.classList.remove('flex');
+      headerBtn.textContent = 'Sign Up / Login';
+    }
+
+    function setStatusBox(elId, message, tone = 'info') {
+      const box = document.getElementById(elId);
+      box.textContent = message;
+      box.classList.remove('hidden');
+      if (tone === 'success') {
+        box.className = 'text-xs rounded-xl px-3.5 py-2.5 border bg-emerald-950/70 border-emerald-500/40 text-emerald-200';
+      } else if (tone === 'error') {
+        box.className = 'text-xs rounded-xl px-3.5 py-2.5 border bg-rose-950/70 border-rose-500/40 text-rose-200';
+      } else {
+        box.className = 'text-xs rounded-xl px-3.5 py-2.5 border bg-sky-950/70 border-sky-500/40 text-sky-200';
+      }
+    }
+
+    function clearStatusBox(elId) {
+      const box = document.getElementById(elId);
+      if (!box) return;
+      box.textContent = '';
+      box.classList.add('hidden');
+    }
+
+    async function postToAppsScript(payload) {
+      try {
+        const resp = await fetch(SHEET_SYNC_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (resp.ok) {
+          return await resp.json().catch(() => ({ ok: true }));
+        }
+      } catch (err) {}
+
+      await fetch(APPS_SCRIPT_WEB_APP_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      });
+      return { ok: true };
+    }
+
+    async function handleSignUpSendOtp(event) {
+      event.preventDefault();
+      const name = document.getElementById('signupName').value.trim();
+      const email = document.getElementById('signupEmail').value.trim();
+      const phone = document.getElementById('signupPhone').value.trim();
+      const password = document.getElementById('signupPassword').value;
+      const sendBtn = document.getElementById('sendOtpBtn');
+
+      const generatedOtp = String(Math.floor(100000 + Math.random() * 900000));
+      pendingOtpCode = generatedOtp;
+      pendingSignUpRecord = { name, email, phone, password };
+
+      sendBtn.disabled = true;
+      sendBtn.textContent = 'Sending OTP via Brevo...';
+      setStatusBox('signUpStatusBox', `Sending 6-digit verification OTP to ${email}...`, 'info');
+
+      try {
+        const resp = await fetch(OTP_SEND_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, phone, otp: generatedOtp })
+        });
+
+        if (resp.ok) {
+          const data = await resp.json().catch(() => ({}));
+          if (data.otp) {
+            pendingOtpCode = String(data.otp);
+          }
+          setStatusBox('signUpStatusBox', `OTP sent to ${email} via Brevo. Enter the 6-digit code and click Verify OTP.`, 'success');
+        } else {
+          setStatusBox('signUpStatusBox', `Backend /api/send-otp not wired yet. Local test OTP: ${pendingOtpCode}`, 'info');
+        }
+      } catch (err) {
+        setStatusBox('signUpStatusBox', `Backend not reachable in preview. Local test OTP: ${pendingOtpCode}`, 'info');
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = '✦ 1. Register & Send Verification OTP';
+      }
+    }
+
+    async function handleVerifyOtpAndRegister() {
+      const otpInput = document.getElementById('signupOtpInput').value.trim();
+      if (!pendingOtpCode || !pendingSignUpRecord) {
+        setStatusBox('signUpStatusBox', 'First fill details and click "1. Register & Send Verification OTP".', 'error');
+        return;
+      }
+      if (!otpInput || otpInput !== pendingOtpCode) {
+        setStatusBox('signUpStatusBox', 'OTP did not match. Please enter the valid 6-digit code.', 'error');
+        return;
+      }
+
+      const verifyBtn = document.getElementById('verifyOtpBtn');
+      verifyBtn.disabled = true;
+      verifyBtn.textContent = 'Activating...';
+
+      const createdAt = getIstTimestamp();
+      const { name, email, phone, password } = pendingSignUpRecord;
+
+      try {
+        await postToAppsScript({
+          action: 'signup',
+          full_name: name,
+          email,
+          phone,
+          password,
+          created_at: createdAt,
+          status: 'Verified'
+        });
+
+        await postToAppsScript({
+          action: 'log',
+          timestamp: createdAt,
+          log_action: 'SIGNUP_OTP_VERIFIED',
+          email,
+          details: `Account activated for ${name} (${phone})`
+        });
+
+        localStorage.setItem('accmed_user', JSON.stringify({
+          name,
+          email,
+          phone,
+          signedInAt: createdAt
+        }));
+
+        pendingOtpCode = null;
+        pendingSignUpRecord = null;
+        document.getElementById('signUpOtpForm').reset();
+        renderSessionBoxes();
+        clearStatusBox('signUpStatusBox');
+        clearStatusBox('signInStatusBox');
+        showToast(`Account activated & logged in as ${email}.`, 'success');
+      } catch (err) {
+        setStatusBox('signUpStatusBox', 'Error syncing account to Google Sheet.', 'error');
+      } finally {
+        verifyBtn.disabled = false;
+        verifyBtn.textContent = '🔑 2. Verify OTP & Activate Account';
+      }
+    }
+
+    async function handleMemberSignIn(event) {
+      event.preventDefault();
+      const email = document.getElementById('signinEmail').value.trim();
+      const password = document.getElementById('signinPassword').value;
+      const nowIst = getIstTimestamp();
+      const displayName = email.split('@')[0];
+
+      try {
+        await postToAppsScript({
+          action: 'login',
+          timestamp: nowIst,
+          log_action: 'MEMBER_SIGN_IN',
+          email,
+          passwordProvided: Boolean(password),
+          details: `Member signed in: ${email}`
+        });
+
+        localStorage.setItem('accmed_user', JSON.stringify({
+          name: displayName,
+          email,
+          signedInAt: nowIst
+        }));
+
+        document.getElementById('memberSignInForm').reset();
+        renderSessionBoxes();
+        clearStatusBox('signInStatusBox');
+        clearStatusBox('signUpStatusBox');
+        showToast(`Signed in as ${email}.`, 'success');
+      } catch (err) {
+        setStatusBox('signInStatusBox', 'Could not log member sign-in.', 'error');
+      }
+    }
+
+    async function handleSignOut() {
+      const raw = localStorage.getItem('accmed_user');
+      let email = 'guest@accmedforge.in';
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (parsed.email) email = parsed.email;
+        } catch (err) {}
+      }
+
+      const nowIst = getIstTimestamp();
+      localStorage.removeItem('accmed_user');
+      renderSessionBoxes();
+      clearStatusBox('signInStatusBox');
+      clearStatusBox('signUpStatusBox');
+
+      try {
+        await postToAppsScript({
+          action: 'logout',
+          timestamp: nowIst,
+          log_action: 'LOG_OUT',
+          email,
+          details: `Member logged out: ${email}`
+        });
+      } catch (err) {}
+
+      showToast(`Logged out (${email}).`, 'info');
+    }
+
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+      const formEl = document.getElementById('adminUnlockForm');
+      const unlockedEl = document.getElementById('adminUnlockedContent');
+      const refreshBtn = document.getElementById('adminRefreshBtn');
+      const statusEl = document.getElementById('adminStatusBanner');
+
+      if (adminAuthenticated) {
+        formEl.classList.add('hidden');
+        unlockedEl.classList.remove('hidden');
+        refreshBtn.classList.remove('hidden');
+        refreshAdminData();
+      } else {
+        formEl.classList.remove('hidden');
+        unlockedEl.classList.add('hidden');
+        refreshBtn.classList.add('hidden');
+        statusEl.textContent = 'Locked. Enter password above to view sheet data.';
+        setTimeout(() => document.getElementById('adminPasswordInput')?.focus(), 120);
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+      const passInput = document.getElementById('adminPasswordInput');
+      if (passInput) passInput.value = '';
+    }
+
+    async function handleAdminPasswordSubmit(event) {
+      event.preventDefault();
+      const passInput = document.getElementById('adminPasswordInput');
+      const unlockBtn = document.getElementById('adminUnlockBtn');
+      const statusEl = document.getElementById('adminStatusBanner');
+      const password = passInput.value;
+
+      if (!password) return;
+
+      unlockBtn.disabled = true;
+      unlockBtn.textContent = 'Verifying...';
+      statusEl.textContent = 'Verifying admin password...';
+
+      try {
+        const resp = await fetch(ADMIN_AUTH_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password })
+        });
+
+        const data = await resp.json().catch(() => ({}));
+        if (resp.ok && data.authorized) {
+          adminAuthenticated = true;
+          verifiedAdminPassword = password;
+          passInput.value = '';
+          document.getElementById('adminUnlockForm').classList.add('hidden');
+          document.getElementById('adminUnlockedContent').classList.remove('hidden');
+          document.getElementById('adminRefreshBtn').classList.remove('hidden');
+          statusEl.textContent = 'Admin unlocked. Fetching latest Users and AdminLogs...';
+          await refreshAdminData();
+        } else {
+          statusEl.textContent = data.message || 'Invalid password. Access denied.';
+          showToast('Invalid admin password.', 'error');
+        }
+      } catch (err) {
+        statusEl.textContent = 'Could not verify admin password with backend.';
+        showToast('Backend auth check failed.', 'error');
+      } finally {
+        unlockBtn.disabled = false;
+        unlockBtn.textContent = '🔓 Unlock Admin Panel';
+      }
+    }
+
+    function renderAdminTables(data) {
+      const statusEl = document.getElementById('adminStatusBanner');
+      const usersBody = document.getElementById('adminUsersTableBody');
+      const logsBody = document.getElementById('adminLogsTableBody');
+
+      const users = Array.isArray(data.users) ? data.users : [];
+      const logs = Array.isArray(data.logs) ? data.logs : [];
+
+      if (users.length === 0) {
+        usersBody.innerHTML = `<tr><td colspan="5" class="px-3.5 py-4 text-center text-slate-400">No user rows found yet.</td></tr>`;
+      } else {
+        usersBody.innerHTML = users.map(u => `
+          <tr class="border-t border-slate-800">
+            <td class="px-3.5 py-2">${u.Full_Name || u.full_name || ''}</td>
+            <td class="px-3.5 py-2 text-sky-300">${u.Email || u.email || ''}</td>
+            <td class="px-3.5 py-2">${u.Phone || u.phone || ''}</td>
+            <td class="px-3.5 py-2 text-slate-400">${u.Created_At || u.created_at || ''}</td>
+            <td class="px-3.5 py-2 text-emerald-300">${u.Status || u.status || ''}</td>
+          </tr>
+        `).join('');
+      }
+
+      if (logs.length === 0) {
+        logsBody.innerHTML = `<tr><td colspan="4" class="px-3.5 py-4 text-center text-slate-400">No admin logs found yet.</td></tr>`;
+      } else {
+        logsBody.innerHTML = logs.slice().reverse().map(l => `
+          <tr class="border-t border-slate-800">
+            <td class="px-3.5 py-2 text-slate-400">${l.Timestamp || l.timestamp || ''}</td>
+            <td class="px-3.5 py-2 font-semibold text-amber-300">${l.Action || l.log_action || l.action || ''}</td>
+            <td class="px-3.5 py-2 text-sky-300">${l.Email || l.email || ''}</td>
+            <td class="px-3.5 py-2">${l.Details || l.details || ''}</td>
+          </tr>
+        `).join('');
+      }
+
+      statusEl.textContent = `Synced: ${users.length} Users and ${logs.length} AdminLogs loaded from AccMedForge_DB.`;
+    }
+
+    async function refreshAdminData() {
+      if (!adminAuthenticated) return;
+      const statusEl = document.getElementById('adminStatusBanner');
+      statusEl.textContent = 'Fetching latest Users and AdminLogs from AccMedForge_DB...';
+
+      try {
+        const backendRes = await fetch(ADMIN_DATA_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: verifiedAdminPassword })
+        });
+        if (backendRes.ok) {
+          const backendData = await backendRes.json();
+          if (backendData && (backendData.users || backendData.logs)) {
+            renderAdminTables(backendData);
+            return;
+          }
+        }
+      } catch (err) {}
+
+      try {
+        const res = await fetch(`${APPS_SCRIPT_WEB_APP_URL}?action=admin_data`);
+        const data = await res.json();
+        renderAdminTables(data);
+      } catch (err) {
+        statusEl.textContent = 'Could not read JSON directly from Apps Script endpoint. Check Apps Script doGet(e) & deployment access.';
+      }
+    }
+
+    const SECTION_DOOR_THEMES = {
+      hospitals: {
+        label: 'HOSPITALS & NURSING HOMES',
+        color: '#38BDF8',
+        dark: '#0B253A',
+        style: 'double-wing',
+        objectType: 'hospital-cross'
+      },
+      doctors: {
+        label: 'SPECIALIZED DOCTORS',
+        color: '#34D399',
+        dark: '#092E24',
+        style: 'double-wing',
+        objectType: 'stethoscope-badge'
+      },
+      ambulances: {
+        label: '24×7 AMBULANCE FLEET',
+        color: '#FB7185',
+        dark: '#360D19',
+        style: 'double-wing',
+        objectType: 'ambulance-van'
+      },
+      blood: {
+        label: 'BLOOD BANKS & DONORS',
+        color: '#F87171',
+        dark: '#350D12',
+        style: 'double-wing',
+        objectType: 'blood-drop'
+      },
+      medicines: {
+        label: 'MEDICINES & PHARMACY',
+        color: '#FBBF24',
+        dark: '#332407',
+        style: 'double-wing',
+        objectType: 'capsule-pill'
+      },
+      map: {
+        label: 'INDIA HEALTH RADAR MAP',
+        color: '#818CF8',
+        dark: '#171A3D',
+        style: 'radar-iris',
+        objectType: 'radar-pin'
+      },
+      bathroom: {
+        label: 'PROFILE DETAIL VIEW',
+        color: '#38BDF8',
+        dark: '#0B253A',
+        style: 'double-wing',
+        objectType: 'favicon-mark'
+      },
+      home: {
+        label: '',
+        color: '#38BDF8',
+        dark: '#0F172A',
+        style: 'double-wing',
+        objectType: 'favicon-mark'
+      }
+    };
+
+    function drawDoorPanel(ctx, x, y, w, h, theme, sideLabel) {
+      ctx.save();
+      const grad = ctx.createLinearGradient(x, y, x + w, y + h);
+      grad.addColorStop(0, theme.dark);
+      grad.addColorStop(1, '#0F172A');
+      ctx.fillStyle = grad;
+      ctx.fillRect(x, y, w, h);
+
+      ctx.strokeStyle = theme.color;
+      ctx.lineWidth = 3;
+      ctx.strokeRect(x + 6, y + 6, Math.max(w - 12, 0), Math.max(h - 12, 0));
+
+      if (w > 60 && h > 90) {
+        ctx.strokeStyle = theme.color + '66';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(x + 22, y + 28, w - 44, h - 56);
+
+        ctx.fillStyle = theme.color;
+        const handleX = sideLabel === 'L' ? x + w - 18 : x + 14;
+        ctx.fillRect(handleX, y + h / 2 - 18, 4, 36);
+      }
+      ctx.restore();
+    }
+
+    function drawSectionObject(ctx, cx, cy, scale, t, theme) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+
+      const type = theme.objectType;
+
+      const glow = ctx.createRadialGradient(0, 0, 10, 0, 0, 118);
+      glow.addColorStop(0, theme.color + '44');
+      glow.addColorStop(1, theme.color + '00');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(0, 0, 118, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = '#0F172A';
+      ctx.strokeStyle = theme.color;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.roundRect(-64, -64, 128, 128, 26);
+      ctx.fill();
+      ctx.stroke();
+
+      if (type === 'favicon-mark') {
+        const favImg = document.getElementById('faviconPreloadImg');
+        if (favImg && favImg.complete && favImg.naturalWidth > 0) {
+          ctx.drawImage(favImg, -46, -46, 92, 92);
+        } else {
+          ctx.strokeStyle = '#38BDF8';
+          ctx.lineWidth = 5;
+          ctx.beginPath();
+          ctx.arc(-8, 4, 18, 0, Math.PI * 1.35);
+          ctx.stroke();
+
+          ctx.fillStyle = '#EF4444';
+          ctx.font = '800 38px "Plus Jakarta Sans", Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('F', 14, 2);
+        }
+      } else if (type === 'hospital-cross') {
+        ctx.fillStyle = theme.color;
+        ctx.fillRect(-8, -26, 16, 52);
+        ctx.fillRect(-26, -8, 52, 16);
+      } else if (type === 'stethoscope-badge') {
+        ctx.strokeStyle = theme.color;
+        ctx.lineWidth = 5;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.arc(0, -10, 18, 0, Math.PI, false);
+        ctx.lineTo(-18, -24);
+        ctx.moveTo(18, -10);
+        ctx.lineTo(18, -24);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(0, 8);
+        ctx.lineTo(0, 20);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(0, 26, 7, 0, Math.PI * 2);
+        ctx.stroke();
+      } else if (type === 'ambulance-van') {
+        const driveOffset = (t - 0.5) * 18;
+        ctx.save();
+        ctx.translate(driveOffset, 0);
+
+        const sirenOn = Math.floor(t * 16) % 2 === 0;
+        ctx.fillStyle = sirenOn ? '#EF4444' : '#38BDF8';
+        ctx.beginPath();
+        ctx.arc(-6, -24, 7, Math.PI, 0, false);
+        ctx.fill();
+
+        ctx.fillStyle = '#F8FAFC';
+        ctx.beginPath();
+        ctx.roundRect(-42, -17, 62, 32, 7);
+        ctx.fill();
+
+        ctx.fillStyle = '#E2E8F0';
+        ctx.beginPath();
+        ctx.roundRect(16, -7, 24, 22, [0, 8, 6, 0]);
+        ctx.fill();
+
+        ctx.fillStyle = '#0F172A';
+        ctx.fillRect(21, -3, 13, 10);
+
+        ctx.fillStyle = '#EF4444';
+        ctx.fillRect(-42, 4, 82, 4);
+        ctx.fillRect(-20, -11, 5, 13);
+        ctx.fillRect(-24, -7, 13, 5);
+
+        ctx.fillStyle = '#0F172A';
+        ctx.beginPath();
+        ctx.arc(-24, 17, 7, 0, Math.PI * 2);
+        ctx.arc(24, 17, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.strokeStyle = theme.color;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(-24, 17, 3, 0, Math.PI * 2);
+        ctx.arc(24, 17, 3, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.restore();
+      } else if (type === 'blood-drop') {
+        ctx.fillStyle = theme.color;
+        ctx.beginPath();
+        ctx.moveTo(0, -32);
+        ctx.bezierCurveTo(28, -2, 28, 28, 0, 32);
+        ctx.bezierCurveTo(-28, 28, -28, -2, 0, -32);
+        ctx.closePath();
+        ctx.fill();
+      } else if (type === 'capsule-pill') {
+        ctx.save();
+        ctx.rotate(-Math.PI / 4);
+        ctx.strokeStyle = theme.color;
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.roundRect(-34, -15, 68, 30, 15);
+        ctx.stroke();
+
+        ctx.fillStyle = theme.color;
+        ctx.beginPath();
+        ctx.roundRect(-32, -13, 32, 26, [13, 0, 0, 13]);
+        ctx.fill();
+        ctx.restore();
+      } else if (type === 'radar-pin') {
+        ctx.strokeStyle = theme.color;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 0, 28, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.fillStyle = theme.color;
+        ctx.beginPath();
+        ctx.arc(0, 0, 10, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      if (theme.label) {
+        ctx.font = '700 12px "Plus Jakarta Sans", Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#F8FAFC';
+        ctx.fillText(theme.label, 0, 88);
+      }
+
+      ctx.restore();
+    }
+
+    function playEntryCanvasAnimation(mode = 'hospitals') {
+      const canvas = document.getElementById('entryAnimationCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      canvas.style.zIndex = '70';
+      canvas.style.display = 'block';
+
+      if (canvasRafId) {
+        cancelAnimationFrame(canvasRafId);
+        canvasRafId = null;
+      }
+
+      const theme = SECTION_DOOR_THEMES[mode] || SECTION_DOOR_THEMES.hospitals;
+      const startTime = performance.now();
+      const duration = 820;
+
+      function frame(now) {
+        const rawT = (now - startTime) / duration;
+        const t = Math.min(Math.max(rawT, 0), 1);
+        const openProgress = t < 0.25
+          ? (t / 0.25) * 0.06
+          : 0.06 + 0.94 * (1 - Math.pow(1 - (t - 0.25) / 0.75, 3));
+
+        const w = canvas.width;
+        const h = canvas.height;
+        ctx.clearRect(0, 0, w, h);
+
+        const doorAlpha = t > 0.78 ? Math.max(0, 1 - (t - 0.78) / 0.22) : 1;
+        ctx.save();
+        ctx.globalAlpha = doorAlpha;
+
+        if (theme.style === 'radar-iris') {
+          const cx = w / 2;
+          const cy = h / 2;
+          const maxR = Math.hypot(cx, cy) + 40;
+          const holeR = maxR * openProgress;
+          ctx.fillStyle = theme.dark;
+          ctx.beginPath();
+          ctx.rect(0, 0, w, h);
+          ctx.arc(cx, cy, Math.max(holeR, 0), 0, Math.PI * 2, true);
+          ctx.fill();
+
+          ctx.strokeStyle = theme.color;
+          ctx.lineWidth = 4;
+          ctx.beginPath();
+          ctx.arc(cx, cy, Math.max(holeR, 4), 0, Math.PI * 2);
+          ctx.stroke();
+        } else {
+          const halfW = w / 2;
+          const slide = halfW * openProgress * 1.06;
+          drawDoorPanel(ctx, -slide, 0, halfW, h, theme, 'L');
+          drawDoorPanel(ctx, halfW + slide, 0, halfW, h, theme, 'R');
+        }
+        ctx.restore();
+
+        if (t > 0.12 && t < 0.92) {
+          const objPhase = (t - 0.12) / 0.80;
+          const scale = objPhase < 0.35
+            ? 0.55 + (objPhase / 0.35) * 0.52
+            : 1.07 - ((objPhase - 0.35) / 0.65) * 0.22;
+          const objAlpha = objPhase > 0.72 ? Math.max(0, 1 - (objPhase - 0.72) / 0.28) : Math.min(1, objPhase * 4);
+          ctx.save();
+          ctx.globalAlpha = objAlpha;
+          drawSectionObject(ctx, w / 2, h / 2, scale, t, theme);
+          ctx.restore();
+        }
+
+        if (rawT < 1) {
+          canvasRafId = requestAnimationFrame(frame);
+        } else {
+          ctx.clearRect(0, 0, w, h);
+          canvas.style.display = 'none';
+          canvasRafId = null;
+        }
+      }
+
+      canvasRafId = requestAnimationFrame(frame);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateLiveIstClock();
+      setInterval(updateLiveIstClock, 1000);
+      localStorage.removeItem('accmed_user');
+      closeTopAuthDrawer();
+      renderSessionBoxes();
+      setActiveAuthTab('signup');
+      populateStateDropdownFromData();
+      syncWelcomeBannerConfig();
+    });
+
+    window.addEventListener('resize', () => {
+      const canvas = document.getElementById('entryAnimationCanvas');
+      if (canvas && canvas.style.display !== 'none') {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+    });
+
+    function toggleLogoAudio() {
+      const video = document.getElementById('brandLogoVideo');
+      const wrap = document.getElementById('audioIconWrap');
+      video.currentTime = 0;
+      if (video.muted) {
+        video.muted = false;
+        video.play();
+        wrap.innerHTML = `
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        `;
+      } else {
+        video.muted = true;
+        video.play();
+        wrap.innerHTML = `
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        `;
+      }
+    }
+
+    function navigateTo(view, label = '') {
+      currentView = view;
+      document.getElementById('view-home').classList.add('hidden');
+      document.getElementById('view-rooms').classList.add('hidden');
+      document.getElementById('view-bathroom').classList.add('hidden');
+
+      const crumbRoomWrap = document.getElementById('crumbRoomWrap');
+      const crumbBathWrap = document.getElementById('crumbBathWrap');
+
+      if (view === 'home') {
+        document.getElementById('view-home').classList.remove('hidden');
+        crumbRoomWrap.classList.add('hidden');
+        crumbRoomWrap.classList.remove('flex');
+        crumbBathWrap.classList.add('hidden');
+        crumbBathWrap.classList.remove('flex');
+      } else if (view === 'rooms') {
+        document.getElementById('view-rooms').classList.remove('hidden');
+        playEntryCanvasAnimation(currentRoom);
+        crumbRoomWrap.classList.remove('hidden');
+        crumbRoomWrap.classList.add('flex');
+        document.getElementById('crumbRoomBtn').textContent = capitalize(currentRoom);
+        crumbBathWrap.classList.add('hidden');
+        crumbBathWrap.classList.remove('flex');
+      } else if (view === 'bathroom') {
+        document.getElementById('view-bathroom').classList.remove('hidden');
+        playEntryCanvasAnimation('bathroom');
+        crumbRoomWrap.classList.remove('hidden');
+        crumbRoomWrap.classList.add('flex');
+        crumbBathWrap.classList.remove('hidden');
+        crumbBathWrap.classList.add('flex');
+        document.getElementById('crumbBathLabel').textContent = label || 'Details';
+      }
+    }
+
+    let renderRoomTimerId = null;
+
+    function openRoom(roomName) {
+      currentRoom = roomName;
+      navigateTo('rooms');
+
+      document.querySelectorAll('.room-tab').forEach(btn => {
+        if (btn.dataset.tab === roomName) {
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent text-base shadow transition';
+        } else {
+          btn.className = 'room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-700/80 transition';
+        }
+      });
+
+      const mapWrap = document.getElementById('indiaMapWrapper');
+      const grid = document.getElementById('roomContentGrid');
+      const filterBar = document.getElementById('roomFilterBar');
+
+      if (renderRoomTimerId) {
+        clearTimeout(renderRoomTimerId);
+        renderRoomTimerId = null;
+      }
+
+      if (roomName === 'map') {
+        grid.classList.add('hidden');
+        filterBar.classList.add('hidden');
+        mapWrap.classList.remove('hidden');
+        setTimeout(initIndiaRadarMap, 120);
+      } else {
+        mapWrap.classList.add('hidden');
+        grid.classList.remove('hidden');
+        filterBar.classList.remove('hidden');
+        const delayMs = (roomName === 'hospitals' || roomName === 'doctors') ? 420 : 0;
+        if (delayMs > 0) {
+          grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-10 text-slate-300 text-sm">Loading directory...</div>`;
+          renderRoomTimerId = setTimeout(() => {
+            renderRoomTimerId = null;
+            renderActiveRoom();
+          }, delayMs);
+        } else {
+          renderActiveRoom();
+        }
+      }
+    }
+
+    function handleGlobalSearch(e) {
+      const q = e.target.value.trim();
+      if (e.key === 'Enter' && q.length > 0) {
+        document.getElementById('roomSearchInput').value = q;
+        openRoom('hospitals');
+      }
+    }
+
+    function populateStateDropdownFromData() {
+      const select = document.getElementById('stateFilterSelect');
+      if (!select) return;
+      const prevVal = select.value || 'ALL';
+      const data = window.ACCMED_DATA || {};
+      const stateSet = new Set();
+      ['hospitals', 'ambulances', 'bloodBanks'].forEach(key => {
+        (data[key] || []).forEach(item => {
+          if (item && item.state && String(item.state).trim()) {
+            stateSet.add(String(item.state).trim());
+          }
+        });
+      });
+      const states = Array.from(stateSet).sort((a, b) => a.localeCompare(b));
+      select.innerHTML = '<option value="ALL">All States (India)</option>';
+      states.forEach(st => {
+        const opt = document.createElement('option');
+        opt.value = st;
+        opt.textContent = st;
+        select.appendChild(opt);
+      });
+      if (prevVal === 'ALL' || states.includes(prevVal)) {
+        select.value = prevVal;
+      } else {
+        select.value = 'ALL';
+      }
+    }
+
+    function renderActiveRoom() {
+      populateStateDropdownFromData();
+      const data = window.ACCMED_DATA || {};
+      const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
+      const stateVal = document.getElementById('stateFilterSelect').value;
+      const grid = document.getElementById('roomContentGrid');
+      grid.innerHTML = '';
+
+      if (currentRoom === 'hospitals') {
+        const items = (data.hospitals || []).filter(h =>
+          (stateVal === 'ALL' || (h.state || '').trim() === stateVal) &&
+          (
+            String(h.name || '').toLowerCase().includes(query) ||
+            String(h.city || '').toLowerCase().includes(query) ||
+            String(h.state || '').toLowerCase().includes(query) ||
+            String(h.type || '').toLowerCase().includes(query) ||
+            String(h.bedOccupancy || '').toLowerCase().includes(query)
+          )
+        );
+        items.forEach(h => {
+          const occLabel = h.bedOccupancy || (h.beds ? `${h.beds} Beds` : 'Not specified');
+          grid.innerHTML += `
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type || 'Hospital'} • ${h.size || 'Standard'}</span>
+                  <span class="text-xs text-slate-200 font-semibold">${h.beds ?? '—'} Beds</span>
+                </div>
+                <h3 class="text-lg font-bold text-white">${h.name || 'Unnamed Hospital'}</h3>
+                <p class="text-xs text-slate-300 mt-1">${h.city || ''}${h.city && h.state ? ', ' : ''}${h.state || ''}</p>
+                <div class="mt-2.5 flex flex-wrap items-center gap-2">
+                  <span class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-sky-500/10 text-sky-300 border border-sky-500/25">🛏️ ${occLabel}</span>
+                </div>
+                <p class="text-xs text-emerald-300 mt-2.5">🕒 ${h.hours || 'Not Found'}</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
+                ${h.phone && h.phone !== 'Not Found' ? `<a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${h.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${h.phone || 'Not Found'}</span>`}
+                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'doctors') {
+        const items = (data.doctors || []).filter(d => {
+          const stateMatch = stateVal === 'ALL' || (d.chamber && String(d.chamber).toLowerCase().includes(stateVal.toLowerCase()));
+          const textMatch =
+            String(d.name || '').toLowerCase().includes(query) ||
+            String(d.specialization || '').toLowerCase().includes(query) ||
+            String(d.chamber || '').toLowerCase().includes(query) ||
+            String(d.system || '').toLowerCase().includes(query);
+          return stateMatch && textMatch;
+        });
+        items.forEach(d => {
+          grid.innerHTML += `
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system || 'General'}</span>
+                  <span class="text-xs font-semibold text-accent">${d.specialization || ''}</span>
+                </div>
+                <h3 class="text-lg font-bold text-white">${d.name || 'Doctor'}</h3>
+                <p class="text-xs text-slate-300 mt-1">📍 ${d.chamber || ''}</p>
+                <p class="text-xs text-slate-200 mt-2.5">🕒 ${d.hours || 'Not Found'}</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                ${d.phone && d.phone !== 'Not Found' ? `<a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${d.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${d.phone || 'Not Found'}</span>`}
+                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'ambulances') {
+        const items = (data.ambulances || []).filter(a =>
+          (stateVal === 'ALL' || (a.state || '').trim() === stateVal) &&
+          (
+            String(a.serviceName || '').toLowerCase().includes(query) ||
+            String(a.city || '').toLowerCase().includes(query) ||
+            String(a.state || '').toLowerCase().includes(query) ||
+            String(a.hospital || '').toLowerCase().includes(query)
+          )
+        );
+        items.forEach(a => {
+          grid.innerHTML += `
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
+                <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName || 'Ambulance'}</h3>
+                <p class="text-xs text-slate-300 mt-1">🏥 ${a.hospital || ''} (${a.city || ''}${a.city && a.state ? ', ' : ''}${a.state || ''})</p>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                ${a.phone && a.phone !== 'Not Found' ? `<a href="tel:${a.phone}" class="text-xs font-bold text-white bg-rose-600 hover:bg-rose-500 px-3.5 py-2 rounded-xl transition">🚑 Call ${a.phone}</a>` : `<span class="text-xs text-slate-400">🚑 ${a.phone || 'Not Found'}</span>`}
+                ${a.website && a.website !== 'Not Found' ? `<a href="${a.website}" target="_blank" class="text-xs text-accent hover:underline">Portal ↗</a>` : `<span class="text-xs text-slate-500">No portal link</span>`}
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'blood') {
+        const items = (data.bloodBanks || []).filter(b =>
+          (stateVal === 'ALL' || (b.state || '').trim() === stateVal) &&
+          (
+            String(b.name || '').toLowerCase().includes(query) ||
+            String(b.city || '').toLowerCase().includes(query) ||
+            String(b.state || '').toLowerCase().includes(query) ||
+            (Array.isArray(b.groups) ? b.groups.join(' ') : '').toLowerCase().includes(query)
+          )
+        );
+        items.forEach(b => {
+          const groups = Array.isArray(b.groups) ? b.groups : [];
+          const badges = groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
+          grid.innerHTML += `
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">${b.name || 'Blood Bank'}</h3>
+                <p class="text-xs text-slate-300 mt-1">${b.affiliation || ''} • ${b.city || ''}${b.city && b.state ? ', ' : ''}${b.state || ''}</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">${badges}</div>
+              </div>
+              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+                ${b.phone && b.phone !== 'Not Found' ? `<a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${b.phone}</a>` : `<span class="text-xs text-slate-400">🩸 ${b.phone || 'Not Found'}</span>`}
+                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">View Details →</button>
+              </div>
+            </div>`;
+        });
+      } else if (currentRoom === 'medicines') {
+        const items = (data.medicines || []).filter(m =>
+          String(m.name || '').toLowerCase().includes(query) ||
+          String(m.category || '').toLowerCase().includes(query) ||
+          String(m.usage || '').toLowerCase().includes(query) ||
+          String(m.tier || '').toLowerCase().includes(query)
+        );
+        items.forEach(m => {
+          grid.innerHTML += `
+            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier || 'Standard'} Care</span>
+                  <span class="text-xs text-slate-300">${m.category || ''}</span>
+                </div>
+                <h3 class="text-base font-bold text-white">${m.name || 'Medicine'}</h3>
+                <p class="text-xs text-slate-200 mt-2">${m.usage || ''}</p>
+              </div>
+              <p class="text-[11px] text-amber-300 bg-base p-2.5 rounded-2xl border border-slate-700">⚠️ ${m.note || ''}</p>
+            </div>`;
+        });
+      }
+
+      if (grid.innerHTML === '') {
+        grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
+      }
+    }
+
+    function openBathroomDetail(type, item) {
+      navigateTo('bathroom', item.name || item.serviceName);
+      const box = document.getElementById('bathroomDetailContent');
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-accent/15 text-accent border border-accent/30">${type} Profile</span>
+          <span class="text-xs text-slate-300">${capitalize(currentRoom)} Directory</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${item.name || item.serviceName}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base border border-slate-700 p-5 rounded-2xl text-sm">
+          ${item.city ? `<div><span class="text-slate-400 block text-xs">Location</span><strong class="text-white">${item.city}, ${item.state}</strong></div>` : ''}
+          ${item.beds ? `<div><span class="text-slate-400 block text-xs">Capacity</span><strong class="text-white">${item.beds} Beds (${item.size || 'Standard'})${item.bedOccupancy ? ' • ' + item.bedOccupancy : ''}</strong></div>` : ''}
+          ${item.specialization ? `<div><span class="text-slate-400 block text-xs">Specialization</span><strong class="text-white">${item.specialization} (${item.system})</strong></div>` : ''}
+          ${item.chamber ? `<div><span class="text-slate-400 block text-xs">Chamber</span><strong class="text-white">${item.chamber}</strong></div>` : ''}
+          ${item.hours ? `<div><span class="text-slate-400 block text-xs">Timings</span><strong class="text-white">${item.hours}</strong></div>` : ''}
+          ${item.phone ? `<div><span class="text-slate-400 block text-xs">Direct Helpline</span><strong class="text-accent">${item.phone}</strong></div>` : ''}
+        </div>
+        <div class="flex flex-wrap gap-3 pt-1">
+          ${item.phone ? `<a href="tel:${item.phone}" class="bg-accent hover:bg-accentHover text-base font-bold px-5 py-2.5 rounded-2xl text-sm shadow-md">📞 Call Now</a>` : ''}
+          ${item.website ? `<a href="${item.website}" target="_blank" class="bg-base hover:bg-slate-900 text-white font-semibold px-5 py-2.5 rounded-2xl text-sm border border-slate-700">🌐 Official Website ↗</a>` : ''}
+        </div>
+      `;
+    }
+
+    function initIndiaRadarMap() {
+      if (!radarMapInstance) {
+        radarMapInstance = L.map('indiaRadarMap').setView([22.5937, 82.9629], 5);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap | ACC Med Forge Radar',
+          className: 'dark-map-tiles'
+        }).addTo(radarMapInstance);
+
+        const data = window.ACCMED_DATA || {};
+        (data.hospitals || []).forEach(h => {
+          L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
+        });
+
+        (data.ambulances || []).forEach(a => {
+          L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
+        });
+
+        (data.bloodBanks || []).forEach(b => {
+          L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
+            .addTo(radarMapInstance)
+            .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${b.groups.join(', ')}<br/>📞 ${b.phone}`);
+        });
+      } else {
+        radarMapInstance.invalidateSize();
+      }
+    }
+
+    function capitalize(str) {
+      return str.charAt(0).toUpperCase() + str.slice(1);
+    }
   </script>
 </body>
 </html>
