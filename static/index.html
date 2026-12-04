@@ -988,20 +988,16 @@
       if (!overlay || !imgEl) return;
 
       let durationMs = 4200;
-      scheduleWelcomeAutoDismiss(durationMs);
 
-      const handleReady = async () => {
-        if (welcomeStageTriggered) return;
+      // Start rising & showing the welcome stage immediately so the animation never gets skipped
+      revealWelcomeStageOnce(durationMs);
+
+      imgEl.onload = async () => {
         if (typeof imgEl.decode === 'function') {
           try {
             await imgEl.decode();
           } catch (e) {}
         }
-        revealWelcomeStageOnce(durationMs);
-      };
-
-      imgEl.onload = () => {
-        handleReady();
       };
 
       imgEl.onerror = () => {
@@ -1012,25 +1008,9 @@
           imgEl.dataset.altTried = '1';
           imgEl.src = WELCOME_DOCTOR_BLOB_ALT_URL;
         } else {
-          // Image unavailable: skip overlay cleanly without stalling or showing a broken/floating banner
-          dismissWelcomeOverlay();
+          imgEl.style.display = 'none';
         }
       };
-
-      // Quick fallback so slow external image fetch never leaves overlay blank
-      welcomeStageTimerId = setTimeout(() => {
-        if (!welcomeStageTriggered) {
-          if (imgEl.complete && imgEl.naturalWidth > 0) {
-            revealWelcomeStageOnce(durationMs);
-          } else {
-            dismissWelcomeOverlay();
-          }
-        }
-      }, 650);
-
-      if (imgEl.complete && imgEl.naturalWidth > 0) {
-        handleReady();
-      }
 
       try {
         const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
@@ -1041,9 +1021,7 @@
           }
           if (cfg && typeof cfg.duration_ms === 'number' && cfg.duration_ms >= 1500) {
             durationMs = cfg.duration_ms;
-            if (welcomeStageTriggered) {
-              scheduleWelcomeAutoDismiss(durationMs);
-            }
+            scheduleWelcomeAutoDismiss(durationMs);
           }
         }
       } catch (err) {}
