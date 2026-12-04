@@ -114,7 +114,28 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* Pranām Welcome Scene Overlay (Smooth rise from bottom -> stay -> smooth fade; no heavy blur lag) */
+    /* Pranām Welcome Scene Overlay: Immediate visible backdrop + smooth bottom-up keyframe rise */
+    @keyframes welcomeOverlayIn {
+      0% { opacity: 0.72; }
+      100% { opacity: 1; }
+    }
+    @keyframes welcomeDoctorRiseUp {
+      0% {
+        transform: translate3d(0, 120px, 0);
+      }
+      100% {
+        transform: translate3d(0, 0, 0);
+      }
+    }
+    @keyframes welcomeBannerRiseUp {
+      0% {
+        transform: translate3d(0, 85px, 0);
+      }
+      100% {
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
     #medforgeWelcomeOverlay {
       position: fixed;
       inset: 0;
@@ -124,19 +145,14 @@
       align-items: center;
       justify-content: center;
       padding: 1.5rem;
-      background: radial-gradient(circle at 50% 45%, rgba(15, 23, 42, 0.90), rgba(2, 6, 23, 0.96));
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      background: radial-gradient(circle at 50% 45%, rgba(15, 23, 42, 0.92), rgba(2, 6, 23, 0.97));
+      animation: welcomeOverlayIn 0.35s linear forwards;
       will-change: opacity;
-    }
-    #medforgeWelcomeOverlay.welcome-visible {
-      opacity: 1;
-      visibility: visible;
     }
     #medforgeWelcomeOverlay.welcome-fade-out {
       opacity: 0 !important;
       pointer-events: none;
+      animation: none !important;
       transition: opacity 0.45s ease-out;
     }
 
@@ -146,34 +162,21 @@
       max-width: 90vw;
       object-fit: contain;
       display: block;
-      opacity: 0;
-      transform: translate3d(0, 72px, 0) scale(0.96);
-      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.55s ease-out;
+      animation: welcomeDoctorRiseUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
       filter: drop-shadow(0 16px 34px rgba(2, 6, 23, 0.85));
-      will-change: transform, opacity;
+      will-change: transform;
     }
     .welcome-badge-pill {
       margin-top: 0.9rem;
-      opacity: 0;
-      transform: translate3d(0, 44px, 0) scale(0.96);
-      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.08s, opacity 0.55s ease-out 0.08s;
-      will-change: transform, opacity;
-    }
-
-    #medforgeWelcomeOverlay.welcome-rise-active .doctor-welcome-img {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
-    }
-    #medforgeWelcomeOverlay.welcome-rise-active .welcome-badge-pill {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
+      animation: welcomeBannerRiseUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+      will-change: transform;
     }
 
     #medforgeWelcomeOverlay.welcome-fade-out .doctor-welcome-img,
     #medforgeWelcomeOverlay.welcome-fade-out .welcome-badge-pill {
+      animation: none !important;
       opacity: 0;
-      transform: translate3d(0, -16px, 0) scale(0.99);
-      transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+      transition: opacity 0.4s ease-out;
     }
 
     /* Section Door + Object Canvas Overlay (For directory sections & map) */
@@ -223,7 +226,7 @@
       src="https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true"
       alt="Welcome to ACC Med Forge Doctor Model"
       class="doctor-welcome-img select-none"
-      decoding="async"
+      decoding="sync"
     />
     <div class="welcome-badge-pill inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-slate-900/95 border border-sky-400/50 shadow-2xl">
       <span id="medforgeWelcomeBannerText" class="font-heading font-extrabold text-base sm:text-xl text-white tracking-wide">
@@ -914,16 +917,13 @@
 
     const WELCOME_DOCTOR_BLOB_URL = 'https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
     const WELCOME_DOCTOR_BLOB_ALT_URL = 'https://github.com/amabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
-    const DEFAULT_WELCOME_BANNER = 'Welcome to ACC Med Forge! 🙏';
 
     let currentView = 'home';
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
     let canvasRafId = null;
-    let welcomeRiseTimeoutId = null;
     let welcomeFadeTimeoutId = null;
     let welcomeHideTimeoutId = null;
-    let welcomeRiseStarted = false;
 
     let pendingOtpCode = null;
     let pendingSignUpRecord = null;
@@ -931,10 +931,6 @@
     let verifiedAdminPassword = '';
 
     function clearWelcomeTimers() {
-      if (welcomeRiseTimeoutId) {
-        clearTimeout(welcomeRiseTimeoutId);
-        welcomeRiseTimeoutId = null;
-      }
       if (welcomeFadeTimeoutId) {
         clearTimeout(welcomeFadeTimeoutId);
         welcomeFadeTimeoutId = null;
@@ -956,24 +952,13 @@
       }, 450);
     }
 
-    function startWelcomeRiseSequence(durationMs = 4500) {
-      const overlay = document.getElementById('medforgeWelcomeOverlay');
-      if (!overlay || welcomeRiseStarted) return;
-      welcomeRiseStarted = true;
+    function scheduleWelcomeAutoDismiss(durationMs = 4500) {
       clearWelcomeTimers();
-
-      overlay.classList.add('welcome-visible');
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          overlay.classList.add('welcome-rise-active');
-        });
-      });
-
       const fadeStartMs = Math.max(1200, durationMs - 450);
       welcomeFadeTimeoutId = setTimeout(() => {
-        overlay.classList.add('welcome-fade-out');
+        const overlay = document.getElementById('medforgeWelcomeOverlay');
+        if (overlay) overlay.classList.add('welcome-fade-out');
       }, fadeStartMs);
-
       welcomeHideTimeoutId = setTimeout(() => {
         dismissWelcomeOverlay();
       }, durationMs);
@@ -986,35 +971,7 @@
       if (!overlay || !imgEl) return;
 
       let durationMs = 4500;
-      let targetUrl = WELCOME_DOCTOR_BLOB_URL;
-
-      try {
-        const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
-        if (resp.ok) {
-          const cfg = await resp.json();
-          if (cfg && cfg.image_url) targetUrl = cfg.image_url;
-          if (cfg && cfg.banner_text && textEl) {
-            textEl.textContent = `${cfg.banner_text} 🙏`;
-          }
-          if (cfg && typeof cfg.duration_ms === 'number' && cfg.duration_ms >= 1500) {
-            durationMs = cfg.duration_ms;
-          }
-        }
-      } catch (err) {}
-
-      const triggerWhenReady = async () => {
-        if (welcomeRiseStarted) return;
-        if (typeof imgEl.decode === 'function') {
-          try {
-            await imgEl.decode();
-          } catch (e) {}
-        }
-        startWelcomeRiseSequence(durationMs);
-      };
-
-      imgEl.onload = () => {
-        triggerWhenReady();
-      };
+      scheduleWelcomeAutoDismiss(durationMs);
 
       imgEl.onerror = () => {
         if (!imgEl.dataset.altTried) {
@@ -1023,24 +980,28 @@
         } else if (!imgEl.dataset.fallbackApplied) {
           imgEl.dataset.fallbackApplied = '1';
           imgEl.src = '/static/medforge-doctor-welcome.png';
-        } else {
-          startWelcomeRiseSequence(durationMs);
         }
       };
 
-      const normalizedUrl = targetUrl.includes('?') ? targetUrl : `${targetUrl}?raw=true`;
-      if (imgEl.getAttribute('src') !== normalizedUrl) {
-        imgEl.src = normalizedUrl;
-      }
-
-      if (imgEl.complete && imgEl.naturalWidth > 0) {
-        triggerWhenReady();
-      } else {
-        // Fallback so fresh slow network connections never stall or jump abruptly
-        welcomeRiseTimeoutId = setTimeout(() => {
-          startWelcomeRiseSequence(durationMs);
-        }, 700);
-      }
+      try {
+        const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
+        if (resp.ok) {
+          const cfg = await resp.json();
+          if (cfg && cfg.banner_text && textEl) {
+            textEl.textContent = `${cfg.banner_text} 🙏`;
+          }
+          if (cfg && typeof cfg.duration_ms === 'number' && cfg.duration_ms >= 1500) {
+            durationMs = cfg.duration_ms;
+            scheduleWelcomeAutoDismiss(durationMs);
+          }
+          if (cfg && cfg.image_url) {
+            const normalizedUrl = cfg.image_url.includes('?') ? cfg.image_url : `${cfg.image_url}?raw=true`;
+            if (imgEl.getAttribute('src') !== normalizedUrl) {
+              imgEl.src = normalizedUrl;
+            }
+          }
+        }
+      } catch (err) {}
     }
 
     function getIstTimestamp(dateObj = new Date()) {
@@ -1857,7 +1818,6 @@
       renderSessionBoxes();
       setActiveAuthTab('signup');
       populateStateDropdownFromData();
-      // Only show the Pranām welcome overlay on initial load; keep door/gate canvas off during Pranām
       initWelcomeSceneOverlay();
     });
 
