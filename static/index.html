@@ -114,22 +114,10 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* Pranām Welcome Scene Overlay: Immediate visible backdrop + smooth bottom-up keyframe rise */
-    @keyframes welcomeOverlayIn {
-      0% { opacity: 0.72; }
-      100% { opacity: 1; }
-    }
-    @keyframes welcomeDoctorRiseUp {
+    /* Pranām Welcome Scene Overlay (Synced Quick Rise -> Stay -> Smooth Fade) */
+    @keyframes welcomeSyncedRise {
       0% {
-        transform: translate3d(0, 120px, 0);
-      }
-      100% {
-        transform: translate3d(0, 0, 0);
-      }
-    }
-    @keyframes welcomeBannerRiseUp {
-      0% {
-        transform: translate3d(0, 85px, 0);
+        transform: translate3d(0, 95px, 0);
       }
       100% {
         transform: translate3d(0, 0, 0);
@@ -146,14 +134,28 @@
       justify-content: center;
       padding: 1.5rem;
       background: radial-gradient(circle at 50% 45%, rgba(15, 23, 42, 0.92), rgba(2, 6, 23, 0.97));
-      animation: welcomeOverlayIn 0.35s linear forwards;
+      opacity: 1;
+      transition: opacity 0.4s ease-out;
       will-change: opacity;
     }
     #medforgeWelcomeOverlay.welcome-fade-out {
       opacity: 0 !important;
       pointer-events: none;
-      animation: none !important;
-      transition: opacity 0.45s ease-out;
+    }
+
+    .welcome-scene-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: translate3d(0, 95px, 0);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease-out;
+      will-change: transform, opacity;
+    }
+    #medforgeWelcomeOverlay.welcome-stage-ready .welcome-scene-stage {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
     }
 
     .doctor-welcome-img {
@@ -162,21 +164,10 @@
       max-width: 90vw;
       object-fit: contain;
       display: block;
-      animation: welcomeDoctorRiseUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
       filter: drop-shadow(0 16px 34px rgba(2, 6, 23, 0.85));
-      will-change: transform;
     }
     .welcome-badge-pill {
       margin-top: 0.9rem;
-      animation: welcomeBannerRiseUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
-      will-change: transform;
-    }
-
-    #medforgeWelcomeOverlay.welcome-fade-out .doctor-welcome-img,
-    #medforgeWelcomeOverlay.welcome-fade-out .welcome-badge-pill {
-      animation: none !important;
-      opacity: 0;
-      transition: opacity 0.4s ease-out;
     }
 
     /* Section Door + Object Canvas Overlay (For directory sections & map) */
@@ -221,17 +212,19 @@
 
   <!-- DOCTOR PRANAM WELCOME SCENE OVERLAY (NO DOOR / GATE OVERLAY) -->
   <div id="medforgeWelcomeOverlay" onclick="dismissWelcomeOverlay()" title="Click anywhere to continue">
-    <img
-      id="medforgeWelcomeDoctorImg"
-      src="https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true"
-      alt="Welcome to ACC Med Forge Doctor Model"
-      class="doctor-welcome-img select-none"
-      decoding="sync"
-    />
-    <div class="welcome-badge-pill inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-slate-900/95 border border-sky-400/50 shadow-2xl">
-      <span id="medforgeWelcomeBannerText" class="font-heading font-extrabold text-base sm:text-xl text-white tracking-wide">
-        Welcome to ACC Med Forge! 🙏
-      </span>
+    <div id="medforgeWelcomeStage" class="welcome-scene-stage">
+      <img
+        id="medforgeWelcomeDoctorImg"
+        src="/static/medforge-doctor-welcome.png"
+        alt="Welcome to ACC Med Forge Doctor Model"
+        class="doctor-welcome-img select-none"
+        decoding="async"
+      />
+      <div class="welcome-badge-pill inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-slate-900/95 border border-sky-400/50 shadow-2xl">
+        <span id="medforgeWelcomeBannerText" class="font-heading font-extrabold text-base sm:text-xl text-white tracking-wide">
+          Welcome to ACC Med Forge! 🙏
+        </span>
+      </div>
     </div>
   </div>
 
@@ -915,6 +908,7 @@
     const ADMIN_DATA_ENDPOINT = '/api/admin-data';
     const WELCOME_CONFIG_ENDPOINT = '/api/welcome-config';
 
+    const WELCOME_DOCTOR_LOCAL_URL = '/static/medforge-doctor-welcome.png';
     const WELCOME_DOCTOR_BLOB_URL = 'https://github.com/arnabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
     const WELCOME_DOCTOR_BLOB_ALT_URL = 'https://github.com/amabchaudhuriaiedits89/accmedforge/blob/main/medforge-doctor-welcome.png?raw=true';
 
@@ -922,8 +916,10 @@
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
     let canvasRafId = null;
+    let welcomeStageTimerId = null;
     let welcomeFadeTimeoutId = null;
     let welcomeHideTimeoutId = null;
+    let welcomeStageTriggered = false;
 
     let pendingOtpCode = null;
     let pendingSignUpRecord = null;
@@ -931,6 +927,10 @@
     let verifiedAdminPassword = '';
 
     function clearWelcomeTimers() {
+      if (welcomeStageTimerId) {
+        clearTimeout(welcomeStageTimerId);
+        welcomeStageTimerId = null;
+      }
       if (welcomeFadeTimeoutId) {
         clearTimeout(welcomeFadeTimeoutId);
         welcomeFadeTimeoutId = null;
@@ -949,12 +949,13 @@
       welcomeHideTimeoutId = setTimeout(() => {
         overlay.style.display = 'none';
         overlay.remove();
-      }, 450);
+      }, 400);
     }
 
-    function scheduleWelcomeAutoDismiss(durationMs = 4500) {
-      clearWelcomeTimers();
-      const fadeStartMs = Math.max(1200, durationMs - 450);
+    function scheduleWelcomeAutoDismiss(durationMs = 4200) {
+      if (welcomeFadeTimeoutId) clearTimeout(welcomeFadeTimeoutId);
+      if (welcomeHideTimeoutId) clearTimeout(welcomeHideTimeoutId);
+      const fadeStartMs = Math.max(1100, durationMs - 400);
       welcomeFadeTimeoutId = setTimeout(() => {
         const overlay = document.getElementById('medforgeWelcomeOverlay');
         if (overlay) overlay.classList.add('welcome-fade-out');
@@ -964,24 +965,72 @@
       }, durationMs);
     }
 
+    function revealWelcomeStageOnce(durationMs = 4200) {
+      const overlay = document.getElementById('medforgeWelcomeOverlay');
+      if (!overlay || welcomeStageTriggered) return;
+      welcomeStageTriggered = true;
+      if (welcomeStageTimerId) {
+        clearTimeout(welcomeStageTimerId);
+        welcomeStageTimerId = null;
+      }
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          overlay.classList.add('welcome-stage-ready');
+        });
+      });
+      scheduleWelcomeAutoDismiss(durationMs);
+    }
+
     async function initWelcomeSceneOverlay() {
       const overlay = document.getElementById('medforgeWelcomeOverlay');
       const imgEl = document.getElementById('medforgeWelcomeDoctorImg');
       const textEl = document.getElementById('medforgeWelcomeBannerText');
       if (!overlay || !imgEl) return;
 
-      let durationMs = 4500;
+      let durationMs = 4200;
       scheduleWelcomeAutoDismiss(durationMs);
 
+      const handleReady = async () => {
+        if (welcomeStageTriggered) return;
+        if (typeof imgEl.decode === 'function') {
+          try {
+            await imgEl.decode();
+          } catch (e) {}
+        }
+        revealWelcomeStageOnce(durationMs);
+      };
+
+      imgEl.onload = () => {
+        handleReady();
+      };
+
       imgEl.onerror = () => {
-        if (!imgEl.dataset.altTried) {
+        if (!imgEl.dataset.githubTried) {
+          imgEl.dataset.githubTried = '1';
+          imgEl.src = WELCOME_DOCTOR_BLOB_URL;
+        } else if (!imgEl.dataset.altTried) {
           imgEl.dataset.altTried = '1';
           imgEl.src = WELCOME_DOCTOR_BLOB_ALT_URL;
-        } else if (!imgEl.dataset.fallbackApplied) {
-          imgEl.dataset.fallbackApplied = '1';
-          imgEl.src = '/static/medforge-doctor-welcome.png';
+        } else {
+          // Image unavailable: skip overlay cleanly without stalling or showing a broken/floating banner
+          dismissWelcomeOverlay();
         }
       };
+
+      // Quick fallback so slow external image fetch never leaves overlay blank
+      welcomeStageTimerId = setTimeout(() => {
+        if (!welcomeStageTriggered) {
+          if (imgEl.complete && imgEl.naturalWidth > 0) {
+            revealWelcomeStageOnce(durationMs);
+          } else {
+            dismissWelcomeOverlay();
+          }
+        }
+      }, 650);
+
+      if (imgEl.complete && imgEl.naturalWidth > 0) {
+        handleReady();
+      }
 
       try {
         const resp = await fetch(WELCOME_CONFIG_ENDPOINT);
@@ -992,12 +1041,8 @@
           }
           if (cfg && typeof cfg.duration_ms === 'number' && cfg.duration_ms >= 1500) {
             durationMs = cfg.duration_ms;
-            scheduleWelcomeAutoDismiss(durationMs);
-          }
-          if (cfg && cfg.image_url) {
-            const normalizedUrl = cfg.image_url.includes('?') ? cfg.image_url : `${cfg.image_url}?raw=true`;
-            if (imgEl.getAttribute('src') !== normalizedUrl) {
-              imgEl.src = normalizedUrl;
+            if (welcomeStageTriggered) {
+              scheduleWelcomeAutoDismiss(durationMs);
             }
           }
         }
