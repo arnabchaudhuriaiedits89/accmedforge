@@ -6,15 +6,12 @@
   <title>ACC Med Forge | India's Unified Medical & Emergency Portal</title>
   <meta name="description" content="Find Large & Medium Hospitals, Nursing Homes, Specialized Doctors, 24x7 Ambulances, Blood Banks & Medicines across India." />
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="/static/favicon.png" />
 
-  <!-- Google Fonts: Plus Jakarta Sans, Inter & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -37,7 +34,6 @@
     };
   </script>
 
-  <!-- Leaflet CSS & JS for Interactive India Map -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
@@ -62,7 +58,6 @@
       letter-spacing: 0.02em;
     }
 
-    /* High-Contrast Classy Surface */
     .classy-panel {
       background-color: #1E293B;
       border: 1px solid #334155;
@@ -75,7 +70,6 @@
       box-shadow: 0 16px 32px -12px rgba(56, 189, 248, 0.16);
     }
 
-    /* Gentle Whole-Box Heartbeat ("ধক ধক") for Stethoscope + F Box */
     @keyframes boxHeartbeatSlow {
       0% { transform: scale(1); }
       15% { transform: scale(1.07); }
@@ -94,7 +88,6 @@
       mix-blend-mode: screen;
     }
 
-    /* Discreet Admin Dot beside Logo */
     .admin-dot {
       width: 11px;
       height: 11px;
@@ -114,7 +107,7 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* Smooth Rise -> Hold -> Fade-Out Welcome Overlay (AstroForge Logic) */
+    /* AstroForge Welcome Overlay */
     #welcome-avatar-overlay {
       position: fixed;
       top: 0;
@@ -187,7 +180,6 @@
       }
     }
 
-    /* Section Door + Object Canvas Overlay (For directory sections & map) */
     #entryAnimationCanvas {
       position: fixed;
       inset: 0;
@@ -198,7 +190,6 @@
       display: none;
     }
 
-    /* Top Auth Drawer Smooth Slide */
     @keyframes topDrawerDrop {
       0% {
         opacity: 0;
@@ -213,13 +204,11 @@
       animation: topDrawerDrop 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #0F172A; }
     ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #38BDF8; }
 
-    /* High-Legibility Dark Map Tiles */
     .dark-map-tiles {
       filter: invert(100%) hue-rotate(180deg) brightness(94%) contrast(94%);
     }
@@ -227,7 +216,7 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- WELCOME DOCTOR OVERLAY (SMOOTH RISE -> STAY -> FADE OUT) -->
+  <!-- WELCOME AVATAR OVERLAY -->
   <div id="welcome-avatar-overlay">
     <div class="avatar-box">
       <img
