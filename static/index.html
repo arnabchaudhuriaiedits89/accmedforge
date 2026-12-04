@@ -234,8 +234,8 @@
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Slow Heartbeat Stethoscope+F Box + Larger Left-Pulled Logo + Admin Dot -->
-      <div class="flex items-center gap-1">
+      <!-- Left: Slow Heartbeat Stethoscope+F Box + Pulled-Left Larger Logo + Admin Dot -->
+      <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
           onclick="navigateTo('home')"
@@ -249,13 +249,13 @@
           />
         </div>
 
-        <div class="flex flex-col -ml-2 sm:-ml-4">
+        <div class="flex flex-col -ml-10 sm:-ml-16 md:-ml-20">
           <div class="flex items-center gap-1">
             <div onclick="navigateTo('home')" class="cursor-pointer relative inline-flex items-end pt-4">
               <img
                 src="/static/logo.png"
                 alt="ACC Med Forge Logo"
-                class="w-56 sm:w-64 md:w-72 h-12 sm:h-15 object-contain rounded-lg blend-screen"
+                class="w-64 sm:w-80 md:w-96 h-13 sm:h-16 object-contain object-left rounded-lg blend-screen"
               />
 
               <video
@@ -273,7 +273,7 @@
                 type="button"
                 onclick="event.stopPropagation(); toggleLogoAudio();"
                 title="Toggle Logo Audio (Restarts from 0:00)"
-                class="ml-1.5 mb-0.5 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
+                class="ml-1 mb-0.5 bg-surface/95 hover:bg-accent hover:text-base text-accent border border-accent/40 rounded-lg p-1.5 transition shrink-0"
               >
                 <span id="audioIconWrap">
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -293,7 +293,7 @@
               class="admin-dot shrink-0"
             ></button>
           </div>
-          <p class="text-xs text-slate-300 mt-1 pl-2 sm:pl-4">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
+          <p class="text-xs text-slate-300 mt-1 pl-10 sm:pl-16 md:pl-20">Hospitals • Doctors • 24×7 Ambulance • Blood Bank • Medicines</p>
         </div>
       </div>
 
