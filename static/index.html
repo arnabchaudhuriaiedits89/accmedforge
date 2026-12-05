@@ -761,6 +761,18 @@
 
       <div id="roomContentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
 
+      <div id="loadMoreWrapper" class="hidden flex-col items-center justify-center gap-2.5 pt-2">
+        <p id="loadMoreCounter" class="text-xs text-slate-400 font-medium"></p>
+        <button
+          id="loadMoreBtn"
+          type="button"
+          onclick="loadMoreRoomItems()"
+          class="bg-accent hover:bg-accentHover text-base font-heading font-bold px-6 py-2.5 rounded-2xl text-sm shadow-md transition"
+        >
+          Load More (+50)
+        </button>
+      </div>
+
       <div id="indiaMapWrapper" class="hidden space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
           <div class="flex items-center gap-2">
@@ -1834,6 +1846,8 @@
       if (roomName === 'map') {
         grid.classList.add('hidden');
         filterBar.classList.add('hidden');
+        const lmWrap = document.getElementById('loadMoreWrapper');
+        if (lmWrap) { lmWrap.classList.add('hidden'); lmWrap.classList.remove('flex'); }
         mapWrap.classList.remove('hidden');
         setTimeout(initIndiaRadarMap, 120);
       } else {
@@ -1889,16 +1903,150 @@
       }
     }
 
+    const ITEMS_PER_PAGE = 50;
+    let filteredRoomItems = [];
+    let renderedRoomCount = 0;
+
+    function buildRoomCardHTML(roomType, item) {
+      if (roomType === 'hospitals') {
+        const occLabel = item.bedOccupancy || (item.beds ? `${item.beds} Beds` : 'Not specified');
+        const safeJson = JSON.stringify(item).replace(/'/g, "&apos;");
+        return `
+          <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${item.type || 'Hospital'} • ${item.size || 'Standard'}</span>
+                <span class="text-xs text-slate-200 font-semibold">${item.beds ?? '—'} Beds</span>
+              </div>
+              <h3 class="text-lg font-bold text-white">${item.name || 'Unnamed Hospital'}</h3>
+              <p class="text-xs text-slate-300 mt-1">${item.city || ''}${item.city && item.state ? ', ' : ''}${item.state || ''}</p>
+              <div class="mt-2.5 flex flex-wrap items-center gap-2">
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-sky-500/10 text-sky-300 border border-sky-500/25">🛏️ ${occLabel}</span>
+              </div>
+              <p class="text-xs text-emerald-300 mt-2.5">🕒 ${item.hours || 'Not Found'}</p>
+            </div>
+            <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
+              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${item.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${item.phone || 'Not Found'}</span>`}
+              <button onclick='openBathroomDetail("hospital", ${safeJson})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
+            </div>
+          </div>`;
+      } else if (roomType === 'doctors') {
+        const safeJson = JSON.stringify(item).replace(/'/g, "&apos;");
+        return `
+          <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${item.system || 'General'}</span>
+                <span class="text-xs font-semibold text-accent">${item.specialization || ''}</span>
+              </div>
+              <h3 class="text-lg font-bold text-white">${item.name || 'Doctor'}</h3>
+              <p class="text-xs text-slate-300 mt-1">📍 ${item.chamber || ''}</p>
+              <p class="text-xs text-slate-200 mt-2.5">🕒 ${item.hours || 'Not Found'}</p>
+            </div>
+            <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${item.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${item.phone || 'Not Found'}</span>`}
+              <button onclick='openBathroomDetail("doctor", ${safeJson})' class="text-xs font-bold text-emerald-400 hover:underline">View Details →</button>
+            </div>
+          </div>`;
+      } else if (roomType === 'ambulances') {
+        return `
+          <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
+              <h3 class="text-lg font-bold text-white mt-2.5">${item.serviceName || 'Ambulance'}</h3>
+              <p class="text-xs text-slate-300 mt-1">🏥 ${item.hospital || ''} (${item.city || ''}${item.city && item.state ? ', ' : ''}${item.state || ''})</p>
+            </div>
+            <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-bold text-white bg-rose-600 hover:bg-rose-500 px-3.5 py-2 rounded-xl transition">🚑 Call ${item.phone}</a>` : `<span class="text-xs text-slate-400">🚑 ${item.phone || 'Not Found'}</span>`}
+              ${item.website && item.website !== 'Not Found' ? `<a href="${item.website}" target="_blank" class="text-xs text-accent hover:underline">Portal ↗</a>` : `<span class="text-xs text-slate-500">No portal link</span>`}
+            </div>
+          </div>`;
+      } else if (roomType === 'blood') {
+        const groups = Array.isArray(item.groups) ? item.groups : [];
+        const badges = groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
+        const safeJson = JSON.stringify(item).replace(/'/g, "&apos;");
+        return `
+          <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-lg font-bold text-white">${item.name || 'Blood Bank'}</h3>
+              <p class="text-xs text-slate-300 mt-1">${item.affiliation || ''} • ${item.city || ''}${item.city && item.state ? ', ' : ''}${item.state || ''}</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">${badges}</div>
+            </div>
+            <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
+              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${item.phone}</a>` : `<span class="text-xs text-slate-400">🩸 ${item.phone || 'Not Found'}</span>`}
+              <button onclick='openBathroomDetail("blood", ${safeJson})' class="text-xs font-bold text-red-400 hover:underline">View Details →</button>
+            </div>
+          </div>`;
+      } else if (roomType === 'medicines') {
+        return `
+          <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${item.tier || 'Standard'} Care</span>
+                <span class="text-xs text-slate-300">${item.category || ''}</span>
+              </div>
+              <h3 class="text-base font-bold text-white">${item.name || 'Medicine'}</h3>
+              <p class="text-xs text-slate-200 mt-2">${item.usage || ''}</p>
+            </div>
+            <p class="text-[11px] text-amber-300 bg-base p-2.5 rounded-2xl border border-slate-700">⚠️ ${item.note || ''}</p>
+          </div>`;
+      }
+      return '';
+    }
+
+    function updateLoadMoreControls() {
+      const wrap = document.getElementById('loadMoreWrapper');
+      const counter = document.getElementById('loadMoreCounter');
+      const btn = document.getElementById('loadMoreBtn');
+      if (!wrap || !counter || !btn) return;
+
+      const total = filteredRoomItems.length;
+      if (total === 0 || currentRoom === 'map') {
+        wrap.classList.add('hidden');
+        wrap.classList.remove('flex');
+        return;
+      }
+
+      wrap.classList.remove('hidden');
+      wrap.classList.add('flex');
+      counter.textContent = `Showing ${renderedRoomCount} of ${total} records`;
+
+      const remaining = total - renderedRoomCount;
+      if (remaining > 0) {
+        const nextBatch = Math.min(ITEMS_PER_PAGE, remaining);
+        btn.textContent = `Load More (+${nextBatch})`;
+        btn.classList.remove('hidden');
+      } else {
+        btn.classList.add('hidden');
+      }
+    }
+
+    function loadMoreRoomItems() {
+      const grid = document.getElementById('roomContentGrid');
+      const nextSlice = filteredRoomItems.slice(renderedRoomCount, renderedRoomCount + ITEMS_PER_PAGE);
+      if (nextSlice.length === 0) return;
+
+      const chunkHtml = nextSlice.map(item => buildRoomCardHTML(currentRoom, item)).join('');
+      grid.insertAdjacentHTML('beforeend', chunkHtml);
+      renderedRoomCount += nextSlice.length;
+      updateLoadMoreControls();
+    }
+
     function renderActiveRoom() {
-      populateStateDropdownFromData();
+      const selectEl = document.getElementById('stateFilterSelect');
+      if (selectEl && selectEl.options.length <= 8) {
+        populateStateDropdownFromData();
+      }
       const data = window.ACCMED_DATA || {};
       const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
-      const stateVal = document.getElementById('stateFilterSelect').value;
+      const stateVal = selectEl ? selectEl.value : 'ALL';
       const grid = document.getElementById('roomContentGrid');
       grid.innerHTML = '';
+      filteredRoomItems = [];
+      renderedRoomCount = 0;
 
       if (currentRoom === 'hospitals') {
-        const items = (data.hospitals || []).filter(h =>
+        filteredRoomItems = (data.hospitals || []).filter(h =>
           (stateVal === 'ALL' || (h.state || '').trim() === stateVal) &&
           (
             String(h.name || '').toLowerCase().includes(query) ||
@@ -1908,30 +2056,8 @@
             String(h.bedOccupancy || '').toLowerCase().includes(query)
           )
         );
-        items.forEach(h => {
-          const occLabel = h.bedOccupancy || (h.beds ? `${h.beds} Beds` : 'Not specified');
-          grid.innerHTML += `
-            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2.5">
-                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${h.type || 'Hospital'} • ${h.size || 'Standard'}</span>
-                  <span class="text-xs text-slate-200 font-semibold">${h.beds ?? '—'} Beds</span>
-                </div>
-                <h3 class="text-lg font-bold text-white">${h.name || 'Unnamed Hospital'}</h3>
-                <p class="text-xs text-slate-300 mt-1">${h.city || ''}${h.city && h.state ? ', ' : ''}${h.state || ''}</p>
-                <div class="mt-2.5 flex flex-wrap items-center gap-2">
-                  <span class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-sky-500/10 text-sky-300 border border-sky-500/25">🛏️ ${occLabel}</span>
-                </div>
-                <p class="text-xs text-emerald-300 mt-2.5">🕒 ${h.hours || 'Not Found'}</p>
-              </div>
-              <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
-                ${h.phone && h.phone !== 'Not Found' ? `<a href="tel:${h.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${h.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${h.phone || 'Not Found'}</span>`}
-                <button onclick='openBathroomDetail("hospital", ${JSON.stringify(h).replace(/'/g, "&apos;")})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
-              </div>
-            </div>`;
-        });
       } else if (currentRoom === 'doctors') {
-        const items = (data.doctors || []).filter(d => {
+        filteredRoomItems = (data.doctors || []).filter(d => {
           const stateMatch = stateVal === 'ALL' || (d.chamber && String(d.chamber).toLowerCase().includes(stateVal.toLowerCase()));
           const textMatch =
             String(d.name || '').toLowerCase().includes(query) ||
@@ -1940,26 +2066,8 @@
             String(d.system || '').toLowerCase().includes(query);
           return stateMatch && textMatch;
         });
-        items.forEach(d => {
-          grid.innerHTML += `
-            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2.5">
-                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${d.system || 'General'}</span>
-                  <span class="text-xs font-semibold text-accent">${d.specialization || ''}</span>
-                </div>
-                <h3 class="text-lg font-bold text-white">${d.name || 'Doctor'}</h3>
-                <p class="text-xs text-slate-300 mt-1">📍 ${d.chamber || ''}</p>
-                <p class="text-xs text-slate-200 mt-2.5">🕒 ${d.hours || 'Not Found'}</p>
-              </div>
-              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
-                ${d.phone && d.phone !== 'Not Found' ? `<a href="tel:${d.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${d.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${d.phone || 'Not Found'}</span>`}
-                <button onclick='openBathroomDetail("doctor", ${JSON.stringify(d).replace(/'/g, "&apos;")})' class="text-xs font-bold text-emerald-400 hover:underline">View Details →</button>
-              </div>
-            </div>`;
-        });
       } else if (currentRoom === 'ambulances') {
-        const items = (data.ambulances || []).filter(a =>
+        filteredRoomItems = (data.ambulances || []).filter(a =>
           (stateVal === 'ALL' || (a.state || '').trim() === stateVal) &&
           (
             String(a.serviceName || '').toLowerCase().includes(query) ||
@@ -1968,22 +2076,8 @@
             String(a.hospital || '').toLowerCase().includes(query)
           )
         );
-        items.forEach(a => {
-          grid.innerHTML += `
-            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
-              <div>
-                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
-                <h3 class="text-lg font-bold text-white mt-2.5">${a.serviceName || 'Ambulance'}</h3>
-                <p class="text-xs text-slate-300 mt-1">🏥 ${a.hospital || ''} (${a.city || ''}${a.city && a.state ? ', ' : ''}${a.state || ''})</p>
-              </div>
-              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
-                ${a.phone && a.phone !== 'Not Found' ? `<a href="tel:${a.phone}" class="text-xs font-bold text-white bg-rose-600 hover:bg-rose-500 px-3.5 py-2 rounded-xl transition">🚑 Call ${a.phone}</a>` : `<span class="text-xs text-slate-400">🚑 ${a.phone || 'Not Found'}</span>`}
-                ${a.website && a.website !== 'Not Found' ? `<a href="${a.website}" target="_blank" class="text-xs text-accent hover:underline">Portal ↗</a>` : `<span class="text-xs text-slate-500">No portal link</span>`}
-              </div>
-            </div>`;
-        });
       } else if (currentRoom === 'blood') {
-        const items = (data.bloodBanks || []).filter(b =>
+        filteredRoomItems = (data.bloodBanks || []).filter(b =>
           (stateVal === 'ALL' || (b.state || '').trim() === stateVal) &&
           (
             String(b.name || '').toLowerCase().includes(query) ||
@@ -1992,48 +2086,22 @@
             (Array.isArray(b.groups) ? b.groups.join(' ') : '').toLowerCase().includes(query)
           )
         );
-        items.forEach(b => {
-          const groups = Array.isArray(b.groups) ? b.groups : [];
-          const badges = groups.map(g => `<span class="px-2.5 py-0.5 text-[11px] font-bold rounded-full bg-red-500/15 text-red-300 border border-red-500/30">${g}</span>`).join(' ');
-          grid.innerHTML += `
-            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
-              <div>
-                <h3 class="text-lg font-bold text-white">${b.name || 'Blood Bank'}</h3>
-                <p class="text-xs text-slate-300 mt-1">${b.affiliation || ''} • ${b.city || ''}${b.city && b.state ? ', ' : ''}${b.state || ''}</p>
-                <div class="flex flex-wrap gap-1.5 mt-3">${badges}</div>
-              </div>
-              <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
-                ${b.phone && b.phone !== 'Not Found' ? `<a href="tel:${b.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">🩸 ${b.phone}</a>` : `<span class="text-xs text-slate-400">🩸 ${b.phone || 'Not Found'}</span>`}
-                <button onclick='openBathroomDetail("blood", ${JSON.stringify(b).replace(/'/g, "&apos;")})' class="text-xs font-bold text-red-400 hover:underline">View Details →</button>
-              </div>
-            </div>`;
-        });
       } else if (currentRoom === 'medicines') {
-        const items = (data.medicines || []).filter(m =>
+        filteredRoomItems = (data.medicines || []).filter(m =>
           String(m.name || '').toLowerCase().includes(query) ||
           String(m.category || '').toLowerCase().includes(query) ||
           String(m.usage || '').toLowerCase().includes(query) ||
           String(m.tier || '').toLowerCase().includes(query)
         );
-        items.forEach(m => {
-          grid.innerHTML += `
-            <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-3">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">${m.tier || 'Standard'} Care</span>
-                  <span class="text-xs text-slate-300">${m.category || ''}</span>
-                </div>
-                <h3 class="text-base font-bold text-white">${m.name || 'Medicine'}</h3>
-                <p class="text-xs text-slate-200 mt-2">${m.usage || ''}</p>
-              </div>
-              <p class="text-[11px] text-amber-300 bg-base p-2.5 rounded-2xl border border-slate-700">⚠️ ${m.note || ''}</p>
-            </div>`;
-        });
       }
 
-      if (grid.innerHTML === '') {
+      if (filteredRoomItems.length === 0) {
         grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
+        updateLoadMoreControls();
+        return;
       }
+
+      loadMoreRoomItems();
     }
 
     function openBathroomDetail(type, item) {
@@ -2070,21 +2138,27 @@
 
         const data = window.ACCMED_DATA || {};
         (data.hospitals || []).forEach(h => {
-          L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
-            .addTo(radarMapInstance)
-            .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
+          if (typeof h.lat === 'number' && typeof h.lng === 'number' && !isNaN(h.lat) && !isNaN(h.lng)) {
+            L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
+              .addTo(radarMapInstance)
+              .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
+          }
         });
 
         (data.ambulances || []).forEach(a => {
-          L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
-            .addTo(radarMapInstance)
-            .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
+          if (typeof a.lat === 'number' && typeof a.lng === 'number' && !isNaN(a.lat) && !isNaN(a.lng)) {
+            L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
+              .addTo(radarMapInstance)
+              .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
+          }
         });
 
         (data.bloodBanks || []).forEach(b => {
-          L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
-            .addTo(radarMapInstance)
-            .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${b.groups.join(', ')}<br/>📞 ${b.phone}`);
+          if (typeof b.lat === 'number' && typeof b.lng === 'number' && !isNaN(b.lat) && !isNaN(b.lng)) {
+            L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
+              .addTo(radarMapInstance)
+              .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${(b.groups || []).join(', ')}<br/>📞 ${b.phone}`);
+          }
         });
       } else {
         radarMapInstance.invalidateSize();
