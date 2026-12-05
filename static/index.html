@@ -898,7 +898,7 @@
 
   <script src="/static/accmed-data.js"></script>
 
-  <!-- UI HELPER & FILTER SNIPPET FOR window.ACCMED_DATA & window.ACCMED_LAST_UPDATED -->
+  <!-- SAFE UI HELPER & FILTER SNIPPET FOR window.ACCMED_DATA & window.ACCMED_LAST_UPDATED -->
   <script>
     (function () {
       function getLastUpdatedText() {
@@ -915,77 +915,72 @@
         badge.textContent = `🕒 Updated: ${getLastUpdatedText()}`;
       }
 
+      function textIncludes(obj, query) {
+        if (!query) return true;
+        if (!obj || typeof obj !== 'object') return false;
+        return Object.values(obj).some((val) => {
+          if (val == null) return false;
+          if (Array.isArray(val)) return val.join(' ').toLowerCase().includes(query);
+          if (typeof val === 'object') return textIncludes(val, query);
+          return String(val).toLowerCase().includes(query);
+        });
+      }
+
+      function getList(data, keys) {
+        for (const k of keys) {
+          if (Array.isArray(data[k]) && data[k].length > 0) return data[k];
+        }
+        for (const k of keys) {
+          if (Array.isArray(data[k])) return data[k];
+        }
+        return [];
+      }
+
       function filterRoomCollection(roomType, options = {}) {
         const data = window.ACCMED_DATA || {};
         const query = String(options.query || '').trim().toLowerCase();
-        const stateVal = String(options.state || 'ALL').trim();
+        const stateVal = String(options.state || 'ALL').trim().toLowerCase();
 
         if (roomType === 'hospitals') {
-          return (data.hospitals || []).filter((h) =>
-            (stateVal === 'ALL' || String(h.state || '').trim() === stateVal) &&
-            (
-              !query ||
-              String(h.name || '').toLowerCase().includes(query) ||
-              String(h.city || '').toLowerCase().includes(query) ||
-              String(h.state || '').toLowerCase().includes(query) ||
-              String(h.type || '').toLowerCase().includes(query) ||
-              String(h.size || '').toLowerCase().includes(query) ||
-              String(h.bedOccupancy || '').toLowerCase().includes(query)
-            )
-          );
+          const list = getList(data, ['hospitals', 'hospitalList', 'nursingHomes']);
+          return list.filter((h) => {
+            const st = String(h.state || h.State || h.stateName || '').trim().toLowerCase();
+            const stateOk = stateVal === 'all' || !st || st === stateVal || st.includes(stateVal);
+            return stateOk && textIncludes(h, query);
+          });
         }
 
         if (roomType === 'doctors') {
-          return (data.doctors || []).filter((d) => {
-            const stateMatch =
-              stateVal === 'ALL' ||
-              String(d.state || '').trim() === stateVal ||
-              (d.chamber && String(d.chamber).toLowerCase().includes(stateVal.toLowerCase()));
-            const textMatch =
-              !query ||
-              String(d.name || '').toLowerCase().includes(query) ||
-              String(d.specialization || '').toLowerCase().includes(query) ||
-              String(d.chamber || '').toLowerCase().includes(query) ||
-              String(d.system || '').toLowerCase().includes(query);
-            return stateMatch && textMatch;
+          const list = getList(data, ['doctors', 'doctorList', 'specialists']);
+          return list.filter((d) => {
+            const st = String(d.state || d.State || '').trim().toLowerCase();
+            const chamber = String(d.chamber || d.city || d.address || '').toLowerCase();
+            const stateOk = stateVal === 'all' || (!st && !chamber) || st.includes(stateVal) || chamber.includes(stateVal);
+            return stateOk && textIncludes(d, query);
           });
         }
 
         if (roomType === 'ambulances') {
-          return (data.ambulances || []).filter((a) =>
-            (stateVal === 'ALL' || String(a.state || '').trim() === stateVal) &&
-            (
-              !query ||
-              String(a.serviceName || '').toLowerCase().includes(query) ||
-              String(a.city || '').toLowerCase().includes(query) ||
-              String(a.state || '').toLowerCase().includes(query) ||
-              String(a.hospital || '').toLowerCase().includes(query)
-            )
-          );
+          const list = getList(data, ['ambulances', 'ambulanceList', 'ambulance']);
+          return list.filter((a) => {
+            const st = String(a.state || a.State || '').trim().toLowerCase();
+            const stateOk = stateVal === 'all' || !st || st === stateVal || st.includes(stateVal);
+            return stateOk && textIncludes(a, query);
+          });
         }
 
         if (roomType === 'blood') {
-          return (data.bloodBanks || []).filter((b) =>
-            (stateVal === 'ALL' || String(b.state || '').trim() === stateVal) &&
-            (
-              !query ||
-              String(b.name || '').toLowerCase().includes(query) ||
-              String(b.city || '').toLowerCase().includes(query) ||
-              String(b.state || '').toLowerCase().includes(query) ||
-              String(b.affiliation || '').toLowerCase().includes(query) ||
-              (Array.isArray(b.groups) ? b.groups.join(' ') : String(b.groups || '')).toLowerCase().includes(query)
-            )
-          );
+          const list = getList(data, ['bloodBanks', 'blood_banks', 'blood', 'bloodDonors']);
+          return list.filter((b) => {
+            const st = String(b.state || b.State || '').trim().toLowerCase();
+            const stateOk = stateVal === 'all' || !st || st === stateVal || st.includes(stateVal);
+            return stateOk && textIncludes(b, query);
+          });
         }
 
         if (roomType === 'medicines') {
-          return (data.medicines || []).filter((m) =>
-            !query ||
-            String(m.name || '').toLowerCase().includes(query) ||
-            String(m.category || '').toLowerCase().includes(query) ||
-            String(m.usage || '').toLowerCase().includes(query) ||
-            String(m.tier || '').toLowerCase().includes(query)
-          );
+          const list = getList(data, ['medicines', 'medicineList', 'pharmacy']);
+          return list.filter((m) => textIncludes(m, query));
         }
 
         return [];
@@ -1000,8 +995,8 @@
         const bloodBanks = filterRoomCollection('blood', options);
 
         hospitals.forEach((h) => {
-          const lat = Number(h.lat);
-          const lng = Number(h.lng);
+          const lat = Number(h.lat ?? h.latitude);
+          const lng = Number(h.lng ?? h.lon ?? h.longitude);
           if (Number.isFinite(lat) && Number.isFinite(lng)) {
             L.circleMarker([lat, lng], {
               radius: 8,
@@ -1015,8 +1010,8 @@
         });
 
         ambulances.forEach((a) => {
-          const lat = Number(a.lat);
-          const lng = Number(a.lng);
+          const lat = Number(a.lat ?? a.latitude);
+          const lng = Number(a.lng ?? a.lon ?? a.longitude);
           if (Number.isFinite(lat) && Number.isFinite(lng)) {
             L.circleMarker([lat, lng], {
               radius: 7,
@@ -1025,13 +1020,13 @@
               fillOpacity: 0.92
             })
               .addTo(markerLayerGroup)
-              .bindPopup(`<strong>🚑 ${a.serviceName || 'Ambulance'}</strong><br/>${a.city || a.state || ''}<br/>📞 ${a.phone || 'Not Found'}`);
+              .bindPopup(`<strong>🚑 ${a.serviceName || a.name || 'Ambulance'}</strong><br/>${a.city || a.state || ''}<br/>📞 ${a.phone || 'Not Found'}`);
           }
         });
 
         bloodBanks.forEach((b) => {
-          const lat = Number(b.lat);
-          const lng = Number(b.lng);
+          const lat = Number(b.lat ?? b.latitude);
+          const lng = Number(b.lng ?? b.lon ?? b.longitude);
           if (Number.isFinite(lat) && Number.isFinite(lng)) {
             L.circleMarker([lat, lng], {
               radius: 7,
@@ -1905,6 +1900,14 @@
       syncWelcomeBannerConfig();
     });
 
+    window.addEventListener('load', () => {
+      populateStateDropdownFromData();
+      window.AccMedHelpers?.renderLastUpdatedBadge();
+      if (currentView === 'rooms' && currentRoom !== 'map') {
+        renderActiveRoom();
+      }
+    });
+
     window.addEventListener('resize', () => {
       const canvas = document.getElementById('entryAnimationCanvas');
       if (canvas && canvas.style.display !== 'none') {
@@ -2036,14 +2039,16 @@
       const prevVal = select.value || 'ALL';
       const data = window.ACCMED_DATA || {};
       const stateSet = new Set();
-      ['hospitals', 'ambulances', 'bloodBanks'].forEach(key => {
+      ['hospitals', 'hospitalList', 'nursingHomes', 'ambulances', 'ambulanceList', 'bloodBanks', 'blood_banks', 'blood'].forEach(key => {
         (data[key] || []).forEach(item => {
-          if (item && item.state && String(item.state).trim()) {
-            stateSet.add(String(item.state).trim());
+          const st = item && (item.state || item.State || item.stateName);
+          if (st && String(st).trim()) {
+            stateSet.add(String(st).trim());
           }
         });
       });
       const states = Array.from(stateSet).sort((a, b) => a.localeCompare(b));
+      if (states.length === 0) return;
       select.innerHTML = '<option value="ALL">All States (India)</option>';
       states.forEach(st => {
         const opt = document.createElement('option');
@@ -2108,7 +2113,7 @@
           <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
             <div>
               <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30">24×7 Rapid Dispatch</span>
-              <h3 class="text-lg font-bold text-white mt-2.5">${item.serviceName || 'Ambulance'}</h3>
+              <h3 class="text-lg font-bold text-white mt-2.5">${item.serviceName || item.name || 'Ambulance'}</h3>
               <p class="text-xs text-slate-300 mt-1">🏥 ${item.hospital || ''} (${item.city || ''}${item.city && item.state ? ', ' : ''}${item.state || ''})</p>
             </div>
             <div class="pt-3 border-t border-slate-700 flex items-center justify-between">
@@ -2190,9 +2195,7 @@
     function renderActiveRoom() {
       window.AccMedHelpers?.renderLastUpdatedBadge();
       const selectEl = document.getElementById('stateFilterSelect');
-      if (selectEl && selectEl.options.length <= 8) {
-        populateStateDropdownFromData();
-      }
+      populateStateDropdownFromData();
       const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
       const stateVal = selectEl ? selectEl.value : 'ALL';
       const grid = document.getElementById('roomContentGrid');
