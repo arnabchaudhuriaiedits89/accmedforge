@@ -84,6 +84,16 @@
       will-change: transform;
     }
 
+    @keyframes homeReturnPulse {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.75); }
+      35% { transform: scale(1.22); box-shadow: 0 0 22px 6px rgba(56, 189, 248, 0.55); }
+      65% { transform: scale(0.95); box-shadow: 0 0 10px 2px rgba(56, 189, 248, 0.3); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+    .home-return-pulse {
+      animation: homeReturnPulse 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
     .blend-screen {
       mix-blend-mode: screen;
     }
@@ -1711,9 +1721,9 @@
         objectType: 'favicon-mark'
       },
       home: {
-        label: '',
+        label: 'HOME • ACC MED FORGE',
         color: '#38BDF8',
-        dark: '#0F172A',
+        dark: '#0B253A',
         style: 'double-wing',
         objectType: 'favicon-mark'
       }
@@ -2040,6 +2050,14 @@
 
       if (view === 'home') {
         document.getElementById('view-home').classList.remove('hidden');
+        playEntryCanvasAnimation('home');
+        const favBox = document.getElementById('faviconBoxHeartbeat');
+        if (favBox) {
+          favBox.classList.remove('home-return-pulse');
+          void favBox.offsetWidth;
+          favBox.classList.add('home-return-pulse');
+          setTimeout(() => favBox.classList.remove('home-return-pulse'), 780);
+        }
         crumbRoomWrap.classList.add('hidden');
         crumbRoomWrap.classList.remove('flex');
         crumbBathWrap.classList.add('hidden');
