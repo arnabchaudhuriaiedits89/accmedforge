@@ -107,7 +107,6 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.95);
     }
 
-    /* MedForge Doctor Welcome Overlay */
     #welcome-avatar-overlay {
       position: fixed;
       top: 0;
@@ -216,7 +215,6 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accent selection:text-base">
 
-  <!-- MEDFORGE DOCTOR WELCOME OVERLAY -->
   <div id="welcome-avatar-overlay">
     <div class="avatar-box">
       <img
@@ -246,17 +244,12 @@
     });
   </script>
 
-  <!-- CANVAS FOR SECTION DOORS & OBJECT ANIMATIONS -->
   <canvas id="entryAnimationCanvas"></canvas>
-
-  <!-- PRELOAD FAVICON IMAGE FOR INSTANT CANVAS DRAW -->
   <img id="faviconPreloadImg" src="/static/favicon.png" alt="" class="hidden" />
 
-  <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-base/95 backdrop-blur-md border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-4">
 
-      <!-- Left: Slow Heartbeat Stethoscope+F Box + Logo + Stacked Admin Dot (Top) & Mute Button (Bottom) beside FORGE -->
       <div class="flex items-center gap-0">
         <div
           id="faviconBoxHeartbeat"
@@ -291,7 +284,6 @@
               ></video>
             </div>
 
-            <!-- Admin Dot on Top, Mute Button on Bottom, nudged slightly further left beside E -->
             <div class="inline-flex flex-col items-center gap-1 -ml-24 sm:-ml-40 md:-ml-48 mb-0.5 z-20">
               <button
                 type="button"
@@ -322,7 +314,6 @@
         </div>
       </div>
 
-      <!-- Center: Clean Portal Breadcrumb -->
       <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 bg-surface border border-slate-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm">
         <button onclick="navigateTo('home')" class="flex items-center gap-1.5 text-slate-200 hover:text-accent font-medium transition">
           <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -341,7 +332,6 @@
         </span>
       </nav>
 
-      <!-- Right: Live IST Clock + Top Auth Drawer Trigger + Active Member Chip / Log Out + Emergency SOS -->
       <div class="flex flex-wrap items-center gap-2">
         <div
           id="liveIstClock"
@@ -381,7 +371,6 @@
     </div>
   </header>
 
-  <!-- TOP COLLAPSIBLE AUTH & ACCOUNT DRAWER (HIDDEN BY DEFAULT UNTIL CLICKED) -->
   <div id="topAuthDrawer" class="hidden sticky top-[76px] z-30 bg-slate-950/95 backdrop-blur-lg border-b border-sky-500/30 shadow-2xl">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 top-drawer-anim space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
@@ -735,7 +724,7 @@
         <button onclick="openRoom('map')" data-tab="map" class="room-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">India Radar Map</button>
       </div>
 
-      <div id="roomFilterBar" class="flex flex-col sm:flex-row gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
+      <div id="roomFilterBar" class="flex flex-col sm:flex-row sm:items-center gap-3 bg-surface border border-slate-700 p-4 rounded-2xl">
         <input
           id="roomSearchInput"
           type="text"
@@ -757,6 +746,13 @@
           <option value="Bihar">Bihar</option>
           <option value="Uttar Pradesh">Uttar Pradesh</option>
         </select>
+        <span
+          id="accmedLastUpdatedBadge"
+          title="Dataset Last Updated Timestamp"
+          class="inline-flex items-center gap-1.5 bg-slate-900 border border-sky-500/35 text-sky-300 px-3.5 py-2.5 rounded-xl text-xs font-semibold shrink-0"
+        >
+          🕒 Updated: Checking...
+        </span>
       </div>
 
       <div id="roomContentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
@@ -902,6 +898,162 @@
 
   <script src="/static/accmed-data.js"></script>
 
+  <!-- UI HELPER & FILTER SNIPPET FOR window.ACCMED_DATA & window.ACCMED_LAST_UPDATED -->
+  <script>
+    (function () {
+      function getLastUpdatedText() {
+        const raw = window.ACCMED_LAST_UPDATED;
+        if (typeof raw === 'string' && raw.trim()) {
+          return raw.trim();
+        }
+        return 'Not available';
+      }
+
+      function renderLastUpdatedBadge(elementId = 'accmedLastUpdatedBadge') {
+        const badge = document.getElementById(elementId);
+        if (!badge) return;
+        badge.textContent = `🕒 Updated: ${getLastUpdatedText()}`;
+      }
+
+      function filterRoomCollection(roomType, options = {}) {
+        const data = window.ACCMED_DATA || {};
+        const query = String(options.query || '').trim().toLowerCase();
+        const stateVal = String(options.state || 'ALL').trim();
+
+        if (roomType === 'hospitals') {
+          return (data.hospitals || []).filter((h) =>
+            (stateVal === 'ALL' || String(h.state || '').trim() === stateVal) &&
+            (
+              !query ||
+              String(h.name || '').toLowerCase().includes(query) ||
+              String(h.city || '').toLowerCase().includes(query) ||
+              String(h.state || '').toLowerCase().includes(query) ||
+              String(h.type || '').toLowerCase().includes(query) ||
+              String(h.size || '').toLowerCase().includes(query) ||
+              String(h.bedOccupancy || '').toLowerCase().includes(query)
+            )
+          );
+        }
+
+        if (roomType === 'doctors') {
+          return (data.doctors || []).filter((d) => {
+            const stateMatch =
+              stateVal === 'ALL' ||
+              String(d.state || '').trim() === stateVal ||
+              (d.chamber && String(d.chamber).toLowerCase().includes(stateVal.toLowerCase()));
+            const textMatch =
+              !query ||
+              String(d.name || '').toLowerCase().includes(query) ||
+              String(d.specialization || '').toLowerCase().includes(query) ||
+              String(d.chamber || '').toLowerCase().includes(query) ||
+              String(d.system || '').toLowerCase().includes(query);
+            return stateMatch && textMatch;
+          });
+        }
+
+        if (roomType === 'ambulances') {
+          return (data.ambulances || []).filter((a) =>
+            (stateVal === 'ALL' || String(a.state || '').trim() === stateVal) &&
+            (
+              !query ||
+              String(a.serviceName || '').toLowerCase().includes(query) ||
+              String(a.city || '').toLowerCase().includes(query) ||
+              String(a.state || '').toLowerCase().includes(query) ||
+              String(a.hospital || '').toLowerCase().includes(query)
+            )
+          );
+        }
+
+        if (roomType === 'blood') {
+          return (data.bloodBanks || []).filter((b) =>
+            (stateVal === 'ALL' || String(b.state || '').trim() === stateVal) &&
+            (
+              !query ||
+              String(b.name || '').toLowerCase().includes(query) ||
+              String(b.city || '').toLowerCase().includes(query) ||
+              String(b.state || '').toLowerCase().includes(query) ||
+              String(b.affiliation || '').toLowerCase().includes(query) ||
+              (Array.isArray(b.groups) ? b.groups.join(' ') : String(b.groups || '')).toLowerCase().includes(query)
+            )
+          );
+        }
+
+        if (roomType === 'medicines') {
+          return (data.medicines || []).filter((m) =>
+            !query ||
+            String(m.name || '').toLowerCase().includes(query) ||
+            String(m.category || '').toLowerCase().includes(query) ||
+            String(m.usage || '').toLowerCase().includes(query) ||
+            String(m.tier || '').toLowerCase().includes(query)
+          );
+        }
+
+        return [];
+      }
+
+      function syncRadarMapMarkers(mapInstance, markerLayerGroup, options = {}) {
+        if (!mapInstance || !markerLayerGroup || typeof L === 'undefined') return;
+        markerLayerGroup.clearLayers();
+
+        const hospitals = filterRoomCollection('hospitals', options);
+        const ambulances = filterRoomCollection('ambulances', options);
+        const bloodBanks = filterRoomCollection('blood', options);
+
+        hospitals.forEach((h) => {
+          const lat = Number(h.lat);
+          const lng = Number(h.lng);
+          if (Number.isFinite(lat) && Number.isFinite(lng)) {
+            L.circleMarker([lat, lng], {
+              radius: 8,
+              color: '#38BDF8',
+              fillColor: '#38BDF8',
+              fillOpacity: 0.88
+            })
+              .addTo(markerLayerGroup)
+              .bindPopup(`<strong>🏥 ${h.name || 'Hospital'}</strong><br/>${h.city || ''}${h.city && h.state ? ', ' : ''}${h.state || ''}<br/>📞 ${h.phone || 'Not Found'}`);
+          }
+        });
+
+        ambulances.forEach((a) => {
+          const lat = Number(a.lat);
+          const lng = Number(a.lng);
+          if (Number.isFinite(lat) && Number.isFinite(lng)) {
+            L.circleMarker([lat, lng], {
+              radius: 7,
+              color: '#FB7185',
+              fillColor: '#F43F5E',
+              fillOpacity: 0.92
+            })
+              .addTo(markerLayerGroup)
+              .bindPopup(`<strong>🚑 ${a.serviceName || 'Ambulance'}</strong><br/>${a.city || a.state || ''}<br/>📞 ${a.phone || 'Not Found'}`);
+          }
+        });
+
+        bloodBanks.forEach((b) => {
+          const lat = Number(b.lat);
+          const lng = Number(b.lng);
+          if (Number.isFinite(lat) && Number.isFinite(lng)) {
+            L.circleMarker([lat, lng], {
+              radius: 7,
+              color: '#F87171',
+              fillColor: '#DC2626',
+              fillOpacity: 0.88
+            })
+              .addTo(markerLayerGroup)
+              .bindPopup(`<strong>🩸 ${b.name || 'Blood Bank'}</strong><br/>Groups: ${(b.groups || []).join(', ')}<br/>📞 ${b.phone || 'Not Found'}`);
+          }
+        });
+      }
+
+      window.AccMedHelpers = {
+        getLastUpdatedText,
+        renderLastUpdatedBadge,
+        filterRoomCollection,
+        syncRadarMapMarkers
+      };
+    })();
+  </script>
+
   <script>
     const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxWPoZbtKd-jk6CBJSdtreyAh1VE7jWE_usXdDfJ170esqEHYYtV5uM0iGxw7zHirBpJQ/exec';
     const OTP_SEND_ENDPOINT = '/api/send-otp';
@@ -913,6 +1065,7 @@
     let currentView = 'home';
     let currentRoom = 'hospitals';
     let radarMapInstance = null;
+    let radarMarkerLayer = null;
     let canvasRafId = null;
 
     let pendingOtpCode = null;
@@ -1748,6 +1901,7 @@
       renderSessionBoxes();
       setActiveAuthTab('signup');
       populateStateDropdownFromData();
+      window.AccMedHelpers?.renderLastUpdatedBadge();
       syncWelcomeBannerConfig();
     });
 
@@ -1837,6 +1991,7 @@
       const mapWrap = document.getElementById('indiaMapWrapper');
       const grid = document.getElementById('roomContentGrid');
       const filterBar = document.getElementById('roomFilterBar');
+      window.AccMedHelpers?.renderLastUpdatedBadge();
 
       if (renderRoomTimerId) {
         clearTimeout(renderRoomTimerId);
@@ -2033,11 +2188,11 @@
     }
 
     function renderActiveRoom() {
+      window.AccMedHelpers?.renderLastUpdatedBadge();
       const selectEl = document.getElementById('stateFilterSelect');
       if (selectEl && selectEl.options.length <= 8) {
         populateStateDropdownFromData();
       }
-      const data = window.ACCMED_DATA || {};
       const query = (document.getElementById('roomSearchInput').value || '').toLowerCase();
       const stateVal = selectEl ? selectEl.value : 'ALL';
       const grid = document.getElementById('roomContentGrid');
@@ -2045,55 +2200,9 @@
       filteredRoomItems = [];
       renderedRoomCount = 0;
 
-      if (currentRoom === 'hospitals') {
-        filteredRoomItems = (data.hospitals || []).filter(h =>
-          (stateVal === 'ALL' || (h.state || '').trim() === stateVal) &&
-          (
-            String(h.name || '').toLowerCase().includes(query) ||
-            String(h.city || '').toLowerCase().includes(query) ||
-            String(h.state || '').toLowerCase().includes(query) ||
-            String(h.type || '').toLowerCase().includes(query) ||
-            String(h.bedOccupancy || '').toLowerCase().includes(query)
-          )
-        );
-      } else if (currentRoom === 'doctors') {
-        filteredRoomItems = (data.doctors || []).filter(d => {
-          const stateMatch = stateVal === 'ALL' || (d.chamber && String(d.chamber).toLowerCase().includes(stateVal.toLowerCase()));
-          const textMatch =
-            String(d.name || '').toLowerCase().includes(query) ||
-            String(d.specialization || '').toLowerCase().includes(query) ||
-            String(d.chamber || '').toLowerCase().includes(query) ||
-            String(d.system || '').toLowerCase().includes(query);
-          return stateMatch && textMatch;
-        });
-      } else if (currentRoom === 'ambulances') {
-        filteredRoomItems = (data.ambulances || []).filter(a =>
-          (stateVal === 'ALL' || (a.state || '').trim() === stateVal) &&
-          (
-            String(a.serviceName || '').toLowerCase().includes(query) ||
-            String(a.city || '').toLowerCase().includes(query) ||
-            String(a.state || '').toLowerCase().includes(query) ||
-            String(a.hospital || '').toLowerCase().includes(query)
-          )
-        );
-      } else if (currentRoom === 'blood') {
-        filteredRoomItems = (data.bloodBanks || []).filter(b =>
-          (stateVal === 'ALL' || (b.state || '').trim() === stateVal) &&
-          (
-            String(b.name || '').toLowerCase().includes(query) ||
-            String(b.city || '').toLowerCase().includes(query) ||
-            String(b.state || '').toLowerCase().includes(query) ||
-            (Array.isArray(b.groups) ? b.groups.join(' ') : '').toLowerCase().includes(query)
-          )
-        );
-      } else if (currentRoom === 'medicines') {
-        filteredRoomItems = (data.medicines || []).filter(m =>
-          String(m.name || '').toLowerCase().includes(query) ||
-          String(m.category || '').toLowerCase().includes(query) ||
-          String(m.usage || '').toLowerCase().includes(query) ||
-          String(m.tier || '').toLowerCase().includes(query)
-        );
-      }
+      filteredRoomItems = window.AccMedHelpers
+        ? window.AccMedHelpers.filterRoomCollection(currentRoom, { query, state: stateVal })
+        : [];
 
       if (filteredRoomItems.length === 0) {
         grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
@@ -2136,31 +2245,16 @@
           className: 'dark-map-tiles'
         }).addTo(radarMapInstance);
 
-        const data = window.ACCMED_DATA || {};
-        (data.hospitals || []).forEach(h => {
-          if (typeof h.lat === 'number' && typeof h.lng === 'number' && !isNaN(h.lat) && !isNaN(h.lng)) {
-            L.circleMarker([h.lat, h.lng], { radius: 8, color: '#38BDF8', fillColor: '#38BDF8', fillOpacity: 0.88 })
-              .addTo(radarMapInstance)
-              .bindPopup(`<strong>🏥 ${h.name}</strong><br/>${h.city}, ${h.state}<br/>📞 ${h.phone}`);
-          }
-        });
-
-        (data.ambulances || []).forEach(a => {
-          if (typeof a.lat === 'number' && typeof a.lng === 'number' && !isNaN(a.lat) && !isNaN(a.lng)) {
-            L.circleMarker([a.lat, a.lng], { radius: 7, color: '#FB7185', fillColor: '#F43F5E', fillOpacity: 0.92 })
-              .addTo(radarMapInstance)
-              .bindPopup(`<strong>🚑 ${a.serviceName}</strong><br/>${a.city}<br/>📞 ${a.phone}`);
-          }
-        });
-
-        (data.bloodBanks || []).forEach(b => {
-          if (typeof b.lat === 'number' && typeof b.lng === 'number' && !isNaN(b.lat) && !isNaN(b.lng)) {
-            L.circleMarker([b.lat, b.lng], { radius: 7, color: '#F87171', fillColor: '#DC2626', fillOpacity: 0.88 })
-              .addTo(radarMapInstance)
-              .bindPopup(`<strong>🩸 ${b.name}</strong><br/>Groups: ${(b.groups || []).join(', ')}<br/>📞 ${b.phone}`);
-          }
+        radarMarkerLayer = L.layerGroup().addTo(radarMapInstance);
+        window.AccMedHelpers?.syncRadarMapMarkers(radarMapInstance, radarMarkerLayer, {
+          query: document.getElementById('roomSearchInput')?.value || '',
+          state: document.getElementById('stateFilterSelect')?.value || 'ALL'
         });
       } else {
+        window.AccMedHelpers?.syncRadarMapMarkers(radarMapInstance, radarMarkerLayer, {
+          query: document.getElementById('roomSearchInput')?.value || '',
+          state: document.getElementById('stateFilterSelect')?.value || 'ALL'
+        });
         radarMapInstance.invalidateSize();
       }
     }
