@@ -737,14 +737,43 @@
           onchange="renderActiveRoom()"
           class="bg-base border border-slate-700 focus:border-accent rounded-xl px-4 py-2.5 text-sm text-white outline-none"
         >
-          <option value="ALL">All States (India)</option>
-          <option value="West Bengal">West Bengal</option>
-          <option value="Delhi">Delhi</option>
-          <option value="Maharashtra">Maharashtra</option>
-          <option value="Karnataka">Karnataka</option>
-          <option value="Tamil Nadu">Tamil Nadu</option>
+          <option value="ALL">All States & UTs (India)</option>
+          <option value="Andhra Pradesh">Andhra Pradesh</option>
+          <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+          <option value="Assam">Assam</option>
           <option value="Bihar">Bihar</option>
+          <option value="Chhattisgarh">Chhattisgarh</option>
+          <option value="Goa">Goa</option>
+          <option value="Gujarat">Gujarat</option>
+          <option value="Haryana">Haryana</option>
+          <option value="Himachal Pradesh">Himachal Pradesh</option>
+          <option value="Jharkhand">Jharkhand</option>
+          <option value="Karnataka">Karnataka</option>
+          <option value="Kerala">Kerala</option>
+          <option value="Madhya Pradesh">Madhya Pradesh</option>
+          <option value="Maharashtra">Maharashtra</option>
+          <option value="Manipur">Manipur</option>
+          <option value="Meghalaya">Meghalaya</option>
+          <option value="Mizoram">Mizoram</option>
+          <option value="Nagaland">Nagaland</option>
+          <option value="Odisha">Odisha</option>
+          <option value="Punjab">Punjab</option>
+          <option value="Rajasthan">Rajasthan</option>
+          <option value="Sikkim">Sikkim</option>
+          <option value="Tamil Nadu">Tamil Nadu</option>
+          <option value="Telangana">Telangana</option>
+          <option value="Tripura">Tripura</option>
           <option value="Uttar Pradesh">Uttar Pradesh</option>
+          <option value="Uttarakhand">Uttarakhand</option>
+          <option value="West Bengal">West Bengal</option>
+          <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+          <option value="Chandigarh">Chandigarh</option>
+          <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
+          <option value="Delhi">Delhi</option>
+          <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+          <option value="Ladakh">Ladakh</option>
+          <option value="Lakshadweep">Lakshadweep</option>
+          <option value="Puducherry">Puducherry</option>
         </select>
         <span
           id="accmedLastUpdatedBadge"
@@ -898,9 +927,48 @@
 
   <script src="/static/accmed-data.js"></script>
 
-  <!-- SAFE UI HELPER & FILTER SNIPPET FOR window.ACCMED_DATA & window.ACCMED_LAST_UPDATED -->
+  <!-- SAFE UI HELPER & FILTER SNIPPET FOR window.ACCMED_DATA (ARRAY OR OBJECT) & window.ACCMED_LAST_UPDATED -->
   <script>
     (function () {
+      const ALL_INDIA_STATES_AND_UTS = [
+        'Andhra Pradesh',
+        'Arunachal Pradesh',
+        'Assam',
+        'Bihar',
+        'Chhattisgarh',
+        'Goa',
+        'Gujarat',
+        'Haryana',
+        'Himachal Pradesh',
+        'Jharkhand',
+        'Karnataka',
+        'Kerala',
+        'Madhya Pradesh',
+        'Maharashtra',
+        'Manipur',
+        'Meghalaya',
+        'Mizoram',
+        'Nagaland',
+        'Odisha',
+        'Punjab',
+        'Rajasthan',
+        'Sikkim',
+        'Tamil Nadu',
+        'Telangana',
+        'Tripura',
+        'Uttar Pradesh',
+        'Uttarakhand',
+        'West Bengal',
+        'Andaman and Nicobar Islands',
+        'Chandigarh',
+        'Dadra and Nagar Haveli and Daman and Diu',
+        'Delhi',
+        'Jammu and Kashmir',
+        'Ladakh',
+        'Lakshadweep',
+        'Puducherry'
+      ];
+
       function getLastUpdatedText() {
         const raw = window.ACCMED_LAST_UPDATED;
         if (typeof raw === 'string' && raw.trim()) {
@@ -926,7 +994,21 @@
         });
       }
 
+      function getAllHospitals(data) {
+        if (Array.isArray(data)) return data;
+        if (!data || typeof data !== 'object') return [];
+        for (const k of ['hospitals', 'hospitalList', 'nursingHomes', 'records', 'items', 'data']) {
+          if (Array.isArray(data[k]) && data[k].length > 0) return data[k];
+        }
+        for (const k of ['hospitals', 'hospitalList', 'nursingHomes']) {
+          if (Array.isArray(data[k])) return data[k];
+        }
+        return [];
+      }
+
       function getList(data, keys) {
+        if (Array.isArray(data)) return data;
+        if (!data || typeof data !== 'object') return [];
         for (const k of keys) {
           if (Array.isArray(data[k]) && data[k].length > 0) return data[k];
         }
@@ -937,12 +1019,14 @@
       }
 
       function filterRoomCollection(roomType, options = {}) {
-        const data = window.ACCMED_DATA || {};
+        const data = window.ACCMED_DATA;
         const query = String(options.query || '').trim().toLowerCase();
         const stateVal = String(options.state || 'ALL').trim().toLowerCase();
 
+        if (!data) return [];
+
         if (roomType === 'hospitals') {
-          const list = getList(data, ['hospitals', 'hospitalList', 'nursingHomes']);
+          const list = getAllHospitals(data);
           return list.filter((h) => {
             const st = String(h.state || h.State || h.stateName || '').trim().toLowerCase();
             const stateOk = stateVal === 'all' || !st || st === stateVal || st.includes(stateVal);
@@ -991,15 +1075,16 @@
         markerLayerGroup.clearLayers();
 
         const hospitals = filterRoomCollection('hospitals', options);
-        const ambulances = filterRoomCollection('ambulances', options);
-        const bloodBanks = filterRoomCollection('blood', options);
+        const ambulances = Array.isArray(window.ACCMED_DATA) ? [] : filterRoomCollection('ambulances', options);
+        const bloodBanks = Array.isArray(window.ACCMED_DATA) ? [] : filterRoomCollection('blood', options);
 
-        hospitals.forEach((h) => {
+        const maxMapPins = 1500;
+        hospitals.slice(0, maxMapPins).forEach((h) => {
           const lat = Number(h.lat ?? h.latitude);
           const lng = Number(h.lng ?? h.lon ?? h.longitude);
           if (Number.isFinite(lat) && Number.isFinite(lng)) {
             L.circleMarker([lat, lng], {
-              radius: 8,
+              radius: 7,
               color: '#38BDF8',
               fillColor: '#38BDF8',
               fillOpacity: 0.88
@@ -1041,8 +1126,10 @@
       }
 
       window.AccMedHelpers = {
+        ALL_INDIA_STATES_AND_UTS,
         getLastUpdatedText,
         renderLastUpdatedBadge,
+        getAllHospitals,
         filterRoomCollection,
         syncRadarMapMarkers
       };
@@ -1891,7 +1978,6 @@
     document.addEventListener('DOMContentLoaded', () => {
       updateLiveIstClock();
       setInterval(updateLiveIstClock, 1000);
-      localStorage.removeItem('accmed_user');
       closeTopAuthDrawer();
       renderSessionBoxes();
       setActiveAuthTab('signup');
@@ -2012,16 +2098,7 @@
         mapWrap.classList.add('hidden');
         grid.classList.remove('hidden');
         filterBar.classList.remove('hidden');
-        const delayMs = (roomName === 'hospitals' || roomName === 'doctors') ? 420 : 0;
-        if (delayMs > 0) {
-          grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-10 text-slate-300 text-sm">Loading directory...</div>`;
-          renderRoomTimerId = setTimeout(() => {
-            renderRoomTimerId = null;
-            renderActiveRoom();
-          }, delayMs);
-        } else {
-          renderActiveRoom();
-        }
+        renderActiveRoom();
       }
     }
 
@@ -2037,25 +2114,40 @@
       const select = document.getElementById('stateFilterSelect');
       if (!select) return;
       const prevVal = select.value || 'ALL';
-      const data = window.ACCMED_DATA || {};
-      const stateSet = new Set();
-      ['hospitals', 'hospitalList', 'nursingHomes', 'ambulances', 'ambulanceList', 'bloodBanks', 'blood_banks', 'blood'].forEach(key => {
-        (data[key] || []).forEach(item => {
+      const data = window.ACCMED_DATA;
+
+      const stateSet = new Set(window.AccMedHelpers?.ALL_INDIA_STATES_AND_UTS || []);
+
+      if (data) {
+        const allHospitals = window.AccMedHelpers?.getAllHospitals(data) || [];
+        allHospitals.forEach(item => {
           const st = item && (item.state || item.State || item.stateName);
           if (st && String(st).trim()) {
             stateSet.add(String(st).trim());
           }
         });
-      });
+
+        if (!Array.isArray(data) && typeof data === 'object') {
+          ['ambulances', 'ambulanceList', 'bloodBanks', 'blood_banks', 'blood', 'doctors', 'doctorList'].forEach(key => {
+            (data[key] || []).forEach(item => {
+              const st = item && (item.state || item.State || item.stateName);
+              if (st && String(st).trim()) {
+                stateSet.add(String(st).trim());
+              }
+            });
+          });
+        }
+      }
+
       const states = Array.from(stateSet).sort((a, b) => a.localeCompare(b));
-      if (states.length === 0) return;
-      select.innerHTML = '<option value="ALL">All States (India)</option>';
+      select.innerHTML = '<option value="ALL">All States & UTs (India)</option>';
       states.forEach(st => {
         const opt = document.createElement('option');
         opt.value = st;
         opt.textContent = st;
         select.appendChild(opt);
       });
+
       if (prevVal === 'ALL' || states.includes(prevVal)) {
         select.value = prevVal;
       } else {
@@ -2069,25 +2161,26 @@
 
     function buildRoomCardHTML(roomType, item) {
       if (roomType === 'hospitals') {
-        const occLabel = item.bedOccupancy || (item.beds ? `${item.beds} Beds` : 'Not specified');
+        const occLabel = item.bed_label || item.bedOccupancy || (item.beds ? `${item.beds} Beds` : 'Not specified');
         const safeJson = JSON.stringify(item).replace(/'/g, "&apos;");
         return `
           <div class="classy-panel rounded-3xl p-5 flex flex-col justify-between space-y-4">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${item.type || 'Hospital'} • ${item.size || 'Standard'}</span>
+                <span class="text-[11px] font-bold px-3 py-0.5 rounded-full bg-sky-500/15 text-accent border border-sky-500/30">${item.type || 'Hospital'}</span>
                 <span class="text-xs text-slate-200 font-semibold">${item.beds ?? '—'} Beds</span>
               </div>
               <h3 class="text-lg font-bold text-white">${item.name || 'Unnamed Hospital'}</h3>
               <p class="text-xs text-slate-300 mt-1">${item.city || ''}${item.city && item.state ? ', ' : ''}${item.state || ''}</p>
+              ${item.address ? `<p class="text-[11px] text-slate-400 mt-1 line-clamp-2">📌 ${item.address}</p>` : ''}
               <div class="mt-2.5 flex flex-wrap items-center gap-2">
                 <span class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-sky-500/10 text-sky-300 border border-sky-500/25">🛏️ ${occLabel}</span>
               </div>
-              <p class="text-xs text-emerald-300 mt-2.5">🕒 ${item.hours || 'Not Found'}</p>
+              <p class="text-xs text-emerald-300 mt-2.5">🕒 ${item.hours || '24×7 Emergency / OPD'}</p>
             </div>
             <div class="pt-3 border-t border-slate-700 flex items-center justify-between gap-2">
-              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition">📞 ${item.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${item.phone || 'Not Found'}</span>`}
-              <button onclick='openBathroomDetail("hospital", ${safeJson})' class="text-xs font-bold text-accent hover:underline">View Details →</button>
+              ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="text-xs font-semibold text-white bg-base hover:bg-slate-900 border border-slate-700 px-3.5 py-2 rounded-xl transition truncate max-w-[175px]">📞 ${item.phone}</a>` : `<span class="text-xs text-slate-400">📞 ${item.phone || 'Not Found'}</span>`}
+              <button onclick='openBathroomDetail("hospital", ${safeJson})' class="text-xs font-bold text-accent hover:underline shrink-0">View Details →</button>
             </div>
           </div>`;
       } else if (roomType === 'doctors') {
@@ -2203,12 +2296,18 @@
       filteredRoomItems = [];
       renderedRoomCount = 0;
 
+      if (!window.ACCMED_DATA) {
+        grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-rose-300">Database file (/static/accmed-data.js) is not loaded yet.</div>`;
+        updateLoadMoreControls();
+        return;
+      }
+
       filteredRoomItems = window.AccMedHelpers
         ? window.AccMedHelpers.filterRoomCollection(currentRoom, { query, state: stateVal })
         : [];
 
       if (filteredRoomItems.length === 0) {
-        grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States".</div>`;
+        grid.innerHTML = `<div class="col-span-full bg-surface border border-slate-700 rounded-3xl text-center py-12 text-slate-300">No matching records found. Try clearing filters or selecting "All States & UTs (India)".</div>`;
         updateLoadMoreControls();
         return;
       }
@@ -2227,15 +2326,16 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white">${item.name || item.serviceName}</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-base border border-slate-700 p-5 rounded-2xl text-sm">
           ${item.city ? `<div><span class="text-slate-400 block text-xs">Location</span><strong class="text-white">${item.city}, ${item.state}</strong></div>` : ''}
-          ${item.beds ? `<div><span class="text-slate-400 block text-xs">Capacity</span><strong class="text-white">${item.beds} Beds (${item.size || 'Standard'})${item.bedOccupancy ? ' • ' + item.bedOccupancy : ''}</strong></div>` : ''}
+          ${item.address ? `<div class="sm:col-span-2"><span class="text-slate-400 block text-xs">Full Address</span><strong class="text-white">${item.address}</strong></div>` : ''}
+          ${item.beds ? `<div><span class="text-slate-400 block text-xs">Capacity</span><strong class="text-white">${item.beds} Beds${item.bed_label ? ' • ' + item.bed_label : ''}${item.bedOccupancy ? ' • ' + item.bedOccupancy : ''}</strong></div>` : ''}
           ${item.specialization ? `<div><span class="text-slate-400 block text-xs">Specialization</span><strong class="text-white">${item.specialization} (${item.system})</strong></div>` : ''}
           ${item.chamber ? `<div><span class="text-slate-400 block text-xs">Chamber</span><strong class="text-white">${item.chamber}</strong></div>` : ''}
           ${item.hours ? `<div><span class="text-slate-400 block text-xs">Timings</span><strong class="text-white">${item.hours}</strong></div>` : ''}
           ${item.phone ? `<div><span class="text-slate-400 block text-xs">Direct Helpline</span><strong class="text-accent">${item.phone}</strong></div>` : ''}
         </div>
         <div class="flex flex-wrap gap-3 pt-1">
-          ${item.phone ? `<a href="tel:${item.phone}" class="bg-accent hover:bg-accentHover text-base font-bold px-5 py-2.5 rounded-2xl text-sm shadow-md">📞 Call Now</a>` : ''}
-          ${item.website ? `<a href="${item.website}" target="_blank" class="bg-base hover:bg-slate-900 text-white font-semibold px-5 py-2.5 rounded-2xl text-sm border border-slate-700">🌐 Official Website ↗</a>` : ''}
+          ${item.phone && item.phone !== 'Not Found' ? `<a href="tel:${item.phone}" class="bg-accent hover:bg-accentHover text-base font-bold px-5 py-2.5 rounded-2xl text-sm shadow-md">📞 Call Now</a>` : ''}
+          ${item.website && item.website !== 'Not Found' ? `<a href="${item.website}" target="_blank" class="bg-base hover:bg-slate-900 text-white font-semibold px-5 py-2.5 rounded-2xl text-sm border border-slate-700">🌐 Official Website ↗</a>` : ''}
         </div>
       `;
     }
